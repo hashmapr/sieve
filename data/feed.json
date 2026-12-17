@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:26:48Z",
+ "generatedAt": "2026-12-17T21:28:15Z",
  "count": 58,
  "byType": {
   "story": 12,
@@ -34,7 +34,7 @@
    "published": "2026-12-17T18:33:57Z",
    "summary": "",
    "meta": {
-    "points": 515,
+    "points": 522,
     "comments": 177,
     "domain": "mistral.ai",
     "hn": "https://news.ycombinator.com/item?id=50940325",
@@ -68,7 +68,7 @@
    "published": "2026-12-17T17:08:18Z",
    "summary": "",
    "meta": {
-    "points": 121,
+    "points": 122,
     "comments": 56,
     "domain": "go.dev",
     "hn": "https://news.ycombinator.com/item?id=50938897"
@@ -83,8 +83,8 @@
    "published": "2026-12-17T17:05:34Z",
    "summary": "",
    "meta": {
-    "points": 359,
-    "comments": 200,
+    "points": 360,
+    "comments": 202,
     "domain": "anthropic.com",
     "hn": "https://news.ycombinator.com/item?id=50938868",
     "truncated": true
@@ -101,7 +101,7 @@
    "summary": "",
    "meta": {
     "points": 697,
-    "comments": 388,
+    "comments": 389,
     "domain": "opencode.ai",
     "hn": "https://news.ycombinator.com/item?id=50936753",
     "truncated": true
@@ -134,8 +134,8 @@
    "published": "2026-12-17T14:24:41Z",
    "summary": "",
    "meta": {
-    "points": 540,
-    "comments": 214,
+    "points": 541,
+    "comments": 215,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50936177"
    }
@@ -180,7 +180,7 @@
    "published": "2026-12-17T04:44:07Z",
    "summary": "",
    "meta": {
-    "points": 196,
+    "points": 199,
     "comments": 50,
     "domain": "thijs.net",
     "hn": "https://news.ycombinator.com/item?id=50930817",
@@ -197,7 +197,7 @@
    "published": "2026-12-17T00:17:40Z",
    "summary": "",
    "meta": {
-    "points": 134,
+    "points": 139,
     "comments": 92,
     "domain": "seroundtable.com",
     "hn": "https://news.ycombinator.com/item?id=50928360",
@@ -242,7 +242,7 @@
    "published": "2026-12-16T21:03:11Z",
    "summary": "",
    "meta": {
-    "points": 128,
+    "points": 129,
     "comments": 42,
     "domain": "healeycodes.com",
     "hn": "https://news.ycombinator.com/item?id=50926093",
@@ -329,8 +329,8 @@
    "published": "2026-12-16T18:53:47Z",
    "summary": "",
    "meta": {
-    "points": 1163,
-    "comments": 244,
+    "points": 1172,
+    "comments": 245,
     "domain": "xkcd.com",
     "hn": "https://news.ycombinator.com/item?id=50924121",
     "truncated": false
