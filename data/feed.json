@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:59:05Z",
+ "generatedAt": "2026-12-17T21:02:07Z",
  "count": 58,
  "byType": {
   "story": 12,
@@ -34,7 +34,7 @@
    "published": "2026-12-17T18:33:57Z",
    "summary": "",
    "meta": {
-    "points": 449,
+    "points": 461,
     "comments": 167,
     "domain": "mistral.ai",
     "hn": "https://news.ycombinator.com/item?id=50940325"
@@ -49,8 +49,8 @@
    "published": "2026-12-17T17:43:42Z",
    "summary": "",
    "meta": {
-    "points": 162,
-    "comments": 80,
+    "points": 164,
+    "comments": 82,
     "domain": "terra.security",
     "hn": "https://news.ycombinator.com/item?id=50939439"
    }
@@ -65,7 +65,7 @@
    "summary": "",
    "meta": {
     "points": 113,
-    "comments": 50,
+    "comments": 52,
     "domain": "go.dev",
     "hn": "https://news.ycombinator.com/item?id=50938897"
    }
@@ -79,8 +79,8 @@
    "published": "2026-12-17T17:05:34Z",
    "summary": "",
    "meta": {
-    "points": 334,
-    "comments": 182,
+    "points": 336,
+    "comments": 184,
     "domain": "anthropic.com",
     "hn": "https://news.ycombinator.com/item?id=50938868"
    }
@@ -94,8 +94,8 @@
    "published": "2026-12-17T15:01:06Z",
    "summary": "",
    "meta": {
-    "points": 676,
-    "comments": 370,
+    "points": 677,
+    "comments": 376,
     "domain": "opencode.ai",
     "hn": "https://news.ycombinator.com/item?id=50936753"
    }
@@ -109,8 +109,8 @@
    "published": "2026-12-17T14:24:52Z",
    "summary": "",
    "meta": {
-    "points": 1012,
-    "comments": 275,
+    "points": 1016,
+    "comments": 276,
     "domain": "openmedia.org",
     "hn": "https://news.ycombinator.com/item?id=50936183"
    }
@@ -124,7 +124,7 @@
    "published": "2026-12-17T14:24:41Z",
    "summary": "",
    "meta": {
-    "points": 527,
+    "points": 528,
     "comments": 205,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50936177"
@@ -143,21 +143,6 @@
     "comments": 74,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=50936130"
-   }
-  },
-  {
-   "id": "story:50934614",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "UK House of Lords to be replaced with elected Senate",
-   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-   "published": "2026-12-17T12:12:01Z",
-   "summary": "",
-   "meta": {
-    "points": 100,
-    "comments": 91,
-    "domain": "bbc.co.uk",
-    "hn": "https://news.ycombinator.com/item?id=50934614"
    }
   },
   {
@@ -183,10 +168,25 @@
    "published": "2026-12-17T04:44:07Z",
    "summary": "",
    "meta": {
-    "points": 149,
-    "comments": 35,
+    "points": 152,
+    "comments": 39,
     "domain": "thijs.net",
     "hn": "https://news.ycombinator.com/item?id=50930817"
+   }
+  },
+  {
+   "id": "story:50928360",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Google Search now forcing login after 30 results",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "published": "2026-12-17T00:17:40Z",
+   "summary": "",
+   "meta": {
+    "points": 81,
+    "comments": 65,
+    "domain": "seroundtable.com",
+    "hn": "https://news.ycombinator.com/item?id=50928360"
    }
   },
   {
@@ -226,7 +226,7 @@
    "published": "2026-12-16T21:03:11Z",
    "summary": "",
    "meta": {
-    "points": 116,
+    "points": 118,
     "comments": 42,
     "domain": "healeycodes.com",
     "hn": "https://news.ycombinator.com/item?id=50926093"
@@ -311,8 +311,8 @@
    "published": "2026-12-16T18:53:47Z",
    "summary": "",
    "meta": {
-    "points": 1062,
-    "comments": 224,
+    "points": 1074,
+    "comments": 227,
     "domain": "xkcd.com",
     "hn": "https://news.ycombinator.com/item?id=50924121"
    }
