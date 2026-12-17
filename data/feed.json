@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17T21:38:47Z",
- "count": 166,
+ "generatedAt": "2026-12-17T21:41:01Z",
+ "count": 167,
  "byType": {
-  "news": 108,
+  "news": 109,
   "story": 12,
   "podcast": 12,
   "video": 16,
@@ -11,16 +11,16 @@
  "bySource": {
   "BBC World": 10,
   "Wired": 10,
+  "Al Jazeera": 10,
   "TechCrunch": 10,
   "The Verge": 10,
   "Ars Technica": 10,
-  "Al Jazeera": 10,
   "Guardian World": 10,
   "NPR News": 10,
   "Hacker News": 12,
   "MIT Tech Review": 10,
+  "BBC Tech": 9,
   "Guardian Tech": 10,
-  "BBC Tech": 8,
   "Huberman Lab": 3,
   "3Blue1Brown": 2,
   "Fireship": 4,
@@ -50,7 +50,7 @@
     "domain": "bbc.co.uk",
     "truncated": true
    },
-   "content": "By Rachel Clun , Business reporter and Ana Faguy , Reporting from Capitol Hill\n\n17 December 2026, 19:29 GMT\n\nUpdated 17 minutes ago\n\nUS Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.\n\nOver three hours before the Senate Banking Committee, Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company at the heart of the congressional inquiry.\n\nLutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes.\n\nThe commerce secretary also dismissed as \"fake news\" reports that he might have delayed export controls in order to benefit business interests linked to his family.\n\nIn one striking exchange in Thursday's hearing, Lutnick said he expected Alice Huang, an alleged Chinese spy who had an affair with Nvidia chief executive Jensen Huang, to be indicted in the US \"very soon\".\n\nHowever, Attorney General Todd Blanche gave no indication of pending charges when asked about the matter.\n\n\"That's not knowledge I have, and it depends on the status of any investigation,\" America's top prosecutor told reporters. Alice Huang's whereabouts are unknown.\n\nNvidia's advanced chips have become crucial to the global race to develop artificial intelligence.\n\nThe company's most sophisticated chips have been barred from sale to China since late 2022 amid fears they could help Beijing accelerate their AI capabilities, including on military technology.\n\nNvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.\n\nJensen Huang has acknowledged during his own congressional testimony that Nvidia chips reached China, but insisted they were not diverted by the company or its direct customers.\n\nCentral to Thursday's hearing was how those chips were getting to China, and whether Lutnick's commerce department had done enough to stop them.\n\nThe biggest revelations of Jensen Huang's week in Washington\n\nNvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\n\nSenators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list, which restricts exports and transfers without a licence.\n\nLutnick insisted it had only \"determined recently\" that Megaspeed was smuggling advanced AI chips to China.\n\nBut he also sought to shift responsibility for the delay to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, who led trade negotiations with Beijing.\n\n\"The trade team of Secretary Bessent and Ambassador Greer interfaces with China... it's them who makes the decision,\" Lutnick said.\n\nHe described as \"completely wrong\" Bessent's assertion that it was the commerce department that was responsible for the delay.\n\n'You're hurting your country'\n\nBut his explanation appeared to satisfy neither Republicans nor Democrats.\n\nRepublican Senator John Kennedy accused Lutnick of undermining national security through his department's failure to enforce export restrictions against Megaspeed.\n\n\"I think, Mr Secretary, that you're really hurting the president of the United States and I think you're hurting your country,\" Kennedy said.\n\nHe added that Lutnick had put President Donald Trump \"in a really bad spot\".\n\nLutnick called the criticism \"just not fair\".\n\nSenator Dave McCormick, a Pennsylvania Republican, pointedly asked Lutnick whether his actions had benefited his former firm, Cantor Fitzgerald, now run by his sons.\n\n\"Absolutely not,\" Lutnick said.\n\nThe exchanges seemed aimed at signalling that Republicans would back any decision that Trump might make to fire the commerce secretary.\n\n'Whine and complain'\n\nDemocratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.\n\nSenator Lisa Blunt Rochester of Delaware said she hoped Trump \"watches this…"
+   "content": "By Rachel Clun , Business reporter and Ana Faguy , Reporting from Capitol Hill\n\n17 December 2026, 19:29 GMT\n\nUpdated 18 minutes ago\n\nUS Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.\n\nOver three hours before the Senate Banking Committee, Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company at the heart of the congressional inquiry.\n\nLutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes.\n\nThe commerce secretary also dismissed as \"fake news\" reports that he might have delayed export controls in order to benefit business interests linked to his family.\n\nIn one striking exchange in Thursday's hearing, Lutnick said he expected Alice Huang, an alleged Chinese spy who had an affair with Nvidia chief executive Jensen Huang, to be indicted in the US \"very soon\".\n\nHowever, Attorney General Todd Blanche gave no indication of pending charges when asked about the matter.\n\n\"That's not knowledge I have, and it depends on the status of any investigation,\" America's top prosecutor told reporters. Alice Huang's whereabouts are unknown.\n\nNvidia's advanced chips have become crucial to the global race to develop artificial intelligence.\n\nThe company's most sophisticated chips have been barred from sale to China since late 2022 amid fears they could help Beijing accelerate their AI capabilities, including on military technology.\n\nNvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.\n\nJensen Huang has acknowledged during his own congressional testimony that Nvidia chips reached China, but insisted they were not diverted by the company or its direct customers.\n\nCentral to Thursday's hearing was how those chips were getting to China, and whether Lutnick's commerce department had done enough to stop them.\n\nThe biggest revelations of Jensen Huang's week in Washington\n\nNvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\n\nSenators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list, which restricts exports and transfers without a licence.\n\nLutnick insisted it had only \"determined recently\" that Megaspeed was smuggling advanced AI chips to China.\n\nBut he also sought to shift responsibility for the delay to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, who led trade negotiations with Beijing.\n\n\"The trade team of Secretary Bessent and Ambassador Greer interfaces with China... it's them who makes the decision,\" Lutnick said.\n\nHe described as \"completely wrong\" Bessent's assertion that it was the commerce department that was responsible for the delay.\n\n'You're hurting your country'\n\nBut his explanation appeared to satisfy neither Republicans nor Democrats.\n\nRepublican Senator John Kennedy accused Lutnick of undermining national security through his department's failure to enforce export restrictions against Megaspeed.\n\n\"I think, Mr Secretary, that you're really hurting the president of the United States and I think you're hurting your country,\" Kennedy said.\n\nHe added that Lutnick had put President Donald Trump \"in a really bad spot\".\n\nLutnick called the criticism \"just not fair\".\n\nSenator Dave McCormick, a Pennsylvania Republican, pointedly asked Lutnick whether his actions had benefited his former firm, Cantor Fitzgerald, now run by his sons.\n\n\"Absolutely not,\" Lutnick said.\n\nThe exchanges seemed aimed at signalling that Republicans would back any decision that Trump might make to fire the commerce secretary.\n\n'Whine and complain'\n\nDemocratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.\n\nSenator Lisa Blunt Rochester of Delaware said she hoped Trump \"watches this…"
   },
   {
    "id": "news:7e162bc130f5147a",
@@ -63,6 +63,19 @@
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:515e0a32fe29ef6e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+   "published": "2026-12-17T21:18:33Z",
+   "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
    }
   },
   {
@@ -128,6 +141,19 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:ac0cd2faf344e2b4",
+   "type": "news",
+   "source": "BBC World",
+   "title": "At least 13 killed by mudslide in Peruvian Andes",
+   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T20:51:07Z",
+   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
    }
   },
   {
@@ -302,19 +328,6 @@
    }
   },
   {
-   "id": "news:dcc80bb811ea470d",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran attacks most tankers in single day since start of war",
-   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-   "published": "2026-12-17T19:44:09Z",
-   "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:380b6839fda921ea",
    "type": "news",
    "source": "Wired",
@@ -468,7 +481,7 @@
    "published": "2026-12-17T18:33:57Z",
    "summary": "",
    "meta": {
-    "points": 550,
+    "points": 555,
     "comments": 179,
     "domain": "mistral.ai",
     "hn": "https://news.ycombinator.com/item?id=50940325",
@@ -628,8 +641,8 @@
    "published": "2026-12-17T17:43:42Z",
    "summary": "",
    "meta": {
-    "points": 183,
-    "comments": 91,
+    "points": 184,
+    "comments": 92,
     "domain": "terra.security",
     "hn": "https://news.ycombinator.com/item?id=50939439",
     "truncated": true
@@ -661,7 +674,7 @@
    "summary": "",
    "meta": {
     "points": 369,
-    "comments": 208,
+    "comments": 209,
     "domain": "anthropic.com",
     "hn": "https://news.ycombinator.com/item?id=50938868",
     "truncated": true
@@ -835,8 +848,8 @@
    "published": "2026-12-17T15:01:06Z",
    "summary": "",
    "meta": {
-    "points": 704,
-    "comments": 391,
+    "points": 706,
+    "comments": 393,
     "domain": "opencode.ai",
     "hn": "https://news.ycombinator.com/item?id=50936753",
     "truncated": true
@@ -878,7 +891,7 @@
    "published": "2026-12-17T14:24:52Z",
    "summary": "",
    "meta": {
-    "points": 1061,
+    "points": 1067,
     "comments": 288,
     "domain": "openmedia.org",
     "hn": "https://news.ycombinator.com/item?id=50936183",
@@ -917,7 +930,7 @@
   {
    "id": "news:2ee5b77e099423a3",
    "type": "news",
-   "source": "BBC World",
+   "source": "BBC Tech",
    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-17T14:03:48Z",
@@ -1331,8 +1344,8 @@
    "published": "2026-12-17T04:44:07Z",
    "summary": "",
    "meta": {
-    "points": 221,
-    "comments": 52,
+    "points": 223,
+    "comments": 53,
     "domain": "thijs.net",
     "hn": "https://news.ycombinator.com/item?id=50930817",
     "truncated": false
@@ -1400,8 +1413,8 @@
    "published": "2026-12-17T00:17:40Z",
    "summary": "",
    "meta": {
-    "points": 161,
-    "comments": 100,
+    "points": 166,
+    "comments": 102,
     "domain": "seroundtable.com",
     "hn": "https://news.ycombinator.com/item?id=50928360",
     "truncated": true
@@ -1573,8 +1586,8 @@
    "published": "2026-12-16T18:53:47Z",
    "summary": "",
    "meta": {
-    "points": 1204,
-    "comments": 252,
+    "points": 1213,
+    "comments": 254,
     "domain": "xkcd.com",
     "hn": "https://news.ycombinator.com/item?id=50924121",
     "truncated": false
