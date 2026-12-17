@@ -126,7 +126,17 @@
     if (!item) return [];
     const src = cleanForSpeech(item.source);
     const title = cleanForSpeech(item.title).replace(/[.\s]+$/, '');
-    const body = cleanForSpeech(item.gist || item.summary || '');
+    let bodySrc = item.gist || item.summary || '';
+    if (!bodySrc && item.content) {
+      // Stories have no summary — read the first ~300 chars of the extracted article.
+      const c = String(item.content);
+      bodySrc = c.slice(0, 300);
+      if (c.length > 300) {
+        const sp = bodySrc.lastIndexOf(' ');
+        if (sp > 200) bodySrc = bodySrc.slice(0, sp);
+      }
+    }
+    const body = cleanForSpeech(bodySrc);
     let text = '';
     if (src) text += src.replace(/[.!?]+$/, '') + '. ';
     if (title) text += title + '. ';
@@ -162,5 +172,13 @@
     return out;
   }
 
-  root.SieveCore = { esc, dayKey, dayLabel, relTime, fmtDuration, fmtCount, filterItems, groupByDay, countsByType, cleanForSpeech, speechChunks };
+  // Split extracted article text (paragraphs separated by blank lines) into a clean list.
+  function paragraphs(text) {
+    return String(text == null ? '' : text)
+      .split(/\n\s*\n/)
+      .map(function (s) { return s.replace(/\s+/g, ' ').trim(); })
+      .filter(Boolean);
+  }
+
+  root.SieveCore = { esc, dayKey, dayLabel, relTime, fmtDuration, fmtCount, filterItems, groupByDay, countsByType, cleanForSpeech, speechChunks, paragraphs };
 })(typeof window !== 'undefined' ? window : globalThis);

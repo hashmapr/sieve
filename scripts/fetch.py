@@ -25,9 +25,12 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Sieve/1.0 (+https://github.com/hashmapr/sieve)"
+BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 TIMEOUT = 25
 RETRIES = 2
 
@@ -125,6 +128,134 @@ def now_iso() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+# ------------------------------------------------- readable-text extraction (stdlib)
+class _ReadableParser(HTMLParser):
+    """Collect visible text blocks from HTML, dropping chrome (nav/header/footer/…)."""
+
+    SKIP = {"script", "style", "noscript", "nav", "header", "footer", "aside", "form",
+            "svg", "iframe", "figure", "figcaption", "template", "button", "select",
+            "textarea", "video", "audio", "canvas", "title"}
+    BLOCK = {"p", "div", "section", "article", "main", "li", "h1", "h2", "h3", "h4",
+             "h5", "h6", "blockquote", "pre", "td", "th", "dd", "dt"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.skip_depth = 0
+        self.content_depth = 0   # inside <article> or <main>
+        self.blocks: list[tuple[bool, str]] = []
+        self._buf: list[str] = []
+
+    def _flush(self):
+        text = collapse(" ".join(self._buf)) if self._buf else ""
+        if text:
+            self.blocks.append((self.content_depth > 0, text))
+        self._buf = []
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag in self.SKIP:
+            self.skip_depth += 1
+            return
+        if tag in ("article", "main"):
+            self.content_depth += 1
+        if tag in self.BLOCK:
+            self._flush()
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in self.SKIP:
+            if self.skip_depth:
+                self.skip_depth -= 1
+            return
+        if tag in ("article", "main"):
+            if self.content_depth:
+                self.content_depth -= 1
+        if tag in self.BLOCK:
+            self._flush()
+
+    def handle_data(self, data):
+        if self.skip_depth:
+            return
+        if data and data.strip():
+            self._buf.append(data)
+
+    def close(self):
+        super().close()
+        self._flush()
+
+
+def extract_readable_text(html_text: str, limit: int = 4000) -> tuple[str, bool]:
+    """HTML -> paragraphs joined by blank lines. Prefers <article>/<main> content.
+    Returns (text, truncated)."""
+    parser = _ReadableParser()
+    try:
+        parser.feed(html_text or "")
+        parser.close()
+    except Exception:  # noqa: BLE001
+        parser.close()
+    blocks = parser.blocks
+    preferred = [t for in_content, t in blocks if in_content]
+    if sum(len(t) for t in preferred) >= 400:
+        use = preferred
+    else:
+        use = [t for _, t in blocks]
+
+    paras: list[str] = []
+    junk = re.compile(
+        r"^((copy (url|link) to clipboard|copied!?|share( this( page| article)?)?|tweet|menu|search|close|"
+        r"skip to (main )?content|advertisement|sign in|log in|log out|subscribe( to .*)?|read more|"
+        r"continue reading|photo:.*|image:.*|getty images)\s*)+$",
+        re.I,
+    )
+    for t in use:
+        if len(t) < 20:
+            continue
+        if junk.match(t.strip()):
+            continue
+        if paras and paras[-1] == t:
+            continue
+        paras.append(t)
+
+    text = "\n\n".join(paras)
+    truncated = False
+    if len(text) > limit:
+        cut = text[:limit]
+        sp = cut.rfind(" ")
+        if sp > int(limit * 0.7):
+            cut = cut[:sp]
+        text = cut.rstrip(" ,;:-–—") + "…"
+        truncated = True
+    return text, truncated
+
+
+def fetch_readable(url: str, limit: int = 4000, timeout: int = 15):
+    """Fetch an HTML page and return (text, truncated) or None."""
+    if not url or not re.match(r"^https?://", url):
+        return None
+    try:
+        req = urllib.request.Request(url, headers={
+            "User-Agent": BROWSER_UA,
+            "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5",
+            "Accept-Encoding": "identity",
+        })
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            ctype = (r.headers.get("Content-Type") or "").lower()
+            if "html" not in ctype:
+                return None
+            raw = r.read(600_000)
+            charset = r.headers.get_content_charset() or "utf-8"
+    except Exception:  # noqa: BLE001
+        return None
+    try:
+        html_text = raw.decode(charset, "ignore")
+    except LookupError:
+        html_text = raw.decode("utf-8", "ignore")
+    text, truncated = extract_readable_text(html_text, limit)
+    if len(text) < 120:
+        return None
+    return text, truncated
+
+
 # -------------------------------------------------------------------- parsers
 def parse_arxiv(xml_bytes: bytes, source_name: str, limit: int = 10) -> list[dict]:
     root = ET.fromstring(xml_bytes)
@@ -153,7 +284,7 @@ def parse_arxiv(xml_bytes: bytes, source_name: str, limit: int = 10) -> list[dic
                 "title": title,
                 "url": f"https://arxiv.org/abs/{aid}",
                 "published": published,
-                "summary": truncate(summary, 320),
+                "summary": truncate(summary, 1200),
                 "meta": {
                     "authors": author_str,
                     "pdf": pdf or f"https://arxiv.org/pdf/{aid}",
@@ -314,6 +445,24 @@ def fetch_podcast(src: dict) -> list[dict]:
     return parse_podcast(raw, src.get("name", "Podcast"), int(src.get("max", 3)))
 
 
+def enrich_story_pages(entries: list[dict], limit: int = 4000) -> list[dict]:
+    """Attach readable article text to story entries so Sieve can show it in-app."""
+    def grab(entry):
+        if entry["url"] == (entry.get("meta") or {}).get("hn"):
+            return None
+        return fetch_readable(entry["url"], limit=limit)
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        results = list(ex.map(grab, entries))
+    for entry, res in zip(entries, results):
+        if not res:
+            continue
+        text, truncated = res
+        entry["content"] = text
+        entry.setdefault("meta", {})["truncated"] = truncated
+    return entries
+
+
 def fetch_hn(cfg: dict) -> list[dict]:
     top = json.loads(http_get("https://hacker-news.firebaseio.com/v0/topstories.json"))
     ids = list(top)[: int(cfg.get("scan", 30))]
@@ -337,7 +486,7 @@ def fetch_hn(cfg: dict) -> list[dict]:
             out.append(entry)
         if len(out) >= max_n:
             break
-    return out
+    return enrich_story_pages(out)
 
 
 # ------------------------------------------------------------------- merging

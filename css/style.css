@@ -357,3 +357,31 @@ body.mini-on .install { bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
   .speeds { margin-left: 0; }
   .search-row { gap: 6px; }
 }
+
+/* ---------- in-app reader ---------- */
+body.sheet-on { overflow: hidden; }
+.reader-panel { max-height: 92vh; }
+.reader-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.reader-kicker { font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: 0.16em; color: var(--accent); }
+.reader-title { font-family: var(--serif); font-size: clamp(21px, 5vw, 26px); font-weight: 700; line-height: 1.22; letter-spacing: -0.01em; margin: 0 0 6px; }
+.reader-meta { font-family: var(--mono); font-size: 10.5px; color: var(--faint); letter-spacing: 0.02em; margin-bottom: 14px; }
+.reader-body {
+  flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding-right: 2px;
+  font-family: var(--serif); font-size: 16.5px; line-height: 1.62; color: var(--ink);
+}
+.reader-body p { margin: 0 0 13px; }
+.reader-body p:last-child { margin-bottom: 0; }
+.reader-body .reader-note { color: var(--muted); font-style: italic; font-size: 15px; }
+.reader-body .reader-more { font-family: var(--mono); font-size: 10px; letter-spacing: 0.04em; color: var(--faint); font-style: normal; }
+.reader-body.video-wrap { padding-right: 0; }
+.reader-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; background: #000; }
+.reader-actions { display: flex; gap: 8px; flex-wrap: wrap; padding-top: 12px; margin-top: 10px; border-top: 1px solid var(--rule); }
+.reader-actions:empty { display: none; }
+.btn-reader {
+  appearance: none; display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 10px 16px;
+  font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-decoration: none;
+  border: 1px solid var(--rule-2); background: transparent; color: var(--ink);
+}
+.btn-reader:hover { border-color: var(--accent); color: var(--accent); }
+.btn-reader.primary { background: var(--accent); border-color: var(--accent); color: #fff4e6; }
+.btn-reader.primary:hover { color: #fff4e6; filter: brightness(1.06); }

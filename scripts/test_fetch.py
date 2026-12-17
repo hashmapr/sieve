@@ -288,5 +288,85 @@ class TestGists(unittest.TestCase):
             self.assertEqual(cfg["model"], "gpt-4o-mini")
 
 
+ARTICLE_HTML = """<html><head><title>Test Page</title>
+<style>.x{color:red}</style><script>var secret = "NO";</script></head>
+<body>
+<nav>Home About Contact</nav>
+<header>Site Name Daily</header>
+<main>
+<article>
+<h1>The Big Story</h1>
+<p>First paragraph of the actual article, with enough words to pass filters.</p>
+<p>Second paragraph explains <b>details</b> &amp; more.</p>
+<p>tiny</p>
+<div>Copy url to clipboard Copied</div>
+<div>Nested block text inside the article element.</div>
+</article>
+</main>
+<footer>Copyright 2026</footer>
+<aside>Related links</aside>
+</body></html>"""
+
+
+class TestReadable(unittest.TestCase):
+    def test_extract_prefers_article_content(self):
+        text, truncated = fetch.extract_readable_text(ARTICLE_HTML)
+        self.assertFalse(truncated)
+        self.assertIn("First paragraph of the actual article", text)
+        self.assertIn("Second paragraph explains details & more.", text)
+        self.assertIn("Nested block text inside the article element.", text)
+        self.assertNotIn("Home About Contact", text)
+        self.assertNotIn("Site Name Daily", text)
+        self.assertNotIn("Copyright", text)
+        self.assertNotIn("Related links", text)
+        self.assertNotIn("secret", text)
+        self.assertNotIn("color:red", text)
+        self.assertNotIn("tiny", text)
+        self.assertNotIn("Copy url to clipboard", text)
+        self.assertIn("\n\n", text)
+
+    def test_extract_falls_back_when_no_article(self):
+        html = "<html><body><nav>Nav junk here</nav><p>" + ("word " * 60) + "</p><p>Second para of plain body.</p></body></html>"
+        text, _ = fetch.extract_readable_text(html)
+        self.assertIn("Second para of plain body.", text)
+
+    def test_extract_truncates_on_word_boundary(self):
+        html = "<article><p>" + ("alpha beta gamma delta " * 50) + "</p></article>"
+        text, truncated = fetch.extract_readable_text(html, limit=100)
+        self.assertTrue(truncated)
+        self.assertLessEqual(len(text), 101)
+        self.assertTrue(text.endswith("…"))
+        # the text before the ellipsis must end on a whole word
+        before = text[:-1].rstrip()
+        self.assertTrue(before.endswith(("alpha", "beta", "gamma", "delta")), before[-20:])
+
+    def test_parse_arxiv_keeps_long_abstract(self):
+        long_abs = " ".join(["sentence about models"] * 60)
+        xml = ARXIV_XML.replace("  An abstract about   things. ", "  " + long_abs + " ")
+        it = fetch.parse_arxiv(xml.encode(), "arXiv cs.AI", 10)[0]
+        self.assertGreater(len(it["summary"]), 900)
+        self.assertLessEqual(len(it["summary"]), 1201)
+        self.assertTrue(it["summary"].endswith("…"))
+
+    def test_enrich_story_pages_attaches_content_and_meta(self):
+        entries = [
+            {"id": "story:1", "url": "https://example.com/a", "meta": {"hn": "https://news.ycombinator.com/item?id=1"}},
+            {"id": "story:2", "url": "https://example.com/b", "meta": {"hn": "https://news.ycombinator.com/item?id=2"}},
+            {"id": "story:3", "url": "https://news.ycombinator.com/item?id=3", "meta": {"hn": "https://news.ycombinator.com/item?id=3"}},
+        ]
+
+        def fake(url, limit=4000):
+            if "example.com/a" in url:
+                return ("Text of A.\n\nMore.", True)
+            return None
+
+        with mock.patch.object(fetch, "fetch_readable", side_effect=fake):
+            out = fetch.enrich_story_pages(entries)
+        self.assertEqual(out[0]["content"], "Text of A.\n\nMore.")
+        self.assertTrue(out[0]["meta"]["truncated"])
+        self.assertNotIn("content", out[1])
+        self.assertNotIn("content", out[2])  # HN self-post is never fetched
+
+
 if __name__ == "__main__":
     unittest.main()

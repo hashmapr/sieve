@@ -51,12 +51,21 @@
   const ctlNext = $('#ctlNext');
   const speeds = $('#speeds');
 
+  const reader = $('#reader');
+  const readerKicker = $('#readerKicker');
+  const readerTitle = $('#readerTitle');
+  const readerMeta = $('#readerMeta');
+  const readerBody = $('#readerBody');
+  const readerActions = $('#readerActions');
+  const readerClose = $('#readerClose');
+
   let feed = null;
   const uiState = { type: 'all', query: '', savedOnly: false };
   let saved = new Set();
   let read = new Set();
   let searchTimer = 0;
   let sheetOpen = false;
+  let readerOpen = false;
 
   // ---------- persistence ----------
   function loadState() {
@@ -133,7 +142,7 @@
       '</div>';
 
     const thumb = (t === 'video' && it.image)
-      ? '<a class="thumb" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-read="' +
+      ? '<a class="thumb" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-open="' +
         esc(it.id) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(it.image) +
         '" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="play-badge">▶</span></a>'
       : '';
@@ -159,8 +168,8 @@
 
     return '<article class="card type-' + esc(t) + ' ' + (isRead ? 'read' : '') + '" data-id="' + esc(it.id) + '">' +
       thumb + metaBlock +
-      '<h3 class="title"><a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-read="' +
-        esc(it.id) + '">' + esc(it.title) + '</a></h3>' +
+      '<h3 class="title"><a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-open="' +
+        esc(it.id) + '" data-read="' + esc(it.id) + '">' + esc(it.title) + '</a></h3>' +
       gist + summary + foot +
       '</article>';
   }
@@ -309,8 +318,114 @@
   function closeSheet() {
     sheetOpen = false;
     sheet.hidden = true;
-    document.body.classList.remove('sheet-on');
+    if (!readerOpen) document.body.classList.remove('sheet-on');
   }
+
+  // ---------- in-app reader (stays inside Sieve) ----------
+  function extLink(href, label) {
+    return '<a class="btn-reader ghost" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + '</a>';
+  }
+
+  function videoIdOf(it) {
+    const id = String(it.id || '');
+    if (id.indexOf('video:') === 0) return id.slice(6);
+    const m = /[?&]v=([\w-]{11})/.exec(it.url || '');
+    return m ? m[1] : null;
+  }
+
+  function parasHtml(text) {
+    const paras = Core.paragraphs(text || '');
+    if (!paras.length) return '';
+    return paras.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+  }
+
+  function openReader(it) {
+    if (!it) return;
+    // mark read on the card without leaving the page
+    markRead(it.id, null);
+    const card = document.querySelector('.card[data-id="' + it.id + '"]');
+    if (card) card.classList.add('read');
+
+    const m = it.meta || {};
+    const bits = [];
+    if (it.type === 'paper' && m.authors) bits.push(m.authors);
+    if (it.type === 'video' && m.views != null) bits.push(Core.fmtCount(m.views) + ' views');
+    if (it.type === 'podcast' && m.duration != null) bits.push(Core.fmtDuration(m.duration));
+    if (it.type === 'story') bits.push((m.points != null ? m.points : 0) + ' pts · ' + (m.comments != null ? m.comments : 0) + ' comments');
+    bits.push(Core.relTime(it.published));
+
+    readerKicker.textContent = (TYPE_LABEL[it.type] || it.type) + ' · ' + (it.source || '');
+    readerTitle.textContent = it.title || '';
+    readerMeta.textContent = bits.join(' · ');
+    readerBody.className = 'reader-body';
+    readerBody.innerHTML = '';
+    readerActions.innerHTML = '';
+
+    if (it.type === 'video') {
+      const vid = videoIdOf(it);
+      if (vid) {
+        readerBody.classList.add('video-wrap');
+        readerBody.innerHTML = '<iframe class="reader-frame" src="https://www.youtube-nocookie.com/embed/' +
+          encodeURIComponent(vid) + '?autoplay=1&playsinline=1&rel=0" title="' + esc(it.title) +
+          '" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+      } else {
+        readerBody.innerHTML = '<p class="reader-note">' + esc(it.summary || 'No preview available for this video.') + '</p>';
+      }
+      readerActions.innerHTML = extLink(it.url, 'Open on YouTube ↗');
+    } else if (it.type === 'story') {
+      const html = parasHtml(it.content);
+      if (html) {
+        readerBody.innerHTML = html + (m.truncated ? '<p class="reader-more">…truncated — the rest is at the original.</p>' : '');
+      } else {
+        readerBody.innerHTML = '<p class="reader-note">Sieve could not pull the text of this page.</p>' + parasHtml(it.summary);
+      }
+      let acts = '';
+      if (m.hn && it.url !== m.hn) acts += extLink(it.url, 'Open original ↗');
+      if (m.hn) acts += extLink(m.hn, 'HN discussion ↗');
+      readerActions.innerHTML = acts;
+    } else if (it.type === 'podcast') {
+      const html = parasHtml(it.summary);
+      readerBody.innerHTML = html || '<p class="reader-note">No show notes in the feed.</p>';
+      let acts = '';
+      if (m.audio) acts += '<button class="btn-reader primary" type="button" data-reader-listen="' + esc(it.id) + '">▶ Listen</button>';
+      if (it.url) acts += extLink(it.url, 'Episode page ↗');
+      readerActions.innerHTML = acts;
+    } else {
+      const html = parasHtml(it.summary);
+      readerBody.innerHTML = html || '<p class="reader-note">No abstract available.</p>';
+      let acts = '';
+      if (m.pdf) acts += extLink(m.pdf, 'PDF ↗');
+      if (it.url) acts += extLink(it.url, 'arXiv page ↗');
+      readerActions.innerHTML = acts;
+    }
+
+    reader.hidden = false;
+    readerOpen = true;
+    document.body.classList.add('sheet-on');
+    readerBody.scrollTop = 0;
+  }
+
+  function closeReader() {
+    if (!readerOpen) return;
+    readerOpen = false;
+    reader.hidden = true;
+    const frame = readerBody.querySelector('iframe');
+    if (frame) frame.src = 'about:blank';
+    readerBody.innerHTML = '';
+    if (!sheetOpen) document.body.classList.remove('sheet-on');
+  }
+
+  readerClose.addEventListener('click', closeReader);
+  reader.addEventListener('click', function (e) { if (e.target === reader) closeReader(); });
+  readerActions.addEventListener('click', function (e) {
+    const b = e.target && e.target.closest ? e.target.closest('[data-reader-listen]') : null;
+    if (!b) return;
+    const it = itemById(b.dataset.readerListen);
+    if (it) {
+      closeReader();
+      P.playPodcast(it);
+    }
+  });
 
   function renderPlayer(st) {
     const active = !!(st.mode && st.item);
@@ -387,12 +502,22 @@
   });
 
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && sheetOpen) closeSheet();
+    if (e.key !== 'Escape') return;
+    if (readerOpen) closeReader();
+    else if (sheetOpen) closeSheet();
   });
 
   // ---------- feed events ----------
   feedEl.addEventListener('click', function (e) {
     if (!e.target || !e.target.closest) return;
+    const openEl = e.target.closest('[data-open]');
+    if (openEl) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // let modified clicks go external
+      e.preventDefault();
+      const it = itemById(openEl.dataset.open);
+      if (it) openReader(it);
+      return;
+    }
     const saveBtn = e.target.closest('[data-save]');
     if (saveBtn) {
       e.preventDefault();
@@ -490,5 +615,8 @@
     sheetOpen: function () { return sheetOpen; },
     openSheet: openSheet,
     closeSheet: closeSheet,
+    readerOpen: function () { return readerOpen; },
+    openReader: openReader,
+    closeReader: closeReader,
   };
 })();

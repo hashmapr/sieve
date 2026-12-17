@@ -106,6 +106,13 @@
   eq('speechChunks handles item with only title', C.speechChunks({ title: 'Just a title' }, 220)[0], 'Just a title.');
   eq('speechChunks strips trailing dots from title', C.speechChunks({ source: 'YouTube', title: 'Wait for it...' }, 220)[0], 'YouTube. Wait for it.');
 
+  // ---- paragraphs + story content fallback ----
+  eq('paragraphs null', C.paragraphs(null).length, 0);
+  eq('paragraphs splits blank lines and collapses whitespace', JSON.stringify(C.paragraphs('a\n\nb\n b2\n\n\nc')), JSON.stringify(['a', 'b b2', 'c']));
+  var chC = C.speechChunks({ source: 'Hacker News', title: 'Story', content: 'First paragraph of the article. ' + 'More words here. '.repeat(40) }, 220);
+  ok('speechChunks falls back to content when no summary', chC.length >= 1 && chC.join(' ').indexOf('First paragraph of the article.') !== -1, chC[0] && chC[0].slice(0, 60));
+  ok('speechChunks keeps content fallback short', chC.join(' ').length <= 340, String(chC.join(' ').length));
+
   var out = document.getElementById('out');
   out.textContent = lines.join('\n') + '\n\n' + pass + ' passed, ' + fail + ' failed';
   document.title = (fail === 0 ? 'PASS ' : 'FAIL ') + pass + '/' + (pass + fail);

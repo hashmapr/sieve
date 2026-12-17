@@ -87,6 +87,20 @@
   </div>
 </div>
 
+<!-- in-app reader / video / episode sheet -->
+<div id="reader" class="sheet reader" hidden role="dialog" aria-modal="true" aria-label="Reader">
+  <div class="sheet-panel reader-panel">
+    <div class="reader-head">
+      <span class="reader-kicker" id="readerKicker">READING</span>
+      <button class="sheet-close" id="readerClose" type="button" aria-label="Close">✕</button>
+    </div>
+    <h2 class="reader-title" id="readerTitle"></h2>
+    <div class="reader-meta" id="readerMeta"></div>
+    <div class="reader-body" id="readerBody"></div>
+    <div class="reader-actions" id="readerActions"></div>
+  </div>
+</div>
+
 <!-- install-as-app hint -->
 <div id="installBanner" class="install" hidden>
   <span id="installText">Install Sieve</span>
