@@ -18,5 +18,18 @@
     { "name": "Darknet Diaries", "feed": "https://feeds.megaphone.fm/darknetdiaries", "max": 3 },
     { "name": "Acquired", "feed": "https://feeds.transistor.fm/acquired", "max": 3 }
   ],
+  "news": [
+    { "name": "BBC World", "outlet": "BBC", "feed": "http://feeds.bbci.co.uk/news/world/rss.xml", "max": 10 },
+    { "name": "BBC Tech", "outlet": "BBC", "feed": "http://feeds.bbci.co.uk/news/technology/rss.xml", "max": 10 },
+    { "name": "Guardian World", "outlet": "The Guardian", "feed": "https://www.theguardian.com/world/rss", "max": 10 },
+    { "name": "Guardian Tech", "outlet": "The Guardian", "feed": "https://www.theguardian.com/technology/rss", "max": 10 },
+    { "name": "NPR News", "outlet": "NPR", "feed": "https://feeds.npr.org/1001/rss.xml", "max": 10 },
+    { "name": "Al Jazeera", "outlet": "Al Jazeera", "feed": "https://www.aljazeera.com/xml/rss/all.xml", "max": 10 },
+    { "name": "Ars Technica", "outlet": "Ars Technica", "feed": "https://feeds.arstechnica.com/arstechnica/index", "max": 10 },
+    { "name": "The Verge", "outlet": "The Verge", "feed": "https://www.theverge.com/rss/index.xml", "max": 10 },
+    { "name": "TechCrunch", "outlet": "TechCrunch", "feed": "https://techcrunch.com/feed/", "max": 10 },
+    { "name": "Wired", "outlet": "Wired", "feed": "https://www.wired.com/feed/rss", "max": 10 },
+    { "name": "MIT Tech Review", "outlet": "MIT Technology Review", "feed": "https://www.technologyreview.com/feed/", "max": 10 }
+  ],
   "hackernews": { "enabled": true, "max": 12, "min_points": 80, "scan": 30 }
 }

@@ -385,3 +385,30 @@ body.sheet-on { overflow: hidden; }
 .btn-reader:hover { border-color: var(--accent); color: var(--accent); }
 .btn-reader.primary { background: var(--accent); border-color: var(--accent); color: #fff4e6; }
 .btn-reader.primary:hover { color: #fff4e6; filter: brightness(1.06); }
+
+/* ---------- Particle-style Top: clustered stories ---------- */
+.t-top { color: var(--accent); }
+.t-news { color: #0f6f7a; }
+.title .title-btn { font: inherit; color: var(--ink); }
+.card.cluster { cursor: pointer; }
+.card.cluster:hover { border-color: var(--rule-2); box-shadow: 0 2px 0 rgba(30, 27, 21, 0.05), 0 10px 24px -14px rgba(30, 27, 21, 0.28); }
+.cluster-sources { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.src-chip {
+  font-family: var(--mono); font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--muted);
+  padding: 4px 8px; border: 1px solid var(--rule-2); border-radius: 999px;
+}
+.src-chip.more { color: var(--faint); }
+.cluster-synthesis {
+  font-family: var(--serif); font-size: 17px; line-height: 1.55; color: var(--ink);
+  margin: 0 0 14px; padding: 12px 14px;
+  background: rgba(178, 58, 38, 0.06); border-left: 3px solid var(--accent); border-radius: 0 12px 12px 0;
+}
+.cluster-synthesis .gist-mark { color: var(--accent); margin-right: 4px; font-size: 12px; }
+.cluster-list { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--rule); }
+.cluster-list-head { font-family: var(--mono); font-size: 9.5px; font-weight: 700; letter-spacing: 0.18em; color: var(--faint); margin-bottom: 6px; }
+.cluster-row { display: flex; flex-direction: column; gap: 2px; padding: 9px 0; text-decoration: none; border-bottom: 1px solid var(--rule); }
+.cluster-row:last-child { border-bottom: 0; }
+.cluster-outlet { font-family: var(--mono); font-size: 9px; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); }
+.cluster-rtitle { font-family: var(--serif); font-size: 15px; line-height: 1.35; color: var(--ink); }
+.cluster-row:hover .cluster-rtitle { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }

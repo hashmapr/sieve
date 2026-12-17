@@ -101,12 +101,28 @@
   }
 
   function countsByType(items) {
-    const c = { all: 0, paper: 0, video: 0, podcast: 0, story: 0 };
+    const c = { all: 0, paper: 0, video: 0, podcast: 0, story: 0, news: 0 };
     for (const it of items || []) {
       c.all++;
       if (c[it.type] !== undefined) c[it.type]++;
     }
     return c;
+  }
+
+  // Particle-style "top stories": filter clustered stories by search + saved (lead item) state.
+  function filterClusters(clusters, ui, savedSet) {
+    const q = ((ui && ui.query) || '').trim().toLowerCase();
+    const savedOnly = !!(ui && ui.savedOnly);
+    return (clusters || []).filter(function (c) {
+      if (savedOnly && !(savedSet && savedSet.has(c.lead))) return false;
+      if (q) {
+        const hay = [c.title, c.summary, c.gist || '', (c.outlets || []).join(' '),
+          (c.sources || []).map(function (s) { return (s.source || '') + ' ' + (s.outlet || ''); }).join(' ')]
+          .join(' ').toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
   }
 
   // ---------- listening: turn an item into speakable chunks ----------
@@ -180,5 +196,5 @@
       .filter(Boolean);
   }
 
-  root.SieveCore = { esc, dayKey, dayLabel, relTime, fmtDuration, fmtCount, filterItems, groupByDay, countsByType, cleanForSpeech, speechChunks, paragraphs };
+  root.SieveCore = { esc, dayKey, dayLabel, relTime, fmtDuration, fmtCount, filterItems, groupByDay, countsByType, cleanForSpeech, speechChunks, paragraphs, filterClusters };
 })(typeof window !== 'undefined' ? window : globalThis);

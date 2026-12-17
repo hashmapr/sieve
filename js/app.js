@@ -14,12 +14,14 @@
 
   const TYPES = [
     { id: 'all', name: 'All' },
+    { id: 'top', name: 'Top' },
+    { id: 'news', name: 'News' },
     { id: 'paper', name: 'Papers' },
     { id: 'video', name: 'Videos' },
     { id: 'podcast', name: 'Podcasts' },
     { id: 'story', name: 'Stories' },
   ];
-  const TYPE_LABEL = { paper: 'PAPER', video: 'VIDEO', podcast: 'PODCAST', story: 'STORY' };
+  const TYPE_LABEL = { paper: 'PAPER', video: 'VIDEO', podcast: 'PODCAST', story: 'STORY', news: 'NEWS' };
 
   const $ = (sel, el) => (el || document).querySelector(sel);
   const feedEl = $('#feed');
@@ -116,6 +118,9 @@
       bits.push((m.points != null ? m.points : 0) + ' pts · ' + (m.comments != null ? m.comments : 0) + ' comments' +
         (m.domain ? ' · ' + m.domain : ''));
     }
+    if (t === 'news') {
+      bits.push((m.outlet || it.source || '') + (m.domain ? ' · ' + m.domain : ''));
+    }
 
     const acts = [];
     if (t === 'podcast' && m.audio) {
@@ -176,10 +181,11 @@
 
   function renderTabs() {
     const c = Core.countsByType(feed ? feed.items : []);
+    const counts = Object.assign({}, c, { top: feed && Array.isArray(feed.clusters) ? feed.clusters.length : 0 });
     tabsEl.innerHTML = TYPES.map((t) =>
       '<button class="tab ' + (uiState.type === t.id ? 'active' : '') + '" type="button" data-type="' + t.id +
       '" aria-pressed="' + (uiState.type === t.id) + '">' + t.name +
-      '<span class="n">' + (c[t.id] || 0) + '</span></button>'
+      '<span class="n">' + (counts[t.id] || 0) + '</span></button>'
     ).join('');
   }
 
@@ -192,7 +198,22 @@
   }
 
   function currentList() {
-    return feed ? Core.filterItems(feed.items, uiState, saved) : [];
+    if (!feed) return [];
+    if (uiState.type === 'top') {
+      return Core.filterClusters(feed.clusters || [], uiState, saved).map(function (c) {
+        return {
+          id: c.id,
+          type: 'news',
+          source: 'Top story · ' + ((c.sources || []).length) + ' outlets',
+          title: c.title,
+          url: (c.sources && c.sources[0] && c.sources[0].url) || '',
+          published: c.published,
+          summary: c.summary || '',
+          gist: c.gist || '',
+        };
+      });
+    }
+    return Core.filterItems(feed.items, uiState, saved);
   }
   function itemById(id) {
     if (!feed) return null;
@@ -202,6 +223,7 @@
 
   function renderFeed() {
     if (!feed) return;
+    if (uiState.type === 'top') { renderClusters(); return; }
     const items = currentList();
     if (!items.length) {
       if (uiState.savedOnly && !uiState.query && uiState.type === 'all') {
@@ -220,6 +242,59 @@
         g.items.map(cardHtml).join('') +
       '</section>'
     ).join('');
+  }
+
+  // ---------- Particle-style "Top" view: clustered multi-outlet stories ----------
+  function filteredClusters() {
+    return feed && Array.isArray(feed.clusters) ? Core.filterClusters(feed.clusters, uiState, saved) : [];
+  }
+
+  function clusterCardHtml(c) {
+    const srcs = c.sources || [];
+    const outlets = [];
+    srcs.forEach(function (s) {
+      const o = s.outlet || s.source || '';
+      if (o && outlets.indexOf(o) === -1) outlets.push(o);
+    });
+    const chips = outlets.slice(0, 4).map(function (n) { return '<span class="src-chip">' + esc(n) + '</span>'; }).join('') +
+      (outlets.length > 4 ? '<span class="src-chip more">+' + (outlets.length - 4) + '</span>' : '');
+    const isSaved = saved.has(c.lead);
+    const gist = c.gist ? '<p class="gist"><span class="gist-mark" aria-hidden="true">✦</span>' + esc(c.gist) + '</p>' : '';
+    const summary = c.summary ? '<p class="summary">' + esc(c.summary) + '</p>' : '';
+
+    return '<article class="card cluster" data-cluster-open="' + esc(c.id) + '">' +
+      '<div class="top-meta">' +
+        '<span class="type-tag t-top"><span class="tdot"></span>TOP STORY</span>' +
+        '<span class="src">' + outlets.length + ' outlets</span>' +
+        '<span aria-hidden="true">·</span>' +
+        '<time datetime="' + esc(c.published || '') + '">' + esc(Core.relTime(c.published)) + '</time>' +
+        '<button class="save ' + (isSaved ? 'on' : '') + '" type="button" data-save="' + esc(c.lead) +
+          '" aria-pressed="' + isSaved + '" aria-label="' + (isSaved ? 'Unsave' : 'Save') + '">' +
+          bookmarkSvg(isSaved) + '</button>' +
+      '</div>' +
+      '<h3 class="title"><span class="title-btn">' + esc(c.title) + '</span></h3>' +
+      gist + summary +
+      '<div class="cluster-sources">' + chips + '</div>' +
+      '</article>';
+  }
+
+  function renderClusters() {
+    const list = filteredClusters();
+    if (!list.length) {
+      if (feed && !(feed.clusters || []).length) {
+        feedEl.innerHTML = emptyHtml('No top stories right now',
+          'Sieve clusters the same event across outlets. When two or more outlets cover a story, it shows up here.');
+      } else if (uiState.savedOnly) {
+        feedEl.innerHTML = emptyHtml('Nothing saved yet', 'Tap the bookmark on any card and it will wait for you here.');
+      } else {
+        feedEl.innerHTML = emptyHtml('Nothing matches “' + uiState.query + '”', 'Try a shorter query or clear the search box.');
+      }
+      return;
+    }
+    feedEl.innerHTML = '<section class="day" aria-label="Top stories">' +
+      '<h2 class="day-label"><span>Top stories · same event, multiple outlets</span></h2>' +
+      list.map(clusterCardHtml).join('') +
+      '</section>';
   }
 
   // ---------- interactions: feed ----------
@@ -372,7 +447,7 @@
         readerBody.innerHTML = '<p class="reader-note">' + esc(it.summary || 'No preview available for this video.') + '</p>';
       }
       readerActions.innerHTML = extLink(it.url, 'Open on YouTube ↗');
-    } else if (it.type === 'story') {
+    } else if (it.type === 'story' || it.type === 'news') {
       const html = parasHtml(it.content);
       if (html) {
         readerBody.innerHTML = html + (m.truncated ? '<p class="reader-more">…truncated — the rest is at the original.</p>' : '');
@@ -380,8 +455,12 @@
         readerBody.innerHTML = '<p class="reader-note">Sieve could not pull the text of this page.</p>' + parasHtml(it.summary);
       }
       let acts = '';
-      if (m.hn && it.url !== m.hn) acts += extLink(it.url, 'Open original ↗');
-      if (m.hn) acts += extLink(m.hn, 'HN discussion ↗');
+      if (it.type === 'story') {
+        if (m.hn && it.url !== m.hn) acts += extLink(it.url, 'Open original ↗');
+        if (m.hn) acts += extLink(m.hn, 'HN discussion ↗');
+      } else if (it.url) {
+        acts += extLink(it.url, 'Open article ↗');
+      }
       readerActions.innerHTML = acts;
     } else if (it.type === 'podcast') {
       const html = parasHtml(it.summary);
@@ -413,6 +492,61 @@
     if (frame) frame.src = 'about:blank';
     readerBody.innerHTML = '';
     if (!sheetOpen) document.body.classList.remove('sheet-on');
+  }
+
+  // Cluster reader: synthesized brief + lead article + full coverage list
+  function openCluster(c) {
+    if (!c) return;
+    const lead = itemById(c.lead) || {};
+    if (lead.id) {
+      markRead(lead.id, null);
+      const card = document.querySelector('.card[data-id="' + lead.id + '"]');
+      if (card) card.classList.add('read');
+    }
+    const srcs = c.sources || [];
+    const outlets = [];
+    srcs.forEach(function (s) {
+      const o = s.outlet || s.source || '';
+      if (o && outlets.indexOf(o) === -1) outlets.push(o);
+    });
+
+    readerKicker.textContent = 'TOP STORY · ' + outlets.length + ' OUTLETS';
+    readerTitle.textContent = c.title || '';
+    readerMeta.textContent = outlets.join(' · ') + ' · ' + Core.relTime(c.published);
+    readerBody.className = 'reader-body';
+    readerActions.innerHTML = '';
+
+    let html = '';
+    if (c.gist) {
+      html += '<div class="cluster-synthesis"><span class="gist-mark" aria-hidden="true">✦</span>' + esc(c.gist) + '</div>';
+    } else if (c.summary) {
+      html += '<div class="cluster-synthesis">' + esc(c.summary) + '</div>';
+    }
+    const leadName = lead.outlet || lead.source || 'the lead article';
+    if (lead.content) {
+      html += '<p class="reader-note">From ' + esc(leadName) + ':</p>' + parasHtml(lead.content);
+    } else if (lead.summary) {
+      html += '<p class="reader-note">From ' + esc(leadName) + ':</p>' + parasHtml(lead.summary);
+    }
+    if (srcs.length) {
+      html += '<div class="cluster-list"><div class="cluster-list-head">COVERAGE · ' + srcs.length + ' OUTLETS</div>' +
+        srcs.map(function (s) {
+          return '<a class="cluster-row" href="' + esc(s.url || '#') + '" target="_blank" rel="noopener noreferrer">' +
+            '<span class="cluster-outlet">' + esc((s.outlet || s.source || '').toUpperCase()) + '</span>' +
+            '<span class="cluster-rtitle">' + esc(s.title || '') + '</span></a>';
+        }).join('') + '</div>';
+    }
+    readerBody.innerHTML = html;
+
+    let acts = '';
+    if (lead.url) acts += extLink(lead.url, 'Open lead article ↗');
+    if (lead.meta && lead.meta.hn) acts += extLink(lead.meta.hn, 'HN discussion ↗');
+    readerActions.innerHTML = acts;
+
+    reader.hidden = false;
+    readerOpen = true;
+    document.body.classList.add('sheet-on');
+    readerBody.scrollTop = 0;
   }
 
   readerClose.addEventListener('click', closeReader);
@@ -540,6 +674,13 @@
       if (list.length) P.playBriefing(list, i);
       return;
     }
+    const clusterEl = e.target.closest('[data-cluster-open]');
+    if (clusterEl) {
+      const cid = clusterEl.dataset.clusterOpen;
+      const list = (feed && feed.clusters) || [];
+      for (let k = 0; k < list.length; k++) if (list[k].id === cid) { openCluster(list[k]); return; }
+      return;
+    }
     const readLink = e.target.closest('[data-read]');
     if (readLink) {
       markRead(readLink.dataset.read, readLink.closest('.card'));
@@ -618,5 +759,6 @@
     readerOpen: function () { return readerOpen; },
     openReader: openReader,
     closeReader: closeReader,
+    openCluster: openCluster,
   };
 })();

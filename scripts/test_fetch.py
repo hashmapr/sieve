@@ -368,5 +368,141 @@ class TestReadable(unittest.TestCase):
         self.assertNotIn("content", out[2])  # HN self-post is never fetched
 
 
+NEWS_RSS = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Feed</title>
+ <item>
+  <title>Big  story &amp; more</title>
+  <link>https://www.bbc.co.uk/news/articles/abc?at_medium=rss</link>
+  <pubDate>Thu, 17 Dec 2026 11:20:14 GMT</pubDate>
+  <description><![CDATA[<p>Lead <b>summary</b> here.</p>]]></description>
+ </item>
+ <item><title>Second</title><link>https://example.com/second</link><pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate><description>Plain</description></item>
+</channel></rss>"""
+
+NEWS_ATOM = """<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+ <title>Verge</title>
+ <entry>
+  <title>Atom entry title</title>
+  <link rel="alternate" href="https://www.theverge.com/2026/12/17/story"/>
+  <published>2026-12-17T12:00:00-05:00</published>
+  <summary>Atom summary text</summary>
+ </entry>
+</feed>"""
+
+
+class TestNewsAndClusters(unittest.TestCase):
+    def test_parse_news_rss_rss(self):
+        items = fetch.parse_news_rss(NEWS_RSS.encode(), "BBC Tech", "BBC", 10)
+        self.assertEqual(len(items), 2)
+        it = items[0]
+        self.assertEqual(it["type"], "news")
+        self.assertEqual(it["source"], "BBC Tech")
+        self.assertEqual(it["title"], "Big story & more")
+        self.assertEqual(it["published"], "2026-12-17T11:20:14Z")
+        self.assertEqual(it["summary"], "Lead summary here.")
+        self.assertEqual(it["meta"], {"outlet": "BBC", "domain": "bbc.co.uk"})
+        # tracking query strings are stripped from the id hash (same article = same id)
+        self.assertEqual(it["id"], "news:" + hashlib.sha1(b"https://www.bbc.co.uk/news/articles/abc").hexdigest()[:16])
+
+    def test_parse_news_rss_atom(self):
+        items = fetch.parse_news_rss(NEWS_ATOM.encode(), "The Verge", "The Verge", 10)
+        self.assertEqual(len(items), 1)
+        it = items[0]
+        self.assertEqual(it["title"], "Atom entry title")
+        self.assertEqual(it["url"], "https://www.theverge.com/2026/12/17/story")
+        self.assertEqual(it["published"], "2026-12-17T17:00:00Z")
+        self.assertEqual(it["summary"], "Atom summary text")
+        self.assertEqual(it["meta"]["outlet"], "The Verge")
+
+    def test_title_tokens_and_similarity(self):
+        a = fetch.title_tokens("Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling")
+        b = fetch.title_tokens("The key questions US Commerce Secretary Lutnick could face over Nvidia scandal")
+        self.assertIn("lutnick", a)
+        self.assertIn("nvidia", a)
+        self.assertNotIn("the", a)  # stopword
+        self.assertGreaterEqual(fetch.title_similarity(a, b), 0.34)
+        c = fetch.title_tokens("Sara Duterte ousted as Philippines vice-president")
+        self.assertLess(fetch.title_similarity(a, c), 0.34)
+
+    def _item(self, i, source, outlet, title, published):
+        return {"id": f"news:{i}", "type": "news", "source": source, "title": title, "url": f"https://ex.com/{i}",
+                "published": published, "summary": "", "meta": {"outlet": outlet}}
+
+    def test_build_clusters_groups_same_event_across_outlets(self):
+        items = [
+            self._item(1, "BBC Tech", "BBC", "Lutnick faces calls to quit over Nvidia chip smuggling", "2026-12-17T11:00:00Z"),
+            self._item(2, "Al Jazeera", "Al Jazeera", "Lutnick grilled over Nvidia chip scandal", "2026-12-17T10:00:00Z"),
+            self._item(3, "Wired", "Wired", "Howard Lutnick tells senators Nvidia scandal is everyone else's fault", "2026-12-17T09:00:00Z"),
+            self._item(4, "BBC World", "BBC", "Lutnick faces calls to quit over Nvidia chip smuggling", "2026-12-17T08:00:00Z"),  # dup title
+            self._item(5, "NPR", "NPR", "Philippine senators remove Sara Duterte from office", "2026-12-17T07:00:00Z"),
+        ]
+        clusters = fetch.build_clusters(items)
+        self.assertEqual(len(clusters), 1)
+        c = clusters[0]
+        self.assertEqual(set(c["outlets"]), {"BBC", "Al Jazeera", "Wired"})
+        self.assertEqual(len(c["sources"]), 3)          # one entry per outlet
+        self.assertEqual(c["lead"], "news:1")           # newest item leads
+        self.assertTrue(c["id"].startswith("cluster:"))
+        self.assertEqual(c["title"], "Lutnick faces calls to quit over Nvidia chip smuggling")
+
+    def test_build_clusters_respects_min_outlets(self):
+        items = [self._item(1, "A", "A", "Only one outlet covers this lonely story", "2026-12-17T11:00:00Z")]
+        self.assertEqual(fetch.build_clusters(items), [])
+        # same outlet twice never forms a cluster
+        items = [
+            self._item(1, "BBC World", "BBC", "Lutnick faces calls to quit over Nvidia chip smuggling", "2026-12-17T11:00:00Z"),
+            self._item(2, "BBC Tech", "BBC", "Lutnick faces calls to quit over Nvidia chip smuggling", "2026-12-17T10:00:00Z"),
+        ]
+        self.assertEqual(fetch.build_clusters(items), [])
+
+    def test_pick_lead_paragraph_skips_bylines_and_datelined(self):
+        content = ("By Rachel Clun , Business reporter\n\n17 December 2026, 11:20 GMT\n\n* Subscribers only Learn more\n\n"
+                   "Mistral AI unveiled two new open-weight models on Thursday, claiming frontier performance at a fraction of the cost.\n\n"
+                   "Analysts said the move intensifies price pressure on rivals.")
+        para = fetch.pick_lead_paragraph(content)
+        self.assertTrue(para.startswith("Mistral AI unveiled two new open-weight models"))
+
+    def test_prepare_clusters_sets_summary_and_fetches_lead_content(self):
+        lead = self._item(1, "BBC Tech", "BBC", "Story", "2026-12-17T11:00:00Z")
+        lead["url"] = "https://example.com/story"
+        items = [lead]
+        clusters = [{"id": "cluster:x", "lead": "news:1", "sources": [], "outlets": ["BBC", "Wired"], "title": "Story",
+                     "published": lead["published"], "summary": ""}]
+
+        def fake(entries, limit=4000):
+            for e in entries:
+                e["content"] = ("By A Reporter\n\nSomething substantial happened today and here is the first paragraph explaining "
+                                "what it was and why it matters to people.\n\nMore.")
+                e["meta"]["truncated"] = False
+            return entries
+
+        with mock.patch.object(fetch, "enrich_story_pages", side_effect=fake):
+            out = fetch.prepare_clusters(items, clusters)
+        self.assertTrue(out[0]["summary"].startswith("Something substantial happened today"))
+        self.assertIn("content", lead)
+
+    def test_enrich_clusters_uses_cache_and_limits(self):
+        clusters = [{"id": "cluster:a"}, {"id": "cluster:b"}, {"id": "cluster:c"}]
+        cache = {"cluster:a": {"gist": "cached brief"}}
+        calls = []
+
+        def fake(c):
+            calls.append(c["id"])
+            return "gist for " + c["id"]
+
+        added = fetch.enrich_clusters(clusters, cache, fake, limit=1, log=lambda *_: None)
+        self.assertEqual(clusters[0]["gist"], "cached brief")
+        self.assertEqual(added, 1)
+        self.assertEqual(calls, ["cluster:b"])
+        self.assertIn("cluster:b", cache)
+
+    def test_prune_gists_keeps_cluster_ids(self):
+        cache = {"i1": {}, "cluster:a": {}, "gone": {}}
+        items = [{"id": "i1"}]
+        clusters = [{"id": "cluster:a"}]
+        self.assertEqual(set(fetch.prune_gists(cache, items, clusters)), {"i1", "cluster:a"})
+
+
 if __name__ == "__main__":
     unittest.main()

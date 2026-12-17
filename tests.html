@@ -79,7 +79,20 @@
   eq('filter saved only with empty set', C.filterItems(items, { type: 'all', query: '', savedOnly: true }, new Set()).length, 0);
   eq('filter query + type combine', C.filterItems(items, { type: 'paper', query: 'agents', savedOnly: false }, savedSet).map(function (x) { return x.id; }).join(','), 'p1,p2');
 
-  eq('countsByType', JSON.stringify(C.countsByType(items)), JSON.stringify({ all: 5, paper: 2, video: 1, podcast: 1, story: 1 }));
+  eq('countsByType', JSON.stringify(C.countsByType(items)), JSON.stringify({ all: 5, paper: 2, video: 1, podcast: 1, story: 1, news: 0 }));
+  eq('countsByType counts news', C.countsByType(items.concat([{ id: 'n1', type: 'news' }])).news, 1);
+
+  // ---- clusters (Particle-style top stories) ----
+  var clusters = [
+    { id: 'cluster:a', lead: 'news:1', title: 'Lutnick faces calls to quit over Nvidia chip smuggling', summary: 'Senators grilled the commerce secretary.', gist: '', outlets: ['BBC', 'Wired'], sources: [{ source: 'BBC Tech', outlet: 'BBC', title: 'Lutnick faces calls...' }, { source: 'Wired', outlet: 'Wired', title: 'Howard Lutnick tells senators...' }], published: at(2026, 12, 17, 11, 0) },
+    { id: 'cluster:b', lead: 'news:2', title: 'Google to pay record $1bn over AI tools in schools', summary: 'Settlement with the FTC.', gist: 'Google settles an FTC case over AI in classrooms.', outlets: ['BBC', 'The Guardian'], sources: [{ source: 'Guardian Tech', outlet: 'The Guardian', title: 'Google to pay $1bn...' }], published: at(2026, 12, 17, 9, 0) }
+  ];
+  eq('filterClusters all', C.filterClusters(clusters, { query: '', savedOnly: false }, new Set()).length, 2);
+  eq('filterClusters by title query', C.filterClusters(clusters, { query: 'nvidia', savedOnly: false }, new Set()).map(function (c) { return c.id; }).join(','), 'cluster:a');
+  eq('filterClusters by gist query', C.filterClusters(clusters, { query: 'classrooms', savedOnly: false }, new Set()).map(function (c) { return c.id; }).join(','), 'cluster:b');
+  eq('filterClusters by outlet name', C.filterClusters(clusters, { query: 'wired', savedOnly: false }, new Set()).map(function (c) { return c.id; }).join(','), 'cluster:a');
+  eq('filterClusters savedOnly uses lead item id', C.filterClusters(clusters, { query: '', savedOnly: true }, new Set(['news:2'])).map(function (c) { return c.id; }).join(','), 'cluster:b');
+  eq('filterClusters empty input', C.filterClusters(null, { query: '', savedOnly: false }, new Set()).length, 0);
 
   var groups = C.groupByDay(items, now);
   eq('groupByDay keeps order and splits by day', groups.map(function (g) { return g.items.length; }).join(','), '2,2,1');

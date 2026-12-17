@@ -384,6 +384,58 @@ def parse_podcast(xml_bytes: bytes, source_name: str, limit: int = 3) -> list[di
     return items
 
 
+def parse_news_rss(xml_bytes: bytes, source_name: str, outlet: str, limit: int = 10) -> list[dict]:
+    """RSS 2.0 or Atom news feed -> 'news' items."""
+    root = ET.fromstring(xml_bytes)
+    raw: list[tuple[str, str, str | None, str]] = []
+    ch = root.find("channel")
+    if ch is not None:
+        for it in ch.findall("item")[:limit]:
+            raw.append((
+                collapse(it.findtext("title", "")),
+                (it.findtext("link", "") or "").strip(),
+                to_iso(it.findtext("pubDate", "")),
+                strip_html(it.findtext("description", "")),
+            ))
+    else:
+        for e in root.findall("a:entry", NS)[:limit]:
+            title = collapse(e.findtext("a:title", "", NS))
+            link = ""
+            for l in e.findall("a:link", NS):
+                if (l.get("rel") or "alternate") == "alternate" and l.get("href"):
+                    link = l.get("href") or ""
+                    break
+            published = to_iso(e.findtext("a:published", "", NS) or e.findtext("a:updated", "", NS) or "")
+            desc = strip_html(e.findtext("a:summary", "", NS) or e.findtext("a:content", "", NS) or "")
+            raw.append((title, link, published, desc))
+
+    items: list[dict] = []
+    for title, link, published, desc in raw:
+        if not title or not link or not published:
+            continue
+        canon = link.split("#", 1)[0].split("?", 1)[0]
+        try:
+            domain = urllib.parse.urlparse(link).netloc.replace("www.", "")
+        except Exception:  # noqa: BLE001
+            domain = ""
+        items.append({
+            "id": "news:" + hashlib.sha1(canon.encode("utf-8")).hexdigest()[:16],
+            "type": "news",
+            "source": source_name,
+            "title": title,
+            "url": link,
+            "published": published,
+            "summary": truncate(desc, 300),
+            "meta": {"outlet": outlet or source_name, "domain": domain},
+        })
+    return items
+
+
+def fetch_news(src: dict) -> list[dict]:
+    raw = http_get(src["feed"], timeout=30)
+    return parse_news_rss(raw, src.get("name", "News"), src.get("outlet") or src.get("name", "News"), int(src.get("max", 10)))
+
+
 def hn_to_entry(it: dict | None, cfg: dict) -> dict | None:
     if not it or it.get("type") != "story":
         return None
@@ -588,8 +640,211 @@ def enrich_gists(items: list[dict], cache: dict, make_fn, limit: int = 24, log=p
     return added
 
 
-def prune_gists(cache: dict, items: list[dict]) -> dict:
+# ------------------------------------------------- Particle-style story clustering
+STOPWORDS = set("""a an the and or but if then than so of in on at to for from by with without about into over
+after before under between out up down off again once here there when where why how all any both each few more most
+other some such no nor not only own same too very can will just should now is are was were be been being have has
+had having do does did doing would could should may might must this that these those i you he she it we they them
+his her its their our your my new says say said report reports amid as at into with vs via how what who whom whose
+which""".split())
+
+
+def title_tokens(title: str) -> set[str]:
+    t = html.unescape(title or "").lower().replace("\u2019", "'")
+    t = re.sub(r"['\u2018\u2019`]s\b", "", t)
+    out: set[str] = set()
+    for w in re.findall(r"[a-z0-9]+", t):
+        if w in STOPWORDS or len(w) < 3:
+            continue
+        if len(w) > 4 and w.endswith("s") and not w.endswith("ss"):
+            w = w[:-1]
+        out.add(w)
+    return out
+
+
+def title_similarity(a: set[str], b: set[str]) -> float:
+    """Overlap coefficient on title tokens; needs >=2 shared distinctive words."""
+    if len(a) < 3 or len(b) < 3:
+        return 0.0
+    inter = len(a & b)
+    if inter < 2:
+        return 0.0
+    return inter / min(len(a), len(b))
+
+
+def build_clusters(items: list[dict], threshold: float = 0.34, max_clusters: int = 8,
+                   min_outlets: int = 2, max_per_outlet: int = 1) -> list[dict]:
+    """Group near-identical headlines from different outlets into 'top story' clusters."""
+    ordered = sorted([it for it in items if it.get("title")], key=_sort_key, reverse=True)
+    docs: list[dict] = []
+    seen_titles: set[str] = set()
+    for it in ordered:
+        key = re.sub(r"\W+", " ", it["title"].lower()).strip()
+        if key in seen_titles:
+            continue
+        seen_titles.add(key)
+        outlet = (it.get("meta") or {}).get("outlet") or it.get("source") or ""
+        docs.append({"item": it, "outlet": outlet, "tok": title_tokens(it["title"])})
+
+    groups: list[list[dict]] = []
+    for doc in docs:
+        best, best_sim = None, 0.0
+        for g in groups:
+            s = max(title_similarity(doc["tok"], d["tok"]) for d in g)
+            if s > best_sim:
+                best, best_sim = g, s
+        if best is not None and best_sim >= threshold:
+            best.append(doc)
+        else:
+            groups.append([doc])
+
+    # merge pass: clusters that should have been joined at insertion time
+    changed = True
+    while changed:
+        changed = False
+        for i in range(len(groups)):
+            for j in range(i + 1, len(groups)):
+                s = max(title_similarity(a["tok"], b["tok"]) for a in groups[i] for b in groups[j])
+                if s >= threshold:
+                    groups[i].extend(groups[j])
+                    del groups[j]
+                    changed = True
+                    break
+            if changed:
+                break
+
+    out: list[dict] = []
+    for g in groups:
+        outlets = {d["outlet"] for d in g if d["outlet"]}
+        if len(outlets) < min_outlets:
+            continue
+        g_sorted = sorted(g, key=lambda d: _sort_key(d["item"]), reverse=True)
+        lead = g_sorted[0]["item"]
+        sources: list[dict] = []
+        used: set[str] = set()
+        for d in g_sorted:
+            it = d["item"]
+            o = d["outlet"]
+            if o in used and max_per_outlet == 1:
+                continue
+            used.add(o)
+            sources.append({
+                "source": it.get("source", ""),
+                "outlet": o,
+                "title": it["title"],
+                "url": it.get("url", ""),
+                "published": it.get("published", ""),
+            })
+        out.append({
+            "id": "cluster:" + hashlib.sha1(lead["id"].encode("utf-8")).hexdigest()[:10],
+            "title": lead["title"],
+            "published": lead.get("published", ""),
+            "outlets": sorted(outlets, key=lambda o: o.lower()),
+            "lead": lead["id"],
+            "summary": "",
+            "sources": sources,
+        })
+
+    # primary sort: outlet count desc; secondary: recency desc (stable sorts)
+    out.sort(key=lambda c: _sort_key({"published": c["published"]}), reverse=True)
+    out.sort(key=lambda c: len(c["outlets"]), reverse=True)
+    return out[:max_clusters]
+
+
+SUMMARY_JUNK = re.compile(
+    r"^(by |published|updated|last updated|subscribers? only|\* ?subscriber|learn more|photo|image|getty|"
+    r"\d{1,2} [a-z]+ \d{4}|share\b|advertisement|sign up|listen to)",
+    re.I,
+)
+
+
+def pick_lead_paragraph(content: str) -> str:
+    """First substantive paragraph of extracted article text (skips bylines, datelines, paywalls)."""
+    paras = [p.strip() for p in (content or "").split("\n\n") if p.strip()]
+    for p in paras:
+        if len(p) >= 80 and not SUMMARY_JUNK.match(p):
+            return p
+    for p in paras:
+        if len(p) >= 40 and not SUMMARY_JUNK.match(p):
+            return p
+    return ""
+
+
+def prepare_clusters(items: list[dict], clusters: list[dict]) -> list[dict]:
+    """Attach lead-article readable text (fetching if needed) and an extractive summary."""
+    by_id = {it["id"]: it for it in items}
+    need_fetch: list[dict] = []
+    for c in clusters:
+        lead = by_id.get(c["lead"])
+        if lead and lead.get("type") == "news" and not lead.get("content"):
+            need_fetch.append(lead)
+    if need_fetch:
+        enrich_story_pages(need_fetch)
+    for c in clusters:
+        lead = by_id.get(c["lead"]) or {}
+        para = pick_lead_paragraph(lead.get("content") or "")
+        c["summary"] = truncate(para, 260) if para else truncate(lead.get("summary") or "", 260)
+    return clusters
+
+
+CLUSTER_PROMPT = (
+    "You are the front-page editor of a personal news feed. The headlines below all cover the same story. "
+    "Write a neutral, factual briefing of two or three sentences (at most 45 words) telling the reader what happened, "
+    "using only the provided material. Plain text only — no outlet names, no hype, no questions."
+)
+
+
+def make_cluster_gist(llm: dict, cluster: dict, lead: dict) -> str | None:
+    headlines = "\n".join(f"- {s.get('outlet', '')}: {s.get('title', '')}" for s in cluster.get("sources", []))
+    excerpt = (lead.get("content") or lead.get("summary") or "")[:600]
+    body = json.dumps({
+        "model": llm["model"],
+        "messages": [
+            {"role": "system", "content": CLUSTER_PROMPT},
+            {"role": "user", "content": f"Headlines from {len(cluster.get('sources', []))} outlets:\n{headlines}\n\nExcerpt: {excerpt}"},
+        ],
+        "temperature": 0.2,
+        "max_tokens": 96,
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        llm["base"] + "/chat/completions",
+        data=body,
+        headers={"Authorization": "Bearer " + llm["key"], "Content-Type": "application/json", "User-Agent": UA},
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        data = json.loads(r.read())
+    text = collapse(data["choices"][0]["message"]["content"])
+    return truncate(text, 300) or None
+
+
+def enrich_clusters(clusters: list[dict], cache: dict, make_fn, limit: int = 8, log=print) -> int:
+    """Attach cached AI gists to clusters; generate up to `limit` new ones (fail-open)."""
+    added = 0
+    fails = 0
+    for c in clusters:
+        cached = cache.get(c["id"])
+        if cached and cached.get("gist"):
+            c["gist"] = cached["gist"]
+            continue
+        if added >= limit or fails >= 3:
+            continue
+        try:
+            g = make_fn(c)
+        except Exception as e:  # noqa: BLE001
+            fails += 1
+            log(f"  cluster gist error ({type(e).__name__}): {str(e)[:120]}")
+            continue
+        if g:
+            c["gist"] = g
+            cache[c["id"]] = {"gist": g, "at": now_iso()}
+            added += 1
+    return added
+
+
+def prune_gists(cache: dict, items: list[dict], clusters: list[dict] | None = None) -> dict:
     ids = {it["id"] for it in items}
+    for c in clusters or []:
+        ids.add(c["id"])
     return {k: v for k, v in cache.items() if k in ids}
 
 
@@ -616,7 +871,8 @@ def main() -> int:
     ap.add_argument("--config", default=os.path.join(ROOT, "sources.json"))
     ap.add_argument("--out", default=os.path.join(ROOT, "data", "feed.json"))
     ap.add_argument("--gists", default=os.path.join(ROOT, "data", "gists.json"))
-    ap.add_argument("--limit", type=int, default=150)
+    ap.add_argument("--limit", type=int, default=200)
+    ap.add_argument("--max-clusters", type=int, default=8)
     ap.add_argument("--no-llm", action="store_true")
     args = ap.parse_args()
 
@@ -663,6 +919,17 @@ def main() -> int:
             errors.append(f"podcast {src.get('name')}: {e}")
             print(f"podcast {src.get('name', '?'):<30} FAILED {type(e).__name__}: {str(e)[:100]}")
 
+    for src in config.get("news", []):
+        if src.get("enabled", True) is False:
+            continue
+        try:
+            got = fetch_news(src)
+            collected += got
+            print(f"news    {src.get('name', '?'):<30} {len(got):>3} items")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"news {src.get('name')}: {e}")
+            print(f"news    {src.get('name', '?'):<30} FAILED {type(e).__name__}: {str(e)[:100]}")
+
     hn_cfg = config.get("hackernews") or {}
     if hn_cfg.get("enabled", True):
         try:
@@ -678,21 +945,33 @@ def main() -> int:
         print("error: no items fetched; keeping existing feed", file=sys.stderr)
         return 1
 
+    # Particle-style "top stories": cluster the same event across outlets
+    candidates = [it for it in items if it["type"] == "news"]
+    clusters = build_clusters(candidates, max_clusters=args.max_clusters)
+    clusters = prepare_clusters(items, clusters)
+    print(f"top     {len(clusters)} multi-outlet clusters from {len(candidates)} candidates")
+
     gists_payload = load_json(args.gists, {"gists": {}})
     cache = gists_payload.get("gists") if isinstance(gists_payload, dict) else {}
     cache = cache if isinstance(cache, dict) else {}
+    by_id = {it["id"]: it for it in items}
 
     llm = None if args.no_llm else llm_config()
     if llm:
         limit = int(os.environ.get("MAX_GISTS_PER_RUN", "24"))
         added = enrich_gists(items, cache, lambda it: make_gist(llm, it), limit=limit)
-        print(f"gists   model={llm['model']}  new={added}  cached={sum(1 for i in items if i.get('gist'))}")
+        c_added = enrich_clusters(clusters, cache, lambda c: make_cluster_gist(llm, c, by_id.get(c["lead"]) or {}), limit=min(8, limit))
+        print(f"gists   model={llm['model']}  items_new={added}  clusters_new={c_added}  cached={sum(1 for i in items if i.get('gist'))}")
     else:
         for it in items:
             c = cache.get(it["id"])
             if c and c.get("gist"):
                 it["gist"] = c["gist"]
-    cache = prune_gists(cache, items)
+        for cl in clusters:
+            c = cache.get(cl["id"])
+            if c and c.get("gist"):
+                cl["gist"] = c["gist"]
+    cache = prune_gists(cache, items, clusters)
     write_json(args.gists, {"gists": cache})
 
     by_type: dict[str, int] = {}
@@ -710,9 +989,10 @@ def main() -> int:
             "bySource": by_source,
             "errors": errors,
             "items": items,
+            "clusters": clusters,
         },
     )
-    print(f"wrote   {args.out}  ({len(items)} items)")
+    print(f"wrote   {args.out}  ({len(items)} items, {len(clusters)} clusters)")
     return 0
 
 

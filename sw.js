@@ -5,7 +5,7 @@
  *  - navigation: network first, cached shell offline
  * Bump VERSION whenever shell files change so old caches are dropped.
  */
-const VERSION = 'sieve-v3';
+const VERSION = 'sieve-v4';
 const SHELL = [
   './',
   './index.html',

@@ -1,14 +1,26 @@
 {
- "generatedAt": "2026-12-17T21:28:15Z",
- "count": 58,
+ "generatedAt": "2026-12-17T21:38:47Z",
+ "count": 166,
  "byType": {
+  "news": 108,
   "story": 12,
   "podcast": 12,
   "video": 16,
   "paper": 18
  },
  "bySource": {
+  "BBC World": 10,
+  "Wired": 10,
+  "TechCrunch": 10,
+  "The Verge": 10,
+  "Ars Technica": 10,
+  "Al Jazeera": 10,
+  "Guardian World": 10,
+  "NPR News": 10,
   "Hacker News": 12,
+  "MIT Tech Review": 10,
+  "Guardian Tech": 10,
+  "BBC Tech": 8,
   "Huberman Lab": 3,
   "3Blue1Brown": 2,
   "Fireship": 4,
@@ -26,6 +38,428 @@
  "errors": [],
  "items": [
   {
+   "id": "news:e223a2c59c34ad6a",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T21:20:29Z",
+   "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Rachel Clun , Business reporter and Ana Faguy , Reporting from Capitol Hill\n\n17 December 2026, 19:29 GMT\n\nUpdated 17 minutes ago\n\nUS Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.\n\nOver three hours before the Senate Banking Committee, Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company at the heart of the congressional inquiry.\n\nLutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes.\n\nThe commerce secretary also dismissed as \"fake news\" reports that he might have delayed export controls in order to benefit business interests linked to his family.\n\nIn one striking exchange in Thursday's hearing, Lutnick said he expected Alice Huang, an alleged Chinese spy who had an affair with Nvidia chief executive Jensen Huang, to be indicted in the US \"very soon\".\n\nHowever, Attorney General Todd Blanche gave no indication of pending charges when asked about the matter.\n\n\"That's not knowledge I have, and it depends on the status of any investigation,\" America's top prosecutor told reporters. Alice Huang's whereabouts are unknown.\n\nNvidia's advanced chips have become crucial to the global race to develop artificial intelligence.\n\nThe company's most sophisticated chips have been barred from sale to China since late 2022 amid fears they could help Beijing accelerate their AI capabilities, including on military technology.\n\nNvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.\n\nJensen Huang has acknowledged during his own congressional testimony that Nvidia chips reached China, but insisted they were not diverted by the company or its direct customers.\n\nCentral to Thursday's hearing was how those chips were getting to China, and whether Lutnick's commerce department had done enough to stop them.\n\nThe biggest revelations of Jensen Huang's week in Washington\n\nNvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\n\nSenators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list, which restricts exports and transfers without a licence.\n\nLutnick insisted it had only \"determined recently\" that Megaspeed was smuggling advanced AI chips to China.\n\nBut he also sought to shift responsibility for the delay to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, who led trade negotiations with Beijing.\n\n\"The trade team of Secretary Bessent and Ambassador Greer interfaces with China... it's them who makes the decision,\" Lutnick said.\n\nHe described as \"completely wrong\" Bessent's assertion that it was the commerce department that was responsible for the delay.\n\n'You're hurting your country'\n\nBut his explanation appeared to satisfy neither Republicans nor Democrats.\n\nRepublican Senator John Kennedy accused Lutnick of undermining national security through his department's failure to enforce export restrictions against Megaspeed.\n\n\"I think, Mr Secretary, that you're really hurting the president of the United States and I think you're hurting your country,\" Kennedy said.\n\nHe added that Lutnick had put President Donald Trump \"in a really bad spot\".\n\nLutnick called the criticism \"just not fair\".\n\nSenator Dave McCormick, a Pennsylvania Republican, pointedly asked Lutnick whether his actions had benefited his former firm, Cantor Fitzgerald, now run by his sons.\n\n\"Absolutely not,\" Lutnick said.\n\nThe exchanges seemed aimed at signalling that Republicans would back any decision that Trump might make to fire the commerce secretary.\n\n'Whine and complain'\n\nDemocratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.\n\nSenator Lisa Blunt Rochester of Delaware said she hoped Trump \"watches this…"
+  },
+  {
+   "id": "news:7e162bc130f5147a",
+   "type": "news",
+   "source": "Wired",
+   "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+   "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+   "published": "2026-12-17T21:19:42Z",
+   "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:6b561a800bd7ed78",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+   "published": "2026-12-17T21:03:48Z",
+   "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:fcc1744d1a84735d",
+   "type": "news",
+   "source": "The Verge",
+   "title": "I’ve tested many Switch 2 controllers, and these are the best",
+   "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+   "published": "2026-12-17T21:00:00Z",
+   "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:6ee19beacb8e0e85",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "published": "2026-12-17T20:58:38Z",
+   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:1671aa9739a9aec7",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "published": "2026-12-17T20:52:29Z",
+   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:1d68d58916728c84",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Celebrate the holidays with this nanoscale Christmas tree",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+   "published": "2026-12-17T20:51:14Z",
+   "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:c785dd5826080282",
+   "type": "news",
+   "source": "Wired",
+   "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+   "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+   "published": "2026-12-17T20:47:10Z",
+   "summary": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:d2ead8c36cdfeef0",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
+   "published": "2026-12-17T20:44:18Z",
+   "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:cd4c0ee69292eb60",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "published": "2026-12-17T20:39:15Z",
+   "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:a4ffa638227c5880",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+   "published": "2026-12-17T20:27:04Z",
+   "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:bc79711edb59829b",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+   "published": "2026-12-17T20:26:51Z",
+   "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": true
+   },
+   "content": "Published On 17 Dec 2026 17 Dec 2026\n\nThe United States Senate has joined the House of Representatives in voting to override US President Donald Trump’s last-minute veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein.\n\nThursday’s vote, which passed 98 to one, came just hours after the Republican-controlled House voted 415 to five to overturn Trump’s veto, in a rare bipartisan rebuke of the president. All five lawmakers who voted against the override were Republicans.\n\nlist 1 of 3 Trump vetoes Epstein bill minutes before midnight deadline\n\nlist 2 of 3 Trump defends decision to veto Epstein bill\n\nlist 3 of 3 Trump vetoes Epstein files bill, House overrides: What happens next?\n\nTrump vetoed the legislation late on Wednesday, arguing that it was unconstitutional and would undermine the executive branch’s authority over sensitive law enforcement information.\n\nFollowing the Senate vote, Trump said the decision to override his veto was “not surprising”.\n\n“If I were a senator, if I were a congressman, I would probably do that, because it takes a burden off their shoulders. But I have an obligation to protect the Constitution,” Trump said.\n\nBut even as lawmakers moved to overturn his decision, US Attorney General Todd Blanche signalled that the battle could shift to the courts, further embroiling the dispute in legal turmoil.\n\nHere is what happens next.\n\nWhat happens when Congress overrides a presidential veto?\n\nUnder the US Constitution, the president can reject legislation passed by Congress. However, lawmakers can overturn that decision if two-thirds of those present and voting in each chamber support an override.\n\nOnce both chambers formally approve the override, the legislation becomes law without the president’s signature, meaning the Epstein Files Transparency Act II will take effect without returning to Trump’s desk for further approval.\n\nEarlier on Thursday, Trump pledged on Truth Social to repeatedly veto the legislation, calling the bill an “unconstitutional disaster” and adding that he “could not approve it”.\n\nWhy did Congress pass another Epstein bill?\n\nRepublican Congressman Thomas Massie sponsored the bill, alleging that the US Department of Justice (DOJ) failed to fully comply with the original Epstein Files Transparency Act by withholding and heavily redacting records.\n\nThe original bill, signed into law by Trump in November 2025, saw the release of nearly 3.5 million pages. However, the DOJ has identified six million pages of evidence.\n\nIntroduced by Democratic Representative Ro Khanna, the bill required the DOJ to release the records by December 19, 2025. Thousands of documents were released, followed by an additional three million pages in January.\n\nThe act allowed for limited redactions of classified information, identifying information of survivors or private individuals and sensitive law-enforcement material.\n\nBlanche has argued that the DOJ complied with the original statute, but many lawmakers accuse the DOJ of hiding mentions of Trump.\n\nRepresentatives Chuck Edwards of North Carolina, Andy Ogles of Tennessee, Tom McClintock of California, Clay Higgins of Louisiana and John Rutherford of Florida voted against the override.\n\nRepublican Senator Tommy Tuberville of Alabama cast the lone “nay” vote in the upper chamber.\n\nChuck Schumer, the incoming Senate majority leader, called Trump’s veto “one of the most damning presidential vetoes in all of American history”.\n\n“But even as he tries to hide from justice, the American people will finally get the answers they’ve long been owed,” Schumer said in a post on X.\n\nWill more files be made public?\n\nThe transparency act does not require the government to immediately release more files related to Epstein.\n\nCongress’s vote creates a legal pathway for lawmakers and survivors to sue the Justice Department if they believe the department mishandled the files.\n\nThe bill also allows members of Congress to…"
+  },
+  {
+   "id": "news:ef2dea5871635483",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "India and the EU sign landmark free trade agreement",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+   "published": "2026-12-17T20:26:51Z",
+   "summary": "Deal will eventually affect billions of dollars in goods.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d2bebe3d98a89340",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
+   "published": "2026-12-17T20:22:32Z",
+   "summary": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:864e468f06a66bb2",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+   "published": "2026-12-17T20:21:47Z",
+   "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:bf4db3af0ebdd727",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iranian FM visits western Africa to build trade and security relations",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+   "published": "2026-12-17T20:20:31Z",
+   "summary": "Sahel region countries are changing their alliances with Western powers.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:19dfaf9d1d58a0db",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+   "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+   "published": "2026-12-17T20:15:00Z",
+   "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:368e9158c23e58cc",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
+   "published": "2026-12-17T20:11:10Z",
+   "summary": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:25955f3191810eee",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "published": "2026-12-17T19:55:41Z",
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:edbdef6c795485b1",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+   "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+   "published": "2026-12-17T19:51:27Z",
+   "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:dcc80bb811ea470d",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran attacks most tankers in single day since start of war",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+   "published": "2026-12-17T19:44:09Z",
+   "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:380b6839fda921ea",
+   "type": "news",
+   "source": "Wired",
+   "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+   "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+   "published": "2026-12-17T19:36:49Z",
+   "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:4dbfecb42e160048",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Small pipes could be a big business—if Autofac can automate it",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "published": "2026-12-17T19:30:32Z",
+   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next…",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:3c96f6176c6c0819",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+   "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+   "published": "2026-12-17T19:21:42Z",
+   "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:d2aa08076f3d82a4",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "published": "2026-12-17T19:18:22Z",
+   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:3a71274c8b858f15",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+   "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+   "published": "2026-12-17T19:15:00Z",
+   "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:6f6bc3707744bbda",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+   "published": "2026-12-17T19:04:18Z",
+   "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:07b5efe1467fc7bb",
+   "type": "news",
+   "source": "Wired",
+   "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+   "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
+   "published": "2026-12-17T19:02:36Z",
+   "summary": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:b097f8584ac878ca",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Google Finance lands on iPhone with a dedicated iOS app",
+   "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+   "published": "2026-12-17T19:01:29Z",
+   "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:314173d4f39dbf75",
+   "type": "news",
+   "source": "The Verge",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "published": "2026-12-17T18:53:08Z",
+   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:31d6cf965263295c",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+   "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+   "published": "2026-12-17T18:46:25Z",
+   "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:93b78f29c8503d40",
+   "type": "news",
+   "source": "Wired",
+   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+   "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+   "published": "2026-12-17T18:42:51Z",
+   "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com",
+    "truncated": true
+   },
+   "content": "Mistral has released a new set of freely available artificial intelligence models that it claims are far cheaper to run than competing alternatives from China .\n\nThe new open-weight models—Mistral 5 Nano and Mistral 5 Flash—are built to support all sorts of tasks, from coding to cyberdefense to finance. The former is better suited to simple, high-volume queries, while the latter is optimized for complex work—say, an extended coding assignment—that requires deeper reasoning. Both surpass “ Le Chonk ,” the lab’s previous flagship release, pitched as the world’s best open-weight model for coding and cybersecurity.\n\nFrom a performance standpoint, Mistral 5 Flash falls short of Kimi K3.1 Pro from Chinese lab Moonshot, the world’s most advanced open-weight model. But the French lab claims its model is much cheaper to run.\n\n“The crucial thing is that they’re super small and super efficient. The level of intelligence is unprecedented for the size,” Pierre Stock, vice president of science operations at Mistral, tells WIRED. “There is no good reason to use the Chinese models anymore.”\n\nThe new models were trained in partnership with Nvidia, then refined by engineers at Mistral. The French lab attributes the rate of progress in part to recursive self-improvement techniques, whereby existing models are tasked with coming up with ever-more complicated problems for future models to solve.\n\n“We doubled down on recursive self-improvement,” says Stock. “The idea is to have your current generation of models prepare the next one.”\n\nUnlike models from OpenAI and Anthropic, whose inner workings are a closely guarded secret, open-weight models are made freely available for anybody to download and customize.\n\nThe world’s best open-weight models lag roughly six months behind the frontier. But their adoption has ballooned in 2026 as businesses reckon with the runaway costs of top-end proprietary models, and try to guard against a repeat scenario in which the US government orders the big labs to withhold their latest releases from foreign partners.\n\nData from OpenRouter, a platform that lets businesses route tasks to various different models, suggests that open-weight models now account for 78 percent of AI consumption, up from 31 percent at the end of last year.\n\nThe available data suggests that almost all the most popular open-weight models are developed by Chinese labs, including Moonshot, DeepSeek, and Z.ai. According to OpenRouter, Chinese models accounted for 83 percent of open-weight AI usage this year.\n\nBut with the release of its new range, Mistral believes it can muscle in, partly by capitalizing on a fear among Western businesses that Chinese models pose a security risk.\n\n“If you take an open-weight model, you need to guarantee that it won’t act as an attack vector,” says Stock. “You need to make sure that the model won’t try to exfiltrate secrets from your systems or mess with your infrastructure.”\n\nUnder the EU’s AI Act, businesses operating in Europe face a particularly strict requirement to protect the data they feed into “high-risk” AI systems.\n\n“One of the core things is the need to follow European rules,” says Daniel Friedlaender, a senior vice president at the Computer and Communications Industry Association, a membership organization for technology companies. “It’s about knowing where the data is going.”\n\nIn your inbox: For life-tested picks, sign up for our Gear newsletters\n\nA new breed of chip minimizes the energy AI models consume\n\nBig Story: AI has so many problems— local AI might solve them all\n\nTech giants sound the alarm on new threats to encryption\n\nWant better search results? Make WIRED a preferred source in Google\n\nJoel Khalili is a senior writer at WIRED, covering the artificial intelligence industry in Europe. He previously covered cryptocurrency extensively and was named one of the Professional Publishers Association’s 2024 most exciting rising stars in UK publishing. Before joining WIRED, he was an editor at…"
+  },
+  {
    "id": "story:50940325",
    "type": "story",
    "source": "Hacker News",
@@ -34,13 +468,156 @@
    "published": "2026-12-17T18:33:57Z",
    "summary": "",
    "meta": {
-    "points": 522,
-    "comments": 177,
+    "points": 550,
+    "comments": 179,
     "domain": "mistral.ai",
     "hn": "https://news.ycombinator.com/item?id=50940325",
     "truncated": true
    },
    "content": "Mistral 5. Nano and Flash\n\nMistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license.\n\nIntroducing the NemoChonks\n\nWe are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition.\n\nMistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API . Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir.\n\nMistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier. With a score of 40.4 on the AA Intelligence Index , it delivers the best balance of frontier intelligence, speed, cost, and trust for 90% of AI workloads, clearly outperforming every US-built open-weight model while being significantly smaller.\n\nThese are preview releases; more improvement coming soon.\n\nMistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral.\n\nRaising the bar, pound for pound\n\nThe current leaders in general intelligence are behemoths at sizes over 1 trillion parameters. In a world where every token matters, efficiency is critical to scale. This is especially true if you want to host it in your own datacenter or VPC. The two Mistral 5 models shift the pareto curve for open intelligence on the Artificial Analysis Intelligence Index by achieving the results of frontier open models more efficiently.\n\nLooking at general intelligence alone, Flash and Nano take 2 out of the top 5 spots among open weight models on the Artificial Analysis Intelligence Index which is a composite of evaluations for real world use, spanning knowledge work, coding, science and general intelligence.\n\nWhen enterprises need to connect AI with their IP and sensitive data, evaluations, workflows, and production feedback to create custom and optimized models that give them Sovereign AI, we make it happen with Mistral Forge .\n\nStart building with NemoChonk\n\nDownload the model weights from Hugging Face or get started instantly with the models on OpenRouter or the Mistral platform .\n\nStarting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens.\n\nMistral 5 Flash and Nano previews are available to try, deploy, and customize today and to all paid users in Mistral Vibe .\n\nBoth models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies). Of course, testing and benchmarking are permitted.\n\nMistral would like to sincerely thank NVIDIA, Bryan Catanzaro, Mohammed Shoeybi, and all the NVIDIA team for the collaboration…"
+  },
+  {
+   "id": "news:43560fdc0124a46f",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+   "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+   "published": "2026-12-17T18:30:17Z",
+   "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:76c0668f7fa6f655",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "published": "2026-12-17T18:29:37Z",
+   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:3f07ba8b85f547df",
+   "type": "news",
+   "source": "NPR News",
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "published": "2026-12-17T18:25:13Z",
+   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:9b73c2d3d6b9b0f0",
+   "type": "news",
+   "source": "Wired",
+   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+   "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+   "published": "2026-12-17T18:16:09Z",
+   "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:bd3f7bc849b7ce60",
+   "type": "news",
+   "source": "The Verge",
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "published": "2026-12-17T18:12:25Z",
+   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:afc9bbeb56b58fea",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
+   "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+   "published": "2026-12-17T18:12:00Z",
+   "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:c202a2d7eca8cf87",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "published": "2026-12-17T18:09:35Z",
+   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:c8730a398a65be67",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "published": "2026-12-17T18:00:31Z",
+   "summary": "The same model powering Muse's voice interactions is now available to developers.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:c2548b031d4fa200",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "published": "2026-12-17T18:00:08Z",
+   "summary": "Claude can also now live translate a conversation with another person",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:1c140b42597064d4",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+   "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+   "published": "2026-12-17T17:57:09Z",
+   "summary": "Is it worth putting some extra power into a standard commuter bike package?",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:c900f571d1f013ce",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+   "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+   "published": "2026-12-17T17:52:54Z",
+   "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
   },
   {
    "id": "story:50939439",
@@ -51,8 +628,8 @@
    "published": "2026-12-17T17:43:42Z",
    "summary": "",
    "meta": {
-    "points": 176,
-    "comments": 90,
+    "points": 183,
+    "comments": 91,
     "domain": "terra.security",
     "hn": "https://news.ycombinator.com/item?id=50939439",
     "truncated": true
@@ -68,7 +645,7 @@
    "published": "2026-12-17T17:08:18Z",
    "summary": "",
    "meta": {
-    "points": 122,
+    "points": 125,
     "comments": 56,
     "domain": "go.dev",
     "hn": "https://news.ycombinator.com/item?id=50938897"
@@ -83,13 +660,171 @@
    "published": "2026-12-17T17:05:34Z",
    "summary": "",
    "meta": {
-    "points": 360,
-    "comments": 202,
+    "points": 369,
+    "comments": 208,
     "domain": "anthropic.com",
     "hn": "https://news.ycombinator.com/item?id=50938868",
     "truncated": true
    },
    "content": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\n\nOver the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.\n\nThe catalog spans the tree of life. It includes conjectures about:\n\nGenetic codes that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;\n\nA previously overlooked gene that’s active in the human brain, a rare find in recent years;\n\nNaturally occurring gene editors that could potentially be turned into tools for medicine;\n\nA form of RNA splicing in human cells that might contribute to some postviral autoimmune diseases; and even\n\nA new family of olfactory receptors that might resolve the long-standing question of why sharks have such a keen sense of smell.\n\nWe use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.\n\nExperiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website (see below for more on how to apply).\n\nWe’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years , a DNA-cutting enzyme in corals , and what might be the first described “self-splicing” proteins in animals. We report the evidence from these tests in a technical paper that we’re also posting today.\n\nClaude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.\n\nMaking conjectures with Claude\n\nWe ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.\n\nThe agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that predict how molecules fold and fit together. Many of these searches drew on our team’s database of protein and DNA data, called mgdb, which…"
+  },
+  {
+   "id": "news:fb095e7777a609f1",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Caution: That typeface could be hazardous to your driving",
+   "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+   "published": "2026-12-17T17:03:13Z",
+   "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:813c7fa8e92ea880",
+   "type": "news",
+   "source": "Wired",
+   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published": "2026-12-17T17:00:00Z",
+   "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:679925a0c295c4fe",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+   "published": "2026-12-17T16:51:38Z",
+   "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com",
+    "truncated": true
+   },
+   "content": "* Subscribers only Learn more\n\nAt a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million.\n\nIn a post on X, the Fontana Police Department confirmed that a task force was formed to return the stolen chips to Nvidia. So far, public records showed two suspects have been charged with grand theft: Amrinder Singh, 25, and Partap Rana Bhanu, 36, ABC News reported .\n\nCops responded to a report of a stolen tractor-trailer on December 9. They then located and intercepted the allegedly stolen truck, as the driver, Singh, was fleeing down a freeway, the X post said. They also “identified a second stolen trailer” and observed “two vehicles suspected of following the stolen tractor-trailer.”\n\nOfficers from the Inland Empire Cargo Theft Task Force helped recover the second trailer, and Bhanu was arrested when they located the other suspicious vehicles.\n\nAllegedly, both trucks were swiped while they “were loaded with merchandise and parked in truck yards,” The Guardian reported .\n\nNathan Weiske, a Fontana Police Department sergeant, told a local ABC News outlet that cops think the operation involved a “sophisticated criminal syndicate.”\n\nAll chips have been returned to Nvidia. But the firm is likely bracing for results of detectives’ investigation into the allegedly wider crime ring, since those findings will come amid bipartisan congressional scrutiny over unlawful distribution of Nvidia chips.\n\nAfter its CEO was accused of having an affair with an alleged Chinese spy, Nvidia only recently acknowledged that unlawful chip smuggling does happen. Recently unsealed texts showed how the alleged Chinese spy, Alice Huang, possibly served as a middleman through her former role at Megaspeed, and now the California task force could expose another major pathway foreign firms may use to evade export controls on Nvidia’s highly coveted chips.\n\nThe Fontana Police Department will be leading the investigation, but ABC News reported that the FBI is also “investigating the incident as a potential national security matter.” Additionally, Immigration and Customs Enforcement (ICE) have alleged that both suspects are Indian nationals in the US illegally. Now, ICE is working to take custody of the men, that report said, while other federal authorities spark their own probes.\n\nNvidia cargo theft biggest yet\n\nBefore the Nvidia freight recovery, the biggest highway thefts targeting trucks carrying data center equipment out of California involved loads valued at $10 million to $13 million, NBC News found .\n\nAt the time, officers warned that highway thieves were no longer opportunistic. They’re increasingly using sophisticated digital tactics to steal trucks carrying millions in goods needed for the nationwide data center buildout, including computer servers, copper wire, chips, and fiber-optic cables. The boldest hack into freight brokers’ accounts on shipment-listing websites, post fake shipments to lure real bids, then send malicious links to steal login info. Then, they commandeer accounts and pose as valid freight brokers to start accepting real bids, experts told NBC News.\n\nOften the stolen loads are sold on gray markets, either going to overseas buyers already lined up prior to the thefts or finding a buyer in tech firms that rely on questionably sourced equipment to keep costs low, experts suggested.\n\nScott Cornell, who is chair of the Transported Asset Protection Association, Americas, told NBC News that at the highest level, overseas crime rings that are currently tapping highway thieves are “playing chess in the supply chain.” To stop it, AI firms need to invest in more security and run background checks on their drivers.\n\n“The only way this works is if the drivers are not properly vetted,” Cornell said.\n\nSince 2025, nearly two dozen high-technology cargo theft incidents have been…"
+  },
+  {
+   "id": "news:2e4e500de1abd52e",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+   "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+   "published": "2026-12-17T16:38:44Z",
+   "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:be369eb2d4e4a18c",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T16:38:34Z",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:a8ed5e5a3b3a4da6",
+   "type": "news",
+   "source": "NPR News",
+   "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+   "published": "2026-12-17T16:34:58Z",
+   "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:76c879caa8eb9917",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+   "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+   "published": "2026-12-17T16:32:31Z",
+   "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:92faf9e71e8cd359",
+   "type": "news",
+   "source": "NPR News",
+   "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+   "published": "2026-12-17T16:00:00Z",
+   "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:5fa76d9749eedb1e",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T15:55:52Z",
+   "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:691d2b400a5a243a",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Sicily to offer €500 a month to stop young people leaving",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T15:54:00Z",
+   "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:d94a5a114e02fb98",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The Halide camera app is now faster at capturing photos",
+   "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+   "published": "2026-12-17T15:50:56Z",
+   "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:805d32395b3e923d",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+   "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+   "published": "2026-12-17T15:41:55Z",
+   "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
   },
   {
    "id": "story:50936753",
@@ -100,13 +835,39 @@
    "published": "2026-12-17T15:01:06Z",
    "summary": "",
    "meta": {
-    "points": 697,
-    "comments": 389,
+    "points": 704,
+    "comments": 391,
     "domain": "opencode.ai",
     "hn": "https://news.ycombinator.com/item?id=50936753",
     "truncated": true
    },
    "content": "Goodbye Electron: Native Desktop and Web on Rune\n\nUp to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser. #70567 #70593\n\nExperimental Psychoscript GUI Plugins\n\nExtend OpenCode Desktop with zero-build plain JavaScript ( .js ) plugins and a plugin.toml manifest, using the same contract our built-in browser, terminal, and review plugins run on. Install with opencode plugin add , approve permissions, and live-reload with --plugin-hot . #70596 #70624\n\nAutomations Workbench and Live Edits\n\nManage automations in a full-width workbench showing full scripts and arguments inline, and inspect a session's automations inside the Details side panel. Edit automations in place without losing history or state, and set an optional timeout now that the 30-second code cap is gone. #70829 #69833 #69595\n\nAuto-Compaction Matches Official Providers\n\nLong sessions now compact before they grow slow and expensive. 1M-context Claude models auto-compact near 367k tokens (matching Anthropic's default instead of 850k), and direct OpenAI API keys cap GPT-6.1+ Sol and Terra at Codex's 500k window. Opt out anytime in config. #69198 #70839\n\nTwo Levels of Subagents by Default\n\nSubagents can now delegate to their own subagents out of the box, with default nesting raised from 1 to 2 and general allowed to spawn child subagents. Local sessions can also create and message other sessions directly without enabling a flag. #70264 #71503\n\nReworked Sidebar and Navigation\n\nTop tabs remain the default, and a streamlined Navigation layout now replaces the legacy sidebar and Inbox view. Switch between Tabs (Top or Side) and the new Sidebar list ( Pinned and Recent ) under Settings → Preferences ( Layout and Tab position ). #71934 #71992\n\nTab Tear-Out and Reopen Closed Windows\n\nIn Tabs mode, pull any tab off the strip into its own window or drop it into another window. Restore closed windows from the Undo toast, and reopen closed draft tabs (with attachments) for up to 7 days with Cmd/Ctrl+Shift+T . #70567\n\nRicher Image Generation and Live Video Progress\n\nPass up to 16 reference images (up from 8) plus aspect and resolution ( 1K , 2K , 4K ) to generate_image , and keep every returned image instead of only the first. Active renders stream live progress in the TUI composer ( ctrl+d to cancel) and Desktop's activity capsule. #71061 #69772 #71648 #71654\n\nGPT-6.3 Astra Prompt, Persistent Mode, and Cache Stats\n\nUse a dedicated system prompt for GPT-6.3 Astra everywhere, plus a persistent variant with deadline reminders on OpenAI API keys and ChatGPT or Codex sign-ins. Supported Chat Completions models keep prompt caches intact on updates, and the TUI shows live cache-hit rates and subagent spend. #70836 #70824 #71264\n\nBrowser Tab Mute Controls and Video Playback\n\nThe built-in browser now runs in an isolated sandbox with H.264, AAC, and HEVC playback on macOS, Windows, and Linux, importing your Electron cookies on first start. Audible tabs show a speaker badge with one-click mute, and agent-opened pages start muted by default. #70734 #71091\n\nSmaller Delta Updates and AppImage Auto-Updates\n\nDesktop updates now apply verified binary deltas instead of re-downloading the full app each release. Writable Linux AppImages and unpacked .tar.zst installs update in place, Linux builds target glibc 2.31 , and Nix gains a native desktop package. #70702 #70588\n\nMCP Server Skills, Gateways, and Company Sign-In\n\nConnected MCP servers now expose their own skills ( <server>:<skill> ) without a flag. LiteLLM, Kong AI Gateway, and company sign-in ( identities ) also ship on by default, alongside automatic model discovery for custom providers via providers.<id>.discovery . #69563 #70003 #70099 #71655\n\nDesktop: GUI plugins move to Psychoscript ahead of stable\n\nOpenCode Desktop and the embedded Web UI now run…"
+  },
+  {
+   "id": "news:0fefa541990cf9bd",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "published": "2026-12-17T15:00:00Z",
+   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:baf8652ce2098e68",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T14:55:05Z",
+   "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "story:50936183",
@@ -117,8 +878,8 @@
    "published": "2026-12-17T14:24:52Z",
    "summary": "",
    "meta": {
-    "points": 1051,
-    "comments": 283,
+    "points": 1061,
+    "comments": 288,
     "domain": "openmedia.org",
     "hn": "https://news.ycombinator.com/item?id=50936183",
     "truncated": true
@@ -134,28 +895,379 @@
    "published": "2026-12-17T14:24:41Z",
    "summary": "",
    "meta": {
-    "points": 541,
-    "comments": 215,
+    "points": 548,
+    "comments": 217,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50936177"
    }
   },
   {
-   "id": "story:50936130",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-   "published": "2026-12-17T14:22:02Z",
-   "summary": "",
+   "id": "news:5d5df38fbeec6711",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+   "published": "2026-12-17T14:10:45Z",
+   "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
    "meta": {
-    "points": 202,
-    "comments": 76,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=50936130",
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:2ee5b77e099423a3",
+   "type": "news",
+   "source": "BBC World",
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T14:03:48Z",
+   "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:7619a5c6999f0fe4",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+   "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T13:52:29Z",
+   "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:fcb1ec913b066d28",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "HSBC prevents AI agents from accessing customer accounts",
+   "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+   "published": "2026-12-17T13:33:05Z",
+   "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:1cb39447e662d6d8",
+   "type": "news",
+   "source": "Wired",
+   "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+   "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+   "published": "2026-12-17T13:10:27Z",
+   "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:70c82f5999215d57",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+   "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+   "published": "2026-12-17T13:10:00Z",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:c4a1d21246b9174f",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "England's esports team crowned champions of Europe",
+   "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T13:05:17Z",
+   "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:c599312145e4e736",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Science Corp. is making a \"living\" brain implant",
+   "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+   "published": "2026-12-17T13:00:01Z",
+   "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:2ed60d49219b3e0b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T12:55:51Z",
+   "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:6d3cf16aec819405",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "ESA member states approve 1% of funding required for human spaceflight program",
+   "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+   "published": "2026-12-17T12:15:24Z",
+   "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:0977c9c5ad6c8af5",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+   "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+   "published": "2026-12-17T12:13:24Z",
+   "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:f9bde772213f6f47",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+   "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+   "published": "2026-12-17T12:02:40Z",
+   "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers.…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:f38de2bfc4d9c07b",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+   "published": "2026-12-17T12:00:38Z",
+   "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:b1fafd57f3fa67e5",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Forget the resolutions. 5 shifts to unlock joy",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+   "published": "2026-12-17T12:00:00Z",
+   "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:67fa0ea4e1d35170",
+   "type": "news",
+   "source": "Wired",
+   "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+   "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+   "published": "2026-12-17T12:00:00Z",
+   "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:55593e1f7bb01f49",
+   "type": "news",
+   "source": "Wired",
+   "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+   "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+   "published": "2026-12-17T11:45:00Z",
+   "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:a1d6a202cb3519e0",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T11:20:14Z",
+   "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
     "truncated": true
    },
-   "content": "Shell escaping bypass with legacy charsets can lead to command injection\n\nbukka published GHSA-8w5p-3fr7-83xp Dec 17, 2026\n\nPHP can fail to escape shell metacharacters whose byte value is part of a valid multibyte character in the current locale. Applications that pass request-controlled data to mail() 's fifth argument, or use escapeshellcmd() before executing a shell command, may allow an unauthenticated attacker to run arbitrary commands with the privileges of the PHP process.\n\nphp_escape_shell_cmd() uses php_mblen() and the process LC_CTYPE to determine the length of each input character. If the locale reports a multibyte character, PHP copies all its bytes to the output and continues before checking them for shell syntax. For example, zh_CN.gbk can interpret 0xB5 0x7C as one character, causing the 0x7C pipe byte to be emitted without escaping. A POSIX shell that tokenises the command by bytes treats it as a pipeline operator.\n\nThe issue also applies when PHP and the receiving shell use different character encodings. On Windows, php_mblen() classifies the input through LC_CTYPE , but PHP subsequently converts the command using its Windows code-page handling before passing a Unicode command line to cmd.exe . A byte treated as a GBK trail byte during escaping can consequently become a standalone shell metacharacter during conversion. The reverse also happens on Windows. A command line that is not valid UTF-8 is converted with the ANSI code page, and when that code page is double-byte, the last byte of a UTF-8 character can take the ^ or \" that PHP emitted after it as its trail byte. On POSIX, PHP keeps a C or UTF-8 LC_CTYPE unless the application calls setlocale() , while a locale-aware /bin/sh such as bash takes its charset from the environment. When that charset is GBK, GB18030, Big5 or Shift_JIS, the last byte of a UTF-8 character can act as a lead byte and take the backslash emitted by PHP as its trail byte, which leaves the following metacharacter unescaped. In an EUC-TW locale the last two bytes of a UTF-8 character can start a four-byte character that takes the backslash in the same way.\n\nmail() escapes additional_parameters , its fifth argument, with php_escape_shell_cmd() unless mail.force_extra_parameters overrides it. PHP then appends the result unquoted to sendmail_path and starts the command through popen() . An input such as 0xB5 0x7C followed by a command can therefore escape the intended sendmail invocation. escapeshellcmd() exposes the same boundary to applications that construct and execute shell command strings.\n\nThe same multibyte-copy path exists in php_escape_shell_arg() . Ordinary pipe or backtick bytes do not produce POSIX command injection there because the complete argument is wrapped in single quotes. The closing quote can still be lost when the shell decodes the command as GB18030 and PHP does not. A byte with the high bit set followed by a digit starts a four-byte GB18030 character, and bash takes the quote after it as part of that character, so an argument that follows is no longer quoted.\n\nThe fix no longer relies on PHP and the shell agreeing on the charset. On POSIX, a multibyte character that contains an ASCII byte is escaped byte by byte, and an empty quoted string ( '' ) is placed between a byte with the high bit set and the escaping backslash, because glibc does not accept a quote as a trail byte in these charsets. escapeshellcmd() separates a digit that follows such a byte in the same way, as the two can start a four-byte GB18030 character that takes the byte after them. escapeshellarg() does this only for a digit in front of a quote, which is the only byte with a meaning inside the quoted argument. No input is discarded and the escaped command keeps its meaning for the shell.\n\nThe separator relies on the C library of the shell rejecting a quote as a trail byte. FreeBSD libc and the macOS libc before macOS 26.4 accept any byte after a lead byte in GBK, Big5, Shift_JIS and EUC locales…"
+   "content": "17 December 2026, 11:20 GMT\n\nThe Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth.\n\nThe decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028, where she is the clear frontrunner.\n\nThe Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented.\n\nDuterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing.\n\nSara Duterte: The 'alpha' VP who picked a fight with Philippines' president\n\nThere is no appeal process for an impeachment under Philippine law.\n\nA vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress.\n\nThis has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over.\n\nArroyo then nominated a senator, Teofisto Guingona, to take over as vice-president.\n\nThursday's nail-biting session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte.\n\nFour voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention.\n\nFour other senators, all Duterte allies, were not allowed to vote.\n\nOne of them, Bato dela Rosa, was the police chief under Sara's father - former President Rodrigo Duterte. He is wanted by the International Criminal Court for its crimes against humanity trial which is under way, with Rodrigo Duterte the main accused.\n\nTwo other senators have been detained on anti-corruption charges while a fourth is overseas on a medical furlough. She is also wanted in connection with anti-corruption charges.\n\nSenators were asked to vote on the charge that Sara Duterte had failed to fully declare her wealth as required every year for state workers. Prosecutors said Duterte had misdeclared her net worth by millions of pesos over four years.\n\nThey cited the case of Delsa Flores, a court interpreter, who in 1997 was dismissed from her job for failure to declare 1,000 pesos ($15; £12) in her Statement of Assets Liabilities and Net Worth (SALN).\n\nThey said the same standard should apply to Duterte.\n\n\"No one is above the law,\" said Senator Vicente Sotto III, who voted \"guilty\".\n\n\"Four years. The pattern of behaviour is clear. It is not an honest mistake,\" said another senator who voted \"guilty\", Risa Hontiveros.\n\nSome of Duterte's allies who voted \"not guilty\" said convicting her would disenfranchise the 32 million voters who voted for her as vice-president in 2022 and those who wanted to vote for her as president in 2028.\n\n\"We may be depriving the Filipino people of the opportunity to choose a potential presidential candidate who has already declared her intent to run in the upcoming elections,\" said Senator Bong Go, a former assistant of the vice-president's father.\n\n\"Overturning the will of the people is the most serious act and responsibility this chamber can take. If this done we are telling possibly 32 million people that their voice is set aside,\" said Senator Camille Villar.\n\nThe biggest shock however, was the surprise decision by Pia Cayetano - seen as a staunch Duterte ally - to vote \"guilty\".\n\nThis decision was even referred to by Duterte's lawyer Michael Poa who said the vote was unexpected.\n\nDuterte herself has not commented on the verdict.\n\nPresident Ferdinand Marcos told reporters before the verdict that the conclusion of the impeachment trial would be one less distraction for government.\n\n\"Whatever the decision of the senator judges will be, it is good that we are…"
+  },
+  {
+   "id": "news:c7baabd21432f5ed",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+   "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+   "published": "2026-12-17T11:00:40Z",
+   "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:024c88b8d64d2a42",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "Why is the world so worried about China’s control of rare earths?",
+   "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+   "published": "2026-12-17T11:00:00Z",
+   "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:37b6b4cd16054b9a",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+   "published": "2026-12-17T10:22:33Z",
+   "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:e9c9618f1ddeb46a",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T10:12:48Z",
+   "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:8648e61c6537d01e",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T10:07:16Z",
+   "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:3747fa1c1347ea5e",
+   "type": "news",
+   "source": "NPR News",
+   "title": "'Walking soccer' keeps athletes on the field into old age",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+   "published": "2026-12-17T10:06:00Z",
+   "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:6b6c5f88db60b00f",
+   "type": "news",
+   "source": "NPR News",
+   "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+   "published": "2026-12-17T10:00:00Z",
+   "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:1795adaad900e277",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+   "published": "2026-12-17T10:00:00Z",
+   "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:a0e6770ea85f3dee",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+   "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+   "published": "2026-12-17T09:45:09Z",
+   "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:ae85e8ca46ca3597",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "published": "2026-12-17T09:40:09Z",
+   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "story:50933214",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Sergey Brin's remaking of Google",
+   "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+   "published": "2026-12-17T09:30:01Z",
+   "summary": "",
+   "meta": {
+    "points": 81,
+    "comments": 37,
+    "domain": "ft.com",
+    "hn": "https://news.ycombinator.com/item?id=50933214"
+   }
   },
   {
    "id": "podcast:46359dcb5b2cc63f",
@@ -172,6 +1284,45 @@
    }
   },
   {
+   "id": "news:e36e1dc619212c57",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+   "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+   "published": "2026-12-17T08:36:01Z",
+   "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:559fc16076293982",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+   "published": "2026-12-17T06:00:05Z",
+   "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:13c11414749da2e8",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+   "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+   "published": "2026-12-17T05:00:05Z",
+   "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
    "id": "story:50930817",
    "type": "story",
    "source": "Hacker News",
@@ -180,13 +1331,65 @@
    "published": "2026-12-17T04:44:07Z",
    "summary": "",
    "meta": {
-    "points": 199,
-    "comments": 50,
+    "points": 221,
+    "comments": 52,
     "domain": "thijs.net",
     "hn": "https://news.ycombinator.com/item?id=50930817",
     "truncated": false
    },
    "content": "On August 12, 2019, FBI agents searched Little St. James, Jeffrey Epstein’s private island in the U.S. Virgin Islands. Next to a desk in Building A4, Room Q, they found shredded paper. The evidence record gives it the number 1B104. No one knows who shredded the documents, when, or why.\n\nWhat the FBI put back together\n\nIn February 2021, with Ghislaine Maxwell’s trial then scheduled for July, the FBI’s New York office asked the lab to piece the paper back together . The lab received a bag labeled Item 25. Examiners selected strips with text, mounted them on 60 plastic boards, and scanned them.\n\nThe lab’s May 4 report describes how examiners used a program called Matchmaker to fit the scans together digitally. The program’s project summary lists 2,735 fragments in 286 groups, but most of these groups were just a few strips combined from one corner of a page.\n\nUsing Astra to Recover the Documents\n\nSimilar to my earlier demo with my own shredded pages, I gave GPT-6.3 Astra the 109-page PDF (EFTA00259587) and asked it to isolate out every single shred, and associate the back and front of each shred if they were two-sided. Astra created 17,637 cutouts.\n\nI had Astra split the work across multiple agents. They could check their matches against the FBI’s attempted reconstructions and other known data online. On one staff list, two identical job titles looked right until the lines on the back showed they were in the wrong rows.\n\nWhat we put back together\n\nWe placed 8,768 of the estimated 9,772 individual pieces in the scans. You can explore 182 panels below.\n\nIn the FBI’s partial reconstruction, their Matchmaker software reported an estimated reconstruction score of 22.11% .\n\nIt’s important for us to maintain confidentiality of the victims. While most of the shreds were completely uncensored by the DOJ, if the FBI’s attempted reconstruction was censored, we also censored our recreation. We followed the DOJ’s protocol for other censorship, including emails and phone numbers.\n\nYou can view the archive in JMail ↗ or explore below:"
+  },
+  {
+   "id": "news:b7862217bd52fba4",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T03:28:01Z",
+   "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:107786b0f1e0599d",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T02:23:09Z",
+   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:c15cad6f2dd8f59f",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T01:19:32Z",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:468d0ec93efff492",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T00:18:13Z",
+   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "story:50928360",
@@ -197,8 +1400,8 @@
    "published": "2026-12-17T00:17:40Z",
    "summary": "",
    "meta": {
-    "points": 139,
-    "comments": 92,
+    "points": 161,
+    "comments": 100,
     "domain": "seroundtable.com",
     "hn": "https://news.ycombinator.com/item?id=50928360",
     "truncated": true
@@ -218,6 +1421,21 @@
     "channel": "3Blue1Brown",
     "views": null
    }
+  },
+  {
+   "id": "news:cefe6658d2053027",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-16T21:15:58Z",
+   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.\n\nThe penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998. The previous record settlement came last summer against TikTok .\n\nGoogle also said it would allow schools to use a version of its search engine that does not have AI features and parents would be able to turn off those features in their children's accounts at home.\n\nChristopher Mufarrige, director of the FTC's Bureau of Consumer Protection, called the settlement historic.\n\nMufarrige said Google \"had pushed\" its AI tools and features onto children. He accused the company of embedding those tools so completely into its widely used search engine that they became impossible for parents to disable.\n\n\"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies,\" he said.\n\nWhen Google announced changes to its AI tools for schools last month, it said schools that banned AI would no longer be able to use its search engine.\n\nThe announcement prompted an outcry from some schools and parents, as well as Google employees. The Los Angeles Unified School District, one of the largest in the US, had already restricted the use of AI in its schools.\n\nInside Google, roughly 1,000 workers last month signed a petition urging the company to give schools the ability to use its search tools without having to accept AI features.\n\n\"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, Google's vice-president and general manager for education, said on Wednesday.\n\nSchools and families around the world will be able to disable certain AI features in Google Search \"in the coming months\", the company said.\n\nSchool administrators and parents will have a choice between the current default version of Google Search and a version that omits Google's newer AI Overviews, AI Mode and Lens features.\n\nA mock-up provided by the company shows that the more restricted version will closely resemble Google's search engine from just a few years ago.\n\nSince OpenAI released its AI chatbot ChatGPT at the end of 2022, major tech companies have been in an industry-wide race to develop new AI tools and models.\n\nAt Google, that means users are given AI-generated summaries at the top of search results, or they can choose AI Mode, which provides conversational answers to their queries. Lens is Google's AI-powered visual search tool.\n\nGoogle's AI chatbot, Gemini, is now widely available and a standard part of its new devices, including its smartphones and tablets.\n\n\"As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom,\" Phillips added.\n\nAs AI technology becomes increasingly capable of processing vast amounts of information and interacting with people in human-like ways, users, companies and policymakers have had to confront new risks and dangers.\n\nYoung users have reportedly turned to AI chatbots while experiencing thoughts of harming themselves and others. AI tools are also increasingly used to complete schoolwork, even as many express concerns , external about possibly hurting critical thinking skills.\n\nArtificial intelligence"
   },
   {
    "id": "video:gDui2Yjezmo",
@@ -242,13 +1460,26 @@
    "published": "2026-12-16T21:03:11Z",
    "summary": "",
    "meta": {
-    "points": 129,
-    "comments": 42,
+    "points": 131,
+    "comments": 44,
     "domain": "healeycodes.com",
     "hn": "https://news.ycombinator.com/item?id=50926093",
     "truncated": true
    },
    "content": "I evolved a coding font to help with my astigmatism. It's called Astigmo and it has 538 glyphs and bold/italic support. It's a personal font that I made just for me. But if you have vertical astigmatism you might like it too. It's focused on legibility and easy-to-distinguish confusables like il1I and 0Oo .\n\nOne of my favorite working positions is by a sofa, on my side, with my laptop rotated, and my knee up on the sofa. But this means I can't wear my glasses and so after working for a while my eyes get tired because I have mild astigmatism. I'm too embarrassed to show you a photo of what this looks like so here's an accurate representation.\n\nAstigmatism is when your eye's cornea (or lens) isn't evenly curved, so light gets stretched in one direction. Depending on the axis, you get vertical streaking around lights, horizontal smearing, or a diagonal kinda distortion.\n\nMy astigmatism is mostly vertical and so it blurs incoming characters like below.\n\nEvery character that I see (without glasses) is (roughly) blurred like that streak. And the easier a character is to read through that blur, the less work/strain I need to put in. So with this project I'm chasing a more comfortable time at the computer screen when I'm on the floor.\n\nIn order to evolve a font into something that's (theoretically) optimal for my eyes, I needed a model of the distortion that happens between my screen and my brain.\n\nSo I came up with a kind of blur streak that is a short line at some angle that's near vertical (the angle gets a bit of randomization added to it, it's not fixed).\n\nThis streak is the \"blur model\" that all the different fonts I generated were scored through. Font strokes that run along the smear (vertical) fare better than strokes that go against it (horizontal).\n\nSo the horizontal bar of an H gets lost but the two vertical bars are easier for me to make out.\n\nIn order to evolve a thing, you need to define what you're evolving for . Like the metrics you want to reward. So for me it's mostly legibility. Can a reader program name each character through the blur. And for the source text I used code from my own repos.\n\nThe penalties that I chose are things like: not looking like a real character, stray specks, odd holes, or it being too faint to see.\n\nA font is good if both my simulated eye can easily read it and that it has some essential \"font-ness\".\n\nRather than reading single characters in isolation, we actually need to read the middle character of 3 characters. This is because my eye smears parts of neighboring characters into each other. The l in il1 gets muddied by the i and 1 next to it.\n\nSo a strip of 3 characters is blurred and the reader attempts to name the middle character. A quarter of the neighbors are spaces so that starting/ending characters are covered too.\n\nThe \"reader\" I've been referring to is a small neural network. Here's an example of how a common strip of characters like [i] is scored across two fonts. The font I evolved, Astigmo, vs. JetBrains Mono.\n\nThis neural network has a very important job because it controls how the font's characters evolve. It was trained on 465 real fonts with each example set like a 3-letter strip, with my simulated blur applied (random angle + strength), at small pixel sizes (12, 16, 24px) with the label as the middle character.\n\nThis small image network guesses at the character, gets told the right answer, and then nudges its numbers to be less wrong on the next attempt. After many rounds of this, it knows what separates i and 1 and l after my blur is applied. And then the font grows from these hidden rules.\n\nSo the neural network understands how characters are generally drawn, as seen through my blur, which is why it rewards distinct, letter-like shapes. But it's hard to also encode my taste and so it was perfectly happy with e.g. a strange looking d that I had to fix outside of the loop.\n\nPen Strokes Create Fonts\n\nIt was cool to build up more of an understanding about the building blocks…"
+  },
+  {
+   "id": "news:0f0c0fb8ebca91a4",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+   "published": "2026-12-16T19:09:31Z",
+   "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
   },
   {
    "id": "paper:2612.27231",
@@ -293,6 +1524,19 @@
    }
   },
   {
+   "id": "news:3292557a0d55b586",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+   "published": "2026-12-16T18:58:28Z",
+   "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards Authorities in California have recovered an estimated $200m worth of stolen Nvidia computing chips after responding to reports of a stolen tractor-trailer near Los Angeles, investigators announced…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
    "id": "paper:2612.27214",
    "type": "paper",
    "source": "arXiv cs.AI",
@@ -329,8 +1573,8 @@
    "published": "2026-12-16T18:53:47Z",
    "summary": "",
    "meta": {
-    "points": 1172,
-    "comments": 245,
+    "points": 1204,
+    "comments": 252,
     "domain": "xkcd.com",
     "hn": "https://news.ycombinator.com/item?id=50924121",
     "truncated": false
@@ -363,6 +1607,19 @@
     "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, et al.",
     "pdf": "https://arxiv.org/pdf/2612.27167v1",
     "arxiv": "2612.27167v1"
+   }
+  },
+  {
+   "id": "news:89e5c34f5b2b599d",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+   "published": "2026-12-16T18:39:55Z",
+   "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -492,6 +1749,32 @@
    }
   },
   {
+   "id": "news:46bea58caf21c0be",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "They were laid off in the AI boom. But they’re still betting on tech",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+   "published": "2026-12-16T17:00:49Z",
+   "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:9c5d8e62c09c6777",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+   "published": "2026-12-16T16:31:39Z",
+   "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
    "id": "paper:2612.26891",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -517,6 +1800,97 @@
     "authors": "Titus Buckworth, Yulia Volkova, Raja Mehta Moreno, Ayush Panda, et al.",
     "pdf": "https://arxiv.org/pdf/2612.26858v1",
     "arxiv": "2612.26858v1"
+   }
+  },
+  {
+   "id": "news:a37920c9222531ee",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+   "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+   "published": "2026-12-16T14:10:00Z",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:c2431685fe9b92cf",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "published": "2026-12-16T14:00:00Z",
+   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:255ea578dc5411c5",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "Meta launches changes for teens in US following $18bn settlement",
+   "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-16T13:31:55Z",
+   "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:e5d3209b734851b5",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "published": "2026-12-16T13:30:00Z",
+   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:466db88afb323358",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "Making data security an advantage in the AI era",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "published": "2026-12-16T13:00:00Z",
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:f539c31fd319006b",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "Introducing AI @ Work",
+   "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+   "published": "2026-12-16T10:00:00Z",
+   "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:a95665c6cec7d1da",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+   "published": "2026-12-16T06:02:47Z",
+   "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -548,6 +1922,19 @@
    }
   },
   {
+   "id": "news:44eb879d2146a93a",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "The Download: Teaching robots to move and the AI clone economy",
+   "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+   "published": "2026-12-15T13:10:00Z",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
    "id": "podcast:0de2f44787beac69",
    "type": "podcast",
    "source": "Darknet Diaries",
@@ -562,6 +1949,32 @@
    }
   },
   {
+   "id": "news:b4ea1732909a0afc",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+   "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+   "published": "2026-12-15T05:00:12Z",
+   "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:5a466527d7d88795",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Morocco appoints first ambassador to Israel to deepen ties",
+   "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+   "published": "2026-12-14T22:54:23Z",
+   "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
    "id": "video:kQf7sUyjQ_o",
    "type": "video",
    "source": "Fireship",
@@ -573,6 +1986,19 @@
    "meta": {
     "channel": "Fireship",
     "views": null
+   }
+  },
+  {
+   "id": "news:9a4f97b986fa3d65",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+   "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+   "published": "2026-12-14T13:33:39Z",
+   "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -868,6 +2294,178 @@
     "channel": "ThePrimeagen",
     "views": null
    }
+  }
+ ],
+ "clusters": [
+  {
+   "id": "cluster:7f2636e74d",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "published": "2026-12-17T21:20:29Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC",
+    "Wired"
+   ],
+   "lead": "news:e223a2c59c34ad6a",
+   "summary": "US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T21:20:29Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+     "published": "2026-12-17T20:21:47Z"
+    },
+    {
+     "source": "Wired",
+     "outlet": "Wired",
+     "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+     "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+     "published": "2026-12-17T19:36:49Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:1b859ad6ca",
+   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+   "published": "2026-12-17T20:26:51Z",
+   "outlets": [
+    "Al Jazeera",
+    "NPR"
+   ],
+   "lead": "news:bc79711edb59829b",
+   "summary": "The United States Senate has joined the House of Representatives in voting to override US President Donald Trump’s last-minute veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+     "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+     "published": "2026-12-17T20:26:51Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+     "published": "2026-12-17T19:04:18Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:94f63cacd2",
+   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+   "published": "2026-12-17T18:42:51Z",
+   "outlets": [
+    "TechCrunch",
+    "Wired"
+   ],
+   "lead": "news:93b78f29c8503d40",
+   "summary": "Mistral has released a new set of freely available artificial intelligence models that it claims are far cheaper to run than competing alternatives from China .",
+   "sources": [
+    {
+     "source": "Wired",
+     "outlet": "Wired",
+     "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+     "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+     "published": "2026-12-17T18:42:51Z"
+    },
+    {
+     "source": "TechCrunch",
+     "outlet": "TechCrunch",
+     "title": "Mistral takes aim at China’s open AI dominance with two new models",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "published": "2026-12-17T18:29:37Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:b3edc40a69",
+   "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+   "published": "2026-12-17T16:51:38Z",
+   "outlets": [
+    "Ars Technica",
+    "The Guardian"
+   ],
+   "lead": "news:679925a0c295c4fe",
+   "summary": "At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million.",
+   "sources": [
+    {
+     "source": "Ars Technica",
+     "outlet": "Ars Technica",
+     "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+     "published": "2026-12-17T16:51:38Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+     "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+     "published": "2026-12-16T18:58:28Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:3b4fc0fdb9",
+   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "published": "2026-12-17T11:20:14Z",
+   "outlets": [
+    "BBC",
+    "NPR"
+   ],
+   "lead": "news:a1d6a202cb3519e0",
+   "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T11:20:14Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "published": "2026-12-17T10:22:33Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:36c92e1cec",
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "published": "2026-12-16T21:15:58Z",
+   "outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "lead": "news:cefe6658d2053027",
+   "summary": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.",
+   "sources": [
+    {
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-16T21:15:58Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+     "published": "2026-12-16T19:09:31Z"
+    }
+   ]
   }
  ]
 }
