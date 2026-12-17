@@ -1,0 +1,853 @@
+{
+ "generatedAt": "2026-12-17T20:59:05Z",
+ "count": 58,
+ "byType": {
+  "story": 12,
+  "podcast": 12,
+  "video": 16,
+  "paper": 18
+ },
+ "bySource": {
+  "Hacker News": 12,
+  "Huberman Lab": 3,
+  "3Blue1Brown": 2,
+  "Fireship": 4,
+  "arXiv cs.AI": 10,
+  "arXiv cs.CL": 2,
+  "arXiv cs.CR": 6,
+  "Kurzgesagt – In a Nutshell": 2,
+  "Veritasium": 2,
+  "Darknet Diaries": 3,
+  "LiveOverflow": 3,
+  "Acquired": 3,
+  "Lex Fridman Podcast": 3,
+  "ThePrimeagen": 3
+ },
+ "errors": [],
+ "items": [
+  {
+   "id": "story:50940325",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "published": "2026-12-17T18:33:57Z",
+   "summary": "",
+   "meta": {
+    "points": 449,
+    "comments": 167,
+    "domain": "mistral.ai",
+    "hn": "https://news.ycombinator.com/item?id=50940325"
+   }
+  },
+  {
+   "id": "story:50939439",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "published": "2026-12-17T17:43:42Z",
+   "summary": "",
+   "meta": {
+    "points": 162,
+    "comments": 80,
+    "domain": "terra.security",
+    "hn": "https://news.ycombinator.com/item?id=50939439"
+   }
+  },
+  {
+   "id": "story:50938897",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Go 1.28 Release Candidate is released",
+   "url": "https://go.dev/doc/go1.28",
+   "published": "2026-12-17T17:08:18Z",
+   "summary": "",
+   "meta": {
+    "points": 113,
+    "comments": 50,
+    "domain": "go.dev",
+    "hn": "https://news.ycombinator.com/item?id=50938897"
+   }
+  },
+  {
+   "id": "story:50938868",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "published": "2026-12-17T17:05:34Z",
+   "summary": "",
+   "meta": {
+    "points": 334,
+    "comments": 182,
+    "domain": "anthropic.com",
+    "hn": "https://news.ycombinator.com/item?id=50938868"
+   }
+  },
+  {
+   "id": "story:50936753",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "published": "2026-12-17T15:01:06Z",
+   "summary": "",
+   "meta": {
+    "points": 676,
+    "comments": 370,
+    "domain": "opencode.ai",
+    "hn": "https://news.ycombinator.com/item?id=50936753"
+   }
+  },
+  {
+   "id": "story:50936183",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "published": "2026-12-17T14:24:52Z",
+   "summary": "",
+   "meta": {
+    "points": 1012,
+    "comments": 275,
+    "domain": "openmedia.org",
+    "hn": "https://news.ycombinator.com/item?id=50936183"
+   }
+  },
+  {
+   "id": "story:50936177",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "published": "2026-12-17T14:24:41Z",
+   "summary": "",
+   "meta": {
+    "points": 527,
+    "comments": 205,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=50936177"
+   }
+  },
+  {
+   "id": "story:50936130",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "published": "2026-12-17T14:22:02Z",
+   "summary": "",
+   "meta": {
+    "points": 200,
+    "comments": 74,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50936130"
+   }
+  },
+  {
+   "id": "story:50934614",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "UK House of Lords to be replaced with elected Senate",
+   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "published": "2026-12-17T12:12:01Z",
+   "summary": "",
+   "meta": {
+    "points": 100,
+    "comments": 91,
+    "domain": "bbc.co.uk",
+    "hn": "https://news.ycombinator.com/item?id=50934614"
+   }
+  },
+  {
+   "id": "podcast:46359dcb5b2cc63f",
+   "type": "podcast",
+   "source": "Huberman Lab",
+   "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+   "url": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka",
+   "published": "2026-12-17T09:00:00Z",
+   "summary": "In this episode of Huberman Lab Essentials, my guest is Dr. Robert Malenka, MD, PhD, a Professor of Psychiatry and Behavioral Sciences at Stanford School of Medicine, and an expert in neuroplasticity and reward circuitry. We discuss how dopamine and serotonin influence motivation and behavior, how…",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "meta": {
+    "duration": 2241,
+    "audio": "https://traffic.megaphone.fm/SCIM7141271032.mp3"
+   }
+  },
+  {
+   "id": "story:50930817",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Unshredding the Epstein Files",
+   "url": "https://thijs.net/posts/epstein-files-unshredded",
+   "published": "2026-12-17T04:44:07Z",
+   "summary": "",
+   "meta": {
+    "points": 149,
+    "comments": 35,
+    "domain": "thijs.net",
+    "hn": "https://news.ycombinator.com/item?id=50930817"
+   }
+  },
+  {
+   "id": "video:j2OwxOGwadU",
+   "type": "video",
+   "source": "3Blue1Brown",
+   "title": "This solution defies* expectations",
+   "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "published": "2026-12-16T22:51:55Z",
+   "summary": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form of support is to simply share the…",
+   "image": "https://i.ytimg.com/vi/j2OwxOGwadU/mqdefault.jpg",
+   "meta": {
+    "channel": "3Blue1Brown",
+    "views": null
+   }
+  },
+  {
+   "id": "video:gDui2Yjezmo",
+   "type": "video",
+   "source": "Fireship",
+   "title": "Jensen's worst month just got even worse...",
+   "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+   "published": "2026-12-16T21:15:00Z",
+   "summary": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://devtoolsacademy.link/Fire DeepSeek just quietly shipped V4.1 Flash, the first model it admits was trained…",
+   "image": "https://i.ytimg.com/vi/gDui2Yjezmo/mqdefault.jpg",
+   "meta": {
+    "channel": "Fireship",
+    "views": null
+   }
+  },
+  {
+   "id": "story:50926093",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Evolving a Coding Font for Astigmatism",
+   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "published": "2026-12-16T21:03:11Z",
+   "summary": "",
+   "meta": {
+    "points": 116,
+    "comments": 42,
+    "domain": "healeycodes.com",
+    "hn": "https://news.ycombinator.com/item?id=50926093"
+   }
+  },
+  {
+   "id": "paper:2612.27231",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+   "url": "https://arxiv.org/abs/2612.27231v1",
+   "published": "2026-12-16T18:59:56Z",
+   "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of…",
+   "meta": {
+    "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27231v1",
+    "arxiv": "2612.27231v1"
+   }
+  },
+  {
+   "id": "paper:2612.27227",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Sampling a Language Model by Perturbing Its Weights",
+   "url": "https://arxiv.org/abs/2612.27227v1",
+   "published": "2026-12-16T18:59:34Z",
+   "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire…",
+   "meta": {
+    "authors": "Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27227v1",
+    "arxiv": "2612.27227v1"
+   }
+  },
+  {
+   "id": "paper:2612.27226",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+   "url": "https://arxiv.org/abs/2612.27226v1",
+   "published": "2026-12-16T18:59:31Z",
+   "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part…",
+   "meta": {
+    "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27226v1",
+    "arxiv": "2612.27226v1"
+   }
+  },
+  {
+   "id": "paper:2612.27214",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+   "url": "https://arxiv.org/abs/2612.27214v1",
+   "published": "2026-12-16T18:58:06Z",
+   "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies…",
+   "meta": {
+    "authors": "Mantas Mazeika, Addison J. Wu, Richard Ren, Matei Anghel, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27214v1",
+    "arxiv": "2612.27214v1"
+   }
+  },
+  {
+   "id": "paper:2612.27211",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+   "url": "https://arxiv.org/abs/2612.27211v1",
+   "published": "2026-12-16T18:56:23Z",
+   "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards…",
+   "meta": {
+    "authors": "Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27211v1",
+    "arxiv": "2612.27211v1"
+   }
+  },
+  {
+   "id": "story:50924121",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "published": "2026-12-16T18:53:47Z",
+   "summary": "",
+   "meta": {
+    "points": 1062,
+    "comments": 224,
+    "domain": "xkcd.com",
+    "hn": "https://news.ycombinator.com/item?id=50924121"
+   }
+  },
+  {
+   "id": "paper:2612.27189",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+   "url": "https://arxiv.org/abs/2612.27189v1",
+   "published": "2026-12-16T18:51:33Z",
+   "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate…",
+   "meta": {
+    "authors": "Renjitha Kulavil, Hari Prasad",
+    "pdf": "https://arxiv.org/pdf/2612.27189v1",
+    "arxiv": "2612.27189v1"
+   }
+  },
+  {
+   "id": "paper:2612.27167",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+   "url": "https://arxiv.org/abs/2612.27167v1",
+   "published": "2026-12-16T18:43:22Z",
+   "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social…",
+   "meta": {
+    "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27167v1",
+    "arxiv": "2612.27167v1"
+   }
+  },
+  {
+   "id": "paper:2612.27152",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "The Synchronic Web: Version 2",
+   "url": "https://arxiv.org/abs/2612.27152v1",
+   "published": "2026-12-16T18:35:34Z",
+   "summary": "Networked information is easy to publish and difficult to keep intelligible over time. Content changes, software evolves, institutions disappear, and evidence usually remains bound to its current operator. The Synchronic Web addresses this fragility by making digital state itself portable--with its integrity, history…",
+   "meta": {
+    "authors": "Thien-Nam Dinh, Nicholas Pattengale, Mitch Negus",
+    "pdf": "https://arxiv.org/pdf/2612.27152v1",
+    "arxiv": "2612.27152v1"
+   }
+  },
+  {
+   "id": "paper:2612.27149",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+   "url": "https://arxiv.org/abs/2612.27149v1",
+   "published": "2026-12-16T18:34:52Z",
+   "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they…",
+   "meta": {
+    "authors": "Jing Wang, Jie Shen, Amar Sra, Yiming Luo, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27149v1",
+    "arxiv": "2612.27149v1"
+   }
+  },
+  {
+   "id": "paper:2612.27143",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+   "url": "https://arxiv.org/abs/2612.27143v1",
+   "published": "2026-12-16T18:31:25Z",
+   "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we…",
+   "meta": {
+    "authors": "Mauricio Gonzalez-Soto",
+    "pdf": "https://arxiv.org/pdf/2612.27143v1",
+    "arxiv": "2612.27143v1"
+   }
+  },
+  {
+   "id": "paper:2612.27116",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+   "url": "https://arxiv.org/abs/2612.27116v1",
+   "published": "2026-12-16T18:20:58Z",
+   "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others…",
+   "meta": {
+    "authors": "Yupeng Qiu, Han Fang, Ee-Chien Chang",
+    "pdf": "https://arxiv.org/pdf/2612.27116v1",
+    "arxiv": "2612.27116v1"
+   }
+  },
+  {
+   "id": "paper:2612.27115",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+   "url": "https://arxiv.org/abs/2612.27115v1",
+   "published": "2026-12-16T18:20:35Z",
+   "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route…",
+   "meta": {
+    "authors": "Xinkun Wang, Linjie Li, Jiawei Gu, Ranjay Krishna",
+    "pdf": "https://arxiv.org/pdf/2612.27115v1",
+    "arxiv": "2612.27115v1"
+   }
+  },
+  {
+   "id": "paper:2612.27114",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+   "url": "https://arxiv.org/abs/2612.27114v1",
+   "published": "2026-12-16T18:20:30Z",
+   "summary": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps…",
+   "meta": {
+    "authors": "Chengtai Li, Huiwen Chen, Jianfeng Ren, Ruibin Bai, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27114v1",
+    "arxiv": "2612.27114v1"
+   }
+  },
+  {
+   "id": "paper:2612.27099",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+   "url": "https://arxiv.org/abs/2612.27099v1",
+   "published": "2026-12-16T18:10:43Z",
+   "summary": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to optimize, and the contributions of its…",
+   "meta": {
+    "authors": "Davis Marc Vigneault, Nina Maria Kerschbaumer, Charles Sillett, Gabriel Mistelbauer, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27099v1",
+    "arxiv": "2612.27099v1"
+   }
+  },
+  {
+   "id": "paper:2612.27096",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+   "url": "https://arxiv.org/abs/2612.27096v1",
+   "published": "2026-12-16T18:10:16Z",
+   "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into…",
+   "meta": {
+    "authors": "Giovanni Dettori, Matteo Boffa, Danilo Giordano, Marco Mellia, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.27096v1",
+    "arxiv": "2612.27096v1"
+   }
+  },
+  {
+   "id": "paper:2612.27093",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
+   "url": "https://arxiv.org/abs/2612.27093v1",
+   "published": "2026-12-16T18:08:02Z",
+   "summary": "Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense. Reports of an AI-discovered weakness in elliptic-curve cryptography illustrate this risk, although the weakness remains unconfirmed. We calculate the cost of three defenses that require no computational…",
+   "meta": {
+    "authors": "Andrew T. Cadotte",
+    "pdf": "https://arxiv.org/pdf/2612.27093v1",
+    "arxiv": "2612.27093v1"
+   }
+  },
+  {
+   "id": "paper:2612.26891",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026",
+   "url": "https://arxiv.org/abs/2612.26891v1",
+   "published": "2026-12-16T16:23:45Z",
+   "summary": "A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. Counts of those coins exist as snapshots and address-level series, but none separates the flows into and out of the exposed stock or tests whether holders moved as…",
+   "meta": {
+    "authors": "Saurabh Kumar, Marisha Sahay",
+    "pdf": "https://arxiv.org/pdf/2612.26891v1",
+    "arxiv": "2612.26891v1"
+   }
+  },
+  {
+   "id": "paper:2612.26858",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+   "url": "https://arxiv.org/abs/2612.26858v1",
+   "published": "2026-12-16T16:00:57Z",
+   "summary": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We…",
+   "meta": {
+    "authors": "Titus Buckworth, Yulia Volkova, Raja Mehta Moreno, Ayush Panda, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.26858v1",
+    "arxiv": "2612.26858v1"
+   }
+  },
+  {
+   "id": "video:h_eoe--f5Jk",
+   "type": "video",
+   "source": "Kurzgesagt – In a Nutshell",
+   "title": "The Most Terrifying Virus on Earth",
+   "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+   "published": "2026-12-15T15:00:07Z",
+   "summary": "Sources & further reading: https://sites.google.com/view/sources-hiv/ This video was made possible through a grant by Gates Ventures. Thanks to John Green for voicing this video: https://www.youtube.com/@vlogbrothers Mupedzanyika is also known as \"The one who…",
+   "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/mqdefault.jpg",
+   "meta": {
+    "channel": "Kurzgesagt – In a Nutshell",
+    "views": null
+   }
+  },
+  {
+   "id": "video:QazQbr7aFWo",
+   "type": "video",
+   "source": "Veritasium",
+   "title": "Why does everything important run on Linux?",
+   "url": "https://www.youtube.com/shorts/QazQbr7aFWo",
+   "published": "2026-12-15T14:00:07Z",
+   "summary": "Why is a publically available operating system controlling some of the most important machines on the planet?",
+   "image": "https://i.ytimg.com/vi/QazQbr7aFWo/mqdefault.jpg",
+   "meta": {
+    "channel": "Veritasium",
+    "views": null
+   }
+  },
+  {
+   "id": "podcast:0de2f44787beac69",
+   "type": "podcast",
+   "source": "Darknet Diaries",
+   "title": "184: NoirNet 2",
+   "url": "https://darknetdiaries.com/episode/184",
+   "published": "2026-12-15T08:00:00Z",
+   "summary": "A holiday special: NoirNet 2. The office is empty, but someone is still inside the company's servers. One sysadmin stays late to find who's lurking in the wires. Sponsors This episode is sponsored by Incogni . Incogni helps remove your personal data by automating legal removal requests across over…",
+   "image": "https://f.prxu.org/7057/images/68ff605a-20f3-437f-9ba9-2d17316724b1/uploads_2F1562951997273-pdd2keiryql-99f75240ab90a579e25720d85d3057b2_2Fdarknet-diaries-rss.jpg",
+   "meta": {
+    "duration": 2101,
+    "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/c7eef31c-f204-4e77-9dda-b16e7208f6f5/darknet-diaries-ep184-noirnet-2.mp3"
+   }
+  },
+  {
+   "id": "video:kQf7sUyjQ_o",
+   "type": "video",
+   "source": "Fireship",
+   "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+   "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+   "published": "2026-12-14T17:44:23Z",
+   "summary": "Every agent needs proper tools. Apify MCP gives yours thousands of them, ready to run. Use code FIRESHIPMCP for $25 in free credits: https://apify.it/fireship-mcp OpenAI just dropped GPT-6.3 Astra 24 days after its last flop... let's find out if it can really…",
+   "image": "https://i.ytimg.com/vi/kQf7sUyjQ_o/mqdefault.jpg",
+   "meta": {
+    "channel": "Fireship",
+    "views": null
+   }
+  },
+  {
+   "id": "podcast:f44770bd2c9a8688",
+   "type": "podcast",
+   "source": "Huberman Lab",
+   "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+   "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+   "published": "2026-12-14T09:00:00Z",
+   "summary": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved…",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "meta": {
+    "duration": 8845,
+    "audio": "https://traffic.megaphone.fm/SCIM1139986728.mp3"
+   }
+  },
+  {
+   "id": "video:JQ9DVTD6fGw",
+   "type": "video",
+   "source": "Fireship",
+   "title": "The company that guards your secrets just lost its own...",
+   "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
+   "published": "2026-12-11T18:08:20Z",
+   "summary": "Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur A rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, and six days later…",
+   "image": "https://i.ytimg.com/vi/JQ9DVTD6fGw/mqdefault.jpg",
+   "meta": {
+    "channel": "Fireship",
+    "views": null
+   }
+  },
+  {
+   "id": "video:FRxrnyYaNuc",
+   "type": "video",
+   "source": "3Blue1Brown",
+   "title": "16 ants on a circle",
+   "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+   "published": "2026-12-11T14:39:45Z",
+   "summary": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
+   "image": "https://i.ytimg.com/vi/FRxrnyYaNuc/mqdefault.jpg",
+   "meta": {
+    "channel": "3Blue1Brown",
+    "views": null
+   }
+  },
+  {
+   "id": "podcast:e3bdde0389807492",
+   "type": "podcast",
+   "source": "Huberman Lab",
+   "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
+   "url": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+   "published": "2026-12-10T09:00:00Z",
+   "summary": "In this episode of Huberman Lab Essentials, I explain the neuroscience of meditation and how different practices can improve focus, mood, emotional regulation and sleep. I discuss how to select the best meditation practice for your specific goals and how to use different breathing patterns to…",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "meta": {
+    "duration": 2132,
+    "audio": "https://traffic.megaphone.fm/SCIM3207440159.mp3"
+   }
+  },
+  {
+   "id": "video:UiZvk0CbId4",
+   "type": "video",
+   "source": "Fireship",
+   "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+   "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+   "published": "2026-12-09T22:22:11Z",
+   "summary": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-2 Anthropic mathematician Levent Alpoge says he and Claude just solved…",
+   "image": "https://i.ytimg.com/vi/UiZvk0CbId4/mqdefault.jpg",
+   "meta": {
+    "channel": "Fireship",
+    "views": null
+   }
+  },
+  {
+   "id": "video:2i-S2N7cENw",
+   "type": "video",
+   "source": "Veritasium",
+   "title": "What produces most of the oxygen on Earth?",
+   "url": "https://www.youtube.com/shorts/2i-S2N7cENw",
+   "published": "2026-12-09T14:38:37Z",
+   "summary": "One organism on Earth produces 20% percent of the total oxygen. Do you know what it is? Last year, we launched Elements of Truth on Kickstarter. We’re now in the final stages of production, and Kickstarter rewards are shipping soon. If you missed the…",
+   "image": "https://i.ytimg.com/vi/2i-S2N7cENw/mqdefault.jpg",
+   "meta": {
+    "channel": "Veritasium",
+    "views": null
+   }
+  },
+  {
+   "id": "video:Qsh7MimQoVs",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+   "url": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
+   "published": "2026-12-07T17:30:13Z",
+   "summary": "AI built the libheif exploit for the OpenAI Discourse hack, but I still want to understand it. So we walked through the HEIF parser, wrote an image builder in Python, and trigger the heap buffer overflow. This video is sponsored by Hextree.io, our online…",
+   "image": "https://i.ytimg.com/vi/Qsh7MimQoVs/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
+   }
+  },
+  {
+   "id": "video:_ak28Nr7JAU",
+   "type": "video",
+   "source": "Kurzgesagt – In a Nutshell",
+   "title": "Could You Have Two Hearts?",
+   "url": "https://www.youtube.com/shorts/_ak28Nr7JAU",
+   "published": "2026-12-07T15:00:03Z",
+   "summary": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits? #kurzgesagt #inanutshell #kurzgesagt_inanutshell #learnwithshorts #science #medicine #biology Sources & further reading…",
+   "image": "https://i.ytimg.com/vi/_ak28Nr7JAU/mqdefault.jpg",
+   "meta": {
+    "channel": "Kurzgesagt – In a Nutshell",
+    "views": null
+   }
+  },
+  {
+   "id": "podcast:1c8623c5439dabad",
+   "type": "podcast",
+   "source": "Acquired",
+   "title": "LEGO",
+   "url": "https://www.acquired.fm/episodes/lego",
+   "published": "2026-12-07T03:09:48Z",
+   "summary": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential platform for…",
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg",
+   "meta": {
+    "duration": 14484,
+    "audio": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3"
+   }
+  },
+  {
+   "id": "podcast:f1291de0a02dfe40",
+   "type": "podcast",
+   "source": "Lex Fridman Podcast",
+   "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+   "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+   "published": "2026-12-01T22:43:29Z",
+   "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors…",
+   "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+   "meta": {
+    "duration": 13681,
+    "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_daniel_kokotajlo.mp3"
+   }
+  },
+  {
+   "id": "podcast:050d7ceaeb40064b",
+   "type": "podcast",
+   "source": "Darknet Diaries",
+   "title": "183: S1REN",
+   "url": "https://darknetdiaries.com/episode/183/",
+   "published": "2026-12-01T08:00:00Z",
+   "summary": "S1REN breaks into some of the most secure places in the U.S., and companies pay her to do it. But sometimes the doors she opens lead to things she wishes she'd never seen. S1REN's Personal Site: SirenSecurity.io S1REN's Discord Server: discord.gg/BMe2zaNYDh Sponsors Support for this show comes from…",
+   "image": "https://f.prxu.org/7057/images/68ff605a-20f3-437f-9ba9-2d17316724b1/uploads_2F1562951997273-pdd2keiryql-99f75240ab90a579e25720d85d3057b2_2Fdarknet-diaries-rss.jpg",
+   "meta": {
+    "duration": 3886,
+    "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/55ef71d5-990a-4bc0-a958-52fc042d8f9a/darknet-diaries-ep183-s1ren.mp3"
+   }
+  },
+  {
+   "id": "video:p0ZlaR-K5Xc",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "Reversing the HEIC iPhone Photo Format // libheif",
+   "url": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc",
+   "published": "2026-11-23T15:38:22Z",
+   "summary": "Let's look at the first bytes of a HEIF file, by looking into how libheif parses it. This video is sponsored by Hextree.io, our cybersecurity learning platform. LEARN ON HEXTREE (ad) Learn hacking on Hextree: https://www.hextree.io/ Join the Hextree Discord…",
+   "image": "https://i.ytimg.com/vi/p0ZlaR-K5Xc/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
+   }
+  },
+  {
+   "id": "podcast:e8be96e00c282ce8",
+   "type": "podcast",
+   "source": "Lex Fridman Podcast",
+   "title": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money",
+   "url": "https://lexfridman.com/larry-lawton/?utm_source=rss&utm_medium=rss&utm_campaign=larry-lawton",
+   "published": "2026-11-19T04:37:34Z",
+   "summary": "Larry Lawton is one of the most notorious and prolific jewelry thieves in US history, who was eventually caught by the FBI, spent more than a decade in prison, including a lot of time in the hole, and then he turned his life around to run the Reality Check Program, that helps keep at-risk youth out…",
+   "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+   "meta": {
+    "duration": 12418,
+    "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_larry_lawton.mp3"
+   }
+  },
+  {
+   "id": "podcast:6bf8f637ba2b9813",
+   "type": "podcast",
+   "source": "Lex Fridman Podcast",
+   "title": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
+   "url": "https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&utm_medium=rss&utm_campaign=ukraine-war-preston-stewart-michael-kofman",
+   "published": "2026-11-10T23:52:44Z",
+   "summary": "Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defense Tech News. Michael Kofman is a world-class military analyst specializing in the Russian and…",
+   "image": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg",
+   "meta": {
+    "duration": 10875,
+    "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_preston_stewart_michael_kofman.mp3"
+   }
+  },
+  {
+   "id": "video:IsQ-OuoxlUk",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "How an Image Causes a Heap Buffer Overflow // libheif",
+   "url": "https://www.youtube.com/watch?v=IsQ-OuoxlUk",
+   "published": "2026-11-06T13:51:53Z",
+   "summary": "How can uploading an image lead to a heap buffer overflow? Let's look at the libheif bug used in the OpenAI Discourse hack, with a visualization of image overlays, negative offsets, and what goes wrong when transparency is involved. This video is sponsored by…",
+   "image": "https://i.ytimg.com/vi/IsQ-OuoxlUk/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
+   }
+  },
+  {
+   "id": "podcast:06341076b23c246e",
+   "type": "podcast",
+   "source": "Darknet Diaries",
+   "title": "182: Blackshades",
+   "url": "https://darknetdiaries.com/episode/182/",
+   "published": "2026-11-03T08:00:00Z",
+   "summary": "What if you got infected by a friend who wanted to spy on you? This is the story of how BlackShades spread to more than half a million machines, and 97 people got arrested. Sponsors Support for this show comes from Drata . Drata is the trust management platform that uses AI-driven automation to…",
+   "image": "https://f.prxu.org/7057/images/68ff605a-20f3-437f-9ba9-2d17316724b1/uploads_2F1562951997273-pdd2keiryql-99f75240ab90a579e25720d85d3057b2_2Fdarknet-diaries-rss.jpg",
+   "meta": {
+    "duration": 2357,
+    "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/c0abbff3-ae98-4e23-a389-5ee0fd824f51/darknet-diaries-ep182-blackshades.mp3"
+   }
+  },
+  {
+   "id": "podcast:008d80485c961612",
+   "type": "podcast",
+   "source": "Acquired",
+   "title": "Seinfeld",
+   "url": "https://www.acquired.fm/episodes/seinfeld",
+   "published": "2026-10-19T04:00:46Z",
+   "summary": "Seinfeld, which ended three decades ago, has been watched by 72 million Americans so far THIS YEAR. Behind that incredible stat is an equally incredible business story: obsessive creators, perfect market timing, an ownership structure that aligned incentives for the long term…all of which created a…",
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg",
+   "meta": {
+    "duration": 13820,
+    "audio": "https://pscrb.fm/rss/p/media.transistor.fm/96a5f313/515377c5.mp3"
+   }
+  },
+  {
+   "id": "podcast:36e2347c8cb2fe7f",
+   "type": "podcast",
+   "source": "Acquired",
+   "title": "The Home Depot",
+   "url": "https://www.acquired.fm/episodes/home-depot",
+   "published": "2026-09-14T03:35:03Z",
+   "summary": "The Home Depot's founding story is like an Avengers movie… if the Avengers got fired, went broke, and stacked empty paint cans ten feet high to look legitimate. After being unceremoniously fired from their previous hardware chain at ages 48 and 35, Bernie Marcus and Arthur Blank took the words of…",
+   "image": "https://img.transistorcdn.com/SYy-ia3mZbFnUAhbvsUEVW0EZyOaJlbF1tNaO9_3qEw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zNjQx/ZWZhM2YzZTI3YjA5/MDZhYmE3ZWUzNzU2/ZWYzMy5qcGc.jpg",
+   "meta": {
+    "duration": 12902,
+    "audio": "https://pscrb.fm/rss/p/media.transistor.fm/8ecb4ed4/568b6b7a.mp3"
+   }
+  },
+  {
+   "id": "video:tYQyh1tjSFc",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "am I becoming a real Game Dev?",
+   "url": "https://www.youtube.com/watch?v=tYQyh1tjSFc",
+   "published": "2026-08-06T12:30:09Z",
+   "summary": "Don’t let bad code get merged without reviewing (hopefully not by merge cop!). Check out Code Rabbit at https://trm.sh/coderabbit https://twitch.tv/ThePrimeagen - I Stream on Twitch https://twitter.com/terminaldotshop - Want to order coffee over SSH? ssh…",
+   "image": "https://i.ytimg.com/vi/tYQyh1tjSFc/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
+  },
+  {
+   "id": "video:G8vdu30EEfw",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "I like Game Programming",
+   "url": "https://www.youtube.com/watch?v=G8vdu30EEfw",
+   "published": "2026-07-17T17:09:03Z",
+   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
+   "image": "https://i.ytimg.com/vi/G8vdu30EEfw/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
+  },
+  {
+   "id": "video:js7_bCY6WEw",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "Layout is harder than you think..",
+   "url": "https://www.youtube.com/watch?v=js7_bCY6WEw",
+   "published": "2026-06-24T15:55:24Z",
+   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
+   "image": "https://i.ytimg.com/vi/js7_bCY6WEw/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
+  }
+ ]
+}

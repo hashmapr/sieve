@@ -1,0 +1,22 @@
+{
+  "arxiv": [
+    { "name": "arXiv cs.AI", "query": "cat:cs.AI", "max": 10 },
+    { "name": "arXiv cs.CR", "query": "cat:cs.CR", "max": 6 },
+    { "name": "arXiv cs.CL", "query": "cat:cs.CL", "max": 6 }
+  ],
+  "youtube": [
+    { "name": "Fireship", "channel_id": "UCsBjURrPoezykLs9EqgamOA", "max": 4 },
+    { "name": "3Blue1Brown", "channel_id": "UCYO_jab_esuFRV4b17AJtAw", "max": 2 },
+    { "name": "LiveOverflow", "channel_id": "UClcE-kVhqyiHCcjYwcpfj9w", "max": 3 },
+    { "name": "Veritasium", "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA", "max": 2 },
+    { "name": "Kurzgesagt", "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q", "max": 2 },
+    { "name": "ThePrimeagen", "channel_id": "UC8ENHE5xdFSwx71u3fDH5Xw", "max": 3 }
+  ],
+  "podcasts": [
+    { "name": "Lex Fridman Podcast", "feed": "https://lexfridman.com/feed/podcast/", "max": 3 },
+    { "name": "Huberman Lab", "feed": "https://feeds.megaphone.fm/hubermanlab", "max": 3 },
+    { "name": "Darknet Diaries", "feed": "https://feeds.megaphone.fm/darknetdiaries", "max": 3 },
+    { "name": "Acquired", "feed": "https://feeds.transistor.fm/acquired", "max": 3 }
+  ],
+  "hackernews": { "enabled": true, "max": 12, "min_points": 80, "scan": 30 }
+}

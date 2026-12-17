@@ -1,0 +1,53 @@
+name: Sieve feed
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "sources.json"
+      - ".github/workflows/sieve.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sieve-feed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python3 -m unittest discover -s scripts -p "test_*.py" -v
+
+      - name: Refresh feed
+        env:
+          # Optional: add these as repository secrets / variables to enable AI one-liners.
+          # Works with any OpenAI-compatible endpoint (OpenAI, Groq, OpenRouter, ...).
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: python3 scripts/fetch.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "sieve-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed.json data/gists.json
+          if git diff --cached --quiet; then
+            echo "No feed changes"
+          else
+            git commit -m "chore: refresh sieve feed"
+            git push
+          fi
