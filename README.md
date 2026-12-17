@@ -1,31 +1,40 @@
 # Sieve 篩
 
-**The internet, sifted.** A personal feed that pulls podcasts, YouTube, arXiv papers and Hacker News into one calm, paper-coloured page — rebuilt automatically every 3 hours.
+**The internet, sifted.** A personal feed that pulls podcasts, YouTube, arXiv papers and Hacker News into one calm, paper-coloured page — rebuilt every 3 hours — installable as an app and listenable with your device's own voice.
 
-**Read it:** https://hashmapr.github.io/sieve/
+**Open it:** https://hashmapr.github.io/sieve/
+**Install it:** Safari (iPhone): Share → **Add to Home Screen**. Chrome (Android/desktop): the **Install** button in the banner, or menu → Install app.
 
 ## What it does
 
 - **Sources** (edit `sources.json` to change them):
   - **arXiv** — latest papers in cs.AI, cs.CR, cs.CL
-  - **YouTube** — latest videos from Fireship, 3Blue1Brown, LiveOverflow, Veritasium, Kurzgesagt, ThePrimeagen (via channel RSS, no API key)
+  - **YouTube** — latest videos from Fireship, 3Blue1Brown, LiveOverflow, Veritasium, Kurzgesagt, ThePrimeagen (channel RSS, no API key)
   - **Podcasts** — Lex Fridman, Huberman Lab, Darknet Diaries, Acquired (RSS)
   - **Hacker News** — top stories above a points threshold
-- **One `data/feed.json`** — every item is normalised to the same shape (`id`, `type`, `source`, `title`, `url`, `published`, `summary`, `meta`) and deduped.
-- **Reader** — filter by type, search titles/authors/sources/summaries, group by day, bookmark (persisted in `localStorage`), mark-as-read, expand summaries, play podcast episodes inline, jump to PDFs / HN comments.
-- **Optional AI gists** — if an OpenAI-compatible API key is configured, each new item gets a one-sentence "what and why" written above its summary.
+- **Reader** — filter by type, search titles/authors/sources/summaries, group by day, bookmark, mark-as-read, expand summaries, jump to PDFs / HN comments.
+- **Sieve Briefing (listen)** — tap **▶ Brief** (or **▶ Read** on any card) and Sieve reads the items on screen aloud with the device's built-in voice: source, title, then the gist or summary. One queue, mini player, pause/resume, next/prev, tap-to-jump, 0.9×–1.5× speed.
+- **Podcasts** — **▶ Listen** plays the episode audio itself, with native lock-screen/now-playing controls via MediaSession where the browser supports it.
+- **App (PWA)** — web manifest, home-screen icons (incl. maskable), standalone display, app shortcut "Listen to the feed" (`#listen`), install prompts for iOS and Chrome, and a service worker that keeps the shell + last feed available offline.
+- **Optional AI gists** — with an OpenAI-compatible API key, each new item gets a one-sentence "what and why" written above its summary (and read first in briefings).
 
 ## How it works
 
 ```
 sources.json ──► scripts/fetch.py ──► data/feed.json ──► index.html (GitHub Pages)
- (you edit)     (GitHub Actions,       (committed by      (static reader; no backend)
-                 every 3 hours)         the bot)
+ (you edit)     (GitHub Actions,       (committed by      (PWA reader + listen player;
+                 every 3 hours)         the bot)            no backend)
 ```
 
 - `.github/workflows/sieve.yml` runs on a cron (`17 */3 * * *`), on manual dispatch, and when `scripts/` or `sources.json` change.
 - `fetch.py` is **stdlib only** (no pip installs): `urllib`, `xml.etree`, `json`. Each source is fetched independently — one failing feed never blocks the rest; the run only fails if *zero* items were collected.
 - The bot commits `data/feed.json` (and `data/gists.json`), which triggers a Pages rebuild.
+
+## Listening details
+
+- **Briefing** uses the Web Speech API (`speechSynthesis`) with a preferred English system voice (Samantha / Google US English / Aria / …). Text is split into ≤220-character sentence chunks so pause/resume works on every browser (including iOS Safari, where `speechSynthesis.pause()` is unreliable — pause cancels, resume re-speaks the current sentence).
+- Briefing audio plays while the app is open/foregrounded; for lock-screen listening use **podcast episodes**, which are real audio elements with MediaSession metadata and controls.
+- The queue is whatever is currently filtered on screen: type tab + search + saved view all shape what gets read.
 
 ## Add or change sources
 
@@ -71,16 +80,21 @@ python3 -m unittest discover -s scripts -p "test_*.py"   # 19 pipeline tests
 python3 -m http.server 8000         # then open http://localhost:8000
 ```
 
-Open `tests.html` in the browser for the 36 frontend helper tests.
+Open `tests.html` in the browser for the 47 frontend helper tests. Service workers only register on `https://` or `localhost`.
 
 ## Files
 
 ```
-index.html                 reader shell (masthead, tabs, search, feed)
-css/style.css              warm-paper editorial styling
-js/core.js                 pure helpers: escaping, time, filtering, grouping (tested)
-js/app.js                  data loading, rendering, bookmarks, read state, audio
-tests.html                 frontend test runner (36 assertions)
+index.html                 app shell (masthead, tabs, search, feed, mini player, listen sheet, install banner)
+manifest.webmanifest       PWA manifest (standalone, icons, "Listen" shortcut)
+sw.js                      service worker: cached shell + network-first feed for offline
+css/style.css              warm-paper editorial styling + player/sheet/install UI
+js/core.js                 pure helpers: escaping, time, filtering, grouping, speech chunking (tested)
+js/player.js               SievePlayer: device-voice briefing (speechSynthesis) + podcast audio + MediaSession
+js/app.js                  data loading, rendering, bookmarks, read state, player UI wiring
+js/pwa.js                  service worker registration + install prompts
+icons/                     icon-192, icon-512, icon-maskable-512, apple-touch-icon-180
+tests.html                 frontend test runner (47 assertions)
 sources.json               which feeds to pull
 scripts/fetch.py           stdlib pipeline: fetch → parse → merge → (optional gists) → feed.json
 scripts/test_fetch.py      pipeline unit tests (19)

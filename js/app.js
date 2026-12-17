@@ -1,11 +1,14 @@
 /*
- * app.js — Sieve reader. Fetches data/feed.json, renders a filterable, saveable,
- * phone-first reading list with day grouping and inline podcast playback.
+ * app.js — Sieve reader + listen integration.
+ * Fetches data/feed.json, renders a filterable, saveable, phone-first reading
+ * list with day grouping, and wires the SievePlayer (briefing + podcasts) into
+ * a mini player and a listen sheet.
  */
 (function () {
   'use strict';
 
   const Core = window.SieveCore;
+  const P = window.SievePlayer;
   const esc = Core.esc;
   const STORE_KEY = 'sieve:v1';
 
@@ -27,14 +30,33 @@
   const savedCountEl = $('#savedCount');
   const updatedEl = $('#updated');
   const countEl = $('#itemCount');
+  const briefBtn = $('#briefBtn');
+
+  const mini = $('#miniPlayer');
+  const miniKicker = $('#miniKicker');
+  const miniTitle = $('#miniTitle');
+  const miniToggle = $('#miniToggle');
+  const miniInfo = $('#miniInfo');
+  const miniNext = $('#miniNext');
+  const miniClose = $('#miniClose');
+
+  const sheet = $('#sheet');
+  const sheetHeading = $('#sheetHeading');
+  const sheetNow = $('#sheetNow');
+  const sheetQueue = $('#sheetQueue');
+  const sheetNote = $('#sheetNote');
+  const sheetClose = $('#sheetClose');
+  const ctlPrev = $('#ctlPrev');
+  const ctlToggle = $('#ctlToggle');
+  const ctlNext = $('#ctlNext');
+  const speeds = $('#speeds');
 
   let feed = null;
   const uiState = { type: 'all', query: '', savedOnly: false };
   let saved = new Set();
   let read = new Set();
-  let audioEl = null;
-  let audioId = null;
   let searchTimer = 0;
+  let sheetOpen = false;
 
   // ---------- persistence ----------
   function loadState() {
@@ -56,7 +78,7 @@
     } catch (e) { /* private mode */ }
   }
 
-  // ---------- rendering ----------
+  // ---------- rendering: feed ----------
   function bookmarkSvg(on) {
     return '<svg viewBox="0 0 24 24" fill="' + (on ? 'currentColor' : 'none') +
       '" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
@@ -87,12 +109,13 @@
     }
 
     const acts = [];
+    if (t === 'podcast' && m.audio) {
+      acts.push('<button class="act play" type="button" data-podcast="' + esc(it.id) + '">▶ Listen</button>');
+    } else {
+      acts.push('<button class="act" type="button" data-brief="' + esc(it.id) + '">▶ Read</button>');
+    }
     if (t === 'paper' && m.pdf) {
       acts.push('<a class="act" href="' + esc(m.pdf) + '" target="_blank" rel="noopener noreferrer">PDF ↗</a>');
-    }
-    if (t === 'podcast' && m.audio) {
-      acts.push('<button class="act play" type="button" data-audio="' + esc(m.audio) +
-        '" data-audio-id="' + esc(it.id) + '">▶ Listen</button>');
     }
     if (t === 'story' && m.hn) {
       acts.push('<a class="act" href="' + esc(m.hn) + '" target="_blank" rel="noopener noreferrer">HN ↗</a>');
@@ -159,9 +182,18 @@
     savedBtn.setAttribute('aria-pressed', String(uiState.savedOnly));
   }
 
+  function currentList() {
+    return feed ? Core.filterItems(feed.items, uiState, saved) : [];
+  }
+  function itemById(id) {
+    if (!feed) return null;
+    for (let i = 0; i < feed.items.length; i++) if (feed.items[i].id === id) return feed.items[i];
+    return null;
+  }
+
   function renderFeed() {
     if (!feed) return;
-    const items = Core.filterItems(feed.items, uiState, saved);
+    const items = currentList();
     if (!items.length) {
       if (uiState.savedOnly && !uiState.query && uiState.type === 'all') {
         feedEl.innerHTML = emptyHtml('Nothing saved yet', 'Tap the bookmark on any card and it will wait for you here.');
@@ -181,7 +213,7 @@
     ).join('');
   }
 
-  // ---------- interactions ----------
+  // ---------- interactions: feed ----------
   function toggleSave(id, btn) {
     const on = !saved.has(id);
     if (on) saved.add(id); else saved.delete(id);
@@ -205,47 +237,160 @@
     if (card) card.classList.add('read');
   }
 
-  function stopAudio() {
-    if (audioEl) { try { audioEl.pause(); } catch (e) { /* ignore */ } }
-    audioEl = null;
-    audioId = null;
+  // ---------- listening: mini player + sheet ----------
+  function setPlayIcon(btn, isPlaying) {
+    btn.textContent = isPlaying ? '⏸' : '▶';
+    btn.setAttribute('aria-label', isPlaying ? 'Pause' : 'Play');
   }
 
-  function syncAudioButtons() {
-    const buttons = document.querySelectorAll('[data-audio-id]');
-    for (let i = 0; i < buttons.length; i++) {
-      const b = buttons[i];
-      const on = !!(audioId && b.dataset.audioId === audioId && audioEl && !audioEl.paused);
-      b.textContent = on ? '⏸ Pause' : '▶ Listen';
-      b.classList.toggle('playing', on);
+  function renderSpeeds(rate) {
+    const bs = speeds.querySelectorAll('.speed');
+    for (let i = 0; i < bs.length; i++) {
+      bs[i].classList.toggle('active', Math.abs(Number(bs[i].dataset.rate) - Number(rate)) < 0.01);
     }
   }
 
-  function togglePodcast(btn) {
-    const id = btn.dataset.audioId;
-    const src = btn.dataset.audio;
-    if (!src) return;
-    if (audioEl && audioId === id) {
-      if (audioEl.paused) { audioEl.play().catch(function () {}); } else { audioEl.pause(); }
-      syncAudioButtons();
+  function qRowHtml(it, i, active, icon) {
+    return '<button class="q-row ' + (active ? 'active' : '') + '" type="button" data-jump="' + i + '">' +
+      '<span class="q-idx">' + String(i + 1).padStart(2, '0') + '</span>' +
+      '<span class="q-body"><span class="q-title">' + esc(it.title || '') + '</span>' +
+      '<span class="q-src">' + esc(TYPE_LABEL[it.type] || it.type) + ' · ' + esc(it.source || '') + '</span></span>' +
+      '<span class="q-playicon" aria-hidden="true">' + (icon || '') + '</span>' +
+      '</button>';
+  }
+
+  function renderSheetIdle() {
+    const items = currentList();
+    const st = P.state();
+    sheetHeading.textContent = 'Listen to the feed';
+    sheetNow.textContent = items.length
+      ? 'Tap play and Sieve reads the ' + items.length + ' items on screen — source, title, then the gist or summary. Podcasts play their own audio.'
+      : 'Nothing to read yet — clear your filters first.';
+    setPlayIcon(ctlToggle, false);
+    renderSpeeds(st.rate);
+    sheetQueue.innerHTML = items.map(function (it, i) { return qRowHtml(it, i, false, ''); }).join('');
+    sheetNote.textContent = P.supported
+      ? 'Read aloud with your device’s built-in voice. Speed applies to briefings.'
+      : 'This browser has no speech voice (speechSynthesis). Try Safari on iPhone or Chrome on desktop.';
+  }
+
+  function renderSheet(st) {
+    const item = st.item;
+    if (!item) { renderSheetIdle(); return; }
+    sheetHeading.textContent = st.mode === 'podcast' ? 'Episode' : 'Now reading';
+    sheetNow.textContent = st.mode === 'podcast'
+      ? (item.source || 'Podcast') + ' — ' + item.title
+      : item.title;
+    setPlayIcon(ctlToggle, st.playing);
+    renderSpeeds(st.rate);
+    if (st.mode === 'tts') {
+      sheetQueue.innerHTML = st.queue.map(function (it, i) {
+        return qRowHtml(it, i, i === st.index, i === st.index ? (st.playing ? '♪' : '⏸') : '');
+      }).join('');
+    } else {
+      sheetQueue.innerHTML = qRowHtml(item, 0, true, st.playing ? '♪' : '⏸');
+    }
+    sheetNote.textContent = st.mode === 'podcast'
+      ? 'Episode audio plays through your phone; lock-screen controls appear where supported.'
+      : 'Read aloud with your device’s built-in voice. Speed applies to briefings.';
+    const activeRow = sheetQueue.querySelector('.q-row.active');
+    if (activeRow && activeRow.scrollIntoView) {
+      try { activeRow.scrollIntoView({ block: 'nearest' }); } catch (e) { /* ignore */ }
+    }
+  }
+
+  function openSheet() {
+    sheetOpen = true;
+    sheet.hidden = false;
+    document.body.classList.add('sheet-on');
+    const st = P.state();
+    if (st.mode && st.item) renderSheet(st); else renderSheetIdle();
+  }
+  function closeSheet() {
+    sheetOpen = false;
+    sheet.hidden = true;
+    document.body.classList.remove('sheet-on');
+  }
+
+  function renderPlayer(st) {
+    const active = !!(st.mode && st.item);
+    if (!active) {
+      mini.hidden = true;
+      document.body.classList.remove('mini-on');
+      if (sheetOpen) closeSheet();
       return;
     }
-    stopAudio();
-    try {
-      audioEl = new Audio(src);
-    } catch (e) {
-      audioEl = null;
-      return;
-    }
-    audioId = id;
-    audioEl.addEventListener('ended', function () { stopAudio(); syncAudioButtons(); });
-    audioEl.addEventListener('pause', syncAudioButtons);
-    audioEl.addEventListener('play', syncAudioButtons);
-    audioEl.play().catch(function () { stopAudio(); syncAudioButtons(); });
-    syncAudioButtons();
+    mini.hidden = false;
+    document.body.classList.add('mini-on');
+    miniKicker.textContent = st.mode === 'podcast'
+      ? ('PODCAST · ' + (st.item.source || '').toUpperCase())
+      : ('SIEVE BRIEFING · ' + (st.index + 1) + ' OF ' + st.total);
+    miniTitle.textContent = st.item.title || '';
+    setPlayIcon(miniToggle, st.playing);
+    miniNext.hidden = st.mode !== 'tts';
+    if (sheetOpen) renderSheet(st);
   }
 
-  // ---------- events ----------
+  P.on(function (st) { renderPlayer(st); });
+
+  // Player controls
+  briefBtn.addEventListener('click', function () {
+    if (P.state().mode === 'tts') { openSheet(); return; }
+    const list = currentList();
+    if (list.length && P.supported) {
+      P.playBriefing(list, 0);
+      openSheet();
+    } else {
+      openSheet();
+    }
+  });
+
+  miniToggle.addEventListener('click', function () { P.toggle(); });
+  miniInfo.addEventListener('click', function () { openSheet(); });
+  miniNext.addEventListener('click', function () { P.next(); });
+  miniClose.addEventListener('click', function () { P.stop(); });
+
+  ctlToggle.addEventListener('click', function () {
+    const st = P.state();
+    if (!st.mode) {
+      const list = currentList();
+      if (list.length && P.supported) { P.playBriefing(list, 0); return; }
+      renderSheetIdle();
+      return;
+    }
+    P.toggle();
+  });
+  ctlPrev.addEventListener('click', function () { P.prev(); });
+  ctlNext.addEventListener('click', function () {
+    if (P.state().mode === 'tts') P.next(); else P.stop();
+  });
+  sheetClose.addEventListener('click', closeSheet);
+  sheet.addEventListener('click', function (e) { if (e.target === sheet) closeSheet(); });
+
+  sheetQueue.addEventListener('click', function (e) {
+    const row = e.target && e.target.closest ? e.target.closest('[data-jump]') : null;
+    if (!row) return;
+    const i = Number(row.dataset.jump);
+    const st = P.state();
+    if (st.mode === 'tts') {
+      P.jump(i);
+    } else if (!st.mode) {
+      const list = currentList();
+      if (list.length && P.supported) P.playBriefing(list, i);
+    }
+  });
+
+  speeds.addEventListener('click', function (e) {
+    const b = e.target && e.target.closest ? e.target.closest('.speed') : null;
+    if (!b) return;
+    P.setRate(Number(b.dataset.rate));
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && sheetOpen) closeSheet();
+  });
+
+  // ---------- feed events ----------
   feedEl.addEventListener('click', function (e) {
     if (!e.target || !e.target.closest) return;
     const saveBtn = e.target.closest('[data-save]');
@@ -254,10 +399,20 @@
       toggleSave(saveBtn.dataset.save, saveBtn);
       return;
     }
-    const audioBtn = e.target.closest('[data-audio]');
-    if (audioBtn) {
+    const podBtn = e.target.closest('[data-podcast]');
+    if (podBtn) {
       e.preventDefault();
-      togglePodcast(audioBtn);
+      const it = itemById(podBtn.dataset.podcast);
+      if (it) P.playPodcast(it);
+      return;
+    }
+    const briefAt = e.target.closest('[data-brief]');
+    if (briefAt) {
+      e.preventDefault();
+      const list = currentList();
+      let i = 0;
+      for (let k = 0; k < list.length; k++) if (list[k].id === briefAt.dataset.brief) { i = k; break; }
+      if (list.length) P.playBriefing(list, i);
       return;
     }
     const readLink = e.target.closest('[data-read]');
@@ -275,6 +430,7 @@
     uiState.type = b.dataset.type;
     renderTabs();
     renderFeed();
+    if (sheetOpen && !P.state().mode) renderSheetIdle();
   });
 
   searchEl.addEventListener('input', function () {
@@ -310,12 +466,17 @@
       renderTabs();
       updateSavedCount();
       renderFeed();
+      if (location.hash === '#listen') openSheet();
     } catch (err) {
       updatedEl.textContent = 'offline';
       feedEl.innerHTML = emptyHtml('The sieve is empty',
         'Could not load data/feed.json. Refresh it with python3 scripts/fetch.py, then serve this folder over HTTP (python3 -m http.server).');
     }
   }
+
+  window.addEventListener('hashchange', function () {
+    if (location.hash === '#listen') openSheet();
+  });
 
   boot();
 
@@ -325,5 +486,9 @@
     ui: function () { return uiState; },
     saved: function () { return Array.from(saved); },
     read: function () { return Array.from(read); },
+    player: function () { return P.state(); },
+    sheetOpen: function () { return sheetOpen; },
+    openSheet: openSheet,
+    closeSheet: closeSheet,
   };
 })();

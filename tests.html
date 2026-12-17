@@ -86,6 +86,26 @@
   eq('groupByDay labels', groups.map(function (g) { return g.label; }).join('|'), 'Today|Yesterday|Monday · Dec 14');
   eq('groupByDay empty input', C.groupByDay([], now).length, 0);
 
+  // ---- speech chunks (listen mode) ----
+  eq('cleanForSpeech strips urls and markup', C.cleanForSpeech('See **https://example.com/x** now'), 'See now');
+  eq('speechChunks empty for null', C.speechChunks(null).length, 0);
+  var itemA = { source: 'arXiv cs.AI', title: 'Agents that plan', summary: 'A study of planning in long-horizon tasks.' };
+  var chA = C.speechChunks(itemA, 220);
+  eq('speechChunks single chunk for short item', chA.length, 1);
+  eq('speechChunks reads source, title, summary', chA[0], 'arXiv cs.AI. Agents that plan. A study of planning in long-horizon tasks.');
+  var itemG = { source: 'Fireship', title: 'New model', summary: 'Long summary here that should not be read.', gist: 'Short gist preferred.' };
+  var chG = C.speechChunks(itemG, 220);
+  ok('speechChunks prefers gist over summary', chG.join(' ').indexOf('Short gist preferred.') !== -1 && chG.join(' ').indexOf('Long summary') === -1, chG.join(' | '));
+  var longBody = new Array(12).join('This is a fairly long sentence about language models and their behaviour. ');
+  var chL = C.speechChunks({ source: 'Hacker News', title: 'Big launch', summary: longBody }, 80);
+  ok('speechChunks splits long items into multiple chunks', chL.length > 3, String(chL.length));
+  ok('speechChunks caps every chunk at maxLen', chL.every(function (c) { return c.length <= 80; }), chL.map(function (c) { return c.length; }).join(','));
+  ok('speechChunks covers all sentences', chL.join(' ').replace(/\s+/g, ' ').indexOf('This is a fairly long sentence') !== -1);
+  var chU = C.speechChunks({ source: 'Veritasium', title: 'Video title', summary: 'Link https://example.com/abcdef and www.foo.com here.' }, 220);
+  ok('speechChunks drops urls', chU.join(' ').indexOf('example.com') === -1 && chU.join(' ').indexOf('www.foo') === -1, chU.join(' '));
+  eq('speechChunks handles item with only title', C.speechChunks({ title: 'Just a title' }, 220)[0], 'Just a title.');
+  eq('speechChunks strips trailing dots from title', C.speechChunks({ source: 'YouTube', title: 'Wait for it...' }, 220)[0], 'YouTube. Wait for it.');
+
   var out = document.getElementById('out');
   out.textContent = lines.join('\n') + '\n\n' + pass + ' passed, ' + fail + ' failed';
   document.title = (fail === 0 ? 'PASS ' : 'FAIL ') + pass + '/' + (pass + fail);

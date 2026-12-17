@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f3ecdd">
 <title>Sieve — the internet, sifted</title>
-<meta name="description" content="A personal feed that sifts podcasts, YouTube, arXiv papers and Hacker News into one calm page.">
+<meta name="description" content="A personal feed that sifts podcasts, YouTube, arXiv papers and Hacker News into one calm page — with a built-in listen mode.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Sieve">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b23a26'/%3E%3Ctext x='32' y='46' font-size='36' text-anchor='middle' fill='%23fff4e6' font-family='serif' font-weight='700'%3E%E7%AF%A9%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -29,6 +36,7 @@
     <nav id="tabs" class="tabs" aria-label="Filter by type"></nav>
     <div class="search-row">
       <input id="searchInput" type="search" placeholder="Search titles, authors, sources…" autocomplete="off" spellcheck="false" aria-label="Search the feed">
+      <button id="briefBtn" class="saved-btn" type="button" aria-label="Listen to this feed">▶ Brief</button>
       <button id="savedBtn" class="saved-btn" type="button" aria-pressed="false"><span id="savedStar" aria-hidden="true">☆</span> Saved <span id="savedCount" class="n">0</span></button>
     </div>
   </div>
@@ -41,7 +49,54 @@
   <div id="itemCount"></div>
 </footer>
 
+<!-- mini player (appears while a briefing or episode is loaded) -->
+<div id="miniPlayer" class="mini" hidden>
+  <button class="mini-btn main" id="miniToggle" type="button" aria-label="Pause">⏸</button>
+  <button class="mini-info" id="miniInfo" type="button" aria-label="Open the listen queue">
+    <span class="mini-kicker" id="miniKicker">SIEVE BRIEFING</span>
+    <span class="mini-title" id="miniTitle">…</span>
+  </button>
+  <button class="mini-btn" id="miniNext" type="button" aria-label="Next item">⏭</button>
+  <button class="mini-btn" id="miniClose" type="button" aria-label="Stop">✕</button>
+</div>
+
+<!-- listen sheet -->
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Sieve Briefing">
+  <div class="sheet-panel">
+    <div class="sheet-head">
+      <div>
+        <div class="sheet-kicker">✦ SIEVE BRIEFING</div>
+        <h2 class="sheet-title" id="sheetHeading">Listen to the feed</h2>
+      </div>
+      <button class="sheet-close" id="sheetClose" type="button" aria-label="Close">✕</button>
+    </div>
+    <div class="sheet-now" id="sheetNow">…</div>
+    <div class="sheet-queue" id="sheetQueue"></div>
+    <div class="sheet-controls">
+      <button class="ctl" id="ctlPrev" type="button" aria-label="Previous item">⏮</button>
+      <button class="ctl main" id="ctlToggle" type="button" aria-label="Play">▶</button>
+      <button class="ctl" id="ctlNext" type="button" aria-label="Next item">⏭</button>
+      <div class="speeds" id="speeds" role="group" aria-label="Reading speed">
+        <button class="speed" data-rate="0.9" type="button">0.9×</button>
+        <button class="speed" data-rate="1" type="button">1×</button>
+        <button class="speed" data-rate="1.25" type="button">1.25×</button>
+        <button class="speed" data-rate="1.5" type="button">1.5×</button>
+      </div>
+    </div>
+    <p class="sheet-note" id="sheetNote">Read aloud with your device’s built-in voice.</p>
+  </div>
+</div>
+
+<!-- install-as-app hint -->
+<div id="installBanner" class="install" hidden>
+  <span id="installText">Install Sieve</span>
+  <button id="installBtn" class="install-btn" type="button" hidden>Install</button>
+  <button id="installDismiss" class="install-x" type="button" aria-label="Dismiss">✕</button>
+</div>
+
 <script src="js/core.js"></script>
+<script src="js/player.js"></script>
 <script src="js/app.js"></script>
+<script src="js/pwa.js"></script>
 </body>
 </html>

@@ -109,5 +109,58 @@
     return c;
   }
 
-  root.SieveCore = { esc, dayKey, dayLabel, relTime, fmtDuration, fmtCount, filterItems, groupByDay, countsByType };
+  // ---------- listening: turn an item into speakable chunks ----------
+  function cleanForSpeech(text) {
+    return String(text == null ? '' : text)
+      .replace(/https?:\/\/\S+/gi, ' ')
+      .replace(/www\.\S+/gi, ' ')
+      .replace(/[#*_`>|~]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  // Returns an array of short sentences/chunks (each <= maxLen) for one feed item.
+  // "Source. Title. Gist-or-summary." is the spoken form.
+  function speechChunks(item, maxLen) {
+    maxLen = maxLen || 220;
+    if (!item) return [];
+    const src = cleanForSpeech(item.source);
+    const title = cleanForSpeech(item.title).replace(/[.\s]+$/, '');
+    const body = cleanForSpeech(item.gist || item.summary || '');
+    let text = '';
+    if (src) text += src.replace(/[.!?]+$/, '') + '. ';
+    if (title) text += title + '. ';
+    text += body;
+    text = text.replace(/\s+/g, ' ').trim();
+    if (!text) return [];
+
+    const sentences = text.replace(/([.!?])\s+/g, '$1\u0001').split('\u0001');
+    const out = [];
+    const pushLong = (s) => {
+      let rest = s.trim();
+      while (rest.length > maxLen) {
+        let cut = rest.lastIndexOf(' ', maxLen);
+        if (cut < Math.floor(maxLen * 0.4)) cut = maxLen;
+        out.push(rest.slice(0, cut).trim());
+        rest = rest.slice(cut).trim();
+      }
+      if (rest) out.push(rest);
+    };
+    let cur = '';
+    for (let i = 0; i < sentences.length; i++) {
+      const s = sentences[i].trim();
+      if (!s) continue;
+      const joined = cur ? cur + ' ' + s : s;
+      if (joined.length <= maxLen) {
+        cur = joined;
+      } else {
+        if (cur) out.push(cur);
+        if (s.length > maxLen) { pushLong(s); cur = ''; } else { cur = s; }
+      }
+    }
+    if (cur) { if (cur.length > maxLen) pushLong(cur); else out.push(cur); }
+    return out;
+  }
+
+  root.SieveCore = { esc, dayKey, dayLabel, relTime, fmtDuration, fmtCount, filterItems, groupByDay, countsByType, cleanForSpeech, speechChunks };
 })(typeof window !== 'undefined' ? window : globalThis);
