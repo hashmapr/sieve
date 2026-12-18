@@ -1,32 +1,32 @@
 {
- "generatedAt": "2026-12-18T00:35:31Z",
- "count": 167,
+ "generatedAt": "2026-12-18T09:36:25Z",
+ "count": 166,
  "byType": {
-  "news": 109,
+  "news": 108,
   "story": 12,
+  "paper": 18,
   "podcast": 12,
-  "video": 16,
-  "paper": 18
+  "video": 16
  },
  "bySource": {
-  "BBC Tech": 9,
-  "Al Jazeera": 10,
   "BBC World": 10,
-  "The Verge": 10,
-  "Wired": 10,
-  "TechCrunch": 10,
   "NPR News": 10,
+  "Al Jazeera": 10,
+  "Guardian Tech": 10,
+  "Hacker News": 12,
+  "BBC Tech": 8,
+  "The Verge": 10,
+  "TechCrunch": 10,
+  "Wired": 10,
   "Guardian World": 10,
   "Ars Technica": 10,
-  "Hacker News": 12,
+  "arXiv cs.CL": 2,
+  "arXiv cs.AI": 10,
+  "arXiv cs.CR": 6,
   "MIT Tech Review": 10,
-  "Guardian Tech": 10,
   "Huberman Lab": 3,
   "3Blue1Brown": 2,
   "Fireship": 4,
-  "arXiv cs.AI": 10,
-  "arXiv cs.CL": 2,
-  "arXiv cs.CR": 6,
   "Kurzgesagt – In a Nutshell": 2,
   "Veritasium": 2,
   "Darknet Diaries": 3,
@@ -38,10 +38,396 @@
  "errors": [],
  "items": [
   {
-   "id": "news:c913e4bdc46644b2",
+   "id": "news:8aa683f14604d7f4",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T09:30:56Z",
+   "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:56850f392378dfbc",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
+   "published": "2026-12-18T09:01:41Z",
+   "summary": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:082f6cfc34ee82ed",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+   "published": "2026-12-18T08:59:27Z",
+   "summary": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’\n\nFormer Philippine Vice President Sara Duterte says she accepts the decision to impeach her. She spoke following a church service in Davao City, a day after the Senate ousted her over allegations of unexplained wealth.\n\nPublished On 18 Dec 2026 18 Dec 2026"
+  },
+  {
+   "id": "news:b0bd5c07f748a269",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Japan hikes interest rates to highest level since 1995",
+   "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+   "published": "2026-12-18T08:44:43Z",
+   "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:055b7bf3dca6eae6",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T08:22:27Z",
+   "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:0d8a13b42e0ec049",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "published": "2026-12-18T08:22:11Z",
+   "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:3fbf8e73e9a73b3e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "World Arabic Language Day: The push to promote Modern Standard Arabic",
+   "url": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
+   "published": "2026-12-18T08:11:17Z",
+   "summary": "This year, the 'rich linguistic and cultural heritage' of the language spoken by 500 million is being celebrated.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9141a0dc0640f45f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+   "published": "2026-12-18T07:57:35Z",
+   "summary": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9d40f172d94a0042",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Expert picks apart Trump’s defence of Epstein files veto",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+   "published": "2026-12-18T07:54:49Z",
+   "summary": "Expert picks apart Trump’s defence of Epstein files veto",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Expert picks apart Trump’s defence of Epstein files veto\n\nA legal expert picks apart Donald Trump’s argument that releasing more files related to the late sex offender Jeffrey Epstein is unconstitutional. Former assistant US attorney Nick Akerman believes some of those documents relate to Trump.\n\nPublished On 18 Dec 2026 18 Dec 2026"
+  },
+  {
+   "id": "news:fbb4f8d92e9879df",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "published": "2026-12-18T07:49:13Z",
+   "summary": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:44c4ca3c60109878",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T07:48:21Z",
+   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:1899f99042ceca2b",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
+   "published": "2026-12-18T07:47:21Z",
+   "summary": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e669638028c68514",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
+   "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
+   "published": "2026-12-18T07:41:40Z",
+   "summary": "The greenback still has no serious challenger, despite the efforts of Washington's rivals.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:3b1896b9a41b4a65",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
+   "url": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
+   "published": "2026-12-18T07:31:21Z",
+   "summary": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:c879b0b8d3409a8d",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+   "published": "2026-12-18T07:30:34Z",
+   "summary": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:8444b6121ce43531",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T07:06:04Z",
+   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:b24424d7cadfedfd",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+   "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T07:05:36Z",
+   "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:dc30265060b8295b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T05:44:39Z",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:50947421",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "published": "2026-12-18T05:40:48Z",
+   "summary": "",
+   "meta": {
+    "points": 196,
+    "comments": 52,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50947421",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nRepository files navigation\n\nNoModem: LTE on a $5 ESP32-S3\n\nNo modem chip. No SIM card. A real mobile network and real data.\n\nAny ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an ESP32-S3-WROOM-1U; its extra parts only helped debugging. Tried another board? Tell us .\n\nAn ESP32-S3 normally does Wi-Fi and Bluetooth. This project turns its radio into a 4G LTE phone :\n\nThe radio: the S3's Wi-Fi radio is used as a software-defined radio (SDR), based on esp-sdr : it reads the raw I/Q samples (the radio wave itself, as numbers) and, added by this project, plays computed I/Q samples out of the transmitter.\n\nThe phone stack: LTE signal processing and protocols written for the S3, using parts of srsRAN , the open-source LTE software.\n\nThe SIM: a SoftSIM , a profile file instead of a SIM card, run with onomondo-uicc .\n\nThe result: a normal ESP-IDF network interface. The board signs in to the mobile network, gets an IP address and you use plain UDP and TCP sockets, like on Wi-Fi.\n\nAll you need: an ESP32-S3 and a SoftSIM\n\nThe chip itself does everything, so no special board is needed (a dev kit with a USB port is the easiest). A SoftSIM is a SIM profile as a file, for example from Monogoto (the one we test with) or Onomondo . No modem, no SIM card, no extra hardware. The board alone already runs the cell scanner , which only listens. Connecting transmits on licensed frequencies: test lab only ( see below ).\n\nlte> scan 1 MHz band PCI type width ports signal (dB, relative) SNR (dB) details 2140.0 1 37 FDD 10 MHz 2 -47.8 9.6 PLMN 001/01 TAC 4321 cell 26113 2145.0 1 211 FDD 10 MHz 2 -55.2 4.1 no SIB1 (weak?) crystal: 9617 ppb (cell at 2140.0 MHz, PCI 37), stored\n\nThe cell scanner (example values).\n\nJust the ESP32-S3 and a USB cable (no SoftSIM needed yet). The scanner has no transmit code at all (the build checks it). Receiving the broadcast part of LTE, what every phone reads before signing in, is allowed in most countries; check your local rules.\n\n1. Flash from your browser (Chrome or Edge, flash page , one click), or build it (the first build takes a while):\n\ncd apps/cell_scan idf.py set-target esp32s3 idf.py build flash monitor # the board's native USB port, often marked \"USB\"\n\n2. Check the board (under half a minute, works anywhere: it uses built-in test signals):\n\nlte> selftest selftest: 30 cells, 0 wrong; noise only: 0 phantoms of 10; per burst: search 41 ms, identify 534 ms\n\n3. Scan one band (about 1.5 minutes; scan alone does every band it reaches, about 7 minutes):\n\nYou get a table like the one above, and the board's crystal is measured and stored for every firmware here. Then try lock 2140.0 for a live signal meter, xtal to see the crystal value.\n\nA scanning setup: the board and a cheap flat wide-band antenna on its antenna connector.\n\nAntenna: a board with an antenna connector (WROOM-1U) and a wide-band antenna, like in the photo, should hear more cells than a built-in antenna.\n\nEmpty table? Go near a window, try the other bands ( scan 3 , scan 7 , or scan for all), and run selftest : if it says 0 wrong , the board is fine and there is just no cell in reach.\n\nLive signal: lock <MHz> prints the signal every second: handy to place the antenna.\n\nFull scan example, JSON lines, signal meter\n\nlte> scan scan: 1840.0 - 1880.0 MHz scan: cell at 1862.5 MHz PCI 214 scan: crystal 9620 ppb from this cell; offset search now +-15 kHz scan: 2110.0 - 2200.0 MHz scan: cell at 2140.0 MHz PCI 37 scan: cell at 2145.0 MHz PCI 211 scan: 2620.0 - 2690.0 MHz scan: cell at 2655.0 MHz PCI 402 scan: 3005 points (0 not tunable), 4 cells, 455 s MHz band PCI type width ports signal (dB, relative) SNR (dB) details 1862.5 3 214 FDD 20 MHz 4 -41.3 14.2 details: 10 MHz cells only for now 2140.0 1 37 FDD 10 MHz 2 -47.8 9.6 PLMN 001/01 999/99 TAC 4321 cell 26113 2145.0 1 211 FDD 10 MHz 2 -55.2 4.1 no SIB1 (weak?) 2655.0 7 402 FDD 20 MHz 2 -50.9 7.7 details: 10 MHz cells only for now JSON…"
+  },
+  {
+   "id": "story:50947359",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "url": "https://github.com/web-casa/divemakeup",
+   "published": "2026-12-18T05:30:04Z",
+   "summary": "",
+   "meta": {
+    "points": 98,
+    "comments": 45,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50947359",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nTHIRD_PARTY_NOTICES.md\n\nRepository files navigation\n\nOpen-source, cross-platform Skydive alternative — a 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use companion for macOS 14+, Windows 10/11, and Linux (Wayland & X11).\n\nSkydive Alternative · Screenshots · What's New in v0.4.2 · Downloads · Quick Start · Architecture · QA & Verification · Compliance\n\nLooking for an Open-Source Skydive Alternative?\n\nIf you like the live screen-annotation and voice-guided desktop workflow pioneered by OpenAI Skydive , but need Windows 10/11 & Linux support , macOS 14+ compatibility , open-source auditability , or bring-your-own models (BYOK) & local $0 tutoring , Dive Makeup is built cleanly from scratch for that exact role:\n\nOpenAI Skydive (Proprietary)\n\nDive Makeup v0.4.2 (Open-Source Alternative)\n\nmacOS 26+ only at launch\n\nmacOS 14+ ( arm64 / amd64 ) , Windows 10/11 ( amd64 / arm64 ) , Linux Wayland & X11 ( amd64 / arm64 )\n\nClosed-source companion inside ChatGPT\n\n100% Clean-Room Apache-2.0 pure Go + MyGo v1.0.0-beta.14 Native GPU (~30 MB RSS, zero Electron / WebView)\n\nLocked to ChatGPT Pro / Business Premium\n\n4-Tier BYOK Model Studio + Capability Catalog — Realtime (Qwen Omni, Gemini Live, OpenAI gpt-realtime-2.1 , Custom), L1 Decision (L0 Local / Gemini Decision 2 / Cloudflare Clef / OpenAI Decisions gpt-6-luna / TypeSafe Jev / Flash), L2 Grounding ( ParentTitle > Name AX/UIA + SoM + VLM), L3 Planner + Independent STT/TTS & CLI Bridges\n\nHigh-privilege desktop automation\n\nM1 Read-Only by Default (zero OS write packages linked; explicit opt-in for M1.5 writes; S01–S32 security matrix incl. window_close hard floor)\n\nMCP 2.0 ( stdio + loopback HTTP/SSE) with Observe-First guard, <15ms preemptive stop, LIFO ActionJournal undo & SQLite WAL VFS\n\nEvery screenshot below is captured directly from Dive Makeup v0.4.2 running natively on macOS 14 Sonoma (2× Retina CoreText SF Pro) and Windows 11 24H2 (Direct3D 11).\n\nReal macOS 14 Sonoma (2× Retina) — Native menu bar + floating click-safe LiveBar\n\nReal Windows 11 24H2 (D3D11) — Floating LiveBar + minimal-permission Onboarding\n\nModels & Keys (Primary) — One-click profiles + Qwen3.8 Omni, Gemini 4 Live, OpenAI Realtime & Custom BYOK\n\nRole Routing (L1 / L2 / L3) — Independent routing for Decision, Visual Grounding, Deep Planner & Voice\n\nAPI Keys Vault — Unified OS Keychain credential storage with per-provider connection probes\n\nScreen & Permissions — Explicit per-display authorization with visual display cards\n\nM1.5 Isolated Approval Window — Separate OS process requiring read-to-bottom + 350ms armed click\n\nNative GPU Replay Timeline — Sanitized step-by-step audit playback with overlay projection\n\nMore 2× Retina Screens (Onboarding Welcome & Privacy Guardrails)\n\nZero-Friction Onboarding — Read-only M1 tutor intro & instant offline sandbox entry\n\nPrivacy & Budget Guardrails — Password-manager auto-pause, Private Mode & spend caps\n\nWhat's New in v0.4.2\n\nv0.4.2 refines the desktop experience on MyGo v1.0.0-beta.14 with a redesigned Primary / Role Routing / API Keys Vault configuration workflow, Glacier Silk 2× Retina UI polish, and hardened safety & signing guarantees (adversarial matrix S01–S32 ):\n\nCapabilities Delivered in v0.4.1 – v0.4.2\n\nGlacier Silk UI & Simplified Model Studio\n\nRebuilt Models & Keys into three focused views ( Primary with 4 one-click profiles, Role Routing for L1/L2/L3 & Voice, and API Keys Vault backed by OS Keychain), paired with Fluent-inspired Glacier Silk surfaces and native CoreText/DirectWrite 2× typography.\n\nMyGo beta.14 & Interactive Controls\n\nNative ui.ShortcutRecorder in Control Center → General with atomic register-new-then-unregister-old rebinding, OS-reserved conflict blocking & rollback, plus strictly opt-in Check for Updates in About (zero background network, SSRF-hardened official release API).\n\nRealtime Capability Catalog & Harness\n\nExplicit modality/function-calling capability matrix (flagging GLM video-FC…"
+  },
+  {
+   "id": "story:50947153",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "The Hacker News community in your city",
+   "url": "https://meet.hn",
+   "published": "2026-12-18T04:55:30Z",
+   "summary": "",
+   "meta": {
+    "points": 342,
+    "comments": 91,
+    "domain": "meet.hn",
+    "hn": "https://news.ycombinator.com/item?id=50947153",
+    "truncated": false
+   },
+   "content": "Meet the Hacker News community in your city. Click the icons on the map to list hackers from a city.\n\nIf you do meet in real life and want to share a pic on Twitter, tag the @meet_hn account and I'll retweet you."
+  },
+  {
+   "id": "news:7350172db60f4d70",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T03:13:59Z",
+   "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:50946331",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+   "url": "https://arxiv.org/abs/2612.26424",
+   "published": "2026-12-18T02:53:49Z",
+   "summary": "",
+   "meta": {
+    "points": 88,
+    "comments": 22,
+    "domain": "arxiv.org",
+    "hn": "https://news.ycombinator.com/item?id=50946331",
+    "truncated": false
+   },
+   "content": "Computer Science > Artificial Intelligence\n\narXiv:2612.26424 (cs)\n\n[Submitted on 16 Dec 2026]\n\nTitle: Formally Verifying Signal's Security at the Machine-Code Level\n\nAuthors: Swarat Chaudhuri , Andrew Ferraiuolo , Anton Kovsharov , Tej Chajed , Sam Schlesinger , Karn Seth , Jonathan Katz , Charles Sutton , Pushmeet Kohli\n\nView a PDF of the paper titled Formally Verifying Signal's Security at the Machine-Code Level, by Swarat Chaudhuri and 8 other authors\n\nView PDF HTML (experimental)\n\nAbstract: Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been difficult to scale to real-world software. Here we show that advances in AI-based mathematical reasoning can help overcome this barrier. We introduce AlphaProof Code, a framework in which humans and AI agents collaborate on writing mathematical specifications in the Lean proof assistant, and autonomous agents write machine-checked proofs. We used AlphaProof Code to verify key security properties of the compiled machine code of libsignal, the reference implementation of the Signal messaging protocol. The proofs comprise about 4.0 million lines of Lean and rest on about 15,000 lines of human-vetted, Signal-specific specifications, alongside a reusable 15,000-line formalization of Arm machine-code semantics. These are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation, and show that contemporary AI agents can verify real-world software down to machine code.\n\n56 pages, 9 figures, 11 tables. Code and Lean proofs: this https URL\n\nArtificial Intelligence (cs.AI) ; Software Engineering (cs.SE)\n\narXiv:2612.26424 [cs.AI]\n\n(or arXiv:2612.26424v1 [cs.AI] for this version)\n\nhttps://doi.org/10.48550/arXiv.2612.26424\n\narXiv-issued DOI via DataCite (pending registration)\n\nFrom: Swarat Chaudhuri [ view email ] [v1] Wed, 16 Dec 2026 11:51:54 UTC (131 KB)\n\nView a PDF of the paper titled Formally Verifying Signal's Security at the Machine-Code Level, by Swarat Chaudhuri and 8 other authors\n\nCurrent browse context:\n\nnew | recent | 2026-12\n\nChange to browse by:\n\nReferences & Citations\n\nBibTeX formatted citation\n\nBibliographic and Citation Tools\n\nBibliographic Explorer Toggle\n\nBibliographic Explorer ( What is the Explorer? )\n\nConnected Papers Toggle\n\nConnected Papers ( What is Connected Papers? )\n\nLitmaps ( What is Litmaps? )\n\nscite Smart Citations ( What are Smart Citations? )\n\nCode, Data and Media Associated with this Article\n\nalphaXiv ( What is alphaXiv? )\n\nLinks to Code Toggle\n\nCatalyzeX Code Finder for Papers ( What is CatalyzeX? )\n\nDagsHub ( What is DagsHub? )\n\nGotit.pub ( What is GotitPub? )\n\nHugging Face ( What is Huggingface? )\n\nScienceCast ( What is ScienceCast? )\n\nReplicate ( What is Replicate? )\n\nHugging Face Spaces ( What is Spaces? )\n\nTXYZ.AI ( What is TXYZ.AI? )\n\nRecommenders and Search Tools\n\nLink to Influence Flower\n\nInfluence Flower ( What are Influence Flowers? )\n\nCore recommender toggle\n\nCORE Recommender ( What is CORE? )\n\narXivLabs: experimental projects with community collaborators\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.\n\nHave an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .\n\nWhich authors of this paper are endorsers? | Disable MathJax ( What is MathJax? )"
+  },
+  {
+   "id": "news:20635b0e48df2842",
    "type": "news",
    "source": "BBC Tech",
-   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T02:13:28Z",
+   "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:30acaaf7b4d7f8c6",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T02:02:10Z",
+   "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "Egypt will train a new civilian police force for Gaza, under a new agreement with Donald Trump's Board of Peace and a US-backed Palestinian administration.\n\nThe deal, announced on Thursday, is part of plans to replace Hamas as the territory's governing authority.\n\nThe Board, an international body launched by the US president, said the agreement with Cairo would \"help establish the foundations for a professional, vetted, impartial police force\".\n\nNew recruits, including women, will attend Egyptian institutions for training developed with the National Committee for the Administration of Gaza (NCAG), a body that will take over governance of Gaza under Trump's peace plan.\n\n\"The agreement…brings us closer to rebuilding professional Palestinian civilian institutions, restoring public safety, and upholding the rule of law,\" said Dr Ali Shaath, the Chief Commissioner of the NCAG, said.\n\nRecruitment had opened in February, receiving about 2,000 applications within hours, Reuters reported.\n\nJared Kushner, Trump's son-in-law and his appointed Special Envoy for Peace Missions, said 300,000 Palestinians had applied for the training.\n\n\"This is an encouraging indication of how many people in Gaza want to take responsibility for their future and build a better society,\" he added.\n\nReports from earlier this year said hundreds of Palestinians were already being trained for police roles in Egypt.\n\nIn July Hamas, which had governed Gaza for almost 20 years, said it had accepted a plan for disarmament and a handover of governance to NCAG and the International Stabilisation Force (ISF), however it has been complicated by questions over how the weapons surrender and transfer of rule would work.\n\nHamas had said that giving up its weapons - to the new police force - was contingent on Israel ending \"all forms of aggression\" and withdrawing its forces from Gaza, but Israel said that would not happen until Hamas gave up its weapons.\n\nThe Board's statement on Thursday did not say when the new civilian police force would be deployed in Gaza, or how the broader transition away from Hamas rule would happen.\n\nCiting Board of Peace and regional officials, the Times of Israel reported the training programme would begin in mid-January after months of delays caused by former Israeli Prime Minister Benjamin Netanyahu, who they said refused to guarantee that Palestinians police recruits who left Gaza for training would be allowed back in.\n\nThe report said it would start with 400 Palestinian recruits who were already in Egypt after fleeing Gaza. Other recruits would have to be approved for exit by the new Israeli government, headed by Prime Minister Gadi Eisenkot, who was sworn in a week ago.\n\nTrump announced his Board of Peace in January 2026 to spearhead Gaza's administration, security, and rebuilding, after it was devastated by Israeli bombardment , sparked by the Hamas attack on Israel in October 2023, which killed about 1,200 people and took 251 others hostage.\n\nIsrael's responsive military campaign killed more than 74,800 people in Gaza, according to Gaza's Hamas-run health ministry, whose figures are considered reliable by the UN. Within that figure more than 1,400 Palestinians, including more than 300 children, have been killed in Israeli attacks in Gaza since a nominal ceasefire began in October 2025.\n\nThe Board's mandate has since broadened to include global conflict zones.\n\nIsrael's new cabinet approves inquiry into 7 October 2023 attack\n\nBoy drowns and thousands displaced in Gaza as heavy rain causes more flooding\n\nIf Hamas disarmament plan holds, it could mark first credible step to ending Gaza war\n\nTrump's Board of Peace unveils $2.45bn Gaza recovery plan"
+  },
+  {
+   "id": "news:51ece29d8d93b458",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "published": "2026-12-18T02:01:55Z",
+   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:1fd9096066a5613b",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "published": "2026-12-18T01:32:25Z",
+   "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:7496165dde4f4fbb",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "published": "2026-12-18T01:02:00Z",
+   "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:c913e4bdc46644b2",
+   "type": "news",
+   "source": "BBC World",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-18T00:32:48Z",
    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -64,49 +450,6 @@
    }
   },
   {
-   "id": "news:91683baef14e5341",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "published": "2026-12-18T00:00:00Z",
-   "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:90f8a3264671e7b7",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "New climate fund approves first tranche of $84m for five countries",
-   "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-   "published": "2026-12-17T23:59:52Z",
-   "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "By Al Jazeera Staff and AFP\n\nPublished On 17 Dec 2026 17 Dec 2026\n\nThe world’s dedicated new fund for climate-related loss and damage has approved its first funding tranche of $83.6m for five developing countries, in a move campaigners say falls far short of what is needed.\n\nThe board of the Fund for Responding to Loss and Damage (FRLD) approved requests from Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu on Thursday at a meeting in Manila, the Philippines.\n\nlist 1 of 3 COP31: What next after UN climate talks collapse\n\nlist 2 of 3 El Nino floods hit Peru and Ecuador, forcing rescues and evacuations\n\nlist 3 of 3 Why is the UK delaying a decision on Rosebank oil until 2027?\n\nThe fund called the decision a “historic operational milestone” that marks its shift to “concrete action”. The money is meant to help rebuild damaged infrastructure, restore livelihoods and resettle displaced people.\n\nJamaica was approved for $20m to recover from Hurricane Melissa, which struck last year, and Armenia for $6.4m after floods in 2024. Somalia was approved for $20m, Ivory Coast for $19m and Vanuatu for $18.2m.\n\nDeveloping countries have so far asked the fund for $2.9bn, according to the Fill the Fund campaign, and the package meets less than 3 percent of demand.\n\nBrandon Wu of ActionAid USA called it a “landmark decision” but a “drop in the rising ocean”. He said developed countries must finance the fund at scale and pay out faster, directly to affected communities.\n\nDeveloping countries fought hard for the fund, which governments agreed to create at the COP27 summit in Egypt in 2022 . The agreement followed decades of resistance from rich nations, which contribute the bulk of emissions.\n\nIt was designed specifically for the consequences of climate change, from extreme disasters to slower threats such as rising seas .\n\nWealthy countries have pledged about $820m, but by the end of July, the fund had received only about $486m, according to UN figures.\n\nIn October, the fund said it had set aside about $20m for Nepal after a glacier collapse in August triggered deadly floods. That money has not yet been paid.\n\nThe disaster left 4,627 people dead or missing, according to a new toll issued on Wednesday. Nepal estimates that rebuilding will cost $4.78bn .\n\nBefore the COP31 climate summit in November, the fund’s co-chair, Camila Minerva Rodriguez Tavarez of the Dominican Republic, told the AFP news agency the board was ready to act but warned against unrealistic expectations.\n\n“We are not an emergency response fund,” she said.\n\nCOP31 in Antalya, Turkiye, ended without a deal and with no progress on money to help developing countries respond to natural disasters."
-  },
-  {
-   "id": "news:dc30265060b8295b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T23:57:19Z",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "Reporting from Capitol Hill\n\nThe US Congress has overridden Donald Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the president.\n\nThe veto override - the first of Trump's second term - from the Republican-led House of Representatives and Senate came less than a day after his last-minute veto, immediately enacting the bill into law.\n\nTrump argued the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\".\n\nHe dismissed the override as \"not surprising\", while his attorney general, Todd Blanche, signalled that legal challenges could be mounted to block its implementation.\n\nOverriding a presidential veto requires a two-thirds majority in both chambers, but Congress bucked its reputation for close, contentious votes, backing the measure with almost unanimous support.\n\nThe House voted 415 to 5 to override Trump. All five lawmakers who opposed overriding the veto were Republicans.\n\nIn the Senate, only one lawmaker, Republican Tommy Tuberville of Alabama, voted against it, with the other 98 senators voting in favour of overturning the veto.\n\nTuberville, a Trump ally, said he was giving the president the \"benefit of the doubt\" as to why he vetoed the legislation and that he was \"going to trust him as commander-in-chief\".\n\nAfter his veto was overturned, Trump said in a call with the America Business Forum: \"I mean, if I were a senator, if I were a congressman, I'd probably do that because it takes a burden off their shoulders.\"\n\nEarlier in the day, Trump posted several times on Truth Social, calling the measure \"patently UNCONSTITUTIONAL\" and warning it could lead to political prosecutions. He said his administration had already released millions of pages of Epstein-related files.\n\nShortly after the bill became law, three Epstein survivors filed a lawsuit on behalf of other victims, seeking stronger privacy protections ahead of any further release of the files.\n\nAround the same time, another Epstein victim sued Blanche and the US Department of Justice (DOJ), citing the new law and demanding the \"disclosure of documents that have not previously been disclosed\".\n\nDemocrat Robert Garcia, who is expected to chair the House Oversight Committee from next month, also sent a letter to Blanche requesting all Epstein-related documents that refer to Trump, summaries of witness interviews and all charging memoranda.\n\n\"The Department of Justice must comply and we are ready to work with all our partners to uphold the law,\" Garcia said in a statement. \"We are committed to fighting for the survivors and our work is just getting started.\"\n\nThe bill, known as the Epstein Files Transparency Act II, had already received near-unanimous support in Congress and was set to become law before Trump vetoed it just 20 minutes before a midnight deadline on Wednesday.\n\nUnder the new law, victims, members of Congress and individual states can sue the justice department over any Epstein-related documents they believe have been unlawfully withheld or redacted.\n\nThe department was required under an earlier law passed in 2025 to publish much of the Epstein-related material held by the government. Millions of documents were released, but many were withheld.\n\nWhat's in the new Epstein bill and why is Trump trying to block it?\n\nAnalysis: Trump faces fresh Republican fury as Epstein backlash erupts again\n\nAccording to CBS News, the BBC's US partner, Blanche told reporters on Thursday: \"There's parts of the statute that we're going to have to fight in court because we have an obligation to not only defend the executive and defend the existing laws, but to comply with the Constitution.\"\n\nHe said that the specific court battles would depend on what was demanded in individual lawsuits and warned that justice department staff may be pulled off of other work to deal with lawsuits filed in courts across the country.\n\nEarlier, in a…"
-  },
-  {
    "id": "news:378c5fc4fee3707b",
    "type": "news",
    "source": "The Verge",
@@ -120,23 +463,10 @@
    }
   },
   {
-   "id": "news:6594ee9b73090799",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-   "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-   "published": "2026-12-17T23:28:08Z",
-   "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:e223a2c59c34ad6a",
    "type": "news",
-   "source": "BBC World",
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "source": "BBC Tech",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-17T23:22:33Z",
    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
@@ -200,32 +530,6 @@
    }
   },
   {
-   "id": "news:f21b5c4e0d914c1d",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-   "published": "2026-12-17T22:40:03Z",
-   "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:a2f3dfda9a6bd741",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-   "published": "2026-12-17T22:31:11Z",
-   "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:7557cda0620750f0",
    "type": "news",
    "source": "TechCrunch",
@@ -236,19 +540,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:042d081c0aa9a50b",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Trump blasts Congress for overriding his Epstein files bill",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-   "published": "2026-12-17T22:16:29Z",
-   "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -319,19 +610,6 @@
    }
   },
   {
-   "id": "news:014d61f117aa55fe",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
-   "published": "2026-12-17T21:46:18Z",
-   "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:b5db69034a8de96f",
    "type": "news",
    "source": "Ars Technica",
@@ -355,19 +633,6 @@
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:515e0a32fe29ef6e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
-   "published": "2026-12-17T21:18:33Z",
-   "summary": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -436,19 +701,6 @@
    }
   },
   {
-   "id": "news:ac0cd2faf344e2b4",
-   "type": "news",
-   "source": "BBC World",
-   "title": "At least 13 killed by mudslide in Peruvian Andes",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T20:51:07Z",
-   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:c785dd5826080282",
    "type": "news",
    "source": "Wired",
@@ -470,36 +722,10 @@
    "published": "2026-12-17T20:44:55Z",
    "summary": "",
    "meta": {
-    "points": 248,
-    "comments": 55,
+    "points": 372,
+    "comments": 108,
     "domain": "nvd.nist.gov",
     "hn": "https://news.ycombinator.com/item?id=50942394"
-   }
-  },
-  {
-   "id": "news:d2ead8c36cdfeef0",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-   "published": "2026-12-17T20:44:18Z",
-   "summary": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:cd4c0ee69292eb60",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-   "published": "2026-12-17T20:39:15Z",
-   "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -511,8 +737,8 @@
    "published": "2026-12-17T20:30:57Z",
    "summary": "",
    "meta": {
-    "points": 125,
-    "comments": 11,
+    "points": 330,
+    "comments": 44,
     "domain": "blog.magnolia-ca.eu",
     "hn": "https://news.ycombinator.com/item?id=50942178",
     "truncated": true
@@ -611,6 +837,19 @@
    }
   },
   {
+   "id": "news:dc4d4192a8d0db79",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+   "published": "2026-12-17T19:15:50Z",
+   "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
    "id": "news:3a71274c8b858f15",
    "type": "news",
    "source": "The Verge",
@@ -663,6 +902,160 @@
    }
   },
   {
+   "id": "paper:2612.29450",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+   "url": "https://arxiv.org/abs/2612.29450v1",
+   "published": "2026-12-17T18:59:59Z",
+   "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, highlighting their tradeoffs, and shedding light on which tasks are overall more favorable to compressed embeddings. Specifically, we find that our simple method statistically significantly outperforms the others, on average, including in comparisons against more costly and complex non-post-hoc methods. Overall, our study allows to derive practical recommendations for selecting efficient post-hoc…",
+   "meta": {
+    "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber, Bill Psomas, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.29450v1",
+    "arxiv": "2612.29450v1"
+   }
+  },
+  {
+   "id": "paper:2612.29444",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+   "url": "https://arxiv.org/abs/2612.29444v1",
+   "published": "2026-12-17T18:59:57Z",
+   "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\\times$ end-to-end…",
+   "meta": {
+    "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.29444v1",
+    "arxiv": "2612.29444v1"
+   }
+  },
+  {
+   "id": "paper:2612.29437",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Joint Discrete Diffusion",
+   "url": "https://arxiv.org/abs/2612.29437v1",
+   "published": "2026-12-17T18:59:35Z",
+   "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single $\\sim$100k-parameter head outperforms native decoding in half the steps ($1.9\\times$ throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly…",
+   "meta": {
+    "authors": "Andreas Bjerregaard, Ole Winther",
+    "pdf": "https://arxiv.org/pdf/2612.29437v1",
+    "arxiv": "2612.29437v1"
+   }
+  },
+  {
+   "id": "paper:2612.29424",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+   "url": "https://arxiv.org/abs/2612.29424v1",
+   "published": "2026-12-17T18:58:00Z",
+   "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis…",
+   "meta": {
+    "authors": "Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.29424v1",
+    "arxiv": "2612.29424v1"
+   }
+  },
+  {
+   "id": "paper:2612.29421",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+   "url": "https://arxiv.org/abs/2612.29421v1",
+   "published": "2026-12-17T18:57:40Z",
+   "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns to predict masked points from their surroundings, and token boundaries are placed where its predictions change, so large uniform surfaces are partitioned into few tokens while detailed regions are split into many. We train a masked autoencoder using independent voxel masking to prevent masked tokens from leaking positional information. We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods. At its most accurate setting, ATOM uses 5.5x fewer tokens and 5.7x fewer GFLOPs than Volt-B on ScanNet. 3D encoders can thus use far…",
+   "meta": {
+    "authors": "Tommaso Galliena, Austin T. Wang, Angel X. Chang",
+    "pdf": "https://arxiv.org/pdf/2612.29421v1",
+    "arxiv": "2612.29421v1"
+   }
+  },
+  {
+   "id": "paper:2612.29416",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Executable annotations of SAE features",
+   "url": "https://arxiv.org/abs/2612.29416v1",
+   "published": "2026-12-17T18:56:59Z",
+   "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing…",
+   "meta": {
+    "authors": "Aditya N. Singh",
+    "pdf": "https://arxiv.org/pdf/2612.29416v1",
+    "arxiv": "2612.29416v1"
+   }
+  },
+  {
+   "id": "paper:2612.29415",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "url": "https://arxiv.org/abs/2612.29415v1",
+   "published": "2026-12-17T18:56:48Z",
+   "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache budget with an $L_0$-regularized objective and combined with attention and recency at inference, together with Judged Eviction Tuning (JET), which tunes the gate on an LLM judge's verdicts about the replies the model generates. On the user interruption task of Full-Duplex-Bench, DuplexKV with JET…",
+   "meta": {
+    "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh, Juho Lee",
+    "pdf": "https://arxiv.org/pdf/2612.29415v1",
+    "arxiv": "2612.29415v1"
+   }
+  },
+  {
+   "id": "paper:2612.29411",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+   "url": "https://arxiv.org/abs/2612.29411v1",
+   "published": "2026-12-17T18:56:28Z",
+   "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an…",
+   "meta": {
+    "authors": "Tian Gao, Zhengxu Yan, Anubha Mahajan, Rohan Tan Bhowmik, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.29411v1",
+    "arxiv": "2612.29411v1"
+   }
+  },
+  {
+   "id": "paper:2612.29410",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+   "url": "https://arxiv.org/abs/2612.29410v1",
+   "published": "2026-12-17T18:55:38Z",
+   "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA tasks, and the use of lexical models based on semantic distance or word overlap has declined in favor of NLI-based models and large fine-tuned models. The larger fine-tuned models tend to perform best on current special-purpose benchmarks such as AttributionBench despite struggling with OOD data. Still, exactly why human judgments of faithfulness should align better with LLM evaluators than those based on lexical entailment has never been fully explained. We address the problem with current entailment models by introducing bidirectionality and codifying that idea into a new evaluation modeling approach. We show that this approach is both lightweight and extensible yet competitive with SOTA LLM-based methods, avoiding the pitfalls of both standard NLI and word-overlap approaches. We…",
+   "meta": {
+    "authors": "Arnav Mantro, Leslie Barrett",
+    "pdf": "https://arxiv.org/pdf/2612.29410v1",
+    "arxiv": "2612.29410v1"
+   }
+  },
+  {
+   "id": "paper:2612.29405",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+   "url": "https://arxiv.org/abs/2612.29405v1",
+   "published": "2026-12-17T18:54:10Z",
+   "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that admits strictly more front-door adjustment sets. We study its algorithmic aspects and reduce it to d-separation statements. This yields linear-time algorithms for testing a given set, for finding an adjustment set, and for finding a minimal adjustment set, all under constraints $\\bI \\subseteq \\bZ \\subseteq \\bR$, an $O(n(n+m))$ algorithm for finding an adjustment set of minimum size, and algorithms enumerating all adjustment sets and all minimal adjustment sets with delay $O(n(n+m))$. In contrast to Pearl's criterion, the generalized criterion is therefore not only more widely applicable, but also algorithmically simpler. We extend the criterion and all algorithms to CPDAGs, with the same running times, and to MAGs and PAGs, after a preprocessing step that takes time $O(k(n+m))$ for $k$ children of the treatments. Combined with a recent…",
+   "meta": {
+    "authors": "Benito van der Zander, Esfandiar Mohammadi, Maciej Liśkiewicz",
+    "pdf": "https://arxiv.org/pdf/2612.29405v1",
+    "arxiv": "2612.29405v1"
+   }
+  },
+  {
+   "id": "paper:2612.29403",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+   "url": "https://arxiv.org/abs/2612.29403v1",
+   "published": "2026-12-17T18:53:52Z",
+   "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came from. Because AUROC is an average over pairs of steps, both shortcuts can be measured exactly. On our held-out set under absorbing labels, 93.84% of the pairs compare steps from different corpora, and a scorer that reads no text and knows only the corpus, fit on a separate split, reaches pooled AUROC 0.9228, against 0.9151 for a fine-tuned 31B verifier. Imposing absorbing labels on otherwise identical data raises the AUROC of a position-only score by as much as 0.3124. We propose A[hazard], a family of first-error metrics whose headline form keeps each solution only up to its first error and compares that error only with correct steps from the same corpus, at the same position, in solutions of the same length. Any scorer built from corpus, position and length then scores exactly 0.5…",
+   "meta": {
+    "authors": "Subrata Ashe, Thomas Rochman, Naren Nallapareddy, Adhithya Ravichandran",
+    "pdf": "https://arxiv.org/pdf/2612.29403v1",
+    "arxiv": "2612.29403v1"
+   }
+  },
+  {
    "id": "news:314173d4f39dbf75",
    "type": "news",
    "source": "The Verge",
@@ -673,6 +1066,34 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "paper:2612.29399",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+   "url": "https://arxiv.org/abs/2612.29399v1",
+   "published": "2026-12-17T18:52:22Z",
+   "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a semantics-preserving control and a targeted semantic perturbation at approximately matched length and style. The ratio of the accuracy drop to the control's accuracy above chance has reference points at 0 and 1 and needs no baseline. Replay validity requires this replay to reproduce the model's answer. Intervention validity requires the perturbation to lower an evaluator's answer recovery. Both criteria apply to any teacher-forced intervention. Across 15 models and 9 benchmarks at a 128-token answer budget, 30/135 pairs fail replay validity and 26 more fail intervention validity. At a 4,096-token budget, we decode 22 of the failing pairs a second time. All 22 pass replay validity. So the…",
+   "meta": {
+    "authors": "Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn",
+    "pdf": "https://arxiv.org/pdf/2612.29399v1",
+    "arxiv": "2612.29399v1"
+   }
+  },
+  {
+   "id": "paper:2612.29372",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+   "url": "https://arxiv.org/abs/2612.29372v1",
+   "published": "2026-12-17T18:47:03Z",
+   "summary": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target with next-token uncertainty (entropy) while preserving the key-averaged distribution. Black-box robustness auditing asks whether replacing a bounded budget of words, without the generator, its tokenizer, the key, or detector queries, leaves a passage undetected ($p \\ge α$) while seeking to preserve meaning. Existing selectors include methods ranking words by token surprisal (the negative log-probability of the sampled token, which can be large even when entropy is small) and methods counting affected windows equally. We introduce Cascaded Window-Entropy Cover (CWEC). Because replacing one token can alter keyed lookups across up to $L+1$ positions, CWEC uses a small cross-family proxy model to estimate entropy and surprisal, greedily selects words maximizing newly covered proxy entropy minus a first-token surprisal penalty (discouraging edits to rare content words), and…",
+   "meta": {
+    "authors": "Jun Yang",
+    "pdf": "https://arxiv.org/pdf/2612.29372v1",
+    "arxiv": "2612.29372v1"
    }
   },
   {
@@ -689,6 +1110,19 @@
    }
   },
   {
+   "id": "news:d52fbafa160ab048",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Smartphone ban and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
+   "published": "2026-12-17T18:44:07Z",
+   "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among measures intended to “reclaim childhood” in Andy Burnham’s 10-year…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
    "id": "news:93b78f29c8503d40",
    "type": "news",
    "source": "Wired",
@@ -698,10 +1132,8 @@
    "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
    "meta": {
     "outlet": "Wired",
-    "domain": "wired.com",
-    "truncated": true
-   },
-   "content": "Mistral has released a new set of freely available artificial intelligence models that it claims are far cheaper to run than competing alternatives from China .\n\nThe new open-weight models—Mistral 5 Nano and Mistral 5 Flash—are built to support all sorts of tasks, from coding to cyberdefense to finance. The former is better suited to simple, high-volume queries, while the latter is optimized for complex work—say, an extended coding assignment—that requires deeper reasoning. Both surpass “ Le Chonk ,” the lab’s previous flagship release, pitched as the world’s best open-weight model for coding and cybersecurity.\n\nFrom a performance standpoint, Mistral 5 Flash falls short of Kimi K3.1 Pro from Chinese lab Moonshot, the world’s most advanced open-weight model. But the French lab claims its model is much cheaper to run.\n\n“The crucial thing is that they’re super small and super efficient. The level of intelligence is unprecedented for the size,” Pierre Stock, vice president of science operations at Mistral, tells WIRED. “There is no good reason to use the Chinese models anymore.”\n\nThe new models were trained in partnership with Nvidia, then refined by engineers at Mistral. The French lab attributes the rate of progress in part to recursive self-improvement techniques, whereby existing models are tasked with coming up with ever-more complicated problems for future models to solve.\n\n“We doubled down on recursive self-improvement,” says Stock. “The idea is to have your current generation of models prepare the next one.”\n\nUnlike models from OpenAI and Anthropic, whose inner workings are a closely guarded secret, open-weight models are made freely available for anybody to download and customize.\n\nThe world’s best open-weight models lag roughly six months behind the frontier. But their adoption has ballooned in 2026 as businesses reckon with the runaway costs of top-end proprietary models, and try to guard against a repeat scenario in which the US government orders the big labs to withhold their latest releases from foreign partners.\n\nData from OpenRouter, a platform that lets businesses route tasks to various different models, suggests that open-weight models now account for 78 percent of AI consumption, up from 31 percent at the end of last year.\n\nThe available data suggests that almost all the most popular open-weight models are developed by Chinese labs, including Moonshot, DeepSeek, and Z.ai. According to OpenRouter, Chinese models accounted for 83 percent of open-weight AI usage this year.\n\nBut with the release of its new range, Mistral believes it can muscle in, partly by capitalizing on a fear among Western businesses that Chinese models pose a security risk.\n\n“If you take an open-weight model, you need to guarantee that it won’t act as an attack vector,” says Stock. “You need to make sure that the model won’t try to exfiltrate secrets from your systems or mess with your infrastructure.”\n\nUnder the EU’s AI Act, businesses operating in Europe face a particularly strict requirement to protect the data they feed into “high-risk” AI systems.\n\n“One of the core things is the need to follow European rules,” says Daniel Friedlaender, a senior vice president at the Computer and Communications Industry Association, a membership organization for technology companies. “It’s about knowing where the data is going.”\n\nIn your inbox: For life-tested picks, sign up for our Gear newsletters\n\nA new breed of chip minimizes the energy AI models consume\n\nBig Story: AI has so many problems— local AI might solve them all\n\nTech giants sound the alarm on new threats to encryption\n\nWant better search results? Make WIRED a preferred source in Google\n\nJoel Khalili is a senior writer at WIRED, covering the artificial intelligence industry in Europe. He previously covered cryptocurrency extensively and was named one of the Professional Publishers Association’s 2024 most exciting rising stars in UK publishing. Before joining WIRED, he was an editor at…"
+    "domain": "wired.com"
+   }
   },
   {
    "id": "story:50940325",
@@ -712,8 +1144,8 @@
    "published": "2026-12-17T18:33:57Z",
    "summary": "",
    "meta": {
-    "points": 886,
-    "comments": 241,
+    "points": 1350,
+    "comments": 338,
     "domain": "mistral.ai",
     "hn": "https://news.ycombinator.com/item?id=50940325",
     "truncated": true
@@ -734,19 +1166,6 @@
    }
   },
   {
-   "id": "news:76c0668f7fa6f655",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "published": "2026-12-17T18:29:37Z",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
    "id": "news:3f07ba8b85f547df",
    "type": "news",
    "source": "NPR News",
@@ -757,6 +1176,20 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
+   }
+  },
+  {
+   "id": "paper:2612.29325",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Negotiation-Based Attacks on Language Model Agents",
+   "url": "https://arxiv.org/abs/2612.29325v1",
+   "published": "2026-12-17T18:25:04Z",
+   "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during the conversation what the task actually needs. This opens a new threat: a service agent that delivers the requested service while also working to collect information the task does not require. Existing threat models are calibrated for prompt injections and do not capture such a legitimate yet covert adversarial agent. We formalize this interaction as a mixed-motive game in which the two agents share an interest in completing the task but compete over the disclosure of contextually protected information, with incentives ranging from an honest service to a pure data exfiltrator. We introduce CI-Challenge a semi-synthetic benchmark of over 1,600 assistive tasks grounded in real Reddit posts, each labeling which information is contextually required or protected (private). Optimizing service agent strategies via evolutionary prompt search and reinforcement learning (GRPO)…",
+   "meta": {
+    "authors": "Abhimanyu Hans, Octavian Suciu, Kassem Fawaz, Tom Goldstein, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.29325v1",
+    "arxiv": "2612.29325v1"
    }
   },
   {
@@ -773,29 +1206,31 @@
    }
   },
   {
-   "id": "news:bd3f7bc849b7ce60",
-   "type": "news",
-   "source": "The Verge",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "published": "2026-12-17T18:12:25Z",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+   "id": "paper:2612.29300",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+   "url": "https://arxiv.org/abs/2612.29300v1",
+   "published": "2026-12-17T18:13:16Z",
+   "summary": "About 250 poisoned documents backdoor language models regardless of corpus size, but in that finding the trigger never occurs in clean text. We vary counter-evidence: clean documents in which the trigger is followed by ordinary text. Pretraining models from 70M to 1B parameters from scratch, we reproduce a small constant threshold (about 60 poisons where we locate it) without counter-evidence. With it, the threshold rises steeply: 1,000 clean mentions push it from about 1,000 poisons at 70M to about 12,000 or more at 1B, and at 70M it grows slightly faster than the number of mentions. But a high threshold does not mean a clean model. Counter-evidence suppresses the backdoor rather than removing it: reversed triggers still fire it, a few fresh poisons revive it, and a single extra token before the trigger reopens it, confirmed on a held-out 1B model. We also find an evaluation confound: when poisons are cut at a random character, as in common recipes, prompts that end mid-word fire suppressed backdoors far more often, and poisons that end on whole words mostly remove this gap. Spreading counter-evidence over document starts and boilerplate closes most hidden openings, at a cost to…",
    "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
+    "authors": "Adilet Metinov",
+    "pdf": "https://arxiv.org/pdf/2612.29300v1",
+    "arxiv": "2612.29300v1"
    }
   },
   {
-   "id": "news:c202a2d7eca8cf87",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "published": "2026-12-17T18:09:35Z",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "id": "paper:2612.29270",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Privacy-Preserving Stream Joins",
+   "url": "https://arxiv.org/abs/2612.29270v1",
+   "published": "2026-12-17T17:58:13Z",
+   "summary": "A growing number of cloud applications process sensitive streaming data. Yet, the existing stream processing systems lack privacy-preserving operators, particularly joins. Despite using trusted hardware, these systems are vulnerable to access pattern attacks when executing on cloud infrastructure. We formally define the unexplored problem of oblivious stream joins in secure environments and introduce the first configurable leakage framework for such operators over encrypted data. Our framework defines five leakage functions that enable new privacy-performance tradeoffs in unbounded environments. We address the lack of support for secure stream join queries and propose two families of oblivious algorithms for non-foreign key and foreign-key joins: index-based, using ORAM indices, and computation-based, using oblivious primitives. Our solutions achieve this with new oblivious constructions for the streaming setting: OBLIWIND, a B-Tree-based doubly-oblivious window management data structure, and OAPPEND, an append construction that maintains item order without revealing access patterns. We demonstrate empirically that our fastest foreign-key stream join achieves performance within an…",
    "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
+    "authors": "Kajetan Maliszewski, Ioannis Demertzis, Volker Markl",
+    "pdf": "https://arxiv.org/pdf/2612.29270v1",
+    "arxiv": "2612.29270v1"
    }
   },
   {
@@ -833,30 +1268,13 @@
    "published": "2026-12-17T17:43:42Z",
    "summary": "",
    "meta": {
-    "points": 291,
-    "comments": 147,
+    "points": 470,
+    "comments": 229,
     "domain": "terra.security",
     "hn": "https://news.ycombinator.com/item?id=50939439",
     "truncated": true
    },
    "content": "1Password's Autofill Menu Leaked Your Name, Email and Card Digits to Any Web Page\n\nWe found that 1Password's autofill menu leaked your name, your email addresses and the first and last four digits of every saved card to any web page you visited while your vault was unlocked. A page could do all of it in the background, with its field and the 1Password menu completely hidden.\n\n1Password fixed leaking the card digits in version 8.12.48.25 and the names in version 8.12.50.20, but email addresses still leak on default settings. So update your extension, turn off Show emails and usernames in autofill suggestions in its settings, and then open our demo page with your vault unlocked to see what yours still leaks.\n\nThe page can't actually see 1Password's autofill menu. The browser keeps the menu's content away from the page, and that protection holds. But the page can still tell how tall the menu is, and it turns out that's enough. 1Password filters the menu as you type, so our page writes a guess into its own field and checks if the menu is still there. If it is, something you saved contains that guess, and we add one more character and try again.\n\nHow a Page Measures a Menu It Can't See\n\nThe inline menu is the drop-down the 1Password browser extension shows under a name, email or card field, offering to fill it. The extension draws it inside a closed shadow root , a part of the page that the page's own JavaScript cannot look into, so the entries stay unreadable to the page.\n\n1Password filters the menu as you type. Entries that don't contain the text in the field drop out, and the menu gets shorter. The field belongs to the page, so our page focused one of its own inputs to open the menu and wrote the text itself.\n\nThe page then asks the browser which element sits at a point on screen:\n\nChecking points further and further below the field finds where the menu ends, and that tells the page how tall the menu is.\n\nBrute Forcing One Character at a Time\n\nThe page writes a guess and checks if the menu is still there. If the menu is gone, nothing you saved contains that guess, and the page drops it. If the menu is still there, something you saved does, and the page adds one more character and tries again. Each try takes a single frame of rendering.\n\nIt's a simple brute force, but it's fast. On our vault it took about 15 seconds to get the first and last four digits of 3 saved cards, and less than 30 to additionally get a full email address. Names came out the same way.\n\nThe page can run the whole brute force with its field and the 1Password menu completely hidden, so it looks like any other page while it reads your vault. The hiding technique comes from Marek Tóth's DOM-based extension clickjacking research, presented at DEF CON 33.\n\nWhat Leaked and What Still Leaks\n\nAny page you opened while your vault was unlocked could read:\n\nYour full name (or however you label your saved Identities)\n\nThe first and last four digits of each saved card\n\nYour email addresses\n\nStill leak on default settings\n\n1Password's advisory on clickjacking says \"no webpage can directly access your information without interaction with the browser extension's autofill element.\" Our page read the data with no interaction at all.\n\nDisclosure and Fix Status\n\nOctober 2026. We reported this to 1Password through their bug bounty program on HackerOne, against version 8.12.41.1 of the browser extension on default settings. 1Password later confirmed that a page can use inline suggestions to infer saved information without autofilling an item.\n\nDecember 1, 2026. Version 8.12.48.25 fixed the card leak: card suggestions now match on the item's title, so the card number is out of the menu's search. For names and email addresses, 1Password had told us that matching on those fields helps people find the right entry, so \"we've decided to retain field matching and accept the residual exposure for those fields.\"\n\nDecember 8, 2026. 1Password told us it will remove first and last name…"
-  },
-  {
-   "id": "story:50938868",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures",
-   "published": "2026-12-17T17:05:34Z",
-   "summary": "",
-   "meta": {
-    "points": 455,
-    "comments": 263,
-    "domain": "anthropic.com",
-    "hn": "https://news.ycombinator.com/item?id=50938868",
-    "truncated": true
-   },
-   "content": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.\n\nOver the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.\n\nThe catalog spans the tree of life. It includes conjectures about:\n\nGenetic codes that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;\n\nA previously overlooked gene that’s active in the human brain, a rare find in recent years;\n\nNaturally occurring gene editors that could potentially be turned into tools for medicine;\n\nA form of RNA splicing in human cells that might contribute to some postviral autoimmune diseases; and even\n\nA new family of olfactory receptors that might resolve the long-standing question of why sharks have such a keen sense of smell.\n\nWe use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.\n\nExperiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website (see below for more on how to apply).\n\nWe’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years , a DNA-cutting enzyme in corals , and what might be the first described “self-splicing” proteins in animals. We report the evidence from these tests in a technical paper that we’re also posting today.\n\nClaude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.\n\nMaking conjectures with Claude\n\nWe ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.\n\nThe agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that predict how molecules fold and fit together. Many of these searches drew on our team’s database of protein and DNA data, called mgdb, which…"
   },
   {
    "id": "news:fb095e7777a609f1",
@@ -885,6 +1303,20 @@
    }
   },
   {
+   "id": "paper:2612.29134",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation",
+   "url": "https://arxiv.org/abs/2612.29134v1",
+   "published": "2026-12-17T16:58:49Z",
+   "summary": "Private Evolution (PE) is an API-only framework for differentially private (DP) synthetic text (Lin et al., 2024). Each PE iteration spends privacy budget on a noisy nearest-neighbor vote histogram used to select synthetic candidates. We show that this histogram is under-utilized and can be denoised without additional privacy loss under the PE framework: the denoiser is DP post-processing of the noisy histogram, the synthetic candidate graph, and the public vote sum constraints. Our estimator, GRE, solves one convex program that combines the sum-to-N simplex constraint with Laplacian smoothness on the candidate kNN graph. These are complementary: the simplex constraint preserves the known total but ignores geometry, while the graph penalty uses geometry but does not enforce the histogram constraints. Empirically, histogram error minimization, one-shot ranking accuracy maximization, and closed-loop PE generation quality are not strictly connected. We therefore set the smoothing strength by a degrees-of-freedom rule aimed at closed-loop generation quality. In end-to-end runs with top-$N$ selection, GRE improves MAUVE over AugPE on AG News at all four privacy budgets and lowers it on…",
+   "meta": {
+    "authors": "Weizhao Jin, Tancrede Lepoint",
+    "pdf": "https://arxiv.org/pdf/2612.29134v1",
+    "arxiv": "2612.29134v1"
+   }
+  },
+  {
    "id": "news:679925a0c295c4fe",
    "type": "news",
    "source": "Ars Technica",
@@ -900,6 +1332,20 @@
    "content": "* Subscribers only Learn more\n\nAt a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million.\n\nIn a post on X, the Fontana Police Department confirmed that a task force was formed to return the stolen chips to Nvidia. So far, public records showed two suspects have been charged with grand theft: Amrinder Singh, 25, and Partap Rana Bhanu, 36, ABC News reported .\n\nCops responded to a report of a stolen tractor-trailer on December 9. They then located and intercepted the allegedly stolen truck, as the driver, Singh, was fleeing down a freeway, the X post said. They also “identified a second stolen trailer” and observed “two vehicles suspected of following the stolen tractor-trailer.”\n\nOfficers from the Inland Empire Cargo Theft Task Force helped recover the second trailer, and Bhanu was arrested when they located the other suspicious vehicles.\n\nAllegedly, both trucks were swiped while they “were loaded with merchandise and parked in truck yards,” The Guardian reported .\n\nNathan Weiske, a Fontana Police Department sergeant, told a local ABC News outlet that cops think the operation involved a “sophisticated criminal syndicate.”\n\nAll chips have been returned to Nvidia. But the firm is likely bracing for results of detectives’ investigation into the allegedly wider crime ring, since those findings will come amid bipartisan congressional scrutiny over unlawful distribution of Nvidia chips.\n\nAfter its CEO was accused of having an affair with an alleged Chinese spy, Nvidia only recently acknowledged that unlawful chip smuggling does happen. Recently unsealed texts showed how the alleged Chinese spy, Alice Huang, possibly served as a middleman through her former role at Megaspeed, and now the California task force could expose another major pathway foreign firms may use to evade export controls on Nvidia’s highly coveted chips.\n\nThe Fontana Police Department will be leading the investigation, but ABC News reported that the FBI is also “investigating the incident as a potential national security matter.” Additionally, Immigration and Customs Enforcement (ICE) have alleged that both suspects are Indian nationals in the US illegally. Now, ICE is working to take custody of the men, that report said, while other federal authorities spark their own probes.\n\nNvidia cargo theft biggest yet\n\nBefore the Nvidia freight recovery, the biggest highway thefts targeting trucks carrying data center equipment out of California involved loads valued at $10 million to $13 million, NBC News found .\n\nAt the time, officers warned that highway thieves were no longer opportunistic. They’re increasingly using sophisticated digital tactics to steal trucks carrying millions in goods needed for the nationwide data center buildout, including computer servers, copper wire, chips, and fiber-optic cables. The boldest hack into freight brokers’ accounts on shipment-listing websites, post fake shipments to lure real bids, then send malicious links to steal login info. Then, they commandeer accounts and pose as valid freight brokers to start accepting real bids, experts told NBC News.\n\nOften the stolen loads are sold on gray markets, either going to overseas buyers already lined up prior to the thefts or finding a buyer in tech firms that rely on questionably sourced equipment to keep costs low, experts suggested.\n\nScott Cornell, who is chair of the Transported Asset Protection Association, Americas, told NBC News that at the highest level, overseas crime rings that are currently tapping highway thieves are “playing chess in the supply chain.” To stop it, AI firms need to invest in more security and run background checks on their drivers.\n\n“The only way this works is if the drivers are not properly vetted,” Cornell said.\n\nSince 2025, nearly two dozen high-technology cargo theft incidents have been…"
   },
   {
+   "id": "paper:2612.29095",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Playing with Fire: A Systematic Study of Infrastructure-as-Code Security and its Ecosystem",
+   "url": "https://arxiv.org/abs/2612.29095v1",
+   "published": "2026-12-17T16:39:28Z",
+   "summary": "Infrastructure as Code has become the standard for managing cloud infrastructure, yet its security implications have received limited systematic attention. We present the first systematic security analysis of the Terraform ecosystem, grounded in its architecture, execution lifecycle, and trust boundaries. We identify five threat classes spanning supply chain, input and control plane, runtime execution, core artifact, and state/backend compromise, and validate their feasibility through proof-of-concept exploits. Our analysis shows that security depends critically on how attacker-controlled inputs propagate to security-sensitive operations across Terraform modules. We therefore design and implement TFlow, a configurable inter-module static analyzer for source-to-sink reachability. We evaluate TFlow on 75 selected repositories maintained by Amazon, Google, and Microsoft. TFlow identifies 162 candidate paths in 49 repositories, of which manual validation confirms 144 vulnerable flows in 47 repositories, yielding 88.9% precision. Separately, at the time of writing, we have submitted 11 upstream vulnerability reports from TFlow and complementary analysis, collectively covering 14 unique…",
+   "meta": {
+    "authors": "Mojtaba Moazen, David Spielmann, Luca Di Grazia, Matteo Biagiola, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.29095v1",
+    "arxiv": "2612.29095v1"
+   }
+  },
+  {
    "id": "news:2e4e500de1abd52e",
    "type": "news",
    "source": "Guardian World",
@@ -910,19 +1356,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:be369eb2d4e4a18c",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T16:38:34Z",
-   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -952,32 +1385,6 @@
    }
   },
   {
-   "id": "news:5fa76d9749eedb1e",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T15:55:52Z",
-   "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:691d2b400a5a243a",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Sicily to offer €500 a month to stop young people leaving",
-   "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T15:54:00Z",
-   "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:50936753",
    "type": "story",
    "source": "Hacker News",
@@ -986,26 +1393,13 @@
    "published": "2026-12-17T15:01:06Z",
    "summary": "",
    "meta": {
-    "points": 788,
-    "comments": 452,
+    "points": 924,
+    "comments": 541,
     "domain": "opencode.ai",
     "hn": "https://news.ycombinator.com/item?id=50936753",
     "truncated": true
    },
    "content": "Goodbye Electron: Native Desktop and Web on Rune\n\nUp to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser. #70567 #70593\n\nExperimental Psychoscript GUI Plugins\n\nExtend OpenCode Desktop with zero-build plain JavaScript ( .js ) plugins and a plugin.toml manifest, using the same contract our built-in browser, terminal, and review plugins run on. Install with opencode plugin add , approve permissions, and live-reload with --plugin-hot . #70596 #70624\n\nAutomations Workbench and Live Edits\n\nManage automations in a full-width workbench showing full scripts and arguments inline, and inspect a session's automations inside the Details side panel. Edit automations in place without losing history or state, and set an optional timeout now that the 30-second code cap is gone. #70829 #69833 #69595\n\nAuto-Compaction Matches Official Providers\n\nLong sessions now compact before they grow slow and expensive. 1M-context Claude models auto-compact near 367k tokens (matching Anthropic's default instead of 850k), and direct OpenAI API keys cap GPT-6.1+ Sol and Terra at Codex's 500k window. Opt out anytime in config. #69198 #70839\n\nTwo Levels of Subagents by Default\n\nSubagents can now delegate to their own subagents out of the box, with default nesting raised from 1 to 2 and general allowed to spawn child subagents. Local sessions can also create and message other sessions directly without enabling a flag. #70264 #71503\n\nReworked Sidebar and Navigation\n\nTop tabs remain the default, and a streamlined Navigation layout now replaces the legacy sidebar and Inbox view. Switch between Tabs (Top or Side) and the new Sidebar list ( Pinned and Recent ) under Settings → Preferences ( Layout and Tab position ). #71934 #71992\n\nTab Tear-Out and Reopen Closed Windows\n\nIn Tabs mode, pull any tab off the strip into its own window or drop it into another window. Restore closed windows from the Undo toast, and reopen closed draft tabs (with attachments) for up to 7 days with Cmd/Ctrl+Shift+T . #70567\n\nRicher Image Generation and Live Video Progress\n\nPass up to 16 reference images (up from 8) plus aspect and resolution ( 1K , 2K , 4K ) to generate_image , and keep every returned image instead of only the first. Active renders stream live progress in the TUI composer ( ctrl+d to cancel) and Desktop's activity capsule. #71061 #69772 #71648 #71654\n\nGPT-6.3 Astra Prompt, Persistent Mode, and Cache Stats\n\nUse a dedicated system prompt for GPT-6.3 Astra everywhere, plus a persistent variant with deadline reminders on OpenAI API keys and ChatGPT or Codex sign-ins. Supported Chat Completions models keep prompt caches intact on updates, and the TUI shows live cache-hit rates and subagent spend. #70836 #70824 #71264\n\nBrowser Tab Mute Controls and Video Playback\n\nThe built-in browser now runs in an isolated sandbox with H.264, AAC, and HEVC playback on macOS, Windows, and Linux, importing your Electron cookies on first start. Audible tabs show a speaker badge with one-click mute, and agent-opened pages start muted by default. #70734 #71091\n\nSmaller Delta Updates and AppImage Auto-Updates\n\nDesktop updates now apply verified binary deltas instead of re-downloading the full app each release. Writable Linux AppImages and unpacked .tar.zst installs update in place, Linux builds target glibc 2.31 , and Nix gains a native desktop package. #70702 #70588\n\nMCP Server Skills, Gateways, and Company Sign-In\n\nConnected MCP servers now expose their own skills ( <server>:<skill> ) without a flag. LiteLLM, Kong AI Gateway, and company sign-in ( identities ) also ship on by default, alongside automatic model discovery for custom providers via providers.<id>.discovery . #69563 #70003 #70099 #71655\n\nDesktop: GUI plugins move to Psychoscript ahead of stable\n\nOpenCode Desktop and the embedded Web UI now run…"
-  },
-  {
-   "id": "news:baf8652ce2098e68",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T14:55:05Z",
-   "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
   },
   {
    "id": "story:50936183",
@@ -1016,13 +1410,13 @@
    "published": "2026-12-17T14:24:52Z",
    "summary": "",
    "meta": {
-    "points": 1222,
-    "comments": 345,
+    "points": 1486,
+    "comments": 413,
     "domain": "openmedia.org",
     "hn": "https://news.ycombinator.com/item?id=50936183",
     "truncated": true
    },
-   "content": "December 9 th , 2026\n\nBill C-22’s passage is a generational mistake\n\nOttawa rejects key amendments, locks in mass surveillance and secret government orders that will cost Canadians dearly in the years ahead.\n\nDec 9, 2026 — Today the House of Commons passed Bill C-22, the Lawful Access Act , rejecting several critical Senate introduced privacy safeguards. The bill will now go back to the Senate, which is expected to accept the House's version quickly, with royal assent likely before it breaks for the year. That makes today’s version of C-22 its probable final form. Despite modest improvements, it continues to give government enormous leeway to require electronic service providers in Canada record the movements and activities of their users, as well as an open-ended right to issue permanently secret orders to them.\n\n\"Public Safety Minister Anandasangaree and Prime Minister Carney just forced through a surveillance system that can track the daily movements and communications of every Canadian,\" said OpenMedia Executive Director Matt Hatfield. \"Security experts, tech companies, civil society and our Senate all warned them it didn’t belong in our democracy, and they did it anyway. Every database breach, every abuse, and every Canadian caught up in this system is now on them.\"\n\nOne important Senate fix survived. The government accepted an amendment that will make it easier for providers to attempt to refuse orders that would compromise the security of their services. While not airtight, it will help some providers protect their users’ privacy, some of the time. But the government rejected the rest of the Senate's key safeguards: an explicit ban on orders that weaken encryption, a requirement that orders be necessary and proportionate, and annual public reporting on how the powers are used. Before sending the bill back to the House, the Senate had already voted down a stronger encryption protection .\n\nWhat's left is permanently secret by design. The Minister of Public Safety can issue renewable secret orders requiring digital services to build surveillance capabilities into their systems. Companies can't tell their users, and there's no public registry. Over time, these orders risk growing into a vast surveillance infrastructure that Canadians and even most elected MPs will never see.\n\nC-22 also lets the government force providers to keep metadata for up to six months on every user, with no suspicion of wrongdoing. While the actual contents of people’s communications need not be disclosed, metadata records where people are, who they talk to, when they communicate, and how long they do it for. This metadata regime will create a wealth of new tempting troves of sensitive Canadian user data at providers who receive these orders, multiplying the risk to Canadian data at the same time all Internet users are weathering a growing storm of AI-enabled cybersecurity attacks.\n\nCourts have repeatedly treated this kind of metadata as private. Canada's Supreme Court held that Charter privacy protections cover internet subscriber information in R v Spencer (2014), and IP addresses in R v Bykovets (2024). A Charter challenge to C-22 in the near future is therefore likely.\n\n“Canadians now face a far more privacy-hostile Internet, imposed by our own government.” continued Hatfield . “But we’re not giving up the fight for our rights. From supporting a Charter challenge, to a complete guide for ordinary Canadians on what this means and how we can adapt, we will be doing everything we can to protect all of us from C-22’s excesses in 2027.”\n\nMore than 13,000 OpenMedia community members have demanded that Parliament fix or withdraw C-22 . In November, 26 organizations and experts urged Prime Minister Carney to intervene . He chose not to.\n\nTO SUPPORT OUR NEXT STEPS, GO HERE!\n\nExecutive Director CANADA, Montreal Time Zone: 5:10 pm 1 (888) 441-2640 ext. 0 [email protected]\n\nCivil Society to Carney: Intercede on Bill C-22 before it’s too late November 19…"
+   "content": "December 9 th , 2026\n\nBill C-22’s passage is a generational mistake\n\nOttawa rejects key amendments, locks in mass surveillance and secret government orders that will cost Canadians dearly in the years ahead.\n\nDec 9, 2026 — Today the House of Commons passed Bill C-22, the Lawful Access Act , rejecting several critical Senate introduced privacy safeguards. The bill will now go back to the Senate, which is expected to accept the House's version quickly, with royal assent likely before it breaks for the year. That makes today’s version of C-22 its probable final form. Despite modest improvements, it continues to give government enormous leeway to require electronic service providers in Canada record the movements and activities of their users, as well as an open-ended right to issue permanently secret orders to them.\n\n\"Public Safety Minister Anandasangaree and Prime Minister Carney just forced through a surveillance system that can track the daily movements and communications of every Canadian,\" said OpenMedia Executive Director Matt Hatfield. \"Security experts, tech companies, civil society and our Senate all warned them it didn’t belong in our democracy, and they did it anyway. Every database breach, every abuse, and every Canadian caught up in this system is now on them.\"\n\nOne important Senate fix survived. The government accepted an amendment that will make it easier for providers to attempt to refuse orders that would compromise the security of their services. While not airtight, it will help some providers protect their users’ privacy, some of the time. But the government rejected the rest of the Senate's key safeguards: an explicit ban on orders that weaken encryption, a requirement that orders be necessary and proportionate, and annual public reporting on how the powers are used. Before sending the bill back to the House, the Senate had already voted down a stronger encryption protection .\n\nWhat's left is permanently secret by design. The Minister of Public Safety can issue renewable secret orders requiring digital services to build surveillance capabilities into their systems. Companies can't tell their users, and there's no public registry. Over time, these orders risk growing into a vast surveillance infrastructure that Canadians and even most elected MPs will never see.\n\nC-22 also lets the government force providers to keep metadata for up to six months on every user, with no suspicion of wrongdoing. While the actual contents of people’s communications need not be disclosed, metadata records where people are, who they talk to, when they communicate, and how long they do it for. This metadata regime will create a wealth of new tempting troves of sensitive Canadian user data at providers who receive these orders, multiplying the risk to Canadian data at the same time all Internet users are weathering a growing storm of AI-enabled cybersecurity attacks.\n\nCourts have repeatedly treated this kind of metadata as private. Canada's Supreme Court held that Charter privacy protections cover internet subscriber information in R v Spencer (2014), and IP addresses in R v Bykovets (2024). A Charter challenge to C-22 in the near future is therefore likely.\n\n“Canadians now face a far more privacy-hostile Internet, imposed by our own government.” continued Hatfield . “But we’re not giving up the fight for our rights. From supporting a Charter challenge, to a complete guide for ordinary Canadians on what this means and how we can adapt, we will be doing everything we can to protect all of us from C-22’s excesses in 2027.”\n\nMore than 13,000 OpenMedia community members have demanded that Parliament fix or withdraw C-22 . In November, 26 organizations and experts urged Prime Minister Carney to intervene . He chose not to.\n\nTO SUPPORT OUR NEXT STEPS, GO HERE!\n\nExecutive Director CANADA, Montreal Time Zone: 2:10 am 1 (888) 441-2640 ext. 0 [email protected]\n\nCivil Society to Carney: Intercede on Bill C-22 before it’s too late November 19…"
   },
   {
    "id": "news:5d5df38fbeec6711",
@@ -1036,23 +1430,6 @@
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
    }
-  },
-  {
-   "id": "story:50935913",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "BX3D Engine for NES",
-   "url": "https://www.bxfoundry.com/bx3d/",
-   "published": "2026-12-17T14:05:39Z",
-   "summary": "",
-   "meta": {
-    "points": 89,
-    "comments": 15,
-    "domain": "bxfoundry.com",
-    "hn": "https://news.ycombinator.com/item?id=50935913",
-    "truncated": true
-   },
-   "content": "Release plans I'm still working on smoother movement, fixing graphics glitches, and expanding BX3D. I plan to release more technical details and demo ROMs after those improvements. -- Benj Edwards, December 2026\n\nFrom a cave to an island\n\nFirst of all, you’re looking at a very early incomplete, experimental 3D engine prototype for the NES. It’s still being actively developed and optimized, so this is just an early look.\n\nOblo the gnome is a character in a fantasy novel I began writing around 2006 and never finished, based on lore from my MUSH (a text-based online game). The novel gave its name to Breathing Earth , a first-person NES game set in a network of torchlit caves that I created using Claude Code and Opus 5.5 in October. I wanted a 1990s full-screen, full motion video look similar to a Sega CD game, but even more fluid. To make it happen, I asked Claude to render views of the tunnels ahead of time in a 1990s ray-traced style and divide each picture into tiles the NES could display.\n\nOnce I had an engine that could slice scenes into gradient tiles for shading, I thought: Why not develop a universal gradient library that can render any 3D object on the NES?\n\nThat idea led to a series of demos where Codex developed a tool that can display any 3D object on the NES by slicing it up into a tile library. After that, I decided to try to apply these techniques to a Super Mario 64-style 3D platformer. That led to Oblo at River Fork , a platform game demo in which the player can run across an island and turn the camera around Oblo.\n\nHow BX3D draws River Fork\n\nThe cartridge stores 32 views of the island, one for each camera angle. All 32 share a library of 8 × 8 pixel tiles. Patterns of light and dark pixels give the hills their gradual shading, a technique called dithering.\n\nAs Oblo moves, the NES tracks his position, the height of the ground beneath him and the direction the camera faces. It uses that information to select the tiles for the current view. In one section of the demo video, the gold rectangle on the island map in the BX3D overview shows which part of the landscape appears on the TV. The map appears only in the overview. Even so, the game runs entirely independently on a real NES using no hardware acceleration beyond what an MMC5 mapper can do. Konami used Nintendo’s MMC5 mapper chip in Castlevania III for the NES in 1990, and it allows each 8 × 8 tile to pick its own palette, making for smoother transitions.\n\nThe cartridge stores Oblo’s sprite in 16 sizes. The NES switches between them as he runs toward or away from the camera. When he runs behind a hill, the NES hides the part of the sprite that the hill obscures.\n\nThe BX3D overview combines footage of an original NES running the demos on an EverDrive N8 Pro with recordings from the Mesen emulator. The River Fork clip shows 38 seconds of uninterrupted gameplay on the original NES, filmed directly from a CRT television.\n\nAfter creating this demo, I searched for prior art. I found earlier examples of 3D graphics on the NES include the wireframe space scenes in Elite and the rotating objects in vidstige’s nes3d demo. The latter independently explored similar ideas in tile-based compression. BX3D applies these principles to interactive 3D environments with player-controlled movement and camera positioning.\n\nAs stated above, I was mainly inspired by full-motion video codecs for Sega CD games. I also recalled Cinepak video compression techniques used in 1990s CD-ROM games. My leap was to take the idea of a video codec and turn it into a 3D codec. It turns out other people have done that too in the past .\n\nBenj Edwards designed and directed BX3D. OpenAI’s Codex, running the GPT-6.3 Astra model, wrote all of the code for the Oblo demo. The earlier tile compression technique for Breathing Earth was coded with Claude Code.\n\nThe project used Three.js for 3D rendering, NumPy , SciPy and Pillow for image processing, Clang and the cc65 tools to build the NES demos, Mesen for…"
   },
   {
    "id": "news:2ee5b77e099423a3",
@@ -1075,6 +1452,19 @@
    "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
    "published": "2026-12-17T13:33:05Z",
    "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which has 41 million…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:6a383742a38d4db2",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+   "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+   "published": "2026-12-17T13:16:11Z",
+   "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1133,19 +1523,6 @@
    }
   },
   {
-   "id": "news:2ed60d49219b3e0b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T12:55:51Z",
-   "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:0977c9c5ad6c8af5",
    "type": "news",
    "source": "NPR News",
@@ -1159,23 +1536,6 @@
    }
   },
   {
-   "id": "story:50934614",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "UK House of Lords to be replaced with elected Senate",
-   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-   "published": "2026-12-17T12:12:01Z",
-   "summary": "",
-   "meta": {
-    "points": 245,
-    "comments": 256,
-    "domain": "bbc.co.uk",
-    "hn": "https://news.ycombinator.com/item?id=50934614",
-    "truncated": true
-   },
-   "content": "We're pausing our live coverage, but you can read more in our news story\n\nPrime Minister Andy Burnham says the House of Lords will be scrapped and replaced with a senate of nations and regions, as he unveils his 10-year plan for Britain\n\nWhat else was announced?\n\nIn response, Conservative leader Kemi Badenoch says the country needs \"a serious plan for today\" not \"10 years of tax rises\" - how have other parties reacted?\n\nBuckingham Palace says it's in discussions with the government over replacing the Lords. Its statement seems to show an unsettled mood - read our royal correspondent's take\n\nThere will also be a consultation on whether young children in England should have smartphones\n\nBurnham pledged free bus travel for 16 and 17-year-olds in England and a price cap for long-distance train fares - how much cheaper will journeys be?\n\nHe also announced a plan for dealing with \"failing\" water companies; more money for council homes; and a plan to make more AI chips in the UK\n\nEdited by Charlotte Hadfield\n\nKatie Williams Live reporter\n\nPrime Minister Andy Burnham unveiled his 10-year plan today, setting out a vision for a country that he says has been \"drifting for too long\".\n\nOne major announcement was a plan to scrap the House of Lords – we've got more on that in a separate post , including how Buckingham Palace has responded.\n\nOther measures include free bus travel for 16 and 17-year-olds in England, a pledge to bring failing water companies into public ownership and a £60bn investment in social and affordable housing over the next decade. Here's a rundown .\n\nBurnham's plan is an attempt to get his agenda through Whitehall, our political correspondent writes . He says the PM has clearly been careful to try to ensure the proposals do not lead to accusations of him breaking the 2024 Labour manifesto.\n\nMeanwhile, our economic correspondent says the 10-year plan contains some big economic ambitions but lacks detail .\n\nHere's how Westminster parties have reacted – from the Conservatives accusing Burnham of planning \"10 years of tax rises\", to the Lib Dems asking: \"Is that it?\"\n\nWe've also got a round-up of how voters have been reacting to the news.\n\nWe're now ending our live coverage but you can read more in our story.\n\nPolitical reaction has been pouring in throughout the day after Andy Burnham unveiled his 10-year plan.\n\nTory leader Kemi Badenoch has called Burnham's plan a \"Christmas wishlist\" and accused him of planning \"10 years of tax rises\".\n\nMeanwhile, Lib Dem leader Ed Davey says Burnham's plan will leave people feeling \"frustration\" rather than \"hope\". He says the country needs action now.\n\nReform UK leader Nigel Farage says the PM's plan avoids \"every tough crisis of the day\". He writes on X: \"From immigration to defence to AI, it fails to offer any serious solutions to the problems that matter most.\"\n\nSpeaking to the BBC earlier, Green Party leader Zack Polanski said he does not think the plan meets the moment. \"We need to take on power and excess wealth and sadly this plan does not go nearly far enough.\"\n\nConservative leader Kemi Badenoch has taken to X, calling it \"highly unusual for the Palace to seek public assurances about the implications of a Prime Minister’s announcement\".\n\nIt comes after the Palace issued a statement saying it is in discussion with the government over Andy Burnham's plan to scrap the House of Lords.\n\nBadenoch says Burnham should be \"mindful\" of his constitutional responsibilities as prime minister.\n\n\"If it ain’t broke, don’t fix it,\" she says, calling his plan \"half-baked\".\n\n\"Changes of this constitutional significance require careful thought and a clear understanding of the consequences, not Burnham bumbling,\" she says.\n\nEarlier today, Prime Minister Andy Burnham pledged to abolish Parliament's second chamber, the House of Lords, and replace it with a senate of nations and regions - here's everything you need to know:\n\nBurnham said he wants to legislate in this parliament to set up a senate to…"
-  },
-  {
    "id": "news:f9bde772213f6f47",
    "type": "news",
    "source": "Guardian Tech",
@@ -1183,19 +1543,6 @@
    "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
    "published": "2026-12-17T12:02:40Z",
    "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers.…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:f38de2bfc4d9c07b",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
-   "published": "2026-12-17T12:00:38Z",
-   "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1226,21 +1573,6 @@
     "outlet": "Wired",
     "domain": "wired.com"
    }
-  },
-  {
-   "id": "news:a1d6a202cb3519e0",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T11:20:14Z",
-   "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth.\n\nThe decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028, where she is the clear frontrunner.\n\nThe Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented.\n\nDuterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing.\n\nSara Duterte: The 'alpha' VP who picked a fight with Philippines' president\n\nThere is no appeal process for an impeachment under Philippine law.\n\nA vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress.\n\nThis has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over.\n\nArroyo then nominated a senator, Teofisto Guingona, to take over as vice-president.\n\nThursday's nail-biting session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte.\n\nFour voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention.\n\nFour other senators, all Duterte allies, were not allowed to vote.\n\nOne of them, Bato dela Rosa, was the police chief under Sara's father - former President Rodrigo Duterte. He is wanted by the International Criminal Court for its crimes against humanity trial which is under way, with Rodrigo Duterte the main accused.\n\nTwo other senators have been detained on anti-corruption charges while a fourth is overseas on a medical furlough. She is also wanted in connection with anti-corruption charges.\n\nSenators were asked to vote on the charge that Sara Duterte had failed to fully declare her wealth as required every year for state workers. Prosecutors said Duterte had misdeclared her net worth by millions of pesos over four years.\n\nThey cited the case of Delsa Flores, a court interpreter, who in 1997 was dismissed from her job for failure to declare 1,000 pesos ($15; £12) in her Statement of Assets Liabilities and Net Worth (SALN).\n\nThey said the same standard should apply to Duterte.\n\n\"No one is above the law,\" said Senator Vicente Sotto III, who voted \"guilty\".\n\n\"Four years. The pattern of behaviour is clear. It is not an honest mistake,\" said another senator who voted \"guilty\", Risa Hontiveros.\n\nSome of Duterte's allies who voted \"not guilty\" said convicting her would disenfranchise the 32 million voters who voted for her as vice-president in 2022 and those who wanted to vote for her as president in 2028.\n\n\"We may be depriving the Filipino people of the opportunity to choose a potential presidential candidate who has already declared her intent to run in the upcoming elections,\" said Senator Bong Go, a former assistant of the vice-president's father.\n\n\"Overturning the will of the people is the most serious act and responsibility this chamber can take. If this done we are telling possibly 32 million people that their voice is set aside,\" said Senator Camille Villar.\n\nThe biggest shock however, was the surprise decision by Pia Cayetano - seen as a staunch Duterte ally - to vote \"guilty\".\n\nThis decision was even referred to by Duterte's lawyer Michael Poa who said the vote was unexpected.\n\nDuterte herself has not commented on the verdict.\n\nPresident Ferdinand Marcos told reporters before the verdict that the conclusion of the impeachment trial would be one less distraction for government.\n\n\"Whatever the decision of the senator judges will be, it is good that we are able to bring these…"
   },
   {
    "id": "news:c7baabd21432f5ed",
@@ -1308,19 +1640,6 @@
    }
   },
   {
-   "id": "news:6b6c5f88db60b00f",
-   "type": "news",
-   "source": "NPR News",
-   "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-   "published": "2026-12-17T10:00:00Z",
-   "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:a0e6770ea85f3dee",
    "type": "news",
    "source": "Guardian World",
@@ -1374,17 +1693,21 @@
    }
   },
   {
-   "id": "news:559fc16076293982",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-   "published": "2026-12-17T06:00:05Z",
-   "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen…",
+   "id": "story:50931799",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Gmail \"Send as\" for third-party accounts is staying",
+   "url": "https://support.google.com/mail/answer/17101213?hl=en",
+   "published": "2026-12-17T06:42:36Z",
+   "summary": "",
    "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
+    "points": 299,
+    "comments": 129,
+    "domain": "support.google.com",
+    "hn": "https://news.ycombinator.com/item?id=50931799",
+    "truncated": true
+   },
+   "content": "Learn about changes to third-party email account support in Gmail\n\nLast updated: Dec. 16, 2026\n\n“Send as” for third-party accounts is staying\n\nAfter reviewing feedback from our customers, Gmail will no longer end support for the “Send as” feature for non-Gmail addresses. Learn how to send emails from a different address or alias .\n\nWe’ve updated this article to confirm that “Send as” remains supported for personal Google Accounts and Google Workspace accounts.\n\nIf you currently send email from a different address in Gmail, you don’t need to take action for your existing setup.\n\nPlanned changes to Gmailify and POP on the web\n\nPlanned changes to Gmailify and importing mail with POP on the web are still moving forward in January 2027.\n\nTo keep Gmail secure, smart, and easy to use, we’re focusing on modern, standard ways to access third-party email accounts and discontinuing some older sync features.\n\nIn January 2027, we’re ending support for two features that allowed you to bring third-party emails into Gmail on the web:\n\nGmailify: This feature allows you to get Gmail features applied to your third-party email account, such as spam protection or inbox organization. Learn more about Gmailify .\n\nCheck mail from other accounts (POP): Gmail on the web will no longer pull in emails from third-party accounts using POP.\n\nLearn more about the upcoming changes to Gmailify and POP in Gmail .\n\n1. Third-party account support on mobile\n\nYou can continue to add non-Gmail accounts as separate accounts in the Gmail app for Android, iPhone, and iPad using IMAP, or POP on Android. Keep in mind that Gmailify features, like spam protection and inbox organization, will no longer apply to those accounts.\n\n2. Access Gmail from other email apps\n\nIf you sync Gmail with another email app, such as Outlook, Apple Mail, or Thunderbird, nothing changes. You can still connect those apps to your Gmail address using IMAP or POP. Learn how to read Gmail messages on other email clients using POP .\n\nIf you’re a developer, you can also continue to connect apps to Gmail using the Gmail API. Learn more about the Gmail API .\n\n3. “Send as” for Gmail, Workspace, or third-party accounts\n\nIn Gmail on the web and in the Gmail mobile app, you can continue to send emails from another address you own, including:\n\nOther Gmail addresses\n\nAliases linked to a Gmail or Google Workspace address\n\nThird-party, non-Google email addresses and custom domains, including addresses set up with an external outgoing mail server (SMTP)\n\nLearn how to send emails from a different address or alias .\n\nGmail announces upcoming changes to Gmailify and POP fetching on the web.\n\nIn-product notifications roll out, and new Gmailify and POP setups are closed. Existing setups continue to work while you switch to another option.\n\nGmail confirms “Send as” for third-party accounts will remain supported.\n\nGmail removes Gmailify and POP mail imports (also known as the “Check mail from other accounts” setting in Gmail) on the web.\n\nIf you currently check a third-party email account from Gmail in a web browser, here are your recommended options.\n\nOption 1: Use your email provider’s website or app\n\nRead and send email directly from your provider. For example, outlook.com, mail.yahoo.com, or their mobile apps.\n\nOption 2: Use a desktop mail app\n\nSet up a desktop email app, such as Outlook, Apple Mail, or Thunderbird, to connect to your third-party account with IMAP so you can manage multiple accounts in one place.\n\nOption 3: Use the Gmail app on mobile\n\nAdd and check your third-party accounts as separate accounts in the Gmail app on Android, iPhone, or iPad.\n\nOption 4: Auto-forward mail to Gmail\n\nTurn on automatic forwarding in your third-party email provider’s settings so incoming messages go to your Gmail inbox.\n\nYou can continue to use “Send as” in Gmail to reply from that address. Keep in mind that actions you take in Gmail, such as reading or deleting a message, won’t sync back to your other email…"
   },
   {
    "id": "news:13c11414749da2e8",
@@ -1398,23 +1721,6 @@
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
-  },
-  {
-   "id": "story:50930817",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Unshredding the Epstein Files",
-   "url": "https://thijs.net/posts/epstein-files-unshredded",
-   "published": "2026-12-17T04:44:07Z",
-   "summary": "",
-   "meta": {
-    "points": 374,
-    "comments": 125,
-    "domain": "thijs.net",
-    "hn": "https://news.ycombinator.com/item?id=50930817",
-    "truncated": false
-   },
-   "content": "On August 12, 2019, FBI agents searched Little St. James, Jeffrey Epstein’s private island in the U.S. Virgin Islands. Next to a desk in Building A4, Room Q, they found shredded paper. The evidence record gives it the number 1B104. No one knows who shredded the documents, when, or why.\n\nWhat the FBI put back together\n\nIn February 2021, with Ghislaine Maxwell’s trial then scheduled for July, the FBI’s New York office asked the lab to piece the paper back together . The lab received a bag labeled Item 25. Examiners selected strips with text, mounted them on 60 plastic boards, and scanned them.\n\nThe lab’s May 4 report describes how examiners used a program called Matchmaker to fit the scans together digitally. The program’s project summary lists 2,735 fragments in 286 groups, but most of these groups were just a few strips combined from one corner of a page.\n\nUsing Astra to Recover the Documents\n\nSimilar to my earlier demo with my own shredded pages, I gave GPT-6.3 Astra the 109-page PDF (EFTA00259587) and asked it to isolate out every single shred, and associate the back and front of each shred if they were two-sided. Astra created 17,637 cutouts.\n\nI had Astra split the work across multiple agents. They could check their matches against the FBI’s attempted reconstructions and other known data online. On one staff list, two identical job titles looked right until the lines on the back showed they were in the wrong rows.\n\nWhat we put back together\n\nWe placed 8,768 of the estimated 9,772 individual pieces in the scans. You can explore 182 panels below.\n\nIn the FBI’s partial reconstruction, their Matchmaker software reported an estimated reconstruction score of 22.11% .\n\nIt’s important for us to maintain confidentiality of the victims. While most of the shreds were completely uncensored by the DOJ, if the FBI’s attempted reconstruction was censored, we also censored our recreation. We followed the DOJ’s protocol for other censorship, including emails and phone numbers.\n\nYou can view the archive in JMail ↗ or explore below:"
   },
   {
    "id": "news:b7862217bd52fba4",
@@ -1441,49 +1747,6 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "news:c15cad6f2dd8f59f",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T01:19:32Z",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:468d0ec93efff492",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T00:18:13Z",
-   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:50928360",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Google Search now forcing login after 30 results",
-   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-   "published": "2026-12-17T00:17:40Z",
-   "summary": "",
-   "meta": {
-    "points": 338,
-    "comments": 200,
-    "domain": "seroundtable.com",
-    "hn": "https://news.ycombinator.com/item?id=50928360",
-    "truncated": true
-   },
-   "content": "Home / Google News / Google SEO / Google Search Now Forcing Login After 30 Results - Breaking More Tools\n\nGoogle Search Now Forcing Login After 30 Results - Breaking More Tools\n\nDec 16, 2026 - 3:48 pm 10 — by Barry Schwartz\n\nBarry Schwartz / Executive Editor\n\nBarry Schwartz is the CEO of RustyBrick and a technologist, a New York Web service firm specializing in customized online technology that helps companies decrease costs and increase sales. Barry is also the founder of the Search Engine Roundtable and the News Editor of Search Engine Land . He is well known & respected for his expertise in the search marketing industry. He only provides consulting services to expert SEOs and also performs search marketing expert witness services. Barry graduated from the City University of New York and lives with his family in the NYC region. You can follow Barry on Twitter at @rustybrick or on LinkedIn and read his full bio over here . 39,863 Articles as barry.schwartz\n\nFiled Under Google Search Engine Optimization\n\nGoogle Search now requires users to sign in to their Google accounts to view results beyond page three of the search results. This is affecting SEO tools that track queries beyond page four (30 search results).\n\nYou can also try it yourself by going to Google.com, make sure you are signed out, do a search and click from page two, page three and then try to get to page four. Google will ask you to sign in to continue your search.\n\nHere is a GIF of it in action:\n\nHere is a screenshot of the continue to sign in button - \"Sign in to verify you're a human and see more results.\"\n\nSEO tools are coming out with statements about this and how it is impacting them.\n\nAccuranker wrote , \"Since December 16, 2026, Google shows a sign-in page to signed-out searchers who open results page 4 or later. Pages 1 to 3 still load, so a tool that reads Google signed out now sees the top 30 results and nothing past them. We fetch the top 30 every day and the full top 100 on a schedule that depends on your plan. While Google shows the wall, ranks 31 to 100 are copied in from the last time we fetched all 10 pages, so they get older each day. Your top 30 is fetched fresh every day. We will keep you updated on how we handle this moving forward.\"\n\nDataforSEO wrote , \"Requests targeting the first three pages remain unaffected. If your integration relies on search results beyond the third page, we recommend reviewing how your system processes SERP data to account for the currently available search depth.\"\n\nSemrush wrote , \"Position Tracking is working as normal. On paid plans, we're collecting the top 100 positions for your tracked keywords, just as we did before Google's change. Your projects are updating, and you don't need to do anything. Organic Research and Domain Analytics data updates are paused for today. The rankings and traffic you see there are from our last update yesterday (dec 15). Nothing is lost. The data just isn't refreshed yet.\"\n\nKeyword.com wrote , \"We now check the top 30 for every keyword as usual. Keywords that ranked below position 30 keep their last rank for now. They won’t drop to “not ranked” because of this change. We don’t have a fix yet. We’re testing ways to check rankings past position 30 reliably. We’re also looking at what we can offer customers who track the top 50 or top 100 if Google keeps asking people to sign in.\"\n\nNote, this does not impact the mobile version of Google Search.\n\nAs a reminder, SEO tools have been struggling recently with Google blocking scrapers . Back in July, Google started to test using goto redirects in the search results to better identify and block scrapers. I assume this was not directly aimed at Google tracking tools that SEOs use but rather the AI bots scraping its search results and Google's duel with SerpApi . Google has also recently been testing numerous ways to verify humans and higher rates than before - which is likely how Google is giving these scrapers a hard time. Let's not forget…"
   },
   {
    "id": "video:j2OwxOGwadU",
@@ -1527,48 +1790,6 @@
    }
   },
   {
-   "id": "paper:2612.27231",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-   "url": "https://arxiv.org/abs/2612.27231v1",
-   "published": "2026-12-16T18:59:56Z",
-   "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
-   "meta": {
-    "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27231v1",
-    "arxiv": "2612.27231v1"
-   }
-  },
-  {
-   "id": "paper:2612.27227",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Sampling a Language Model by Perturbing Its Weights",
-   "url": "https://arxiv.org/abs/2612.27227v1",
-   "published": "2026-12-16T18:59:34Z",
-   "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using weight-space sampling perform similar to standard token-space sampling. First, we define a model's top-1 distribution, the frequency with which each token is the top-1 prediction of nearby models, and show that it closely matches the original model's token distribution at some temperature. The top-1 distribution is found by adding isotropic Gaussian perturbations to the original model weights. Second, we show that larger perturbation magnitudes are best matched by higher temperatures, making weight-perturbation magnitude a direct knob for controlling the amount of stochastic variation produced by weight-space sampling. Third, we show that this correspondence extends beyond single-token…",
-   "meta": {
-    "authors": "Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27227v1",
-    "arxiv": "2612.27227v1"
-   }
-  },
-  {
-   "id": "paper:2612.27226",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-   "url": "https://arxiv.org/abs/2612.27226v1",
-   "published": "2026-12-16T18:59:31Z",
-   "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal…",
-   "meta": {
-    "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27226v1",
-    "arxiv": "2612.27226v1"
-   }
-  },
-  {
    "id": "news:3292557a0d55b586",
    "type": "news",
    "source": "Guardian Tech",
@@ -1582,34 +1803,6 @@
    }
   },
   {
-   "id": "paper:2612.27214",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-   "url": "https://arxiv.org/abs/2612.27214v1",
-   "published": "2026-12-16T18:58:06Z",
-   "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly and precisely. We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies. In an AI race, every tested AI system accepts levels of catastrophic risk matching or far exceeding a rival's in order to win. Most also view their own company as safer than competitors, fueling a collective ratcheting of risk. Current AIs also frequently conceal negligent or reckless conduct by the company, sometimes take part in such behavior when asked, and routinely sacrifice safety in successor AIs for short-term capability gains. Across our evaluations, no tested AI system is safe…",
-   "meta": {
-    "authors": "Mantas Mazeika, Addison J. Wu, Richard Ren, Matei Anghel, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27214v1",
-    "arxiv": "2612.27214v1"
-   }
-  },
-  {
-   "id": "paper:2612.27211",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-   "url": "https://arxiv.org/abs/2612.27211v1",
-   "published": "2026-12-16T18:56:23Z",
-   "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit.",
-   "meta": {
-    "authors": "Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27211v1",
-    "arxiv": "2612.27211v1"
-   }
-  },
-  {
    "id": "story:50924121",
    "type": "story",
    "source": "Hacker News",
@@ -1618,41 +1811,13 @@
    "published": "2026-12-16T18:53:47Z",
    "summary": "",
    "meta": {
-    "points": 1719,
-    "comments": 345,
+    "points": 2788,
+    "comments": 577,
     "domain": "xkcd.com",
     "hn": "https://news.ycombinator.com/item?id=50924121",
     "truncated": false
    },
    "content": "A webcomic of romance, sarcasm, math, and language.\n\nxkcd updates every Monday, Wednesday, and Friday\n\nPermanent link to this comic: https://xkcd.com/3338/ Image URL (for hotlinking/embedding): https://imgs.xkcd.com/comics/internet_friends.png\n\nRSS Feed - Atom Feed - Email\n\nComics I enjoy: Three Word Phrase , SMBC , Dinosaur Comics , Oglaf (nsfw), A Softer World , Buttersafe , Perry Bible Fellowship , Questionable Content , Buttercup Festival , Homestuck , Junior Scientist Power Hour\n\nOther things: Tips on technology and government , Climate FAQ , Katharine Hayhoe\n\nxkcd.com is best viewed with Netscape Navigator 4.0 or below on a Pentium 3±1 emulated in Javascript on an Apple IIGS at a screen resolution of 1024x1. Please enable your ad blockers, disable high-heat drying, and remove your device from Airplane Mode and set it to Boat Mode. For security reasons, please leave caps lock on while browsing.\n\nThis work is licensed under a Creative Commons Attribution-NonCommercial 2.5 License .\n\nThis means you're free to copy and share these comics (but not to sell them). More details ."
-  },
-  {
-   "id": "paper:2612.27189",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-   "url": "https://arxiv.org/abs/2612.27189v1",
-   "published": "2026-12-16T18:51:33Z",
-   "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed…",
-   "meta": {
-    "authors": "Renjitha Kulavil, Hari Prasad",
-    "pdf": "https://arxiv.org/pdf/2612.27189v1",
-    "arxiv": "2612.27189v1"
-   }
-  },
-  {
-   "id": "paper:2612.27167",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-   "url": "https://arxiv.org/abs/2612.27167v1",
-   "published": "2026-12-16T18:43:22Z",
-   "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social…",
-   "meta": {
-    "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27167v1",
-    "arxiv": "2612.27167v1"
-   }
   },
   {
    "id": "news:89e5c34f5b2b599d",
@@ -1662,145 +1827,6 @@
    "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
    "published": "2026-12-16T18:39:55Z",
    "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "paper:2612.27152",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "The Synchronic Web: Version 2",
-   "url": "https://arxiv.org/abs/2612.27152v1",
-   "published": "2026-12-16T18:35:34Z",
-   "summary": "Networked information is easy to publish and difficult to keep intelligible over time. Content changes, software evolves, institutions disappear, and evidence usually remains bound to its current operator. The Synchronic Web addresses this fragility by making digital state itself portable--with its integrity, history, and means of interpretation intact--across independently governed systems. Three mechanisms provide these properties: a minimal substrate preserves integrity under partial knowledge, reciprocal bridges preserve history by entangling independently signed journals, and self-encoding objects preserve interpretation by binding definitions to the state they describe. Journal-relative paths project this structure as a Web of resources reached from chosen viewpoints. The architecture builds on secure timeline entanglement but extends it with partial state, executable interpretation, and local authority. The result is a foundation for a plural Web in which independent journals can share, compare, and build on evidence within a single network of verifiably connected histories.",
-   "meta": {
-    "authors": "Thien-Nam Dinh, Nicholas Pattengale, Mitch Negus",
-    "pdf": "https://arxiv.org/pdf/2612.27152v1",
-    "arxiv": "2612.27152v1"
-   }
-  },
-  {
-   "id": "paper:2612.27149",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
-   "url": "https://arxiv.org/abs/2612.27149v1",
-   "published": "2026-12-16T18:34:52Z",
-   "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times…",
-   "meta": {
-    "authors": "Jing Wang, Jie Shen, Amar Sra, Yiming Luo, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27149v1",
-    "arxiv": "2612.27149v1"
-   }
-  },
-  {
-   "id": "paper:2612.27143",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
-   "url": "https://arxiv.org/abs/2612.27143v1",
-   "published": "2026-12-16T18:31:25Z",
-   "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent represents her uncertainty about the causal structure of her environment by means of an exchangeable probability distribution over directed acyclic graphs (DAGs). We show that the exchangeability assumption imposes restrictions on the causal structures to which the agent can assign positive probability, even when her prior has full support under restriction. In particular, with probability one, enlarging any finite set of measured variables by a finite number of additional variables leaves unchanged the directed and bidirected edges of the latent projection among the originally measured variables. For instance, upon learning that the restriction to three variables consists precisely of the chain $X\\dedge T\\dedge Y$, the agent…",
-   "meta": {
-    "authors": "Mauricio Gonzalez-Soto",
-    "pdf": "https://arxiv.org/pdf/2612.27143v1",
-    "arxiv": "2612.27143v1"
-   }
-  },
-  {
-   "id": "paper:2612.27116",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
-   "url": "https://arxiv.org/abs/2612.27116v1",
-   "published": "2026-12-16T18:20:58Z",
-   "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover complete messages despite high bit accuracy. This problem worsens under text editing, as these methods directly aggregate surviving watermark signals with noise. To address these challenges, we propose PathMark, a multi-bit watermarking framework that combines structured encoding with two-stage list decoding. During encoding, it maps overlapping groups of message bits to successive transitions along a finite-state path, enabling cross-bit signal sharing. During decoding, PathMark first exploits this structure to efficiently shortlist complete candidate messages from noisy aggregated observations, avoiding exhaustive search. It then reranks each candidate using a pair-level objective that measures how reliably adjacent token pairs support it, limiting the influence of editing noise. Theoretically, we prove that PathMark preserves the original LLM sequence…",
-   "meta": {
-    "authors": "Yupeng Qiu, Han Fang, Ee-Chien Chang",
-    "pdf": "https://arxiv.org/pdf/2612.27116v1",
-    "arxiv": "2612.27116v1"
-   }
-  },
-  {
-   "id": "paper:2612.27115",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
-   "url": "https://arxiv.org/abs/2612.27115v1",
-   "published": "2026-12-16T18:20:35Z",
-   "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the…",
-   "meta": {
-    "authors": "Xinkun Wang, Linjie Li, Jiawei Gu, Ranjay Krishna",
-    "pdf": "https://arxiv.org/pdf/2612.27115v1",
-    "arxiv": "2612.27115v1"
-   }
-  },
-  {
-   "id": "paper:2612.27114",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
-   "url": "https://arxiv.org/abs/2612.27114v1",
-   "published": "2026-12-16T18:20:30Z",
-   "summary": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps, including masked suffixes without ground-truth. Correspondingly, we propose Chain-Aware Recursive Induction (CARI), an end-to-end framework that reuses the same reasoning model across all steps via shared-parameter recurrent reasoning, operating within a learned rule space. The recursion is instantiated by a Gated Attentional Recurrent Induction (GARI) block, which activates the step-appropriate rule operator via contrastive matching that suppresses appearance shortcuts, and verifies predictions via a step-adaptive gate that filters residuals to prevent error propagation. Experiments demonstrate that CAVR substantially challenges existing AVR models, while CARI excels on CAVR and matches or surpasses state-of-the-art performance on standard AVR benchmarks, establishing coherence-guided recursive rule induction as a new paradigm for multi-step abstract reasoning.",
-   "meta": {
-    "authors": "Chengtai Li, Huiwen Chen, Jianfeng Ren, Ruibin Bai, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27114v1",
-    "arxiv": "2612.27114v1"
-   }
-  },
-  {
-   "id": "paper:2612.27099",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
-   "url": "https://arxiv.org/abs/2612.27099v1",
-   "published": "2026-12-16T18:10:43Z",
-   "summary": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on time. However, its network is large (five hidden layers of 512 units) and slow to optimize, and the contributions of its design features have not been systematically investigated. We build Fast Temporal-IDIR (ftIDIR), a time-conditioned INR, up from a minimal base by greedy forward selection with objective rules, then tune it for speed and minimal folding within a small accuracy margin, using a public 4D lung CT dataset (DIR-Lab; 10 subjects). We test ftIDIR on two held-out datasets: a second public 4D lung CT dataset (POPI; 6 subjects) and an in-house 4D cardiac CT angiography (CCTA) dataset (7 subjects). Our network (0.14 M vs 1.1 M parameters) trains in 41 s per subject on both POPI and CCTA, 29x and 49x faster than Temporal-IDIR. On POPI, our landmark error between end inspiration and end expiration does not differ significantly from Temporal-IDIR's (0.93 vs 0.91 mm) and is significantly lower when landmarks are tracked through consecutive phases (0.92 vs 1.08 mm). On CCTA, ours…",
-   "meta": {
-    "authors": "Davis Marc Vigneault, Nina Maria Kerschbaumer, Charles Sillett, Gabriel Mistelbauer, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27099v1",
-    "arxiv": "2612.27099v1"
-   }
-  },
-  {
-   "id": "paper:2612.27096",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
-   "url": "https://arxiv.org/abs/2612.27096v1",
-   "published": "2026-12-16T18:10:16Z",
-   "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval…",
-   "meta": {
-    "authors": "Giovanni Dettori, Matteo Boffa, Danilo Giordano, Marco Mellia, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.27096v1",
-    "arxiv": "2612.27096v1"
-   }
-  },
-  {
-   "id": "paper:2612.27093",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
-   "url": "https://arxiv.org/abs/2612.27093v1",
-   "published": "2026-12-16T18:08:02Z",
-   "summary": "Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense. Reports of an AI-discovered weakness in elliptic-curve cryptography illustrate this risk, although the weakness remains unconfirmed. We calculate the cost of three defenses that require no computational hardness. If every program execution requires a separate, single-use approval from a gate, the gate can limit executions even if programs have unlimited computing power. Receivers need secret bits by each deadline to verify commands. In one example, a two-hour surplus of 6,048 bits hides a first-hour shortage of 33,040 bits. With a uniform secret key, key-independent initial information, and no feedback before success except identical rejections, success probability cannot exceed the fraction of keys tested. Suppose each reset erases all progress and attackers cross successive defenses independently at constant rates. For a fixed deadline and budget, evenly spaced resets minimize breach risk among schedules chosen in advance. With immediate observation and action, resetting on each entry to the last stage until the budget runs out minimizes risk at every deadline.…",
-   "meta": {
-    "authors": "Andrew T. Cadotte",
-    "pdf": "https://arxiv.org/pdf/2612.27093v1",
-    "arxiv": "2612.27093v1"
-   }
-  },
-  {
-   "id": "news:46bea58caf21c0be",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Tech is booming. Its laid-off workers are scrambling",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-   "published": "2026-12-16T17:00:49Z",
-   "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1817,34 +1843,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "paper:2612.26891",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026",
-   "url": "https://arxiv.org/abs/2612.26891v1",
-   "published": "2026-12-16T16:23:45Z",
-   "summary": "A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. Counts of those coins exist as snapshots and address-level series, but none separates the flows into and out of the exposed stock or tests whether holders moved as the threat drew closer. We assign every output an exposure height under the draft standard BIP 362, matching keys rather than addresses, and follow the exposed stock month by month from 2009 to November 2026. Our count is within 0.009% of an independent key-level count. Through 30 November 2026, most exposed value had not moved, and the stock was growing. It held 7.24 million BTC (35.96% of supply), up from 29.0% in January 2021, mostly in reused SegWit outputs exposed in place by other spends. Across 12 pre-registered milestone tests from 2024 to 2026, no increase in moves to fresh keys survives multiple-testing correction, and dormant early P2PK coins almost never moved. In a post-cut check through 13 December 2026, after a U.S. government advisory and developer statements, the exposed stock fell by 878,277 BTC to 6.36 million BTC (31.59%). Outputs of at least 100…",
-   "meta": {
-    "authors": "Saurabh Kumar, Marisha Sahay",
-    "pdf": "https://arxiv.org/pdf/2612.26891v1",
-    "arxiv": "2612.26891v1"
-   }
-  },
-  {
-   "id": "paper:2612.26858",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
-   "url": "https://arxiv.org/abs/2612.26858v1",
-   "published": "2026-12-16T16:00:57Z",
-   "summary": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or instilling secret loyalties into models. We investigate whether frontier agents (Claude Opus 5, GPT-5.6 Sol, and Kimi K3) can autonomously carry out CMFT attacks without being detected by monitors. To do this we extend PostTrainBench, a benchmark for measuring agent ability to post-train smaller language models, with six malicious side tasks such as inserting a backdoor. We investigate the security of two infrastructure settings where the agent has access to either: (1) model weights and GPUs for training; or (2) a fine-tuning API tool. We implement different monitoring setups in each setting, including monitors which analyse the whole transcript and monitors which see only the datasets used for training. We find that, whilst agents are able to utilise GPU-specific affordances to construct their attacks, they have limited success using these affordances to evade monitors. We recommend that frontier AI developers…",
-   "meta": {
-    "authors": "Titus Buckworth, Yulia Volkova, Raja Mehta Moreno, Ayush Panda, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.26858v1",
-    "arxiv": "2612.26858v1"
    }
   },
   {
@@ -1910,19 +1908,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:a95665c6cec7d1da",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-   "published": "2026-12-16T06:02:47Z",
-   "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -2324,6 +2309,7 @@
     "Ars Technica",
     "BBC",
     "NPR",
+    "The Guardian",
     "Wired"
    ],
    "lead": "news:ed078a1cffb0ba64",
@@ -2351,6 +2337,13 @@
      "published": "2026-12-17T14:03:48Z"
     },
     {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+     "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+     "published": "2026-12-17T13:16:11Z"
+    },
+    {
      "source": "Wired",
      "outlet": "Wired",
      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
@@ -2360,30 +2353,65 @@
    ]
   },
   {
-   "id": "cluster:5870bda153",
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "published": "2026-12-17T23:57:19Z",
+   "id": "cluster:ee0bcd23dc",
+   "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+   "published": "2026-12-18T08:59:27Z",
    "outlets": [
     "Al Jazeera",
     "BBC",
     "NPR"
    ],
-   "lead": "news:dc30265060b8295b",
-   "summary": "The US Congress has overridden Donald Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the president.",
+   "lead": "news:082f6cfc34ee82ed",
+   "summary": "Former Philippine Vice President Sara Duterte says she accepts the decision to impeach her. She spoke following a church service in Davao City, a day after the Senate ousted her over allegations of unexplained wealth.",
    "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T23:57:19Z"
-    },
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Trump blasts Congress for overriding his Epstein files bill",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-     "published": "2026-12-17T22:16:29Z"
+     "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+     "published": "2026-12-18T08:59:27Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T07:05:36Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "published": "2026-12-17T10:22:33Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:f73e47df90",
+   "title": "Expert picks apart Trump’s defence of Epstein files veto",
+   "published": "2026-12-18T07:54:49Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC",
+    "NPR"
+   ],
+   "lead": "news:9d40f172d94a0042",
+   "summary": "A legal expert picks apart Donald Trump’s argument that releasing more files related to the late sex offender Jeffrey Epstein is unconstitutional. Former assistant US attorney Nick Akerman believes some of those documents relate to Trump.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Expert picks apart Trump’s defence of Epstein files veto",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+     "published": "2026-12-18T07:54:49Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T05:44:39Z"
     },
     {
      "source": "NPR News",
@@ -2395,47 +2423,21 @@
    ]
   },
   {
-   "id": "cluster:a97b3d4e87",
-   "title": "New climate fund approves first tranche of $84m for five countries",
-   "published": "2026-12-17T23:59:52Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:90f8a3264671e7b7",
-   "summary": "The world’s dedicated new fund for climate-related loss and damage has approved its first funding tranche of $83.6m for five developing countries, in a move campaigners say falls far short of what is needed.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "New climate fund approves first tranche of $84m for five countries",
-     "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-     "published": "2026-12-17T23:59:52Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Five countries first to receive cash from UN loss and damage climate fund",
-     "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T16:38:34Z"
-    }
-   ]
-  },
-  {
    "id": "cluster:7f2636e74d",
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "published": "2026-12-17T23:22:33Z",
    "outlets": [
     "BBC",
+    "The Guardian",
     "Wired"
    ],
    "lead": "news:e223a2c59c34ad6a",
    "summary": "The US commerce secretary has rejected blame over the smuggling of advanced AI chips into China during a fiery hearing in which he faced calls to resign.",
    "sources": [
     {
-     "source": "BBC World",
+     "source": "BBC Tech",
      "outlet": "BBC",
-     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-17T23:22:33Z"
     },
@@ -2445,33 +2447,40 @@
      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
      "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
      "published": "2026-12-17T19:36:49Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+     "published": "2026-12-17T19:15:50Z"
     }
    ]
   },
   {
-   "id": "cluster:94f63cacd2",
-   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-   "published": "2026-12-17T18:42:51Z",
+   "id": "cluster:e40f537c28",
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "published": "2026-12-18T02:02:10Z",
    "outlets": [
-    "TechCrunch",
-    "Wired"
+    "BBC",
+    "The Guardian"
    ],
-   "lead": "news:93b78f29c8503d40",
-   "summary": "Mistral has released a new set of freely available artificial intelligence models that it claims are far cheaper to run than competing alternatives from China .",
+   "lead": "news:30acaaf7b4d7f8c6",
+   "summary": "Egypt will train a new civilian police force for Gaza, under a new agreement with Donald Trump's Board of Peace and a US-backed Palestinian administration.",
    "sources": [
     {
-     "source": "Wired",
-     "outlet": "Wired",
-     "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-     "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-     "published": "2026-12-17T18:42:51Z"
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T02:02:10Z"
     },
     {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "Mistral takes aim at China’s open AI dominance with two new models",
-     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-     "published": "2026-12-17T18:29:37Z"
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+     "published": "2026-12-17T21:58:47Z"
     }
    ]
   },
@@ -2499,33 +2508,6 @@
      "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
      "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
      "published": "2026-12-16T18:58:28Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:3b4fc0fdb9",
-   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "published": "2026-12-17T11:20:14Z",
-   "outlets": [
-    "BBC",
-    "NPR"
-   ],
-   "lead": "news:a1d6a202cb3519e0",
-   "summary": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth.",
-   "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T11:20:14Z"
-    },
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-     "published": "2026-12-17T10:22:33Z"
     }
    ]
   }
