@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:41:01Z",
+ "generatedAt": "2026-12-18T00:35:31Z",
  "count": 167,
  "byType": {
   "news": 109,
@@ -9,17 +9,17 @@
   "paper": 18
  },
  "bySource": {
-  "BBC World": 10,
-  "Wired": 10,
+  "BBC Tech": 9,
   "Al Jazeera": 10,
-  "TechCrunch": 10,
+  "BBC World": 10,
   "The Verge": 10,
-  "Ars Technica": 10,
-  "Guardian World": 10,
+  "Wired": 10,
+  "TechCrunch": 10,
   "NPR News": 10,
+  "Guardian World": 10,
+  "Ars Technica": 10,
   "Hacker News": 12,
   "MIT Tech Review": 10,
-  "BBC Tech": 9,
   "Guardian Tech": 10,
   "Huberman Lab": 3,
   "3Blue1Brown": 2,
@@ -38,19 +38,311 @@
  "errors": [],
  "items": [
   {
-   "id": "news:e223a2c59c34ad6a",
+   "id": "news:c913e4bdc46644b2",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T00:32:48Z",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:52b21c7294e5f24e",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T00:02:50Z",
+   "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:91683baef14e5341",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "published": "2026-12-18T00:00:00Z",
+   "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:90f8a3264671e7b7",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "New climate fund approves first tranche of $84m for five countries",
+   "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+   "published": "2026-12-17T23:59:52Z",
+   "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "By Al Jazeera Staff and AFP\n\nPublished On 17 Dec 2026 17 Dec 2026\n\nThe world’s dedicated new fund for climate-related loss and damage has approved its first funding tranche of $83.6m for five developing countries, in a move campaigners say falls far short of what is needed.\n\nThe board of the Fund for Responding to Loss and Damage (FRLD) approved requests from Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu on Thursday at a meeting in Manila, the Philippines.\n\nlist 1 of 3 COP31: What next after UN climate talks collapse\n\nlist 2 of 3 El Nino floods hit Peru and Ecuador, forcing rescues and evacuations\n\nlist 3 of 3 Why is the UK delaying a decision on Rosebank oil until 2027?\n\nThe fund called the decision a “historic operational milestone” that marks its shift to “concrete action”. The money is meant to help rebuild damaged infrastructure, restore livelihoods and resettle displaced people.\n\nJamaica was approved for $20m to recover from Hurricane Melissa, which struck last year, and Armenia for $6.4m after floods in 2024. Somalia was approved for $20m, Ivory Coast for $19m and Vanuatu for $18.2m.\n\nDeveloping countries have so far asked the fund for $2.9bn, according to the Fill the Fund campaign, and the package meets less than 3 percent of demand.\n\nBrandon Wu of ActionAid USA called it a “landmark decision” but a “drop in the rising ocean”. He said developed countries must finance the fund at scale and pay out faster, directly to affected communities.\n\nDeveloping countries fought hard for the fund, which governments agreed to create at the COP27 summit in Egypt in 2022 . The agreement followed decades of resistance from rich nations, which contribute the bulk of emissions.\n\nIt was designed specifically for the consequences of climate change, from extreme disasters to slower threats such as rising seas .\n\nWealthy countries have pledged about $820m, but by the end of July, the fund had received only about $486m, according to UN figures.\n\nIn October, the fund said it had set aside about $20m for Nepal after a glacier collapse in August triggered deadly floods. That money has not yet been paid.\n\nThe disaster left 4,627 people dead or missing, according to a new toll issued on Wednesday. Nepal estimates that rebuilding will cost $4.78bn .\n\nBefore the COP31 climate summit in November, the fund’s co-chair, Camila Minerva Rodriguez Tavarez of the Dominican Republic, told the AFP news agency the board was ready to act but warned against unrealistic expectations.\n\n“We are not an emergency response fund,” she said.\n\nCOP31 in Antalya, Turkiye, ended without a deal and with no progress on money to help developing countries respond to natural disasters."
+  },
+  {
+   "id": "news:dc30265060b8295b",
    "type": "news",
    "source": "BBC World",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T21:20:29Z",
-   "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T23:57:19Z",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk",
     "truncated": true
    },
-   "content": "By Rachel Clun , Business reporter and Ana Faguy , Reporting from Capitol Hill\n\n17 December 2026, 19:29 GMT\n\nUpdated 18 minutes ago\n\nUS Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.\n\nOver three hours before the Senate Banking Committee, Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company at the heart of the congressional inquiry.\n\nLutnick acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes.\n\nThe commerce secretary also dismissed as \"fake news\" reports that he might have delayed export controls in order to benefit business interests linked to his family.\n\nIn one striking exchange in Thursday's hearing, Lutnick said he expected Alice Huang, an alleged Chinese spy who had an affair with Nvidia chief executive Jensen Huang, to be indicted in the US \"very soon\".\n\nHowever, Attorney General Todd Blanche gave no indication of pending charges when asked about the matter.\n\n\"That's not knowledge I have, and it depends on the status of any investigation,\" America's top prosecutor told reporters. Alice Huang's whereabouts are unknown.\n\nNvidia's advanced chips have become crucial to the global race to develop artificial intelligence.\n\nThe company's most sophisticated chips have been barred from sale to China since late 2022 amid fears they could help Beijing accelerate their AI capabilities, including on military technology.\n\nNvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.\n\nJensen Huang has acknowledged during his own congressional testimony that Nvidia chips reached China, but insisted they were not diverted by the company or its direct customers.\n\nCentral to Thursday's hearing was how those chips were getting to China, and whether Lutnick's commerce department had done enough to stop them.\n\nThe biggest revelations of Jensen Huang's week in Washington\n\nNvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\n\nSenators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list, which restricts exports and transfers without a licence.\n\nLutnick insisted it had only \"determined recently\" that Megaspeed was smuggling advanced AI chips to China.\n\nBut he also sought to shift responsibility for the delay to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, who led trade negotiations with Beijing.\n\n\"The trade team of Secretary Bessent and Ambassador Greer interfaces with China... it's them who makes the decision,\" Lutnick said.\n\nHe described as \"completely wrong\" Bessent's assertion that it was the commerce department that was responsible for the delay.\n\n'You're hurting your country'\n\nBut his explanation appeared to satisfy neither Republicans nor Democrats.\n\nRepublican Senator John Kennedy accused Lutnick of undermining national security through his department's failure to enforce export restrictions against Megaspeed.\n\n\"I think, Mr Secretary, that you're really hurting the president of the United States and I think you're hurting your country,\" Kennedy said.\n\nHe added that Lutnick had put President Donald Trump \"in a really bad spot\".\n\nLutnick called the criticism \"just not fair\".\n\nSenator Dave McCormick, a Pennsylvania Republican, pointedly asked Lutnick whether his actions had benefited his former firm, Cantor Fitzgerald, now run by his sons.\n\n\"Absolutely not,\" Lutnick said.\n\nThe exchanges seemed aimed at signalling that Republicans would back any decision that Trump might make to fire the commerce secretary.\n\n'Whine and complain'\n\nDemocratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.\n\nSenator Lisa Blunt Rochester of Delaware said she hoped Trump \"watches this…"
+   "content": "Reporting from Capitol Hill\n\nThe US Congress has overridden Donald Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the president.\n\nThe veto override - the first of Trump's second term - from the Republican-led House of Representatives and Senate came less than a day after his last-minute veto, immediately enacting the bill into law.\n\nTrump argued the bill put the privacy of Epstein's victims at risk and would open US officials to the possibility of a legal \"attack\".\n\nHe dismissed the override as \"not surprising\", while his attorney general, Todd Blanche, signalled that legal challenges could be mounted to block its implementation.\n\nOverriding a presidential veto requires a two-thirds majority in both chambers, but Congress bucked its reputation for close, contentious votes, backing the measure with almost unanimous support.\n\nThe House voted 415 to 5 to override Trump. All five lawmakers who opposed overriding the veto were Republicans.\n\nIn the Senate, only one lawmaker, Republican Tommy Tuberville of Alabama, voted against it, with the other 98 senators voting in favour of overturning the veto.\n\nTuberville, a Trump ally, said he was giving the president the \"benefit of the doubt\" as to why he vetoed the legislation and that he was \"going to trust him as commander-in-chief\".\n\nAfter his veto was overturned, Trump said in a call with the America Business Forum: \"I mean, if I were a senator, if I were a congressman, I'd probably do that because it takes a burden off their shoulders.\"\n\nEarlier in the day, Trump posted several times on Truth Social, calling the measure \"patently UNCONSTITUTIONAL\" and warning it could lead to political prosecutions. He said his administration had already released millions of pages of Epstein-related files.\n\nShortly after the bill became law, three Epstein survivors filed a lawsuit on behalf of other victims, seeking stronger privacy protections ahead of any further release of the files.\n\nAround the same time, another Epstein victim sued Blanche and the US Department of Justice (DOJ), citing the new law and demanding the \"disclosure of documents that have not previously been disclosed\".\n\nDemocrat Robert Garcia, who is expected to chair the House Oversight Committee from next month, also sent a letter to Blanche requesting all Epstein-related documents that refer to Trump, summaries of witness interviews and all charging memoranda.\n\n\"The Department of Justice must comply and we are ready to work with all our partners to uphold the law,\" Garcia said in a statement. \"We are committed to fighting for the survivors and our work is just getting started.\"\n\nThe bill, known as the Epstein Files Transparency Act II, had already received near-unanimous support in Congress and was set to become law before Trump vetoed it just 20 minutes before a midnight deadline on Wednesday.\n\nUnder the new law, victims, members of Congress and individual states can sue the justice department over any Epstein-related documents they believe have been unlawfully withheld or redacted.\n\nThe department was required under an earlier law passed in 2025 to publish much of the Epstein-related material held by the government. Millions of documents were released, but many were withheld.\n\nWhat's in the new Epstein bill and why is Trump trying to block it?\n\nAnalysis: Trump faces fresh Republican fury as Epstein backlash erupts again\n\nAccording to CBS News, the BBC's US partner, Blanche told reporters on Thursday: \"There's parts of the statute that we're going to have to fight in court because we have an obligation to not only defend the executive and defend the existing laws, but to comply with the Constitution.\"\n\nHe said that the specific court battles would depend on what was demanded in individual lawsuits and warned that justice department staff may be pulled off of other work to deal with lawsuits filed in courts across the country.\n\nEarlier, in a…"
+  },
+  {
+   "id": "news:378c5fc4fee3707b",
+   "type": "news",
+   "source": "The Verge",
+   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "published": "2026-12-17T23:52:44Z",
+   "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:6594ee9b73090799",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+   "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+   "published": "2026-12-17T23:28:08Z",
+   "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e223a2c59c34ad6a",
+   "type": "news",
+   "source": "BBC World",
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T23:22:33Z",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Rachel Clun , business reporter, and Ana Faguy , Reporting from on Capitol Hill\n\nThe US commerce secretary has rejected blame over the smuggling of advanced AI chips into China during a fiery hearing in which he faced calls to resign.\n\nHoward Lutnick pushed back on allegations that he was too slow to blacklist Megaspeed, a Singaporean company suspected in the US of funnelling Nvidia chips to China, during a three-hour Senate Banking Committee hearing.\n\nHe acknowledged that chip \"smuggling happens\", but insisted he had worked to close loopholes and deflected blame onto other officials.\n\nLutnick said he expected Alice Huang, the former head of Megaspeed who had an affair with Nvidia chief Jensen Huang, to be indicted - that is, formally charged - in the US \"very soon\".\n\nHowever, Attorney General Todd Blanche gave no indication of pending charges when asked about the matter.\n\n\"That's not knowledge I have and it depends on the status of any investigation,\" the top US prosecutor told reporters. The current whereabouts of Alice Huang, an alleged Chinese spy, are unclear.\n\nNvidia's advanced chips have become crucial to the global race to develop artificial intelligence.\n\nThe company's most sophisticated chips have been barred from sale to China since late 2022 as Beijing and Washington began to vie for global dominance in AI technology. There were fears the chips could have military uses.\n\nNvidia has faced mounting scrutiny since reports emerged in October of Jensen Huang's affair with Alice Huang.\n\nJensen Huang acknowledged during his own congressional testimony that Nvidia chips reached China, but insisted they were not diverted by the company nor its direct customers.\n\nCentral to Thursday's hearing was how those chips were able to get to China and whether Lutnick's commerce department had done enough to prevent this.\n\nThe biggest revelations of Jensen Huang's week in Washington\n\nNvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress\n\nSenators from both parties challenged Lutnick over why his agency had waited until last month to add Megaspeed to the so-called US entity list, which restricts exports and transfers without a licence.\n\nLutnick insisted it had only \"determined recently\" that Megaspeed had been smuggling advanced AI chips to China.\n\nBut he also sought to shift responsibility for the delay to Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer, who led trade negotiations with Beijing.\n\n\"The trade team of Secretary Bessent and ambassador Greer interfaces with China... it's them who makes the decision,\" Lutnick said.\n\nHe described Bessent's assertion that the commerce department was responsible for the delay as \"completely wrong\".\n\n'You're hurting your country'\n\nBut his explanation appeared to satisfy neither Republicans nor Democrats.\n\nRepublican Senator John Kennedy accused Lutnick of undermining national security through his department's failure to enforce export restrictions against Megaspeed.\n\n\"I think, Mr Secretary, that you're really hurting the president of the United States and I think you're hurting your country,\" Kennedy said.\n\nHe added that Lutnick had put US President Donald Trump \"in a really bad spot\".\n\nLutnick called the criticism \"just not fair\".\n\nSenator Dave McCormick, a Pennsylvania Republican, pointedly asked Lutnick whether his actions had benefited his former firm, Cantor Fitzgerald, now run by his sons.\n\n\"Absolutely not,\" Lutnick said.\n\nThe exchanges seemed aimed at signalling that Republicans would back any decision that Trump might make to fire the commerce secretary.\n\n'Whine and complain'\n\nDemocratic Senator Andy Kim of New Jersey went further, calling for Lutnick to resign.\n\nSenator Lisa Blunt Rochester of Delaware said she hoped Trump \"watches this and realises that you are not fit for this job\".\n\nLutnick also appeared to break with Trump's previous defence of Jensen Huang when senators asked why the Department of Justice should…"
+  },
+  {
+   "id": "news:f83293e63acdb5cc",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+   "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+   "published": "2026-12-17T23:18:08Z",
+   "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:e2f418501409b20c",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+   "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+   "published": "2026-12-17T23:05:35Z",
+   "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:6e037fee46f1cb5e",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Netflix will stream the World Cup in 2030 and 2034",
+   "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+   "published": "2026-12-17T23:04:20Z",
+   "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:9edbb4891a617194",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "published": "2026-12-17T22:55:45Z",
+   "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:f21b5c4e0d914c1d",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+   "published": "2026-12-17T22:40:03Z",
+   "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:a2f3dfda9a6bd741",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "published": "2026-12-17T22:31:11Z",
+   "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:7557cda0620750f0",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "published": "2026-12-17T22:16:36Z",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:042d081c0aa9a50b",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Trump blasts Congress for overriding his Epstein files bill",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+   "published": "2026-12-17T22:16:29Z",
+   "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:eff64a165832b79b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-17T22:13:02Z",
+   "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:ed078a1cffb0ba64",
+   "type": "news",
+   "source": "NPR News",
+   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+   "published": "2026-12-17T22:09:22Z",
+   "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org",
+    "truncated": true
+   },
+   "content": "TikTok fined $2 billion by EU over 'addictive' design European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.\n\nThe EU fines TikTok $2 billion over its 'addictive' design\n\nDecember 17, 2026 5:09 PM ET\n\nThe Associated Press\n\nA visitor passes the TikTok exhibition stands at the Gamescom computer gaming fair in Cologne, Germany, on Aug. 25, 2022. Martin Meissner/AP hide caption\n\nBRUSSELS — European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) on Thursday for the platform's addictive design and demanded changes such as removing infinite scroll and autoplay that prevent young users from sleeping.\n\nThe EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.\n\nThe European Commission, which is the top enforcer of a sweeping bloc-wide digital rulebook, said the company must now make changes to mitigate those risks, including disabling key addictive features, adding effective screen time breaks and preventing minors from using the app at night.\n\nIt's the latest escalation in the worldwide movement to crack down on social media platforms over concerns about the well-being of users, including children.\n\nTikTok said it \"strongly\" disagreed with the decision and will file an appeal with the EU courts.\n\n\"We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,\" the company said in a statement.\n\nThe fine issued Thursday is more than twice the combined total of all previous penalties issued by Brussels since the bloc's wide-ranging Digital Services Act first took effect in 2023. Under the rulebook, known as the DSA, social media and other online platforms are required to do more to protect users from harmful content and dodgy products or face hefty financial penalties.\n\n\"We cannot accept that social media platforms put profits over well-being, and today's decision proves it,\" the European Commission's executive vice president for tech sovereignty, security and democracy, Henna Virkkunen, said in a statement.\n\n\"TikTok's addictive design poses serious well-being risks to all users. The app functions like a slot machine that even minors can access 24/7. To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards.\"\n\nBrussels had signaled its intent to crack down on TikTok when it released preliminary findings in February from its two-year investigation that found the platform's design resulted in compulsive use by children.\n\nResearch shows that excessive or compulsive use of TikTok can result in lower self-control, poorer attention spans and sleep deprivation for users, the commission said.\n\nIt also said that, according to studies, nearly a third of teen users spend far more time on TikTok than they intend to, which deprives them of sleep because they often log in at night.\n\nTikTok's existing tools for curbing excessive use, such as screen-time limits, aren't effective at helping users spend less time on the platform, it said. The company, however, said it has met its obligations under the DSA to conduct comprehensive risk assessments and add \"necessary mitigations.\"\n\nTikTok has until the end of May to submit its plan for changes, or else it faces unspecified \"periodic penalty payments.\" The company is still facing other charges targeting its recommendation algorithm and child privacy practices that stemmed from the DSA investigation.\n\nTikTok and other social media companies are facing global pressure to do more to protect young users.\n\nIn Europe, the commission has leveled similar charges of addictive features on Facebook…"
+  },
+  {
+   "id": "news:61634b92e5c411e7",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+   "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+   "published": "2026-12-17T22:00:03Z",
+   "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:d8dcf0a7e0e2e279",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+   "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+   "published": "2026-12-17T21:58:47Z",
+   "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:cdc41b42f54c7b29",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "published": "2026-12-17T21:56:23Z",
+   "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:014d61f117aa55fe",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+   "published": "2026-12-17T21:46:18Z",
+   "summary": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:b5db69034a8de96f",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "published": "2026-12-17T21:45:45Z",
+   "summary": "OpenAI canceled plans to unveil the gadget this year.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
   },
   {
    "id": "news:7e162bc130f5147a",
@@ -170,6 +462,21 @@
    }
   },
   {
+   "id": "story:50942394",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Keycloak authentication bypass/account takeover vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+   "published": "2026-12-17T20:44:55Z",
+   "summary": "",
+   "meta": {
+    "points": 248,
+    "comments": 55,
+    "domain": "nvd.nist.gov",
+    "hn": "https://news.ycombinator.com/item?id=50942394"
+   }
+  },
+  {
    "id": "news:d2ead8c36cdfeef0",
    "type": "news",
    "source": "Al Jazeera",
@@ -196,84 +503,21 @@
    }
   },
   {
-   "id": "news:a4ffa638227c5880",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-   "published": "2026-12-17T20:27:04Z",
-   "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+   "id": "story:50942178",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Magnolia, a free post-quantum CA operated in Europe",
+   "url": "https://blog.magnolia-ca.eu/hello/",
+   "published": "2026-12-17T20:30:57Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:bc79711edb59829b",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-   "published": "2026-12-17T20:26:51Z",
-   "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
+    "points": 125,
+    "comments": 11,
+    "domain": "blog.magnolia-ca.eu",
+    "hn": "https://news.ycombinator.com/item?id=50942178",
     "truncated": true
    },
-   "content": "Published On 17 Dec 2026 17 Dec 2026\n\nThe United States Senate has joined the House of Representatives in voting to override US President Donald Trump’s last-minute veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein.\n\nThursday’s vote, which passed 98 to one, came just hours after the Republican-controlled House voted 415 to five to overturn Trump’s veto, in a rare bipartisan rebuke of the president. All five lawmakers who voted against the override were Republicans.\n\nlist 1 of 3 Trump vetoes Epstein bill minutes before midnight deadline\n\nlist 2 of 3 Trump defends decision to veto Epstein bill\n\nlist 3 of 3 Trump vetoes Epstein files bill, House overrides: What happens next?\n\nTrump vetoed the legislation late on Wednesday, arguing that it was unconstitutional and would undermine the executive branch’s authority over sensitive law enforcement information.\n\nFollowing the Senate vote, Trump said the decision to override his veto was “not surprising”.\n\n“If I were a senator, if I were a congressman, I would probably do that, because it takes a burden off their shoulders. But I have an obligation to protect the Constitution,” Trump said.\n\nBut even as lawmakers moved to overturn his decision, US Attorney General Todd Blanche signalled that the battle could shift to the courts, further embroiling the dispute in legal turmoil.\n\nHere is what happens next.\n\nWhat happens when Congress overrides a presidential veto?\n\nUnder the US Constitution, the president can reject legislation passed by Congress. However, lawmakers can overturn that decision if two-thirds of those present and voting in each chamber support an override.\n\nOnce both chambers formally approve the override, the legislation becomes law without the president’s signature, meaning the Epstein Files Transparency Act II will take effect without returning to Trump’s desk for further approval.\n\nEarlier on Thursday, Trump pledged on Truth Social to repeatedly veto the legislation, calling the bill an “unconstitutional disaster” and adding that he “could not approve it”.\n\nWhy did Congress pass another Epstein bill?\n\nRepublican Congressman Thomas Massie sponsored the bill, alleging that the US Department of Justice (DOJ) failed to fully comply with the original Epstein Files Transparency Act by withholding and heavily redacting records.\n\nThe original bill, signed into law by Trump in November 2025, saw the release of nearly 3.5 million pages. However, the DOJ has identified six million pages of evidence.\n\nIntroduced by Democratic Representative Ro Khanna, the bill required the DOJ to release the records by December 19, 2025. Thousands of documents were released, followed by an additional three million pages in January.\n\nThe act allowed for limited redactions of classified information, identifying information of survivors or private individuals and sensitive law-enforcement material.\n\nBlanche has argued that the DOJ complied with the original statute, but many lawmakers accuse the DOJ of hiding mentions of Trump.\n\nRepresentatives Chuck Edwards of North Carolina, Andy Ogles of Tennessee, Tom McClintock of California, Clay Higgins of Louisiana and John Rutherford of Florida voted against the override.\n\nRepublican Senator Tommy Tuberville of Alabama cast the lone “nay” vote in the upper chamber.\n\nChuck Schumer, the incoming Senate majority leader, called Trump’s veto “one of the most damning presidential vetoes in all of American history”.\n\n“But even as he tries to hide from justice, the American people will finally get the answers they’ve long been owed,” Schumer said in a post on X.\n\nWill more files be made public?\n\nThe transparency act does not require the government to immediately release more files related to Epstein.\n\nCongress’s vote creates a legal pathway for lawmakers and survivors to sue the Justice Department if they believe the department mishandled the files.\n\nThe bill also allows members of Congress to…"
-  },
-  {
-   "id": "news:ef2dea5871635483",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "India and the EU sign landmark free trade agreement",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-   "published": "2026-12-17T20:26:51Z",
-   "summary": "Deal will eventually affect billions of dollars in goods.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:d2bebe3d98a89340",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
-   "published": "2026-12-17T20:22:32Z",
-   "summary": "Dune draws heavily on Islamic history and Middle Eastern culture. But does the sci-fi franchise challenge colonialism?",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:864e468f06a66bb2",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-   "published": "2026-12-17T20:21:47Z",
-   "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:bf4db3af0ebdd727",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iranian FM visits western Africa to build trade and security relations",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-   "published": "2026-12-17T20:20:31Z",
-   "summary": "Sahel region countries are changing their alliances with Western powers.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+   "content": "Magnolia, a free post-⁠quantum CA operated in Europe\n\nWe’re excited to announce that Geomys is building a public post-quantum certification authority (CA). We’re calling it Magnolia .\n\nMagnolia is operated from Europe, and will make Merkle Tree Certificates (MTCs) available globally through ACME , without requiring a separate sign-up. The certificates we issue will be free forever. Our goal is for Magnolia to become a built-in option in widely used ACME clients.\n\nIf you are the developer of an ACME client or TLS stack, we already offer some experimental services you can use to test your implementations, and you can try our certificates with Google Chrome Canary . If you are a website operator, we’ll have something for you soon; in the meantime make sure you know how to update your ACME client and TLS server!\n\nWe live in interesting times for cryptography and the internet. We need to transition to post-quantum algorithms, and we need to do so way faster than we anticipated following drastic progress in cryptanalysis of classical asymmetric cryptography.\n\nHowever, post-quantum signatures and public keys are much larger than their classical counterparts. For the Web PKI, simply substituting them into today’s certificate chains and Certificate Transparency systems would impose significant bandwidth, storage, and operational costs. All major browsers indicated that they consider Merkle Tree Certificates to be the way forward, instead.\n\nMerkle Tree Certificates are a new generation of X.509 certificates designed to make it practical to migrate authentication on the Web to post-quantum signatures, despite their almost ridiculous sizes. A traditional ML-DSA-44 certificate chain with CT would be about 13.3 kB (!!) bytes; an equivalent MTC can be as small as 2,300 bytes.\n\nNow, to make this transition happen, we need MTC CAs. Hence: Magnolia.\n\nWe won’t commit to any specific dates for general availability because no one would believe they are realistic, but we measure time in days and weeks, not months. We’re prioritizing rapid rollout at the moment, but we also have plans to push the ecosystem towards stronger technical assurances in the longer term.\n\nOur ambitious timeline and long-term security objectives would not be possible without our partners at Crypto4A . Their Hardware Security Modules (HSM) are the most advanced we have encountered in terms of post-quantum readiness, from key backups to the necessary FIPS 140-3 Level 3 validation. We are particularly excited to use their post-quantum attestation capabilities to provide cryptographic assurance that our keys have been securely and correctly generated. We also look forward to collaborating with their team to develop stateful transparency log-aware signing, to prevent even a compromised CA from concealing certificates from the MTC transparency log. We’ll be sharing more technical details on this front in the coming months.\n\nMagnolia sits at the intersection of work Geomys already does. Our experience in cryptography, transparency, compliance, and internet infrastructure operations makes Geomys a natural home for a public MTC CA.\n\nGeomys already maintains critical cryptographic code in the Go standard library. We’re also no stranger to compliance and audit requirements, having successfully delivered the FIPS 140-3 validation of that same code (and the first ever FIPS 140-3 validated module with ML-KEM support). We already build and operate public transparency infrastructure, including a Certificate Transparency log with best-in-class availability, and production tlog witnesses for Google’s transparency log witness programme .\n\nThis experience makes Geomys eligible to apply as an MTC CA during the early Phase 2 of Chrome’s Quantum Resistant Root Program .\n\nTo build Magnolia, we assembled a team of WebPKI and internet infrastructure veterans:\n\nFilippo Valsorda . Filippo is the founder of Geomys, a co-author of the Merkle Tree Certificates specification, and a maintainer of the Go…"
   },
   {
    "id": "news:19dfaf9d1d58a0db",
@@ -286,19 +530,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:368e9158c23e58cc",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
-   "published": "2026-12-17T20:11:10Z",
-   "summary": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -481,8 +712,8 @@
    "published": "2026-12-17T18:33:57Z",
    "summary": "",
    "meta": {
-    "points": 555,
-    "comments": 179,
+    "points": 886,
+    "comments": 241,
     "domain": "mistral.ai",
     "hn": "https://news.ycombinator.com/item?id=50940325",
     "truncated": true
@@ -555,19 +786,6 @@
    }
   },
   {
-   "id": "news:afc9bbeb56b58fea",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-   "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-   "published": "2026-12-17T18:12:00Z",
-   "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:c202a2d7eca8cf87",
    "type": "news",
    "source": "TechCrunch",
@@ -575,32 +793,6 @@
    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "published": "2026-12-17T18:09:35Z",
    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:c8730a398a65be67",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "published": "2026-12-17T18:00:31Z",
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:c2548b031d4fa200",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "published": "2026-12-17T18:00:08Z",
-   "summary": "Claude can also now live translate a conversation with another person",
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
@@ -641,28 +833,13 @@
    "published": "2026-12-17T17:43:42Z",
    "summary": "",
    "meta": {
-    "points": 184,
-    "comments": 92,
+    "points": 291,
+    "comments": 147,
     "domain": "terra.security",
     "hn": "https://news.ycombinator.com/item?id=50939439",
     "truncated": true
    },
    "content": "1Password's Autofill Menu Leaked Your Name, Email and Card Digits to Any Web Page\n\nWe found that 1Password's autofill menu leaked your name, your email addresses and the first and last four digits of every saved card to any web page you visited while your vault was unlocked. A page could do all of it in the background, with its field and the 1Password menu completely hidden.\n\n1Password fixed leaking the card digits in version 8.12.48.25 and the names in version 8.12.50.20, but email addresses still leak on default settings. So update your extension, turn off Show emails and usernames in autofill suggestions in its settings, and then open our demo page with your vault unlocked to see what yours still leaks.\n\nThe page can't actually see 1Password's autofill menu. The browser keeps the menu's content away from the page, and that protection holds. But the page can still tell how tall the menu is, and it turns out that's enough. 1Password filters the menu as you type, so our page writes a guess into its own field and checks if the menu is still there. If it is, something you saved contains that guess, and we add one more character and try again.\n\nHow a Page Measures a Menu It Can't See\n\nThe inline menu is the drop-down the 1Password browser extension shows under a name, email or card field, offering to fill it. The extension draws it inside a closed shadow root , a part of the page that the page's own JavaScript cannot look into, so the entries stay unreadable to the page.\n\n1Password filters the menu as you type. Entries that don't contain the text in the field drop out, and the menu gets shorter. The field belongs to the page, so our page focused one of its own inputs to open the menu and wrote the text itself.\n\nThe page then asks the browser which element sits at a point on screen:\n\nChecking points further and further below the field finds where the menu ends, and that tells the page how tall the menu is.\n\nBrute Forcing One Character at a Time\n\nThe page writes a guess and checks if the menu is still there. If the menu is gone, nothing you saved contains that guess, and the page drops it. If the menu is still there, something you saved does, and the page adds one more character and tries again. Each try takes a single frame of rendering.\n\nIt's a simple brute force, but it's fast. On our vault it took about 15 seconds to get the first and last four digits of 3 saved cards, and less than 30 to additionally get a full email address. Names came out the same way.\n\nThe page can run the whole brute force with its field and the 1Password menu completely hidden, so it looks like any other page while it reads your vault. The hiding technique comes from Marek Tóth's DOM-based extension clickjacking research, presented at DEF CON 33.\n\nWhat Leaked and What Still Leaks\n\nAny page you opened while your vault was unlocked could read:\n\nYour full name (or however you label your saved Identities)\n\nThe first and last four digits of each saved card\n\nYour email addresses\n\nStill leak on default settings\n\n1Password's advisory on clickjacking says \"no webpage can directly access your information without interaction with the browser extension's autofill element.\" Our page read the data with no interaction at all.\n\nDisclosure and Fix Status\n\nOctober 2026. We reported this to 1Password through their bug bounty program on HackerOne, against version 8.12.41.1 of the browser extension on default settings. 1Password later confirmed that a page can use inline suggestions to infer saved information without autofilling an item.\n\nDecember 1, 2026. Version 8.12.48.25 fixed the card leak: card suggestions now match on the item's title, so the card number is out of the menu's search. For names and email addresses, 1Password had told us that matching on those fields helps people find the right entry, so \"we've decided to retain field matching and accept the residual exposure for those fields.\"\n\nDecember 8, 2026. 1Password told us it will remove first and last name…"
-  },
-  {
-   "id": "story:50938897",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Go 1.28 Release Candidate is released",
-   "url": "https://go.dev/doc/go1.28",
-   "published": "2026-12-17T17:08:18Z",
-   "summary": "",
-   "meta": {
-    "points": 125,
-    "comments": 56,
-    "domain": "go.dev",
-    "hn": "https://news.ycombinator.com/item?id=50938897"
-   }
   },
   {
    "id": "story:50938868",
@@ -673,8 +850,8 @@
    "published": "2026-12-17T17:05:34Z",
    "summary": "",
    "meta": {
-    "points": 369,
-    "comments": 209,
+    "points": 455,
+    "comments": 263,
     "domain": "anthropic.com",
     "hn": "https://news.ycombinator.com/item?id=50938868",
     "truncated": true
@@ -762,19 +939,6 @@
    }
   },
   {
-   "id": "news:76c879caa8eb9917",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
-   "url": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
-   "published": "2026-12-17T16:32:31Z",
-   "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:92faf9e71e8cd359",
    "type": "news",
    "source": "NPR News",
@@ -814,32 +978,6 @@
    }
   },
   {
-   "id": "news:d94a5a114e02fb98",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The Halide camera app is now faster at capturing photos",
-   "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-   "published": "2026-12-17T15:50:56Z",
-   "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:805d32395b3e923d",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
-   "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-   "published": "2026-12-17T15:41:55Z",
-   "summary": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "story:50936753",
    "type": "story",
    "source": "Hacker News",
@@ -848,26 +986,13 @@
    "published": "2026-12-17T15:01:06Z",
    "summary": "",
    "meta": {
-    "points": 706,
-    "comments": 393,
+    "points": 788,
+    "comments": 452,
     "domain": "opencode.ai",
     "hn": "https://news.ycombinator.com/item?id=50936753",
     "truncated": true
    },
    "content": "Goodbye Electron: Native Desktop and Web on Rune\n\nUp to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser. #70567 #70593\n\nExperimental Psychoscript GUI Plugins\n\nExtend OpenCode Desktop with zero-build plain JavaScript ( .js ) plugins and a plugin.toml manifest, using the same contract our built-in browser, terminal, and review plugins run on. Install with opencode plugin add , approve permissions, and live-reload with --plugin-hot . #70596 #70624\n\nAutomations Workbench and Live Edits\n\nManage automations in a full-width workbench showing full scripts and arguments inline, and inspect a session's automations inside the Details side panel. Edit automations in place without losing history or state, and set an optional timeout now that the 30-second code cap is gone. #70829 #69833 #69595\n\nAuto-Compaction Matches Official Providers\n\nLong sessions now compact before they grow slow and expensive. 1M-context Claude models auto-compact near 367k tokens (matching Anthropic's default instead of 850k), and direct OpenAI API keys cap GPT-6.1+ Sol and Terra at Codex's 500k window. Opt out anytime in config. #69198 #70839\n\nTwo Levels of Subagents by Default\n\nSubagents can now delegate to their own subagents out of the box, with default nesting raised from 1 to 2 and general allowed to spawn child subagents. Local sessions can also create and message other sessions directly without enabling a flag. #70264 #71503\n\nReworked Sidebar and Navigation\n\nTop tabs remain the default, and a streamlined Navigation layout now replaces the legacy sidebar and Inbox view. Switch between Tabs (Top or Side) and the new Sidebar list ( Pinned and Recent ) under Settings → Preferences ( Layout and Tab position ). #71934 #71992\n\nTab Tear-Out and Reopen Closed Windows\n\nIn Tabs mode, pull any tab off the strip into its own window or drop it into another window. Restore closed windows from the Undo toast, and reopen closed draft tabs (with attachments) for up to 7 days with Cmd/Ctrl+Shift+T . #70567\n\nRicher Image Generation and Live Video Progress\n\nPass up to 16 reference images (up from 8) plus aspect and resolution ( 1K , 2K , 4K ) to generate_image , and keep every returned image instead of only the first. Active renders stream live progress in the TUI composer ( ctrl+d to cancel) and Desktop's activity capsule. #71061 #69772 #71648 #71654\n\nGPT-6.3 Astra Prompt, Persistent Mode, and Cache Stats\n\nUse a dedicated system prompt for GPT-6.3 Astra everywhere, plus a persistent variant with deadline reminders on OpenAI API keys and ChatGPT or Codex sign-ins. Supported Chat Completions models keep prompt caches intact on updates, and the TUI shows live cache-hit rates and subagent spend. #70836 #70824 #71264\n\nBrowser Tab Mute Controls and Video Playback\n\nThe built-in browser now runs in an isolated sandbox with H.264, AAC, and HEVC playback on macOS, Windows, and Linux, importing your Electron cookies on first start. Audible tabs show a speaker badge with one-click mute, and agent-opened pages start muted by default. #70734 #71091\n\nSmaller Delta Updates and AppImage Auto-Updates\n\nDesktop updates now apply verified binary deltas instead of re-downloading the full app each release. Writable Linux AppImages and unpacked .tar.zst installs update in place, Linux builds target glibc 2.31 , and Nix gains a native desktop package. #70702 #70588\n\nMCP Server Skills, Gateways, and Company Sign-In\n\nConnected MCP servers now expose their own skills ( <server>:<skill> ) without a flag. LiteLLM, Kong AI Gateway, and company sign-in ( identities ) also ship on by default, alongside automatic model discovery for custom providers via providers.<id>.discovery . #69563 #70003 #70099 #71655\n\nDesktop: GUI plugins move to Psychoscript ahead of stable\n\nOpenCode Desktop and the embedded Web UI now run…"
-  },
-  {
-   "id": "news:0fefa541990cf9bd",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "published": "2026-12-17T15:00:00Z",
-   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
   },
   {
    "id": "news:baf8652ce2098e68",
@@ -891,28 +1016,13 @@
    "published": "2026-12-17T14:24:52Z",
    "summary": "",
    "meta": {
-    "points": 1067,
-    "comments": 288,
+    "points": 1222,
+    "comments": 345,
     "domain": "openmedia.org",
     "hn": "https://news.ycombinator.com/item?id=50936183",
     "truncated": true
    },
-   "content": "December 9 th , 2026\n\nBill C-22’s passage is a generational mistake\n\nOttawa rejects key amendments, locks in mass surveillance and secret government orders that will cost Canadians dearly in the years ahead.\n\nDec 9, 2026 — Today the House of Commons passed Bill C-22, the Lawful Access Act , rejecting several critical Senate introduced privacy safeguards. The bill will now go back to the Senate, which is expected to accept the House's version quickly, with royal assent likely before it breaks for the year. That makes today’s version of C-22 its probable final form. Despite modest improvements, it continues to give government enormous leeway to require electronic service providers in Canada record the movements and activities of their users, as well as an open-ended right to issue permanently secret orders to them.\n\n\"Public Safety Minister Anandasangaree and Prime Minister Carney just forced through a surveillance system that can track the daily movements and communications of every Canadian,\" said OpenMedia Executive Director Matt Hatfield. \"Security experts, tech companies, civil society and our Senate all warned them it didn’t belong in our democracy, and they did it anyway. Every database breach, every abuse, and every Canadian caught up in this system is now on them.\"\n\nOne important Senate fix survived. The government accepted an amendment that will make it easier for providers to attempt to refuse orders that would compromise the security of their services. While not airtight, it will help some providers protect their users’ privacy, some of the time. But the government rejected the rest of the Senate's key safeguards: an explicit ban on orders that weaken encryption, a requirement that orders be necessary and proportionate, and annual public reporting on how the powers are used. Before sending the bill back to the House, the Senate had already voted down a stronger encryption protection .\n\nWhat's left is permanently secret by design. The Minister of Public Safety can issue renewable secret orders requiring digital services to build surveillance capabilities into their systems. Companies can't tell their users, and there's no public registry. Over time, these orders risk growing into a vast surveillance infrastructure that Canadians and even most elected MPs will never see.\n\nC-22 also lets the government force providers to keep metadata for up to six months on every user, with no suspicion of wrongdoing. While the actual contents of people’s communications need not be disclosed, metadata records where people are, who they talk to, when they communicate, and how long they do it for. This metadata regime will create a wealth of new tempting troves of sensitive Canadian user data at providers who receive these orders, multiplying the risk to Canadian data at the same time all Internet users are weathering a growing storm of AI-enabled cybersecurity attacks.\n\nCourts have repeatedly treated this kind of metadata as private. Canada's Supreme Court held that Charter privacy protections cover internet subscriber information in R v Spencer (2014), and IP addresses in R v Bykovets (2024). A Charter challenge to C-22 in the near future is therefore likely.\n\n“Canadians now face a far more privacy-hostile Internet, imposed by our own government.” continued Hatfield . “But we’re not giving up the fight for our rights. From supporting a Charter challenge, to a complete guide for ordinary Canadians on what this means and how we can adapt, we will be doing everything we can to protect all of us from C-22’s excesses in 2027.”\n\nMore than 13,000 OpenMedia community members have demanded that Parliament fix or withdraw C-22 . In November, 26 organizations and experts urged Prime Minister Carney to intervene . He chose not to.\n\nTO SUPPORT OUR NEXT STEPS, GO HERE!\n\nExecutive Director CANADA, Montreal Time Zone: 2:10 pm 1 (888) 441-2640 ext. 0 [email protected]\n\nCivil Society to Carney: Intercede on Bill C-22 before it’s too late November 19…"
-  },
-  {
-   "id": "story:50936177",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "url": "https://news.ycombinator.com/item?id=50936177",
-   "published": "2026-12-17T14:24:41Z",
-   "summary": "",
-   "meta": {
-    "points": 548,
-    "comments": 217,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=50936177"
-   }
+   "content": "December 9 th , 2026\n\nBill C-22’s passage is a generational mistake\n\nOttawa rejects key amendments, locks in mass surveillance and secret government orders that will cost Canadians dearly in the years ahead.\n\nDec 9, 2026 — Today the House of Commons passed Bill C-22, the Lawful Access Act , rejecting several critical Senate introduced privacy safeguards. The bill will now go back to the Senate, which is expected to accept the House's version quickly, with royal assent likely before it breaks for the year. That makes today’s version of C-22 its probable final form. Despite modest improvements, it continues to give government enormous leeway to require electronic service providers in Canada record the movements and activities of their users, as well as an open-ended right to issue permanently secret orders to them.\n\n\"Public Safety Minister Anandasangaree and Prime Minister Carney just forced through a surveillance system that can track the daily movements and communications of every Canadian,\" said OpenMedia Executive Director Matt Hatfield. \"Security experts, tech companies, civil society and our Senate all warned them it didn’t belong in our democracy, and they did it anyway. Every database breach, every abuse, and every Canadian caught up in this system is now on them.\"\n\nOne important Senate fix survived. The government accepted an amendment that will make it easier for providers to attempt to refuse orders that would compromise the security of their services. While not airtight, it will help some providers protect their users’ privacy, some of the time. But the government rejected the rest of the Senate's key safeguards: an explicit ban on orders that weaken encryption, a requirement that orders be necessary and proportionate, and annual public reporting on how the powers are used. Before sending the bill back to the House, the Senate had already voted down a stronger encryption protection .\n\nWhat's left is permanently secret by design. The Minister of Public Safety can issue renewable secret orders requiring digital services to build surveillance capabilities into their systems. Companies can't tell their users, and there's no public registry. Over time, these orders risk growing into a vast surveillance infrastructure that Canadians and even most elected MPs will never see.\n\nC-22 also lets the government force providers to keep metadata for up to six months on every user, with no suspicion of wrongdoing. While the actual contents of people’s communications need not be disclosed, metadata records where people are, who they talk to, when they communicate, and how long they do it for. This metadata regime will create a wealth of new tempting troves of sensitive Canadian user data at providers who receive these orders, multiplying the risk to Canadian data at the same time all Internet users are weathering a growing storm of AI-enabled cybersecurity attacks.\n\nCourts have repeatedly treated this kind of metadata as private. Canada's Supreme Court held that Charter privacy protections cover internet subscriber information in R v Spencer (2014), and IP addresses in R v Bykovets (2024). A Charter challenge to C-22 in the near future is therefore likely.\n\n“Canadians now face a far more privacy-hostile Internet, imposed by our own government.” continued Hatfield . “But we’re not giving up the fight for our rights. From supporting a Charter challenge, to a complete guide for ordinary Canadians on what this means and how we can adapt, we will be doing everything we can to protect all of us from C-22’s excesses in 2027.”\n\nMore than 13,000 OpenMedia community members have demanded that Parliament fix or withdraw C-22 . In November, 26 organizations and experts urged Prime Minister Carney to intervene . He chose not to.\n\nTO SUPPORT OUR NEXT STEPS, GO HERE!\n\nExecutive Director CANADA, Montreal Time Zone: 5:10 pm 1 (888) 441-2640 ext. 0 [email protected]\n\nCivil Society to Carney: Intercede on Bill C-22 before it’s too late November 19…"
   },
   {
    "id": "news:5d5df38fbeec6711",
@@ -928,6 +1038,23 @@
    }
   },
   {
+   "id": "story:50935913",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "BX3D Engine for NES",
+   "url": "https://www.bxfoundry.com/bx3d/",
+   "published": "2026-12-17T14:05:39Z",
+   "summary": "",
+   "meta": {
+    "points": 89,
+    "comments": 15,
+    "domain": "bxfoundry.com",
+    "hn": "https://news.ycombinator.com/item?id=50935913",
+    "truncated": true
+   },
+   "content": "Release plans I'm still working on smoother movement, fixing graphics glitches, and expanding BX3D. I plan to release more technical details and demo ROMs after those improvements. -- Benj Edwards, December 2026\n\nFrom a cave to an island\n\nFirst of all, you’re looking at a very early incomplete, experimental 3D engine prototype for the NES. It’s still being actively developed and optimized, so this is just an early look.\n\nOblo the gnome is a character in a fantasy novel I began writing around 2006 and never finished, based on lore from my MUSH (a text-based online game). The novel gave its name to Breathing Earth , a first-person NES game set in a network of torchlit caves that I created using Claude Code and Opus 5.5 in October. I wanted a 1990s full-screen, full motion video look similar to a Sega CD game, but even more fluid. To make it happen, I asked Claude to render views of the tunnels ahead of time in a 1990s ray-traced style and divide each picture into tiles the NES could display.\n\nOnce I had an engine that could slice scenes into gradient tiles for shading, I thought: Why not develop a universal gradient library that can render any 3D object on the NES?\n\nThat idea led to a series of demos where Codex developed a tool that can display any 3D object on the NES by slicing it up into a tile library. After that, I decided to try to apply these techniques to a Super Mario 64-style 3D platformer. That led to Oblo at River Fork , a platform game demo in which the player can run across an island and turn the camera around Oblo.\n\nHow BX3D draws River Fork\n\nThe cartridge stores 32 views of the island, one for each camera angle. All 32 share a library of 8 × 8 pixel tiles. Patterns of light and dark pixels give the hills their gradual shading, a technique called dithering.\n\nAs Oblo moves, the NES tracks his position, the height of the ground beneath him and the direction the camera faces. It uses that information to select the tiles for the current view. In one section of the demo video, the gold rectangle on the island map in the BX3D overview shows which part of the landscape appears on the TV. The map appears only in the overview. Even so, the game runs entirely independently on a real NES using no hardware acceleration beyond what an MMC5 mapper can do. Konami used Nintendo’s MMC5 mapper chip in Castlevania III for the NES in 1990, and it allows each 8 × 8 tile to pick its own palette, making for smoother transitions.\n\nThe cartridge stores Oblo’s sprite in 16 sizes. The NES switches between them as he runs toward or away from the camera. When he runs behind a hill, the NES hides the part of the sprite that the hill obscures.\n\nThe BX3D overview combines footage of an original NES running the demos on an EverDrive N8 Pro with recordings from the Mesen emulator. The River Fork clip shows 38 seconds of uninterrupted gameplay on the original NES, filmed directly from a CRT television.\n\nAfter creating this demo, I searched for prior art. I found earlier examples of 3D graphics on the NES include the wireframe space scenes in Elite and the rotating objects in vidstige’s nes3d demo. The latter independently explored similar ideas in tile-based compression. BX3D applies these principles to interactive 3D environments with player-controlled movement and camera positioning.\n\nAs stated above, I was mainly inspired by full-motion video codecs for Sega CD games. I also recalled Cinepak video compression techniques used in 1990s CD-ROM games. My leap was to take the idea of a video codec and turn it into a 3D codec. It turns out other people have done that too in the past .\n\nBenj Edwards designed and directed BX3D. OpenAI’s Codex, running the GPT-6.3 Astra model, wrote all of the code for the Oblo demo. The earlier tile compression technique for Breathing Earth was coded with Claude Code.\n\nThe project used Three.js for 3D rendering, NumPy , SciPy and Pillow for image processing, Clang and the cc65 tools to build the NES demos, Mesen for…"
+  },
+  {
    "id": "news:2ee5b77e099423a3",
    "type": "news",
    "source": "BBC Tech",
@@ -935,19 +1062,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-17T14:03:48Z",
    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:7619a5c6999f0fe4",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-   "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T13:52:29Z",
-   "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -1032,19 +1146,6 @@
    }
   },
   {
-   "id": "news:6d3cf16aec819405",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "ESA member states approve 1% of funding required for human spaceflight program",
-   "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-   "published": "2026-12-17T12:15:24Z",
-   "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:0977c9c5ad6c8af5",
    "type": "news",
    "source": "NPR News",
@@ -1056,6 +1157,23 @@
     "outlet": "NPR",
     "domain": "npr.org"
    }
+  },
+  {
+   "id": "story:50934614",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "UK House of Lords to be replaced with elected Senate",
+   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "published": "2026-12-17T12:12:01Z",
+   "summary": "",
+   "meta": {
+    "points": 245,
+    "comments": 256,
+    "domain": "bbc.co.uk",
+    "hn": "https://news.ycombinator.com/item?id=50934614",
+    "truncated": true
+   },
+   "content": "We're pausing our live coverage, but you can read more in our news story\n\nPrime Minister Andy Burnham says the House of Lords will be scrapped and replaced with a senate of nations and regions, as he unveils his 10-year plan for Britain\n\nWhat else was announced?\n\nIn response, Conservative leader Kemi Badenoch says the country needs \"a serious plan for today\" not \"10 years of tax rises\" - how have other parties reacted?\n\nBuckingham Palace says it's in discussions with the government over replacing the Lords. Its statement seems to show an unsettled mood - read our royal correspondent's take\n\nThere will also be a consultation on whether young children in England should have smartphones\n\nBurnham pledged free bus travel for 16 and 17-year-olds in England and a price cap for long-distance train fares - how much cheaper will journeys be?\n\nHe also announced a plan for dealing with \"failing\" water companies; more money for council homes; and a plan to make more AI chips in the UK\n\nEdited by Charlotte Hadfield\n\nKatie Williams Live reporter\n\nPrime Minister Andy Burnham unveiled his 10-year plan today, setting out a vision for a country that he says has been \"drifting for too long\".\n\nOne major announcement was a plan to scrap the House of Lords – we've got more on that in a separate post , including how Buckingham Palace has responded.\n\nOther measures include free bus travel for 16 and 17-year-olds in England, a pledge to bring failing water companies into public ownership and a £60bn investment in social and affordable housing over the next decade. Here's a rundown .\n\nBurnham's plan is an attempt to get his agenda through Whitehall, our political correspondent writes . He says the PM has clearly been careful to try to ensure the proposals do not lead to accusations of him breaking the 2024 Labour manifesto.\n\nMeanwhile, our economic correspondent says the 10-year plan contains some big economic ambitions but lacks detail .\n\nHere's how Westminster parties have reacted – from the Conservatives accusing Burnham of planning \"10 years of tax rises\", to the Lib Dems asking: \"Is that it?\"\n\nWe've also got a round-up of how voters have been reacting to the news.\n\nWe're now ending our live coverage but you can read more in our story.\n\nPolitical reaction has been pouring in throughout the day after Andy Burnham unveiled his 10-year plan.\n\nTory leader Kemi Badenoch has called Burnham's plan a \"Christmas wishlist\" and accused him of planning \"10 years of tax rises\".\n\nMeanwhile, Lib Dem leader Ed Davey says Burnham's plan will leave people feeling \"frustration\" rather than \"hope\". He says the country needs action now.\n\nReform UK leader Nigel Farage says the PM's plan avoids \"every tough crisis of the day\". He writes on X: \"From immigration to defence to AI, it fails to offer any serious solutions to the problems that matter most.\"\n\nSpeaking to the BBC earlier, Green Party leader Zack Polanski said he does not think the plan meets the moment. \"We need to take on power and excess wealth and sadly this plan does not go nearly far enough.\"\n\nConservative leader Kemi Badenoch has taken to X, calling it \"highly unusual for the Palace to seek public assurances about the implications of a Prime Minister’s announcement\".\n\nIt comes after the Palace issued a statement saying it is in discussion with the government over Andy Burnham's plan to scrap the House of Lords.\n\nBadenoch says Burnham should be \"mindful\" of his constitutional responsibilities as prime minister.\n\n\"If it ain’t broke, don’t fix it,\" she says, calling his plan \"half-baked\".\n\n\"Changes of this constitutional significance require careful thought and a clear understanding of the consequences, not Burnham bumbling,\" she says.\n\nEarlier today, Prime Minister Andy Burnham pledged to abolish Parliament's second chamber, the House of Lords, and replace it with a senate of nations and regions - here's everything you need to know:\n\nBurnham said he wants to legislate in this parliament to set up a senate to…"
   },
   {
    "id": "news:f9bde772213f6f47",
@@ -1110,19 +1228,6 @@
    }
   },
   {
-   "id": "news:55593e1f7bb01f49",
-   "type": "news",
-   "source": "Wired",
-   "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-   "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-   "published": "2026-12-17T11:45:00Z",
-   "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:a1d6a202cb3519e0",
    "type": "news",
    "source": "BBC World",
@@ -1135,7 +1240,7 @@
     "domain": "bbc.co.uk",
     "truncated": true
    },
-   "content": "17 December 2026, 11:20 GMT\n\nThe Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth.\n\nThe decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028, where she is the clear frontrunner.\n\nThe Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented.\n\nDuterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing.\n\nSara Duterte: The 'alpha' VP who picked a fight with Philippines' president\n\nThere is no appeal process for an impeachment under Philippine law.\n\nA vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress.\n\nThis has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over.\n\nArroyo then nominated a senator, Teofisto Guingona, to take over as vice-president.\n\nThursday's nail-biting session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte.\n\nFour voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention.\n\nFour other senators, all Duterte allies, were not allowed to vote.\n\nOne of them, Bato dela Rosa, was the police chief under Sara's father - former President Rodrigo Duterte. He is wanted by the International Criminal Court for its crimes against humanity trial which is under way, with Rodrigo Duterte the main accused.\n\nTwo other senators have been detained on anti-corruption charges while a fourth is overseas on a medical furlough. She is also wanted in connection with anti-corruption charges.\n\nSenators were asked to vote on the charge that Sara Duterte had failed to fully declare her wealth as required every year for state workers. Prosecutors said Duterte had misdeclared her net worth by millions of pesos over four years.\n\nThey cited the case of Delsa Flores, a court interpreter, who in 1997 was dismissed from her job for failure to declare 1,000 pesos ($15; £12) in her Statement of Assets Liabilities and Net Worth (SALN).\n\nThey said the same standard should apply to Duterte.\n\n\"No one is above the law,\" said Senator Vicente Sotto III, who voted \"guilty\".\n\n\"Four years. The pattern of behaviour is clear. It is not an honest mistake,\" said another senator who voted \"guilty\", Risa Hontiveros.\n\nSome of Duterte's allies who voted \"not guilty\" said convicting her would disenfranchise the 32 million voters who voted for her as vice-president in 2022 and those who wanted to vote for her as president in 2028.\n\n\"We may be depriving the Filipino people of the opportunity to choose a potential presidential candidate who has already declared her intent to run in the upcoming elections,\" said Senator Bong Go, a former assistant of the vice-president's father.\n\n\"Overturning the will of the people is the most serious act and responsibility this chamber can take. If this done we are telling possibly 32 million people that their voice is set aside,\" said Senator Camille Villar.\n\nThe biggest shock however, was the surprise decision by Pia Cayetano - seen as a staunch Duterte ally - to vote \"guilty\".\n\nThis decision was even referred to by Duterte's lawyer Michael Poa who said the vote was unexpected.\n\nDuterte herself has not commented on the verdict.\n\nPresident Ferdinand Marcos told reporters before the verdict that the conclusion of the impeachment trial would be one less distraction for government.\n\n\"Whatever the decision of the senator judges will be, it is good that we are…"
+   "content": "The Philippine Senate has voted to oust Vice-President Sara Duterte and ban her from holding public office as it found her guilty of amassing unexplained wealth.\n\nThe decision of the Senate impeachment court on Thursday deals a serious blow to Duterte's plans to run for president in 2028, where she is the clear frontrunner.\n\nThe Philippines is now entering uncharted political waters. Duterte is the first vice-president to be ousted after conviction in an impeachment trial and her case will test how processes in its aftermath are implemented.\n\nDuterte's lawyer told reporters he had not yet discussed next steps with the 48-year-old vice-president, who did not attend the verdict hearing.\n\nSara Duterte: The 'alpha' VP who picked a fight with Philippines' president\n\nThere is no appeal process for an impeachment under Philippine law.\n\nA vacancy in the vice-presidency is usually filled by the president, who nominates a replacement from among members of the Senate and the House of Representatives. The nominee must also be confirmed by both chambers of Congress.\n\nThis has happened before, in 2001, when Joseph Estrada's removal as president on corruption charges led to his vice-president Gloria Arroyo taking over.\n\nArroyo then nominated a senator, Teofisto Guingona, to take over as vice-president.\n\nThursday's nail-biting session saw 15 guilty votes cast, meeting the two-thirds threshold of the 20 senators present that was needed to convict Duterte.\n\nFour voted not guilty while one senator entered a \"mistrial\" vote - this was counted as an abstention.\n\nFour other senators, all Duterte allies, were not allowed to vote.\n\nOne of them, Bato dela Rosa, was the police chief under Sara's father - former President Rodrigo Duterte. He is wanted by the International Criminal Court for its crimes against humanity trial which is under way, with Rodrigo Duterte the main accused.\n\nTwo other senators have been detained on anti-corruption charges while a fourth is overseas on a medical furlough. She is also wanted in connection with anti-corruption charges.\n\nSenators were asked to vote on the charge that Sara Duterte had failed to fully declare her wealth as required every year for state workers. Prosecutors said Duterte had misdeclared her net worth by millions of pesos over four years.\n\nThey cited the case of Delsa Flores, a court interpreter, who in 1997 was dismissed from her job for failure to declare 1,000 pesos ($15; £12) in her Statement of Assets Liabilities and Net Worth (SALN).\n\nThey said the same standard should apply to Duterte.\n\n\"No one is above the law,\" said Senator Vicente Sotto III, who voted \"guilty\".\n\n\"Four years. The pattern of behaviour is clear. It is not an honest mistake,\" said another senator who voted \"guilty\", Risa Hontiveros.\n\nSome of Duterte's allies who voted \"not guilty\" said convicting her would disenfranchise the 32 million voters who voted for her as vice-president in 2022 and those who wanted to vote for her as president in 2028.\n\n\"We may be depriving the Filipino people of the opportunity to choose a potential presidential candidate who has already declared her intent to run in the upcoming elections,\" said Senator Bong Go, a former assistant of the vice-president's father.\n\n\"Overturning the will of the people is the most serious act and responsibility this chamber can take. If this done we are telling possibly 32 million people that their voice is set aside,\" said Senator Camille Villar.\n\nThe biggest shock however, was the surprise decision by Pia Cayetano - seen as a staunch Duterte ally - to vote \"guilty\".\n\nThis decision was even referred to by Duterte's lawyer Michael Poa who said the vote was unexpected.\n\nDuterte herself has not commented on the verdict.\n\nPresident Ferdinand Marcos told reporters before the verdict that the conclusion of the impeachment trial would be one less distraction for government.\n\n\"Whatever the decision of the senator judges will be, it is good that we are able to bring these…"
   },
   {
    "id": "news:c7baabd21432f5ed",
@@ -1174,19 +1279,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:e9c9618f1ddeb46a",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-   "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T10:12:48Z",
-   "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1229,19 +1321,6 @@
    }
   },
   {
-   "id": "news:1795adaad900e277",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-   "published": "2026-12-17T10:00:00Z",
-   "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:a0e6770ea85f3dee",
    "type": "news",
    "source": "Guardian World",
@@ -1265,21 +1344,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "story:50933214",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Sergey Brin's remaking of Google",
-   "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
-   "published": "2026-12-17T09:30:01Z",
-   "summary": "",
-   "meta": {
-    "points": 81,
-    "comments": 37,
-    "domain": "ft.com",
-    "hn": "https://news.ycombinator.com/item?id=50933214"
    }
   },
   {
@@ -1344,8 +1408,8 @@
    "published": "2026-12-17T04:44:07Z",
    "summary": "",
    "meta": {
-    "points": 223,
-    "comments": 53,
+    "points": 374,
+    "comments": 125,
     "domain": "thijs.net",
     "hn": "https://news.ycombinator.com/item?id=50930817",
     "truncated": false
@@ -1413,13 +1477,13 @@
    "published": "2026-12-17T00:17:40Z",
    "summary": "",
    "meta": {
-    "points": 166,
-    "comments": 102,
+    "points": 338,
+    "comments": 200,
     "domain": "seroundtable.com",
     "hn": "https://news.ycombinator.com/item?id=50928360",
     "truncated": true
    },
-   "content": "Home / Google News / Google SEO / Google Search Now Forcing Login After 30 Results - Breaking More Tools\n\nGoogle Search Now Forcing Login After 30 Results - Breaking More Tools\n\nDec 16, 2026 - 3:48 pm 9 — by Barry Schwartz\n\nBarry Schwartz / Executive Editor\n\nBarry Schwartz is the CEO of RustyBrick and a technologist, a New York Web service firm specializing in customized online technology that helps companies decrease costs and increase sales. Barry is also the founder of the Search Engine Roundtable and the News Editor of Search Engine Land . He is well known & respected for his expertise in the search marketing industry. He only provides consulting services to expert SEOs and also performs search marketing expert witness services. Barry graduated from the City University of New York and lives with his family in the NYC region. You can follow Barry on Twitter at @rustybrick or on LinkedIn and read his full bio over here . 39,863 Articles as barry.schwartz\n\nFiled Under Google Search Engine Optimization\n\nGoogle Search now requires users to sign in to their Google accounts to view results beyond page three of the search results. This is affecting SEO tools that track queries beyond page four (30 search results).\n\nYou can also try it yourself by going to Google.com, make sure you are signed out, do a search and click from page two, page three and then try to get to page four. Google will ask you to sign in to continue your search.\n\nHere is a GIF of it in action:\n\nHere is a screenshot of the continue to sign in button - \"Sign in to verify you're a human and see more results.\"\n\nSEO tools are coming out with statements about this and how it is impacting them.\n\nAccuranker wrote , \"Since December 16, 2026, Google shows a sign-in page to signed-out searchers who open results page 4 or later. Pages 1 to 3 still load, so a tool that reads Google signed out now sees the top 30 results and nothing past them. We fetch the top 30 every day and the full top 100 on a schedule that depends on your plan. While Google shows the wall, ranks 31 to 100 are copied in from the last time we fetched all 10 pages, so they get older each day. Your top 30 is fetched fresh every day. We will keep you updated on how we handle this moving forward.\"\n\nDataforSEO wrote , \"Requests targeting the first three pages remain unaffected. If your integration relies on search results beyond the third page, we recommend reviewing how your system processes SERP data to account for the currently available search depth.\"\n\nSemrush wrote , \"Position Tracking is working as normal. On paid plans, we're collecting the top 100 positions for your tracked keywords, just as we did before Google's change. Your projects are updating, and you don't need to do anything. Organic Research and Domain Analytics data updates are paused for today. The rankings and traffic you see there are from our last update yesterday (dec 15). Nothing is lost. The data just isn't refreshed yet.\"\n\nKeyword.com wrote , \"We now check the top 30 for every keyword as usual. Keywords that ranked below position 30 keep their last rank for now. They won’t drop to “not ranked” because of this change. We don’t have a fix yet. We’re testing ways to check rankings past position 30 reliably. We’re also looking at what we can offer customers who track the top 50 or top 100 if Google keeps asking people to sign in.\"\n\nNote, this does not impact the mobile version of Google Search.\n\nAs a reminder, SEO tools have been struggling recently with Google blocking scrapers . Back in July, Google started to test using goto redirects in the search results to better identify and block scrapers. I assume this was not directly aimed at Google tracking tools that SEOs use but rather the AI bots scraping its search results and Google's duel with SerpApi . Google has also recently been testing numerous ways to verify humans and higher rates than before - which is likely how Google is giving these scrapers a hard time. Let's not forget the…"
+   "content": "Home / Google News / Google SEO / Google Search Now Forcing Login After 30 Results - Breaking More Tools\n\nGoogle Search Now Forcing Login After 30 Results - Breaking More Tools\n\nDec 16, 2026 - 3:48 pm 10 — by Barry Schwartz\n\nBarry Schwartz / Executive Editor\n\nBarry Schwartz is the CEO of RustyBrick and a technologist, a New York Web service firm specializing in customized online technology that helps companies decrease costs and increase sales. Barry is also the founder of the Search Engine Roundtable and the News Editor of Search Engine Land . He is well known & respected for his expertise in the search marketing industry. He only provides consulting services to expert SEOs and also performs search marketing expert witness services. Barry graduated from the City University of New York and lives with his family in the NYC region. You can follow Barry on Twitter at @rustybrick or on LinkedIn and read his full bio over here . 39,863 Articles as barry.schwartz\n\nFiled Under Google Search Engine Optimization\n\nGoogle Search now requires users to sign in to their Google accounts to view results beyond page three of the search results. This is affecting SEO tools that track queries beyond page four (30 search results).\n\nYou can also try it yourself by going to Google.com, make sure you are signed out, do a search and click from page two, page three and then try to get to page four. Google will ask you to sign in to continue your search.\n\nHere is a GIF of it in action:\n\nHere is a screenshot of the continue to sign in button - \"Sign in to verify you're a human and see more results.\"\n\nSEO tools are coming out with statements about this and how it is impacting them.\n\nAccuranker wrote , \"Since December 16, 2026, Google shows a sign-in page to signed-out searchers who open results page 4 or later. Pages 1 to 3 still load, so a tool that reads Google signed out now sees the top 30 results and nothing past them. We fetch the top 30 every day and the full top 100 on a schedule that depends on your plan. While Google shows the wall, ranks 31 to 100 are copied in from the last time we fetched all 10 pages, so they get older each day. Your top 30 is fetched fresh every day. We will keep you updated on how we handle this moving forward.\"\n\nDataforSEO wrote , \"Requests targeting the first three pages remain unaffected. If your integration relies on search results beyond the third page, we recommend reviewing how your system processes SERP data to account for the currently available search depth.\"\n\nSemrush wrote , \"Position Tracking is working as normal. On paid plans, we're collecting the top 100 positions for your tracked keywords, just as we did before Google's change. Your projects are updating, and you don't need to do anything. Organic Research and Domain Analytics data updates are paused for today. The rankings and traffic you see there are from our last update yesterday (dec 15). Nothing is lost. The data just isn't refreshed yet.\"\n\nKeyword.com wrote , \"We now check the top 30 for every keyword as usual. Keywords that ranked below position 30 keep their last rank for now. They won’t drop to “not ranked” because of this change. We don’t have a fix yet. We’re testing ways to check rankings past position 30 reliably. We’re also looking at what we can offer customers who track the top 50 or top 100 if Google keeps asking people to sign in.\"\n\nNote, this does not impact the mobile version of Google Search.\n\nAs a reminder, SEO tools have been struggling recently with Google blocking scrapers . Back in July, Google started to test using goto redirects in the search results to better identify and block scrapers. I assume this was not directly aimed at Google tracking tools that SEOs use but rather the AI bots scraping its search results and Google's duel with SerpApi . Google has also recently been testing numerous ways to verify humans and higher rates than before - which is likely how Google is giving these scrapers a hard time. Let's not forget…"
   },
   {
    "id": "video:j2OwxOGwadU",
@@ -1436,21 +1500,6 @@
    }
   },
   {
-   "id": "news:cefe6658d2053027",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-16T21:15:58Z",
-   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.\n\nThe penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998. The previous record settlement came last summer against TikTok .\n\nGoogle also said it would allow schools to use a version of its search engine that does not have AI features and parents would be able to turn off those features in their children's accounts at home.\n\nChristopher Mufarrige, director of the FTC's Bureau of Consumer Protection, called the settlement historic.\n\nMufarrige said Google \"had pushed\" its AI tools and features onto children. He accused the company of embedding those tools so completely into its widely used search engine that they became impossible for parents to disable.\n\n\"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies,\" he said.\n\nWhen Google announced changes to its AI tools for schools last month, it said schools that banned AI would no longer be able to use its search engine.\n\nThe announcement prompted an outcry from some schools and parents, as well as Google employees. The Los Angeles Unified School District, one of the largest in the US, had already restricted the use of AI in its schools.\n\nInside Google, roughly 1,000 workers last month signed a petition urging the company to give schools the ability to use its search tools without having to accept AI features.\n\n\"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students,\" Chris Phillips, Google's vice-president and general manager for education, said on Wednesday.\n\nSchools and families around the world will be able to disable certain AI features in Google Search \"in the coming months\", the company said.\n\nSchool administrators and parents will have a choice between the current default version of Google Search and a version that omits Google's newer AI Overviews, AI Mode and Lens features.\n\nA mock-up provided by the company shows that the more restricted version will closely resemble Google's search engine from just a few years ago.\n\nSince OpenAI released its AI chatbot ChatGPT at the end of 2022, major tech companies have been in an industry-wide race to develop new AI tools and models.\n\nAt Google, that means users are given AI-generated summaries at the top of search results, or they can choose AI Mode, which provides conversational answers to their queries. Lens is Google's AI-powered visual search tool.\n\nGoogle's AI chatbot, Gemini, is now widely available and a standard part of its new devices, including its smartphones and tablets.\n\n\"As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom,\" Phillips added.\n\nAs AI technology becomes increasingly capable of processing vast amounts of information and interacting with people in human-like ways, users, companies and policymakers have had to confront new risks and dangers.\n\nYoung users have reportedly turned to AI chatbots while experiencing thoughts of harming themselves and others. AI tools are also increasingly used to complete schoolwork, even as many express concerns , external about possibly hurting critical thinking skills.\n\nArtificial intelligence"
-  },
-  {
    "id": "video:gDui2Yjezmo",
    "type": "video",
    "source": "Fireship",
@@ -1463,23 +1512,6 @@
     "channel": "Fireship",
     "views": null
    }
-  },
-  {
-   "id": "story:50926093",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Evolving a Coding Font for Astigmatism",
-   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-   "published": "2026-12-16T21:03:11Z",
-   "summary": "",
-   "meta": {
-    "points": 131,
-    "comments": 44,
-    "domain": "healeycodes.com",
-    "hn": "https://news.ycombinator.com/item?id=50926093",
-    "truncated": true
-   },
-   "content": "I evolved a coding font to help with my astigmatism. It's called Astigmo and it has 538 glyphs and bold/italic support. It's a personal font that I made just for me. But if you have vertical astigmatism you might like it too. It's focused on legibility and easy-to-distinguish confusables like il1I and 0Oo .\n\nOne of my favorite working positions is by a sofa, on my side, with my laptop rotated, and my knee up on the sofa. But this means I can't wear my glasses and so after working for a while my eyes get tired because I have mild astigmatism. I'm too embarrassed to show you a photo of what this looks like so here's an accurate representation.\n\nAstigmatism is when your eye's cornea (or lens) isn't evenly curved, so light gets stretched in one direction. Depending on the axis, you get vertical streaking around lights, horizontal smearing, or a diagonal kinda distortion.\n\nMy astigmatism is mostly vertical and so it blurs incoming characters like below.\n\nEvery character that I see (without glasses) is (roughly) blurred like that streak. And the easier a character is to read through that blur, the less work/strain I need to put in. So with this project I'm chasing a more comfortable time at the computer screen when I'm on the floor.\n\nIn order to evolve a font into something that's (theoretically) optimal for my eyes, I needed a model of the distortion that happens between my screen and my brain.\n\nSo I came up with a kind of blur streak that is a short line at some angle that's near vertical (the angle gets a bit of randomization added to it, it's not fixed).\n\nThis streak is the \"blur model\" that all the different fonts I generated were scored through. Font strokes that run along the smear (vertical) fare better than strokes that go against it (horizontal).\n\nSo the horizontal bar of an H gets lost but the two vertical bars are easier for me to make out.\n\nIn order to evolve a thing, you need to define what you're evolving for . Like the metrics you want to reward. So for me it's mostly legibility. Can a reader program name each character through the blur. And for the source text I used code from my own repos.\n\nThe penalties that I chose are things like: not looking like a real character, stray specks, odd holes, or it being too faint to see.\n\nA font is good if both my simulated eye can easily read it and that it has some essential \"font-ness\".\n\nRather than reading single characters in isolation, we actually need to read the middle character of 3 characters. This is because my eye smears parts of neighboring characters into each other. The l in il1 gets muddied by the i and 1 next to it.\n\nSo a strip of 3 characters is blurred and the reader attempts to name the middle character. A quarter of the neighbors are spaces so that starting/ending characters are covered too.\n\nThe \"reader\" I've been referring to is a small neural network. Here's an example of how a common strip of characters like [i] is scored across two fonts. The font I evolved, Astigmo, vs. JetBrains Mono.\n\nThis neural network has a very important job because it controls how the font's characters evolve. It was trained on 465 real fonts with each example set like a 3-letter strip, with my simulated blur applied (random angle + strength), at small pixel sizes (12, 16, 24px) with the label as the middle character.\n\nThis small image network guesses at the character, gets told the right answer, and then nudges its numbers to be less wrong on the next attempt. After many rounds of this, it knows what separates i and 1 and l after my blur is applied. And then the font grows from these hidden rules.\n\nSo the neural network understands how characters are generally drawn, as seen through my blur, which is why it rewards distinct, letter-like shapes. But it's hard to also encode my taste and so it was perfectly happy with e.g. a strange looking d that I had to fix outside of the loop.\n\nPen Strokes Create Fonts\n\nIt was cool to build up more of an understanding about the building blocks…"
   },
   {
    "id": "news:0f0c0fb8ebca91a4",
@@ -1586,8 +1618,8 @@
    "published": "2026-12-16T18:53:47Z",
    "summary": "",
    "meta": {
-    "points": 1213,
-    "comments": 254,
+    "points": 1719,
+    "comments": 345,
     "domain": "xkcd.com",
     "hn": "https://news.ycombinator.com/item?id=50924121",
     "truncated": false
@@ -1765,7 +1797,7 @@
    "id": "news:46bea58caf21c0be",
    "type": "news",
    "source": "Guardian Tech",
-   "title": "They were laid off in the AI boom. But they’re still betting on tech",
+   "title": "Tech is booming. Its laid-off workers are scrambling",
    "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
    "published": "2026-12-16T17:00:49Z",
    "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too…",
@@ -1839,19 +1871,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:255ea578dc5411c5",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Meta launches changes for teens in US following $18bn settlement",
-   "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-16T13:31:55Z",
-   "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1999,19 +2018,6 @@
    "meta": {
     "channel": "Fireship",
     "views": null
-   }
-  },
-  {
-   "id": "news:9a4f97b986fa3d65",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-   "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-   "published": "2026-12-14T13:33:39Z",
-   "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -2311,57 +2317,73 @@
  ],
  "clusters": [
   {
-   "id": "cluster:7f2636e74d",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "published": "2026-12-17T21:20:29Z",
+   "id": "cluster:8a3c45c5d4",
+   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "published": "2026-12-17T22:09:22Z",
    "outlets": [
-    "Al Jazeera",
+    "Ars Technica",
     "BBC",
+    "NPR",
     "Wired"
    ],
-   "lead": "news:e223a2c59c34ad6a",
-   "summary": "US Commerce Secretary Howard Lutnick has rejected blame for the smuggling of advanced AI chips to China and denied being weak on national security during a fiery congressional hearing in which he faced calls to resign.",
+   "lead": "news:ed078a1cffb0ba64",
+   "summary": "TikTok fined $2 billion by EU over 'addictive' design European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
    "sources": [
     {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-17T21:20:29Z"
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "published": "2026-12-17T22:09:22Z"
     },
     {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-     "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-     "published": "2026-12-17T20:21:47Z"
+     "source": "Ars Technica",
+     "outlet": "Ars Technica",
+     "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+     "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+     "published": "2026-12-17T18:46:25Z"
+    },
+    {
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T14:03:48Z"
     },
     {
      "source": "Wired",
      "outlet": "Wired",
-     "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-     "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-     "published": "2026-12-17T19:36:49Z"
+     "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+     "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+     "published": "2026-12-17T13:10:27Z"
     }
    ]
   },
   {
-   "id": "cluster:1b859ad6ca",
-   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-   "published": "2026-12-17T20:26:51Z",
+   "id": "cluster:5870bda153",
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "published": "2026-12-17T23:57:19Z",
    "outlets": [
     "Al Jazeera",
+    "BBC",
     "NPR"
    ],
-   "lead": "news:bc79711edb59829b",
-   "summary": "The United States Senate has joined the House of Representatives in voting to override US President Donald Trump’s last-minute veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein.",
+   "lead": "news:dc30265060b8295b",
+   "summary": "The US Congress has overridden Donald Trump's veto of a bill forcing the release of more files related to the late sex offender Jeffrey Epstein, in a rare bipartisan rebuke of the president.",
    "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T23:57:19Z"
+    },
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-     "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-     "published": "2026-12-17T20:26:51Z"
+     "title": "Trump blasts Congress for overriding his Epstein files bill",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+     "published": "2026-12-17T22:16:29Z"
     },
     {
      "source": "NPR News",
@@ -2369,6 +2391,60 @@
      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
      "published": "2026-12-17T19:04:18Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:a97b3d4e87",
+   "title": "New climate fund approves first tranche of $84m for five countries",
+   "published": "2026-12-17T23:59:52Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:90f8a3264671e7b7",
+   "summary": "The world’s dedicated new fund for climate-related loss and damage has approved its first funding tranche of $83.6m for five developing countries, in a move campaigners say falls far short of what is needed.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "New climate fund approves first tranche of $84m for five countries",
+     "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+     "published": "2026-12-17T23:59:52Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Five countries first to receive cash from UN loss and damage climate fund",
+     "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T16:38:34Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:7f2636e74d",
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "published": "2026-12-17T23:22:33Z",
+   "outlets": [
+    "BBC",
+    "Wired"
+   ],
+   "lead": "news:e223a2c59c34ad6a",
+   "summary": "The US commerce secretary has rejected blame over the smuggling of advanced AI chips into China during a fiery hearing in which he faced calls to resign.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T23:22:33Z"
+    },
+    {
+     "source": "Wired",
+     "outlet": "Wired",
+     "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+     "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+     "published": "2026-12-17T19:36:49Z"
     }
    ]
   },
@@ -2450,33 +2526,6 @@
      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
      "published": "2026-12-17T10:22:33Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:36c92e1cec",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "published": "2026-12-16T21:15:58Z",
-   "outlets": [
-    "BBC",
-    "The Guardian"
-   ],
-   "lead": "news:cefe6658d2053027",
-   "summary": "Google will pay a record $1bn (£784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent.",
-   "sources": [
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-16T21:15:58Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-     "published": "2026-12-16T19:09:31Z"
     }
    ]
   }
