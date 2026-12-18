@@ -1,27 +1,27 @@
 {
- "generatedAt": "2026-12-18T17:43:39Z",
+ "generatedAt": "2026-12-18T21:59:24Z",
  "count": 168,
  "byType": {
   "news": 110,
-  "video": 16,
   "story": 12,
+  "video": 16,
   "paper": 18,
   "podcast": 12
  },
  "bySource": {
-  "Ars Technica": 10,
-  "Guardian World": 10,
-  "Fireship": 4,
-  "Al Jazeera": 10,
-  "TechCrunch": 10,
-  "Hacker News": 12,
-  "BBC Tech": 10,
   "BBC World": 10,
+  "Al Jazeera": 10,
+  "Ars Technica": 10,
+  "TechCrunch": 10,
+  "Guardian World": 10,
+  "Hacker News": 12,
+  "The Verge": 10,
+  "BBC Tech": 10,
+  "Fireship": 4,
   "Wired": 10,
   "NPR News": 10,
-  "The Verge": 10,
-  "MIT Tech Review": 10,
   "Guardian Tech": 10,
+  "MIT Tech Review": 10,
   "arXiv cs.CL": 2,
   "arXiv cs.AI": 10,
   "arXiv cs.CR": 6,
@@ -37,6 +37,472 @@
  },
  "errors": [],
  "items": [
+  {
+   "id": "news:8aa683f14604d7f4",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T21:45:15Z",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:9dd06c66806b0bd5",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+   "published": "2026-12-18T21:38:49Z",
+   "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:43485ef74eb8e13f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+   "published": "2026-12-18T21:34:12Z",
+   "summary": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years\n\nThe UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon. The mission’s mandate expires at the end of December with a phased withdrawal continuing throughout 2027.\n\nPublished On 18 Dec 2026 18 Dec 2026"
+  },
+  {
+   "id": "news:3b13a38a961dafc6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+   "published": "2026-12-18T21:29:35Z",
+   "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9be027b41b6398be",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T21:18:24Z",
+   "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:1292f17b6fc78a65",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+   "published": "2026-12-18T21:06:44Z",
+   "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:298b0845f3bc0f99",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+   "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+   "published": "2026-12-18T20:53:31Z",
+   "summary": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:89e6da27de6d7eae",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "State Department takes systems offline amid cybersecurity investigation",
+   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+   "published": "2026-12-18T20:48:59Z",
+   "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:d62a01499d2c9a79",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published": "2026-12-18T20:48:26Z",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:0a2ed5945fe89ec9",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+   "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+   "published": "2026-12-18T20:48:02Z",
+   "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:7ea787618eb3c182",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+   "published": "2026-12-18T20:47:45Z",
+   "summary": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f6f00189aaa40e5f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+   "published": "2026-12-18T20:47:38Z",
+   "summary": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:085f03d9c529f464",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T20:23:54Z",
+   "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:fabf862cd5d84067",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "How tricky will it be to scrap the House of Lords?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+   "published": "2026-12-18T20:08:53Z",
+   "summary": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d8f639cf46578e45",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+   "published": "2026-12-18T20:06:49Z",
+   "summary": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:5e68c4bcf6576599",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+   "published": "2026-12-18T20:06:26Z",
+   "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:8b4b8e84eae0a416",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+   "published": "2026-12-18T20:06:01Z",
+   "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:6e7e70787de1a9ce",
+   "type": "news",
+   "source": "BBC World",
+   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T19:57:35Z",
+   "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:50956530",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "published": "2026-12-18T19:57:18Z",
+   "summary": "",
+   "meta": {
+    "points": 100,
+    "comments": 34,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50956530",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nRepository files navigation\n\nMistral 5 Nano (95B) on one RTX 3090. With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K. At 32K, decode went from 67.63 to 79.33 tok/s (+17.3%).\n\nWith Q6_K, I got 1,605 tok/s on 4K of mixed prose, or 2.55 s of prefill. The demo below shows v1.\n\nRun on Windows | See the benchmarks | Check output quality | Try Colab G4\n\nWatch the terminal demo\n\nRebuild llama.cpp with the v1.1 patch . Put the Q8_0-MXFP4 target and MTP-2 draft under q8_trunk_mxfp4 and mtp_quant in your weights directory.\n\n$launcher = ' .\\release_bundle\\run_nemochonk_3090_108tps.ps1 ' & $launcher - BinDir ' .\\bin ' - ModelRoot ' E:\\models\\nemochonk-nano '\n\nThe launcher defaults to Q8_0-MXFP4 at 16K on 127.0.0.1:8080 . For the optional Q6_K-MXFP4 speed tier, put its GGUF in q6k_trunk_mxfp4 and add -Q6K . It edged out Q8_0 at 16K decode but trailed at 32K.\n\nG4 setup guide | Notebook\n\nThe notebook targets a 96 GB RTX PRO 6000 Blackwell. The benchmarks below ran on the 3090.\n\nI used one RTX 3090, a Ryzen 9 9950X3D2, 64 GB DDR5 and Windows 11. The base was llama.cpp #35028 at 80ca635e13fe0baadbb82861e5937b0400ce7ba2 .\n\nv1.1 vs v1, Q8_0-MXFP4, MTP-2 on. The matrix repeats code and prose in numbered [Record NNNN] blocks. In a separate 2C test , Q6_K read 4,096 tokens of mixed prose at 1,605.17 tok/s cold and 1,591.32 warm . The prompt cycles 12 paragraphs. Cold means the first prose pass on a running server. The 2.55 s measures prompt processing, a proxy for TTFT.\n\nI took the median of three runs after the needle check, with 128 tokens out and prompt caching off.\n\nCapacity / input tokens\n\nPrefill tok/s, v1 to v1.1\n\nDecode tok/s, v1 to v1.1\n\n72.42 to 79.39 (+9.6%)\n\n67.63 to 79.33 (+17.3%)\n\nI retried Q6_K at 32K with a smaller expert cache to stay under the 22.0 GiB PDH cap. The first run stopped before timing.\n\nShort prompt. Each run generated 256 tokens for the same Python task, merging overlapping intervals. The final configuration reached 3.32x cold and 3.55x warm against stock's cold result.\n\nStock static offload\n\nCompact GDP3 and expert cache\n\nQ4_K_M draft with MTP-2\n\nchonk.cpp with Q3Kout-Q2Kexp, MTP-2, rollback and GPU argmax\n\nOther workloads. The 4k test used a repeated passage. The code edit used a separate prompt and the concurrency test measured total throughput across requests.\n\nWhat the rate counts\n\nMedian decode across three runs, excluding prefill\n\nWarm decode with ngram-mod and MTP-2\n\n8 simultaneous requests\n\nTotal tokens divided by elapsed time, 128 per request\n\nStock and prefetch | Q4_K_M runs | Final runs and other workloads\n\nWikiText-2 mean KLD vs BF16-MXFP4 was 0.00211 for Q8_0 and 0.00475 for Q6_K over 32 chunks of 512 tokens.\n\nToken SHA-256 hashes matched bit for bit in 2C selective prefill (4/4) and 3A-4 target argmax (4/4). The matrix lacks output hashes for 11/12 configurations. 12/12 50%-depth needle substring checks passed. The one saved excerpt included extra text.\n\nThe 49.72 GiB Q8_0 model keeps 44.6 GiB of MXFP4 experts in pinned system RAM. Windows counts it as shared memory. The launcher sizes the GPU expert cache to fit available memory.\n\nThe router picks experts before the mixer finishes. A CUDA stream fetches missing weights over PCIe while the mixer and shared feed-forward network run. Prefetch raised decode from 62.95 to 69.64 tok/s at the same 85.24% cache hit rate in v1. When the model rejects draft tokens, chonk.cpp rolls back the recurrent state in place.\n\nCPU sharing at 0.15 and 0.25 cost 8.7 and 9.2 warm tok/s against 0.00 without drafting. Moving Q4_K_M draft experts to the CPU cost 6.0 cold tok/s.\n\nThe 32K draft head dropped acceptance from 69.48% to 58.55%. MXFP4 reuse cost 1.5 warm tok/s.\n\nThe fastest decode setup read 4,096 input tokens at 576 tok/s. A separate run without drafts reached 1,618 tok/s with -ub 8192 .\n\nApply the full v1.1 patch once to a clean llama.cpp checkout at 80ca635e13fe0baadbb82861e5937b0400ce7ba2 with…"
+  },
+  {
+   "id": "news:8156e0e03f1c5f2a",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T19:55:02Z",
+   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:a95324b6d9b102e0",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Serbia raises death toll from arms factory explosions to 16 people",
+   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+   "published": "2026-12-18T19:47:42Z",
+   "summary": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:bd91b46a2a118e79",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Foxfire is the key to this wooden necklace's green glow",
+   "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+   "published": "2026-12-18T19:40:03Z",
+   "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:ff226f55783bd130",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+   "published": "2026-12-18T19:29:10Z",
+   "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:17cdd019e530e24a",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "published": "2026-12-18T19:23:13Z",
+   "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:6260688a86a69b0f",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T19:09:26Z",
+   "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:b600dea6435c5afa",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+   "published": "2026-12-18T19:01:12Z",
+   "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:50955630",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "M 7.1 – East of Hokkaido, Japan",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "published": "2026-12-18T18:48:12Z",
+   "summary": "",
+   "meta": {
+    "points": 129,
+    "comments": 22,
+    "domain": "earthquake.usgs.gov",
+    "hn": "https://news.ycombinator.com/item?id=50955630",
+    "truncated": false
+   },
+   "content": "The Earthquake Event Page application supports most recent browsers, view supported browsers . Or, try our Real-time Notifications, Feeds, and Web Services ."
+  },
+  {
+   "id": "news:9e2add8012de2a90",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+   "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+   "published": "2026-12-18T18:41:54Z",
+   "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "story:50955223",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "published": "2026-12-18T18:20:59Z",
+   "summary": "",
+   "meta": {
+    "points": 245,
+    "comments": 54,
+    "domain": "therecord.media",
+    "hn": "https://news.ycombinator.com/item?id=50955223",
+    "truncated": true
+   },
+   "content": "British tax agency was hacked and never told 8.5 million people their data was stolen\n\nHis Majesty’s Revenue and Customs (HMRC) — the British tax agency — knew about a nearly six-year-old flaw in one of its servers and decided not to fix it. Five months later, hackers exploited the flaw to steal the names and addresses of 8.5 million people who still have not been informed about the breach.\n\nThe Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.\n\nAccording to the reprimand, HMRC only learned of the vulnerability in its systems in March 2023. At the time, it judged the risk “acceptable” because it had planned to imminently migrate out of the data center where the vulnerable server sat.\n\nHowever, the imminent migration deadline slipped and later that year hackers used the vulnerability to break into HMRC’s servers, without the agency detecting the intrusion.\n\nIn January 2024, three months after the attackers’ last recorded activity in HMRC’s systems, Britain’s National Cyber Security Centre alerted HMRC to the breach.\n\nAs of publication, HMRC has still not told the 8.5 million people affected that their data was compromised.\n\nIn a statement issued in response to the reprimand, HMRC’s Permanent Secretary John-Paul Marks said the agency accepts the ICO’s findings “in full.”\n\n“We accept the ICO’s findings and recognise the seriousness of this incident we reported in 2024. Customers do not need to contact us,” said Marks.\n\n“No customer accounts were accessed, and we’ve found no evidence of financial loss to taxpayers. We’ve fixed the issues identified by the ICO, strengthened our security checks and monitoring, and are replacing older technology with more modern systems.”\n\nHMRC’s own breach report, quoted in the reprimand, warned that those affected “could become the target to subsequent phishing attacks” and that their details “could be sold on the dark web for other criminals to use.”\n\nThe WebLogic bug was reported to HMRC by a third party in March 2023. The agency’s own patch policy, established two months earlier, required high-risk fixes to be applied within 30 days.\n\nBy the government’s own Cyber Essentials standard, which the regulator called the minimum for organizations of all sizes, high-risk vulnerabilities need to be patched within 14 days.\n\nHMRC told the ICO that patching the aging system “required a high degree of planning” and could have disrupted critical customer-facing services. The ICO found the risk to the personal data held on the system should have “outweighed the burden and associated costs” of patching it.\n\nAfter compromising HMRC’s systems, the attackers extracted data “on multiple occasions” according to the reprimand, and remained active in the tax man’s networks until at least October 25, 2023.\n\nHMRC said the attacker also attempted to exploit a second unpatched vulnerability, CVE-2020-2555 , to gain further access to its network although it said this attempt failed.\n\nAccording to the reprimand, HMRC had neither scanned the affected systems for vulnerabilities nor conducted penetration tests before the hackers broke in. It eventually began patching the systems in February 2024 and did not finish until December that year.\n\nThe ICO concluded that the breach “could have been avoided” and found that HMRC had violated Britain’s data protection legislation from its entry into force in 2018 until 2024.\n\nThe stolen data came from HMRC call center records and includes callers’ names, addresses and the dates and times they contacted the agency.\n\nThe regulator did not find that HMRC had been required to notify those affected. It acknowledged, however, that without notification people “may therefore have been unable to properly attribute any harm” to the breach. The absence of complaints, it said, did not establish an absence of harm.\n\nThe regulator…"
+  },
+  {
+   "id": "news:172f78a57eee363c",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-18T18:08:57Z",
+   "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "18 December 2026, 14:00 GMT\n\nIO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios.\n\nHakan Abrak, chief executive of the Danish studio, told the BBC it had been a \"great honour\" to work on the first game and that the team were \"very excited\" to work on the sequel.\n\n007 First Light starred Patrick Gibson as a young James Bond in a standalone origin story. It was a hit, selling five million copies since its launch in May.\n\nAbrak said the studio \"would love\" to have the actor return and he hoped to have \"crazier and more spectacular\" action set pieces in the new game - which will be another original story.\n\n007 First Light was nominated for game of the year at this year's Game Awards - though it lost out to Grand Theft Auto 6.\n\nThe announcement of a sequel will be good news for Bond fans, who previously had to wait 14 years for a new game in the series following 2012's 007 Legends.\n\nIts developer IO Interactive is well-known to gamers as the creator of the stealth-action video game franchise Hitman.\n\nThe series sees players take the role of the genetically engineered assassin Agent 47 as he carries out contract hits around the world, often with a lot of options as to how they take out their targets.\n\nElements of First Light replicated that freedom, but the game was much more story-driven and linear than Hitman.\n\nAbrak suggested those lines may blur slightly with the sequel, suggesting the new 007 game could potentially have \"even more freedom that still wears true to the brand and the style of Bond\".\n\n\"Maybe we can even look at some structural things where you choose not only which route, but which mission to take before another one, stuff like that,\" he said.\n\nHe said the story would be a \"continuation\" from First Light in \"many ways\".\n\n\"We're not looking at changing it to a standalone story that has no connection to the first one,\" he said.\n\nThe news comes around a month after the announcement of a new big screen Bond in actor Robert Pattinson.\n\nBut Abrak said the game and the film franchise would remain \"two different things\", suggesting there was no danger of the video game Bond being replaced.\n\nHe gave no release date for the sequel, but said he hoped development time would be \"much shorter\" than with 007 First Light, which took roughly seven years to make.\n\n\"It's a balance between doing it justice and giving it the time to cook in the oven to be really, really good - but we also want to get this out to fans as soon as possible,\" he said.\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here .\n\nNew James Bond game shows more vulnerable side to iconic British spy"
+  },
+  {
+   "id": "story:50955002",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "published": "2026-12-18T18:06:01Z",
+   "summary": "",
+   "meta": {
+    "points": 644,
+    "comments": 207,
+    "domain": "project-elyx.github.io",
+    "hn": "https://news.ycombinator.com/item?id=50955002",
+    "truncated": false
+   },
+   "content": "☠ Torrent Swarm Triage\n\nLive health dashboard for Anna's Archive torrent swarm.\n\nLast Scrape: loading… ago · — torrents\n\nHow to help save the archive\n\nFind a torrent below marked dead or critical that fits your available disk space\n\nClick copy to grab its magnet link\n\nPaste the magnet link into your torrent client (qBittorrent, Transmission, Deluge, etc.)\n\nKeep seeding. Every seeder matters\n\nWant to refresh the data? Clone the repo , run python3 scrape_swarm.py , and submit a PR with the updated JSON.\n\nHow much space can you give? We'll pick the most critical torrents that fit.\n\nLoading torrent data…\n\nATor: Helping to preserve humanity's library, one torrent at a time. Seeding formula: (seeders + 0.1 × leechers) × size_fraction + random(0, 2) from Anna's Archive torrent page. Tool: github.com/Project-ELYX/ATor · Data: Anna's Archive combined torrent catalog (Dec 10 2026 baseline), rolling updates."
+  },
+  {
+   "id": "story:50954980",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "url": "https://github.com/emberian/swarmholler",
+   "published": "2026-12-18T18:04:36Z",
+   "summary": "",
+   "meta": {
+    "points": 137,
+    "comments": 7,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50954980",
+    "truncated": false
+   },
+   "content": "Open more actions menu\n\ntest_import_bundle.py\n\ntest_mirror_manifests.py\n\ntest_scimag_fetch.py\n\nRepository files navigation\n\nSwarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.\n\nWhen you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\n\nOn macOS or Linux you’ll need Python 3.11+ with SQLite FTS5 and curl. You can fetch an open-access paper before building any indexes.\n\ngit clone https://github.com/emberian/swarmholler.git cd swarmholler ./swarmholler --doi 10.21105/joss.00024\n\nThat asks OpenAlex where to find the corner.py paper and saves a PDF in downloads/ .\n\nTo try offline search, build the starter catalog. Our first build put 11.86 million records in a 1.71 GiB SQLite file. Allow about 11 GiB free during the build, including 4.5 GB of metadata downloaded over HTTPS.\n\npython3 -m venv .venv .venv/bin/python -m pip install duckdb==2.0.1 .venv/bin/python fetch.py .venv/bin/python build.py ./swarmholler --author ' Le Guin ' --title darkness ./swarmholler --open\n\nAt this point you can unplug the network and keep searching. The starter catalog combines a Z-Library snapshot through August 2022 with Project Gutenberg. DuckDB reads the Parquet files during import. SQLite FTS5 handles search.\n\nWhy does a 200 kB paper need a 639 MB download?\n\nTake this BMJ paper about swallowed coins . The SciMag index maps its DOI to record 44,768,452 and an MD5. The PDF is 200,751 bytes. It lives in libgen.scimag44768000-44768999.zip , a 639,239,745-byte ZIP inside a torrent covering 100,000 paper IDs.\n\nSwarmholler checks the torrent manifest against the archived infohash, requests the one ZIP, then checks the PDFs inside against the expected MD5. It keeps the matching PDF and discards the ZIP. That’s a lot of bandwidth for a paper that fits on a floppy.\n\nOther collections have one file per book. Some use a hash as the filename. Others use a numeric ID. The two LibGen fiction collections share 945 torrent filenames. Each of those names refers to two different torrents. That’s why the resolver cares which collection a record came from.\n\nA catalog hit can outlive every seed. The hash tells you whether you got the expected bytes. It can’t make somebody come online.\n\nHow much should I download?\n\nSearch Anna’s February 2026 snapshot without building an index\n\nOptional online search via Scry . Requires a key and sends your query to Scry.\n\nAdd LibGen, Sci-Hub DOI lookups and book-to-torrent mappings\n\nSelected tables from Anna’s export , about 1.73 GiB compressed\n\nSearch the original book and journal indexes locally\n\nImport one shard at a time . The 24 compressed shards take about 260 GB. Leave room for the SQLite indexes too.\n\nAdd arXiv, IACR ePrint or SciMag\n\nInspect a manifest or retrieve a file\n\nDownload commands and privacy notes\n\nOpen Local index coverage in the browser or run python3 inventory.py to see what’s actually on your machine. The collections overlap. Adding up their row counts will give you an impressively wrong answer.\n\nSwarmholler is an independent project unaffiliated with Anna’s Archive.\n\nSearch Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI."
+  },
+  {
+   "id": "news:964c096dc9832df6",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "published": "2026-12-18T17:59:32Z",
+   "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:e38a815c5bdde1dc",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+   "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+   "published": "2026-12-18T17:45:32Z",
+   "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
   {
    "id": "news:e54c613aa544f195",
    "type": "news",
@@ -67,7 +533,7 @@
    "id": "video:I0wufgGa6VI",
    "type": "video",
    "source": "Fireship",
-   "title": "A 1973 decision will send millions of computers back to 1901...",
+   "title": "Computers have 11 years left to learn how to count...",
    "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
    "published": "2026-12-18T17:06:49Z",
    "summary": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship On January 19th, 2038, a few hundred million 32-bit computers will run out of seconds and reset to 1901, so here's how a decision made at Bell…",
@@ -75,19 +541,6 @@
    "meta": {
     "channel": "Fireship",
     "views": null
-   }
-  },
-  {
-   "id": "news:829567675061c946",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Belgian forgery investigators seize thousands of artworks",
-   "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-   "published": "2026-12-18T17:04:16Z",
-   "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -132,45 +585,6 @@
    }
   },
   {
-   "id": "news:1639ceaac5da85a1",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Shootout in Glenville: Uncovered",
-   "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-   "published": "2026-12-18T17:00:00Z",
-   "summary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:1f248807333f817a",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-   "published": "2026-12-18T16:35:11Z",
-   "summary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:38586b41c234f6ad",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-   "published": "2026-12-18T16:34:30Z",
-   "summary": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:a733323c217d5fdd",
    "type": "news",
    "source": "Ars Technica",
@@ -192,8 +606,8 @@
    "published": "2026-12-18T16:33:12Z",
    "summary": "",
    "meta": {
-    "points": 213,
-    "comments": 166,
+    "points": 500,
+    "comments": 427,
     "domain": "blog.google",
     "hn": "https://news.ycombinator.com/item?id=50953587",
     "truncated": true
@@ -227,19 +641,6 @@
    }
   },
   {
-   "id": "news:e7a81b8dc9ffffe7",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Russian strike sets wooden Ukrainian church ablaze",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-   "published": "2026-12-18T16:17:39Z",
-   "summary": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:50953345",
    "type": "story",
    "source": "Hacker News",
@@ -248,8 +649,8 @@
    "published": "2026-12-18T16:15:01Z",
    "summary": "",
    "meta": {
-    "points": 194,
-    "comments": 133,
+    "points": 466,
+    "comments": 322,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=50953345",
     "truncated": true
@@ -265,8 +666,8 @@
    "published": "2026-12-18T16:04:39Z",
    "summary": "",
    "meta": {
-    "points": 178,
-    "comments": 59,
+    "points": 344,
+    "comments": 155,
     "domain": "openai.com",
     "hn": "https://news.ycombinator.com/item?id=50953208",
     "truncated": true
@@ -339,45 +740,6 @@
    }
   },
   {
-   "id": "news:b2a5a9355f3ccb28",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-   "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-   "published": "2026-12-18T15:47:52Z",
-   "summary": "Is one-handed use obsolete?",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:e8be4f9c7638ec1a",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Argentine lawmaker tears UK flag during Falklands debate",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
-   "published": "2026-12-18T15:38:16Z",
-   "summary": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:6061ca44aee511cc",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-   "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
-   "published": "2026-12-18T15:33:47Z",
-   "summary": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:d21591f39f33b038",
    "type": "news",
    "source": "NPR News",
@@ -426,61 +788,37 @@
    "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything…",
    "meta": {
     "outlet": "The Verge",
-    "domain": "theverge.com",
-    "truncated": false
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:50952346",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "published": "2026-12-18T14:57:47Z",
+   "summary": "",
+   "meta": {
+    "points": 135,
+    "comments": 34,
+    "domain": "developers.googleblog.com",
+    "hn": "https://news.ycombinator.com/item?id=50952346",
+    "truncated": true
    },
-   "content": "007 First Light is getting a sequel\n\nDetails are slim, but it’s in development.\n\nDec 18, 2026, 3:18 PM UTC\n\nis an entertainment editor covering streaming, virtual worlds, and every single Pokémon video game. Andrew joined The Verge in 2012, writing over 4,000 stories.\n\nHitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren’t many details available yet, but the studio says it’s making a follow-up to 007 First Light , and that development is currently underway. While we don’t know anything about the story or gameplay of the new game, the developer notes that it plans to “expand on everything players loved about Bond’s first adventure.”\n\nThe news comes at what could be a transformative time for the 007 franchise. While First Light rejuvenated the video game aspect of James Bond, a new era of the films is also underway. Dune director Denis Villeneuve is helming the next movie, and Robert Pattinson will be taking on the role of Bond . This will be the first 007 feature since Amazon took over ownership of the franchise .\n\n“IO Interactive has been an outstanding partner and a true custodian of James Bond in video games. 007 First Light is proof of that,” Amazon MGM Studios VP Michelle Rothman said in a statement. “Players have embraced this game in a way that speaks to just how faithfully IOI captured the spirit of Bond, and we couldn’t be prouder of what we’ve accomplished together. The best is yet to come, and we’re excited for fans to experience the next chapter.”\n\nWhile we wait for the sequel, the original First Light still has one more launch ahead of it: After some delays, the game is finally making its way to the Switch 2 on March 18th .\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine\n\nTesla spent 2026 quietly quitting the car business\n\nChatGPT’s Skydive is a wild vision of the AI computer future\n\nGoogle is limiting Search results for users who aren’t signed in\n\nThe Snap Specs are a disaster\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nMore in Entertainment\n\nThe first live-action Zelda movie footage is coming next week\n\nSilksong’s first expansion feels like a grand pirate adventure\n\nNetflix will stream the World Cup in 2030 and 2034\n\nThese are the best Switch 2 controllers for every type of player\n\nSpotify will let you stream your own uploaded music and podcast files anywhere\n\nGTA VI had the biggest game launch in US history\n\nThe first live-action Zelda movie footage is coming next week\n\nAndrew Webster 2:21 PM UTC\n\nSilksong’s first expansion feels like a grand pirate adventure\n\nJay Peters 2:00 PM UTC\n\nNetflix will stream the World Cup in 2030 and 2034\n\nThese are the best Switch 2 controllers for every type of player\n\nCameron Faulkner Dec 17\n\nSpotify will let you stream your own uploaded music and podcast files anywhere\n\nStevie Bonifield Dec 17\n\nGTA VI had the biggest game launch in US history\n\nAndrew Webster Dec 17\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nThe Snap Specs are a disaster\n\nRivian thinks it can shrink Tesla’s self-driving lead — here’s how\n\nSilksong’s first expansion feels like a grand pirate adventure\n\nIn 2026, we asked what TVs were really doing with our data\n\nPeople are going viral turning GPT-6.3 Astra into a surveillance machine"
+   "content": "Run Gemma 4 faster on desktop with new LiteRT accelerators\n\nMarissa Ikonomidis Staff Software Engineer\n\nJingjiang Li Staff Software Engineer\n\nMatt Kreileder Software Engineer\n\nGoogle AI Edge’s cross-platform on-device inference runtime, LiteRT , already runs Gemma 4 on desktops and laptops, across Windows, macOS, and Linux. Out of the box, it leverages our open-source backends: XNNPACK for CPU and ML Drift for GPU. Now, LiteRT is even faster, with new GPU and Neural Processing Unit (NPU) backends built with our silicon collaborators. Developers building desktop AI apps can now run Gemma 4 models up to 1.6x faster , and with far less energy on NPUs. Running inference directly on users' desktops and laptops enables apps to run LLMs offline, respond with low latency, reduce per-token cloud costs, and keep sensitive data on-device.\n\nToday, we are highlighting three new, optimized desktop accelerator backends available through our portable LiteRT API, with no vendor-specific rewrites or manual engine builds required by developers:\n\nNVIDIA TensorRT RTX: Run long-context local code generation with Gemma 4 26B-A4B on NVIDIA RTX GPUs. At 64k context on an NVIDIA GeForce RTX 5080, LiteRT runs prefill 1.6x faster and decode 1.4x faster than llama.cpp, while supporting up to 256k context execution.\n\nApple Core AI: Run a portable Gemma 4 E2B model on the Apple Neural Engine for document summarization, finishing 1.5x faster with 13.2x less energy than LiteRT's GPU on MacBook Pro with M4 Pro.\n\nOpenVINO™ toolkit: Run Gemma 4 12B on the Intel® NPU on Intel® Core™ Ultra Series 3 processors for offline voice rewrites and long-context workflows, achieving ~1.3x faster decode at roughly half the SoC decode energy per token compared to LiteRT's performance on the integrated GPU using ML Drift's WebGPU backend on an Intel® Core™ Ultra 9 Processor 386H.\n\nBelow, we explain how each integration works under the hood, share hardware benchmarks, and show how to try each backend with real-world Gemma 4 demos, quickstart guides, and pre-converted models on Hugging Face .\n\nAccelerating long-context inference on NVIDIA RTX GPUs with TensorRT RTX\n\nEquipped with native NVIDIA RTX GPU acceleration via TensorRT RTX on Windows and Linux, LiteRT delivers faster long-context inference on open-weight models like Gemma 4 26B-A4B . This results in prefill and decode to be 1.6x faster and 1.4x faster, respectively, compared to other solutions like llama.cpp at 64k context on an NVIDIA GeForce RTX 5080. Running Gemma 4 26B-A4B locally at these speeds helps support offline coding loops, reduce per-token cloud costs, and keep proprietary code on-device so you can reserve cloud calls for heavier reasoning.\n\nCo-engineered with NVIDIA, the TensorRT RTX backend keeps your code and models portable across NVIDIA RTX GPUs without requiring manual model compilation or custom NVIDIA CUDA code. On the first load, TensorRT RTX 1.7 just-in-time (JIT) compiles and caches compiled models (aka TensorRT engines) tuned to the user's GPU. Using its weight-stripped compiled subgraphs and CUDA virtual memory support, LiteRT shares one weight store across compiled models for faster compilation and a smaller disk and memory footprint. For long-context Mixture-of-Experts (MoE) models, LiteRT adds its own CUDA kernels for quantized math, MoE routing, and attention to the TensorRT RTX compiled models as plugins, alongside TensorRT RTX's native graph fusions and CUDA graphs, for faster kernel execution and lower per-token overhead.\n\nIn warm-cache runs on an NVIDIA GeForce RTX 5080, a 64k-context prompt prefills at 7,157 tokens/s, cutting the time to first token by over 40% from 15.1 seconds on llama.cpp to 9.0 seconds, while decode climbs by 48% from 108.2 to 159.8 tokens/s. The backend also supports 256k context on this 16 GB VRAM card. Because expert weights take ~11.6 GB, LiteRT keeps KV caches in VRAM and streams overflow weights over CUDA host-mapped memory with a single configuration…"
   },
   {
-   "id": "news:8aa683f14604d7f4",
+   "id": "news:c6dacd8825f07aea",
    "type": "news",
-   "source": "BBC World",
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T15:16:26Z",
-   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "source": "Guardian Tech",
+   "title": "Anthropic paid UK staff £1.2m on average last year",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+   "published": "2026-12-18T14:57:29Z",
+   "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the…",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:fcb37647b0754c99",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-   "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
-   "published": "2026-12-18T14:55:45Z",
-   "summary": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:0bdfc87fce4d4d66",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Marseille ordered to play European games in empty stadium over fan violence",
-   "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
-   "published": "2026-12-18T14:49:06Z",
-   "summary": "French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:caad8053de5de2d1",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
-   "published": "2026-12-18T14:46:22Z",
-   "summary": "Al Jazeera tracks growth of Israeli weapons factories overseas.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -544,13 +882,13 @@
    "published": "2026-12-18T14:18:32Z",
    "summary": "",
    "meta": {
-    "points": 84,
-    "comments": 45,
+    "points": 207,
+    "comments": 101,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=50951802",
     "truncated": true
    },
-   "content": "The Future of libjpeg-turbo #959\n\nlibjpeg-turbo Admin started this conversation in User Discussion/Support\n\nThe Future of libjpeg-turbo #959\n\nDec 17, 2026 · 2 comments\n\nThere was an error while loading. Please reload this page .\n\nI won't mince words. The future of libjpeg-turbo is very uncertain.\n\nAI has increased the pace of bug reports by at least 10x. I will grant that the false positive rate is a lot lower than it used to be, so LLMs are getting better. However, the issues they are finding are incredibly pedantic and unlikely to be encountered by real-world applications. AI has created an arms race for security research, as well as a perverse incentive to find issues in ubiquitous open source software such as libjpeg-turbo. Security researchers want to be the first to report such an issue, and they often seem to care more about receiving prominent credit than about the health of the project they are reporting against. (Open source projects have traditionally not credited bug reporting, in part because it creates that perverse incentive.) Thus, the field of security research has expanded to practically anyone who can write an AI prompt, and it has become much more difficult for open source project maintainers to separate the wheat from the chaff. (I've had to shut down public access to our pull request and security advisory systems because of AI spam.)\n\nAI has made it possible to find and report bugs at superhuman speed, but it still takes the same or a greater amount of human effort to do due diligence on those reports. (It often takes more effort to process an AI-generated bug report, because LLMs tend to beat 15 dead horses over 5 pages before finally reaching the point.) I want libjpeg-turbo to be bug-free, but the reality is that I now have to field 5 years' worth of bug reports in a matter of months. It has completely overwhelmed the General Fund to the point that I have had to contribute 300 hours of unfunded labor in the last 6 months, most of it toward bug fixes or doing due diligence on false positives. Assuming current levels of individual and corporate sponsorship, and assuming I translate donations into hours at a meager rate, the General Fund replenishes at a rate of about 25 hours/month, so do the math. I was 200 hours in the hole as of the 3.2.1 release in late October. 6 weeks later, I'm putting out yet another bug-fix release, even though the normal release cycle is 3 months, and I'm now 300 hours in the hole.\n\nI can't use AI to speed up my workflow, because:\n\nLLM code \"borrowing\" absolutely does occur, and I have seen it first-hand.\n\nThere are few code bases from which an LLM can \"learn\" how to write JPEG algorithms. If it doesn't learn from our code base, then the odds are good that it learned from a code base that is license-incompatible with ours. It is impossible to know whether such code \"borrowing\" occurred or the source from which the code was \"borrowed\", so it is impossible to do due diligence on AI-generated code.\n\nInternational copyright law is currently a hot mess with regard to AI-generated code.\n\nWhether such code is even copyrightable/licensable depends on how and where on the globe it was generated. Addressing this will probably require a new copyright treaty.\n\nI simply don't have the budget for subscriptions to AI tools (e.g. Claude) that might reduce my workload in a meaningful way.\n\nI also strongly suspect that those tools will become more expensive once the market starts pricing in the actual cost of data centers.\n\nThe hell of it is that AI is also killing our project from the funded development direction. Companies that previously would have paid for my labor to implement a feature upstream are now willing to maintain a downstream AI-generated fork that is good enough for them, so the intrinsic value of the time and experience necessary to make that feature good enough for the whole world is now approximately zero. A lot of the pedantic bugs that AI has discovered have been in recent…"
+   "content": "The Future of libjpeg-turbo #959\n\nlibjpeg-turbo Admin started this conversation in User Discussion/Support\n\nThe Future of libjpeg-turbo #959\n\nDec 17, 2026 · 4 comments · 1 reply\n\nThere was an error while loading. Please reload this page .\n\nI won't mince words. The future of libjpeg-turbo is very uncertain.\n\nAI has increased the pace of bug reports by at least 10x. I will grant that the false positive rate is a lot lower than it used to be, so LLMs are getting better. However, the issues they are finding are incredibly pedantic and unlikely to be encountered by real-world applications. AI has created an arms race for security research, as well as a perverse incentive to find issues in ubiquitous open source software such as libjpeg-turbo. Security researchers want to be the first to report such an issue, and they often seem to care more about receiving prominent credit than about the health of the project they are reporting against. (Open source projects have traditionally not credited bug reporting, in part because it creates that perverse incentive.) Thus, the field of security research has expanded to practically anyone who can write an AI prompt, and it has become much more difficult for open source project maintainers to separate the wheat from the chaff. (I've had to shut down public access to our pull request and security advisory systems because of AI spam.)\n\nAI has made it possible to find and report bugs at superhuman speed, but it still takes the same or a greater amount of human effort to do due diligence on those reports. (It often takes more effort to process an AI-generated bug report, because LLMs tend to beat 15 dead horses over 5 pages before finally reaching the point.) I want libjpeg-turbo to be bug-free, but the reality is that I now have to field 5 years' worth of bug reports in a matter of months. It has completely overwhelmed the General Fund to the point that I have had to contribute 300 hours of unfunded labor in the last 6 months, most of it toward bug fixes or doing due diligence on false positives. Assuming current levels of individual and corporate sponsorship, and assuming I translate donations into hours at a meager rate, the General Fund replenishes at a rate of about 25 hours/month, so do the math. I was 200 hours in the hole as of the 3.2.1 release in late October. 6 weeks later, I'm putting out yet another bug-fix release, even though the normal release cycle is 3 months, and I'm now 300 hours in the hole.\n\nI can't use AI to speed up my workflow, because:\n\nLLM code \"borrowing\" absolutely does occur, and I have seen it first-hand.\n\nThere are few code bases from which an LLM can \"learn\" how to write JPEG algorithms. If it doesn't learn from our code base, then the odds are good that it learned from a code base that is license-incompatible with ours. It is impossible to know whether such code \"borrowing\" occurred or the source from which the code was \"borrowed\", so it is impossible to do due diligence on AI-generated code.\n\nInternational copyright law is currently a hot mess with regard to AI-generated code.\n\nWhether such code is even copyrightable/licensable depends on how and where on the globe it was generated. Addressing this will probably require a new copyright treaty.\n\nI simply don't have the budget for subscriptions to AI tools (e.g. Claude) that might reduce my workload in a meaningful way.\n\nI also strongly suspect that those tools will become more expensive once the market starts pricing in the actual cost of data centers.\n\nThe hell of it is that AI is also killing our project from the funded development direction. Companies that previously would have paid for my labor to implement a feature upstream are now willing to maintain a downstream AI-generated fork that is good enough for them, so the intrinsic value of the time and experience necessary to make that feature good enough for the whole world is now approximately zero. A lot of the pedantic bugs that AI has discovered have been…"
   },
   {
    "id": "news:f32d97a58e6094f7",
@@ -579,23 +917,6 @@
    }
   },
   {
-   "id": "story:50951711",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Contabo got pwned. How bad is it? They'd like to know too",
-   "url": "https://chalmovsky.com/posts/contabo",
-   "published": "2026-12-18T14:10:45Z",
-   "summary": "",
-   "meta": {
-    "points": 201,
-    "comments": 44,
-    "domain": "chalmovsky.com",
-    "hn": "https://news.ycombinator.com/item?id=50951711",
-    "truncated": true
-   },
-   "content": "Contabo got pwned. How bad is it? They'd like to know too\n\nContabo is a small indie hosting company from Munich, with only 450,000 servers on four continents. In 2022, a majority of it was bought by KKR , a small indie private equity firm with only hundreds of billions of dollars. So let's not be too hard on them.\n\nThis week I got an email from the Contabo Security & Incident Response Team. Two of my servers \"belong to a group with an elevated risk profile.\" Somebody broke into Contabo in November, and about my servers they write:\n\nWe cannot rule out that the unauthorized party was able to access them. Based on our investigation so far, we have no evidence that that data was altered, copied, or deleted.\n\nLet me translate this from Incident Response into English: we have no fucking clue, we are totally clueless about what the fuck happened.\n\nAnd look at the dates. They noticed the break-in on 14 November. They told me that my servers might be affected on 17 December. THIRTY-THREE DAYS. ARE YOU CRAZY? Somebody may have been walking around in my servers, and you let me know in time for Christmas?\n\nThe same email says: \"Attacks on hosting infrastructure are becoming faster and more automated, so we did not limit ourselves to a formal investigation, but immediately took action.\"\n\nImmediately! The nerve to write this...\n\nThe first email came on 17 November and it's about a \"potential security incident,\" and then the second sentence says \"we have detected an unauthorized access to our systems.\" So what's potential about it?\n\nSome of the highlights: \"external incident response specialists,\" \"enable multi-factor authentication,\" and \"always change default passwords.\"\n\nIt says that \"Contabo operations continue as usual.\" Remember this sentence, we'll need it in a minute.\n\nWe kindly ask for your understanding as we currently may not be able to answer individual inquiries regarding this situation.\n\nThere's a difference between being professional and appearing professional. Most companies manage at least the latter. Contabo is dogshit at both.\n\n[Resolved] or is it?\n\nThe break-in lasted from 13 November 15:29 to 14 November 11:28.\n\nContabo promised daily updates on the incident page . Three of those say: \"There are no new findings to report at this stage.\"\n\nOn 20 November they emailed the customers whose servers were at higher risk, and everybody else was told: \"If you did not receive any email: we have no indication that your server is affected.\" They hadn't emailed me about my servers.\n\nOn 26 November they announced that the forensic investigation was complete, and put the updates \"on hold.\"\n\nThree weeks later I got another email:\n\nThrough this work, we identified an additional access path that the unauthorized party may have used.\n\nWhat path? Open since when? Could somebody read my disks from the outside, without ever logging in? They don't say. The public incident page doesn't mention an additional path at all. It says that some more customers \"were directly contacted by email.\" And the title of that page, today, still has this word in it: [Resolved] .\n\nWhile checking the servers I noticed that my Contabo Object Storage is dead.\n\nMy key worked on 13 November at 02:31 UTC. The next night: InvalidAccessKeyId . The breach started in between. Coincidence? Did they kill the key? I don't know. Did somebody else? Who the fuck knows? Nobody told me anything. Contabo operations continue as usual.\n\nMy app's backups went to the same storage, so they're also fucked. Thirty-five nights in a row. (It wasn't anything of high importance.)\n\nNow behold the new and improved and wonderful control panel. Storage status: \"Ready.\" Click on it and this ugly red banner shows up:\n\nWe were unable to perform the request (403). Please retry or contact the support.\n\nAnd under this error a little drawing of an empty box:\n\nNo buckets in your storage yet. Create your first bucket to start storing objects.\n\nMY FIRST BUCKET... I HAD SIX, YOU MORONS!!! Where are they?!…"
-  },
-  {
    "id": "news:a97388f708b59a6c",
    "type": "news",
    "source": "NPR News",
@@ -606,19 +927,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:172f78a57eee363c",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "007 will return - James Bond game sequel revealed to be in the works",
-   "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T14:00:56Z",
-   "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -633,23 +941,6 @@
     "outlet": "The Verge",
     "domain": "theverge.com"
    }
-  },
-  {
-   "id": "story:50951237",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Long Live Anna's Archive",
-   "url": "https://murugappan.com/long-live-annas-archive/",
-   "published": "2026-12-18T13:33:32Z",
-   "summary": "",
-   "meta": {
-    "points": 713,
-    "comments": 202,
-    "domain": "murugappan.com",
-    "hn": "https://news.ycombinator.com/item?id=50951237",
-    "truncated": false
-   },
-   "content": "Long Live Anna's Archive\n\nIt's been a while since I wrote something here, but this recent development warrants a break from my break. I am fuming with anger, and I know I am not alone.\n\nAnna's Archive, the biggest public library in recorded human history gets taken down indefinitely. This website has been at the top of my bookmarks for at least 3 years now. And the takedown, we're told, is an anti-piracy measure which led to the creators being locked out of their servers.\n\nIn contrast to this, Anthropic got away with a slap on the wrist for the outright evil project Panama in the lead up to its blockbuster, two trillion dollar IPO. If you aren't familiar with Project Panama , the AI giant purchased millions of rare books, scanned their pages to train Claude, leaving them with sliced spines, making the books completely unfit for reuse or archival.\n\nTL:DR because this is just a long rant post. Fuck anti-piracy laws that care more about curbing public access than regulating AI companies committing worse crimes.\n\nIn my lifetime, I have been a writer, a filmmaker, a musician, and an artist. I have a handful of friends from each of these disciplines. Every single one of us despise \"frontier AI labs\" training on our work for their profit. We don't get credit, royalty, or even the satisfaction of having impacted another human life. But as far as anti-piracy warriors are concerned, that's all well and good and fine, because AI-led piracy is for the greater good of the economy, whatever the hell that's supposed to mean.\n\nAsk any writer, musician, game developer or filmmaker you know. We really, really don't mind our work being pirated by our fellow humans. Sure, I'd love it if you can buy a physical copy of my book or game or song. I will get a fraction of a fraction of a dollar as a result of your contribution. After the labels, the publishers, the promoters, the distributors, and the streaming services all get a bite of the apple... I do get the unique privilege of using my bottom teeth to scrape the remains on the apple's core, after all.\n\nThat said, as a consumer, if you can't or don't want to buy my work, that's fine. Here, have it for free. If you've ever emailed the author of a research paper or a journalist whose work was behind a paywall... you know what I'm talking about. The odds of getting the full text back in your inbox is nearly 100%, save for some rounding errors.\n\nBooks are cheaper than a lot of luxuries in life, it's true. Just as true, though, is that there more than half the world's population finds books, too, to be a luxury. I am not going to splurge on a hardcover when I can't make rent for the month or buy milk for the week. I have been that person. The kind of person whose life was beyond enriched by Anna's Archive.\n\nNow don't get me wrong. I am a cardholding member of my city's local library, and I donate most books that I \"legitimately\" buy to the library or sell them half-price at the used book store I frequent. But I will not rest until every single person in the world has access to every single book that's been written. I know I am not alone on this.\n\nThe movement behind Anna's Archive is bigger than the website. To quote the top comment on the Reddit thread, from the ashes shall a phoenix rise.\n\nLong live Anna's Archive!\n\nAww, would you look at that!\n\nYou made it to the end of this page. And for that, you deserve a cookie.\n\nI joke, of course. I neither have the money nor inclination to advertise my work so blatantly. That said, if you enjoy my writing, please consider:\n\na. Joining my mailing list.\n\nb. Buying me a coffee. c. Emailing me. d. Contacting me through other means."
   },
   {
    "id": "news:42986ae64e409d9a",
@@ -730,34 +1021,6 @@
    }
   },
   {
-   "id": "news:5c279173a7a102b1",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Eight people die as floods hit Tanzania's main city",
-   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T12:34:50Z",
-   "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:50950472",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: Should HN have its own /meet page?",
-   "url": "https://news.ycombinator.com/item?id=50950472",
-   "published": "2026-12-18T12:25:18Z",
-   "summary": "",
-   "meta": {
-    "points": 202,
-    "comments": 98,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=50950472"
-   }
-  },
-  {
    "id": "news:af581b936312678b",
    "type": "news",
    "source": "NPR News",
@@ -768,19 +1031,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:41ba6ab6a94e8e29",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-   "published": "2026-12-18T12:00:01Z",
-   "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
    }
   },
   {
@@ -834,36 +1084,6 @@
     "outlet": "Wired",
     "domain": "wired.com"
    }
-  },
-  {
-   "id": "news:c6b4a138bbca7c6d",
-   "type": "news",
-   "source": "The Verge",
-   "title": "TP-Link changed its name to Arqorem in the US",
-   "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-   "published": "2026-12-18T11:55:56Z",
-   "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "story:50950000",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "IP address retention by ISPs approved in Germany",
-   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-   "published": "2026-12-18T11:30:32Z",
-   "summary": "",
-   "meta": {
-    "points": 376,
-    "comments": 282,
-    "domain": "bundestag.de",
-    "hn": "https://news.ycombinator.com/item?id=50950000",
-    "truncated": true
-   },
-   "content": "Einführung einer IP-Adressspeicherung beraten\n\nDer Bundestag hat sich Mittwoch, 24. Juni 2026, mit der IP -Adressspeicherung befasst. Eine entsprechende Einführung sieht ein Gesetzentwurf der Bundesregierung ( 21/6581 (Dokument, öffnet ein neues Fenster) , 21/7154 (Dokument, öffnet ein neues Fenster) ) vor, der zugleich auf eine „Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren“ abzielt. Die Vorlage wurde im Anschluss an die Ausschüsse überwiesen. Die Federführung liegt beim Ausschuss für Recht und Verbraucherschutz.\n\nGesetzentwurf der Bundesregierung\n\nDem Entwurf nach sollen Internetzugangsdiensteanbieter verpflichtet werden, für drei Monate die von ihnen an Endkunden vergebenen IP -Adressen zu speichern, um den Strafverfolgungsbehörden und anderen berechtigten Stellen die zuverlässige Identifikation eines Anschlussinhabers anhand einer IP -Adresse zu ermöglichen. Damit könnten die Behörden „ein Instrument nutzen, das es ihnen erlaubt, dem häufig einzigen, aber nahezu immer effizientesten Ermittlungsansatz zu folgen“, schreibt die Bundesregierung dazu in der Vorlage.\n\nDaneben soll mit dem Gesetzentwurf im Bereich der Strafverfolgung und der Gefahrenabwehr durch die Bundespolizei für Verkehrsdaten das Instrument der Sicherungsanordnung geschaffen werden. „Damit können diese Behörden die Sicherung von Verkehrsdaten veranlassen, sofern und solange die rechtlichen oder tatsächlichen Voraussetzungen einer Datenerhebung noch nicht vorliegen“, führt die Bundesregierung ferner aus. Des Weiteren soll der Strafverfolgungspraxis mit dem Gesetzentwurf wieder ermöglicht werden, bei Straftaten von erheblicher Bedeutung eine Funkzellenabfrage vorzunehmen.\n\nStellungnahme des Bundesrates\n\nDer Bundesrat begrüßt den Gesetzentwurf in seiner Stellungnahme als „wesentlichen Beitrag zur inneren Sicherheit“. Zugleich plädiert er unter anderem dafür, die sogenannte erste Tür der vorgesehenen Sicherungsanordnung auch für die Gefahrenabwehrbehörden sowie die Verfassungsschutzbehörden der Länder zu öffnen.\n\nZur Begründung verweist die Länderkammer darauf, dass der Gesetzgeber „nach dem Bild einer Doppeltür sowohl für die Übermittlung der Daten durch die Anbieter von Telekommunikationsdiensten als auch für den Abruf dieser Daten durch die Behörden jeweils Rechtsgrundlagen schaffen“ müsse. Bislang sehe der Entwurf die Übermittlungsbefugnis als erste Tür bei der Sicherungsanordnung nur strafprozessual und zum Zwecke der Gefahrenabwehr ausschließlich für Übermittlungen an das Bundeskriminalamt sowie die Bundespolizei vor. Zur Gefahrenabwehr und insbesondere zur Verhütung von Straftaten seien indes in erster Linie die Länder zuständig.\n\nGegenäußerung der Bundesregierung\n\nIn der Bundesregierung findet laut ihrer Gegenäußerung ( 21/7154 (Dokument, öffnet ein neues Fenster) ) der Vorschlag einer Öffnungsklausel auch in Bezug auf Sicherungsanordnungen der Verfassungsschutzbehörden der Länder keine Zustimmung. Auch der Gesetzentwurf sehe keine Befugnis zur entsprechenden Datenverarbeitung in Bezug auf Sicherungsanordnungen von Nachrichtendiensten des Bundes vor, schreibt die Bundesregierung in der Gegenäußerung.\n\n„Im Übrigen – also in Bezug auf die Ermöglichung von Sicherungsanordnungen durch die Länderpolizeien – wird die Bundesregierung den Vorschlag des Bundesrates prüfen“, heißt es dazu ferner. (sto/eis/16.07.2026)\n\nSachverständige uneins bei geplanter IP-Adressspeicherung\n\nZeit: Mittwoch, 7. Oktober 2026, 11.30 bis 13.30 Uhr Ort: Berlin, Paul-Löbe-Haus, Sitzungssaal 2.600\n\nDie von der Bundesregierung geplante Einführung einer IP -Adressspeicherung wird von Sachverständigen höchst unterschiedlich bewertet. Das wurde am Mittwoch, 7. Oktober 2026, bei einer öffentlichen Anhörung des Rechtsausschusses zum Gesetzentwurf „zur Einführung einer IP-Adressspeicherung und Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren“ ( 21/6581 (Dokument, öffnet ein neues Fenster) , 21/7154 (Dokument, öffnet ein neues Fenster) )…"
   },
   {
    "id": "news:7c122a197cd7dbad",
@@ -931,19 +1151,6 @@
    }
   },
   {
-   "id": "news:c3cdadf830709e11",
-   "type": "news",
-   "source": "Wired",
-   "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-   "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
-   "published": "2026-12-18T11:00:00Z",
-   "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:c4be057011c7db3a",
    "type": "news",
    "source": "Wired",
@@ -951,6 +1158,19 @@
    "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
    "published": "2026-12-18T11:00:00Z",
    "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:c3cdadf830709e11",
+   "type": "news",
+   "source": "Wired",
+   "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
+   "url": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
+   "published": "2026-12-18T11:00:00Z",
+   "summary": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
@@ -1017,26 +1237,13 @@
    "published": "2026-12-18T08:44:07Z",
    "summary": "",
    "meta": {
-    "points": 344,
-    "comments": 141,
+    "points": 432,
+    "comments": 165,
     "domain": "hamel.dev",
     "hn": "https://news.ycombinator.com/item?id=50948647",
     "truncated": true
    },
    "content": "Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published:\n\nThe above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbitrary weights. 1 We’ve seen endless takes on social media proclaiming one model as the industry “winner” based on this measure. Many engineers and executives we know chose models primarily based on these scores, akin to persuasive statistics .\n\nYet researchers keep finding serious flaws in popular benchmarks:\n\nAfter doing a systematic study of popular benchmarks, Eugene Yan , MTS @ Anthropic, said :\n\n“some of the most cited public benchmarks are bad, and I don’t know what do do about it. From the ~20 evals i dug into, there are issues like impossible tasks, grader errors, penalizing / not rewarding models for care (e.g., refactoring, verification), etc. this is frustrating because users rely on these benchmark results to make decisions, and they may not have the time to understand if the benchmark is noisy or saturated or just plain bad…”\n\nIn his NeurIPS 2026 keynote on evals , Eugene highlighted how supplying unstated requirements on Terminal-Bench 4 raised the same model from 63% to 89%, and how running LiveMCPBench 23 times with the same agent and judge swung scores from 58% to 77%. 2\n\nIn Learnings from Auditing Public Evaluations , Florian Brand found material issues with AutomationBench and OfficeQA Pro v2, such as the benchmark forcing models to work with prose descriptions of tools vs. a JSON schema, and several problems with graders rejecting correct answers. 3 Upon fixing these, Florian found that these benchmarks became immediately saturated. 4\n\nIn SWE-bench Multimodal v2 is not Multimodal , Sankalp Shubham found that removing images from the multimodal benchmark barely changed the scores, proving that the benchmark is not measuring multimodal capabilities at all.\n\nIn this talk , Vik Paruchuri discusses issues with popular OCR benchmarks like ParseBench, olmOCR, and OmniDocBench. He finds many examples of graders failing correct answers, grading for format (Markdown vs. HTML) rather than content, and overfitting to the benchmark with post-processing that has nothing to do with OCR quality.\n\nThese studies highlight a pattern of issues including bugs in the grader, environment, harness, and answer keys. 5 Even though these issues are known by benchmark creators, it doesn’t prevent the results from flawed versions from being used. Epoch AI audits public AI benchmarks and curates previously discovered issues in a central place. Here are some popular benchmarks they’ve reviewed:\n\nAgents' Last Exam v1.1\n\nBerkeley Function Calling Leaderboard (BFCL) v4\n\nHealthBench Professional\n\nTerminal-Bench 4.0.0\n\nHumanity's Last Exam\n\nNo matching benchmarks.\n\nSource: Epoch AI Benchmark Reviews (Nov 27, 2026; methodology ). Excludes entries marked Not enough info .\n\nAI Benchmarks and Perverse Incentives\n\nBenchmarks are indispensable for advancing AI research. 6 Our concern here is different: using public benchmarks in lieu of product evals to make business decisions.\n\nUnlike traditional ML benchmarks such as ImageNet , today’s AI benchmarks carry new risks:\n\nThey are consumed at face value by the general public, who lack the expertise to scrutinize them.\n\nThere is a growing industrial-benchmark complex , where benchmark creators sell services, data, and loss analysis associated with their benchmarks. 7 Individual tasks sell for as much as $10,000 apiece, with quarterly lab contracts routinely hitting seven figures. 8\n\nBenchmark components like the data, graders, environments, etc. are often entirely AI-generated. It is hard for humans to keep pace and verify them. In our experience, material issues with benchmarks can be found with only a cursory glance at the traces, which…"
-  },
-  {
-   "id": "news:055b7bf3dca6eae6",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T08:22:27Z",
-   "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
   },
   {
    "id": "news:0d8a13b42e0ec049",
@@ -1049,19 +1256,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:44c4ca3c60109878",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T07:48:21Z",
-   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1078,19 +1272,6 @@
    }
   },
   {
-   "id": "news:b24424d7cadfedfd",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-   "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T07:05:36Z",
-   "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:50947421",
    "type": "story",
    "source": "Hacker News",
@@ -1099,30 +1280,13 @@
    "published": "2026-12-18T05:40:48Z",
    "summary": "",
    "meta": {
-    "points": 526,
-    "comments": 146,
+    "points": 639,
+    "comments": 168,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=50947421",
     "truncated": true
    },
    "content": "Open more actions menu\n\nRepository files navigation\n\nNoModem: LTE on a $5 ESP32-S3\n\nNo modem chip. No SIM card. A real mobile network and real data.\n\nAny ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an ESP32-S3-WROOM-1U; its extra parts only helped debugging. Tried another board? Tell us .\n\nAn ESP32-S3 normally does Wi-Fi and Bluetooth. This project turns its radio into a 4G LTE phone :\n\nThe radio: the S3's Wi-Fi radio is used as a software-defined radio (SDR), based on esp-sdr : it reads the raw I/Q samples (the radio wave itself, as numbers) and, added by this project, plays computed I/Q samples out of the transmitter.\n\nThe phone stack: LTE signal processing and protocols written for the S3, using parts of srsRAN , the open-source LTE software.\n\nThe SIM: a SoftSIM , a profile file instead of a SIM card, run with onomondo-uicc .\n\nThe result: a normal ESP-IDF network interface. The board signs in to the mobile network, gets an IP address and you use plain UDP and TCP sockets, like on Wi-Fi.\n\nAll you need: an ESP32-S3 and a SoftSIM\n\nThe chip itself does everything, so no special board is needed (a dev kit with a USB port is the easiest). A SoftSIM is a SIM profile as a file, for example from Monogoto (the one we test with) or Onomondo . No modem, no SIM card, no extra hardware. The board alone already runs the cell scanner , which only listens. Connecting transmits on licensed frequencies: test lab only ( see below ).\n\nlte> scan 1 MHz band PCI type width ports signal (dB, relative) SNR (dB) details 2140.0 1 37 FDD 10 MHz 2 -47.8 9.6 PLMN 001/01 TAC 4321 cell 26113 2145.0 1 211 FDD 10 MHz 2 -55.2 4.1 no SIB1 (weak?) crystal: 9617 ppb (cell at 2140.0 MHz, PCI 37), stored\n\nThe cell scanner (example values).\n\nJust the ESP32-S3 and a USB cable (no SoftSIM needed yet). The scanner has no transmit code at all (the build checks it). Receiving the broadcast part of LTE, what every phone reads before signing in, is allowed in most countries; check your local rules.\n\n1. Flash from your browser (Chrome or Edge, flash page , one click), or build it (the first build takes a while):\n\ncd apps/cell_scan idf.py set-target esp32s3 idf.py build flash monitor # the board's native USB port, often marked \"USB\"\n\n2. Check the board (under half a minute, works anywhere: it uses built-in test signals):\n\nlte> selftest selftest: 30 cells, 0 wrong; noise only: 0 phantoms of 10; per burst: search 41 ms, identify 534 ms\n\n3. Scan one band (about 1.5 minutes; scan alone does every band it reaches, about 7 minutes):\n\nYou get a table like the one above, and the board's crystal is measured and stored for every firmware here. Then try lock 2140.0 for a live signal meter, xtal to see the crystal value.\n\nA scanning setup: the board and a cheap flat wide-band antenna on its antenna connector.\n\nAntenna: a board with an antenna connector (WROOM-1U) and a wide-band antenna, like in the photo, should hear more cells than a built-in antenna.\n\nEmpty table? Go near a window, try the other bands ( scan 3 , scan 7 , or scan for all), and run selftest : if it says 0 wrong , the board is fine and there is just no cell in reach.\n\nLive signal: lock <MHz> prints the signal every second: handy to place the antenna.\n\nFull scan example, JSON lines, signal meter\n\nlte> scan scan: 1840.0 - 1880.0 MHz scan: cell at 1862.5 MHz PCI 214 scan: crystal 9620 ppb from this cell; offset search now +-15 kHz scan: 2110.0 - 2200.0 MHz scan: cell at 2140.0 MHz PCI 37 scan: cell at 2145.0 MHz PCI 211 scan: 2620.0 - 2690.0 MHz scan: cell at 2655.0 MHz PCI 402 scan: 3005 points (0 not tunable), 4 cells, 455 s MHz band PCI type width ports signal (dB, relative) SNR (dB) details 1862.5 3 214 FDD 20 MHz 4 -41.3 14.2 details: 10 MHz cells only for now 2140.0 1 37 FDD 10 MHz 2 -47.8 9.6 PLMN 001/01 999/99 TAC 4321 cell 26113 2145.0 1 211 FDD 10 MHz 2 -55.2 4.1 no SIB1 (weak?) 2655.0 7 402 FDD 20 MHz 2 -50.9 7.7 details: 10 MHz cells only for now JSON…"
-  },
-  {
-   "id": "story:50947153",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The Hacker News community in your city",
-   "url": "https://meet.hn",
-   "published": "2026-12-18T04:55:30Z",
-   "summary": "",
-   "meta": {
-    "points": 703,
-    "comments": 249,
-    "domain": "meet.hn",
-    "hn": "https://news.ycombinator.com/item?id=50947153",
-    "truncated": false
-   },
-   "content": "Meet the Hacker News community in your city. Click the icons on the map to list hackers from a city.\n\nIf you do meet in real life and want to share a pic on Twitter, tag the @meet_hn account and I'll retweet you."
   },
   {
    "id": "news:20635b0e48df2842",
@@ -1148,19 +1312,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:a5ed7d39683ff951",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-   "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T01:30:09Z",
-   "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1222,7 +1373,7 @@
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
    "published": "2026-12-17T22:16:36Z",
-   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
@@ -1239,19 +1390,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:b5db69034a8de96f",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-   "published": "2026-12-17T21:45:45Z",
-   "summary": "OpenAI canceled plans to unveil the gadget this year.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
    }
   },
   {
@@ -1281,58 +1419,6 @@
    }
   },
   {
-   "id": "news:1671aa9739a9aec7",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "published": "2026-12-17T20:52:29Z",
-   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:1d68d58916728c84",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Celebrate the holidays with this nanoscale Christmas tree",
-   "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-   "published": "2026-12-17T20:51:14Z",
-   "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:25955f3191810eee",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "published": "2026-12-17T19:55:41Z",
-   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:edbdef6c795485b1",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-   "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-   "published": "2026-12-17T19:51:27Z",
-   "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:3c96f6176c6c0819",
    "type": "news",
    "source": "Guardian World",
@@ -1343,19 +1429,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:d2aa08076f3d82a4",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "published": "2026-12-17T19:18:22Z",
-   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
    }
   },
   {
@@ -1567,23 +1640,6 @@
    }
   },
   {
-   "id": "story:50940325",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Mistral 5 Nano and Flash",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "published": "2026-12-17T18:33:57Z",
-   "summary": "",
-   "meta": {
-    "points": 1585,
-    "comments": 376,
-    "domain": "mistral.ai",
-    "hn": "https://news.ycombinator.com/item?id=50940325",
-    "truncated": true
-   },
-   "content": "Mistral 5. Nano and Flash\n\nMistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license.\n\nIntroducing the NemoChonks\n\nWe are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition.\n\nMistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API . Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir.\n\nMistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier. With a score of 40.4 on the AA Intelligence Index , it delivers the best balance of frontier intelligence, speed, cost, and trust for 90% of AI workloads, clearly outperforming every US-built open-weight model while being significantly smaller.\n\nThese are preview releases; more improvement coming soon.\n\nMistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral.\n\nRaising the bar, pound for pound\n\nThe current leaders in general intelligence are behemoths at sizes over 1 trillion parameters. In a world where every token matters, efficiency is critical to scale. This is especially true if you want to host it in your own datacenter or VPC. The two Mistral 5 models shift the pareto curve for open intelligence on the Artificial Analysis Intelligence Index by achieving the results of frontier open models more efficiently.\n\nLooking at general intelligence alone, Flash and Nano take 2 out of the top 5 spots among open weight models on the Artificial Analysis Intelligence Index which is a composite of evaluations for real world use, spanning knowledge work, coding, science and general intelligence.\n\nWhen enterprises need to connect AI with their IP and sensitive data, evaluations, workflows, and production feedback to create custom and optimized models that give them Sovereign AI, we make it happen with Mistral Forge .\n\nStart building with NemoChonk\n\nDownload the model weights from Hugging Face or get started instantly with the models on OpenRouter or the Mistral platform .\n\nStarting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens.\n\nMistral 5 Flash and Nano previews are available to try, deploy, and customize today and to all paid users in Mistral Vibe .\n\nBoth models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies). Of course, testing and benchmarking are permitted.\n\nMistral would like to sincerely thank NVIDIA, Bryan Catanzaro, Mohammed Shoeybi, and all the NVIDIA team for the collaboration…"
-  },
-  {
    "id": "news:43560fdc0124a46f",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1680,19 +1736,6 @@
    }
   },
   {
-   "id": "news:2e4e500de1abd52e",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-   "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-   "published": "2026-12-17T16:38:44Z",
-   "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The opposition leader called…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:2ee5b77e099423a3",
    "type": "news",
    "source": "BBC Tech",
@@ -1765,19 +1808,6 @@
    "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
    "published": "2026-12-17T12:02:40Z",
    "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers.…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:c7baabd21432f5ed",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-   "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-   "published": "2026-12-17T11:00:40Z",
-   "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1891,19 +1921,6 @@
    }
   },
   {
-   "id": "news:89e5c34f5b2b599d",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-   "published": "2026-12-16T18:39:55Z",
-   "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:9c5d8e62c09c6777",
    "type": "news",
    "source": "Guardian World",
@@ -2005,19 +2022,6 @@
    "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
    "published": "2026-12-15T05:00:12Z",
    "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:5a466527d7d88795",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Morocco appoints first ambassador to Israel to deepen ties",
-   "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-   "published": "2026-12-14T22:54:23Z",
-   "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -2320,6 +2324,60 @@
  ],
  "clusters": [
   {
+   "id": "cluster:11462dc29d",
+   "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+   "published": "2026-12-18T21:34:12Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:43485ef74eb8e13f",
+   "summary": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon. The mission’s mandate expires at the end of December with a phased withdrawal continuing throughout 2027.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+     "published": "2026-12-18T21:34:12Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T19:57:35Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:79eed009fc",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "published": "2026-12-18T18:08:57Z",
+   "outlets": [
+    "BBC",
+    "The Verge"
+   ],
+   "lead": "news:172f78a57eee363c",
+   "summary": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios.",
+   "sources": [
+    {
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "007 will return - James Bond game sequel revealed to be in the works",
+     "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-18T18:08:57Z"
+    },
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "007 First Light is getting a sequel",
+     "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+     "published": "2026-12-18T15:18:04Z"
+    }
+   ]
+  },
+  {
    "id": "cluster:c0a4ff876e",
    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
    "published": "2026-12-18T17:00:22Z",
@@ -2343,33 +2401,6 @@
      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
      "published": "2026-12-18T13:00:03Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:75e38944c6",
-   "title": "007 First Light is getting a sequel",
-   "published": "2026-12-18T15:18:04Z",
-   "outlets": [
-    "BBC",
-    "The Verge"
-   ],
-   "lead": "news:64d72d993200754b",
-   "summary": "is an entertainment editor covering streaming, virtual worlds, and every single Pokémon video game. Andrew joined The Verge in 2012, writing over 4,000 stories.",
-   "sources": [
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "007 First Light is getting a sequel",
-     "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-     "published": "2026-12-18T15:18:04Z"
-    },
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "007 will return - James Bond game sequel revealed to be in the works",
-     "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-18T14:00:56Z"
     }
    ]
   }
