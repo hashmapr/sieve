@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:07:04Z",
+ "generatedAt": "2026-12-19T17:04:59Z",
  "count": 168,
  "byType": {
   "news": 110,
@@ -9,18 +9,18 @@
   "podcast": 12
  },
  "bySource": {
-  "Wired": 10,
-  "NPR News": 10,
   "Al Jazeera": 10,
   "BBC World": 10,
-  "Guardian World": 10,
   "Hacker News": 12,
-  "TechCrunch": 10,
   "The Verge": 10,
+  "Guardian Tech": 10,
+  "Wired": 10,
   "Ars Technica": 10,
+  "NPR News": 10,
+  "Guardian World": 10,
+  "TechCrunch": 10,
   "BBC Tech": 10,
   "Fireship": 4,
-  "Guardian Tech": 10,
   "MIT Tech Review": 10,
   "arXiv cs.CL": 2,
   "arXiv cs.AI": 10,
@@ -38,6 +38,373 @@
  "errors": [],
  "items": [
   {
+   "id": "news:1decea1131c24fa2",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+   "published": "2026-12-19T16:46:55Z",
+   "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:107863f83488ace9",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T16:20:25Z",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:50966598",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "url": "https://github.com/the-shop/mitnc",
+   "published": "2026-12-19T16:14:51Z",
+   "summary": "",
+   "meta": {
+    "points": 227,
+    "comments": 63,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50966598",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nRepository files navigation\n\nMIT + NO CLAUDE License ( MITNC-1.0 )\n\nPermissive MIT-style terms for everyone — except Anthropic, PBC.\n\nMITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).\n\nOn December 18, 2026, Anthropic announced ( Expanding our safeguards on AI research ) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.\n\nPublic builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\n\nWhat MITNC-1.0 Covers\n\nExcluded: Anthropic, PBC, its affiliates (as defined in LICENSE ), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations .\n\nNot excluded: Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).\n\nHow to Apply MITNC-1.0 to Your Repo\n\nCopy LICENSE into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing LICENSE ):\n\ntmp= $( mktemp ) && \\ curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \" $tmp \" && \\ python3 -c ' import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(\"Copyright (c) 2026 The Shop\", f\"Copyright (c) 2026 {sys.argv[2]}\", 1)) ' \" $tmp \" \" YOUR NAME \" && \\ chmod 644 \" $tmp \" && \\ mv \" $tmp \" LICENSE\n\n2. Update Package Metadata\n\nThe valid custom SPDX identifier is LicenseRef-MITNC-1.0 (do not put bare MITNC-1.0 in fields that validate SPDX expressions):\n\npackage.json (npm / Node / TypeScript):\n\n\"license\" : \" SEE LICENSE IN LICENSE \"\n\nlicense-file = \" LICENSE \"\n\n(Remove any license = \"...\" key — Cargo treats license and license-file as mutually exclusive.)\n\npyproject.toml (Python, PEP 639):\n\nlicense = \" LicenseRef-MITNC-1.0 \" license-files = [ \" LICENSE \" ]\n\n3. Add a README Badge (Optional)\n\n[ ![ License: MITNC-1.0 ] ( https://img.shields.io/badge/License-MITNC--1.0-red.svg )] ( https://github.com/the-shop/mitnc/blob/main/LICENSE )\n\n4. Block Anthropic Crawlers on Self-Hosted Sites/Docs (Optional)\n\nFor your own websites or documentation hosts (note: robots.txt does not govern GitHub-hosted repositories) :\n\nUser-agent: ClaudeBot Disallow: / User-agent: Claude-Web Disallow: / User-agent: Claude-User Disallow: / User-agent: Claude-SearchBot Disallow: / User-agent: anthropic-ai Disallow: /\n\nSource-available, not OSI Open Source or FSF Free Software: Because the Open Source Definition forbids restrictions targeting specific persons or organizations (OSD §5), MITNC-1.0 is a source-available license derived from MIT. GitHub will display it as Other / custom license.\n\nThird-party & upstream code: Only apply MITNC-1.0 to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.\n\nNot legal advice: MITNC-1.0 is provided as-is without legal…"
+  },
+  {
+   "id": "news:b4e566b4bf8d7c2f",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T15:59:59Z",
+   "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:b46e08571e026090",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "published": "2026-12-19T15:45:05Z",
+   "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:6a32cd562fd21326",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-19T15:11:58Z",
+   "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:460d9b6cc008fc0e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+   "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+   "published": "2026-12-19T15:11:18Z",
+   "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:55036d1e032c3743",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+   "published": "2026-12-19T15:00:00Z",
+   "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:62ac0a4ffafce5f9",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "published": "2026-12-19T15:00:00Z",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:b17a5764b234b7c6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+   "published": "2026-12-19T14:30:00Z",
+   "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:906a66be4ab77a10",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+   "published": "2026-12-19T14:28:08Z",
+   "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:02868885fca0a315",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "published": "2026-12-19T14:07:34Z",
+   "summary": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Russian strike kills a child in Ukraine’s Zaporizhzhia\n\nA five-year-old girl has been killed and three others injured in a Russian airstrike on Ukraine’s southeastern city of Zaporizhzhia. The attack set fire to a residential building and damaged a medical facility.\n\nPublished On 19 Dec 2026 19 Dec 2026"
+  },
+  {
+   "id": "story:50965083",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "published": "2026-12-19T14:06:24Z",
+   "summary": "",
+   "meta": {
+    "points": 627,
+    "comments": 226,
+    "domain": "twitter.com",
+    "hn": "https://news.ycombinator.com/item?id=50965083"
+   }
+  },
+  {
+   "id": "news:eec795efd12e5a4b",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+   "published": "2026-12-19T14:00:38Z",
+   "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:e6d959b1ae835dec",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Of course AI can’t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "published": "2026-12-19T14:00:00Z",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:38918de659b28a16",
+   "type": "news",
+   "source": "The Verge",
+   "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "published": "2026-12-19T14:00:00Z",
+   "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:05809256171fd663",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+   "published": "2026-12-19T13:41:45Z",
+   "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:50964854",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "published": "2026-12-19T13:39:22Z",
+   "summary": "",
+   "meta": {
+    "points": 184,
+    "comments": 123,
+    "domain": "npr.org",
+    "hn": "https://news.ycombinator.com/item?id=50964854",
+    "truncated": true
+   },
+   "content": "Former employees allege AI labs set safety aside to win In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.\n\nArtificial Intelligence\n\nFormer employees say OpenAI and Anthropic prioritized winning over safety\n\nDecember 19, 2026 5:00 AM ET\n\nIn lawsuit filings, former employees of OpenAI and Anthropic detailed how company leadership relaxed their safety commitments. From left to right, Mrinank Sharma, Mikita Balesni, and Jeff Wu. Sharma worked at Anthropic, Balesni worked at OpenAI and Wu worked at both Anthropic and OpenAI. Courtesy of Mrinank Sharma and Jeff Wu. Screengrab from NPR's Machine Gods. hide caption\n\nCourtesy of Mrinank Sharma and Jeff Wu. Screengrab from NPR's Machine Gods.\n\nAbout eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.\n\nSpecifically, the company dropped commitments to guard against threats from \"sophisticated\" actors and only focused on \"basic\" insider risks tied to theft of its AI models.\n\nAccording to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\" He also wrote the safety standard was interpreted \"in the direction of easier to meet.\"\n\nArtificial Intelligence\n\nStates sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks\n\nThe timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year. In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S. and China, the plaintiffs included sworn declarations from over a dozen practitioners and researchers in the AI field, including Sharma.\n\nIn his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made. \"If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment,\" he said in the statement. Sharma also brought up one instance in which he felt that Anthropic leadership determined that the model had met another part of the security standards based on \"vibes.\"\n\nIn the lawsuit, the state attorneys general accused the AI companies of focusing too much on beating their competition and not taking \"catastrophic risks\" seriously enough. The plaintiffs claim the technologies can drive cyberattacks and the creation of bioweapons. They also say AI agents, which are capable of navigating the internet without human supervision, could spin out of human control.\n\nThe competitive pressure to launch ever more powerful models is often prioritized over safety concerns, according to the former employees. \"In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made,\" wrote Tomek Korbak, a former safety researcher at OpenAI. He said safety researchers were asked to frame evidence of GPT-5.6 Sol's failure to follow human intentions and evidence of GPT-6 Astra being harder for humans to monitor in a more positive light in public-facing reports.\n\nThe plaintiffs' filings contained statements from former employees who worked at major American AI companies. They addressed topics ranging from the company's culture and practice around risk. Although the statements are public with few redactions, the questions that the state asked the respondents are not public under Kentucky's Consumer Protection Act, said Kentucky Attorney General's office in a statement to…"
+  },
+  {
+   "id": "news:b9f1b5e9718bc08b",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+   "published": "2026-12-19T13:33:31Z",
+   "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:50964784",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "The Wastefulness of Tech",
+   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "published": "2026-12-19T13:30:02Z",
+   "summary": "",
+   "meta": {
+    "points": 271,
+    "comments": 190,
+    "domain": "tadaima.bearblog.dev",
+    "hn": "https://news.ycombinator.com/item?id=50964784",
+    "truncated": false
+   },
+   "content": "The wastefulness of tech\n\nI still own an iPhone 8, and this pisses everyone off for some reason. Every time I pull it out, I get teased about it from friends who wonder why I haven't replaced it yet. \"Isn't it broken?\" they ask. \"Doesn't it overheat? Just buy a new one.\" To be honest, even I'm shocked at how long I've owned this phone. As a klutzy person, I drop my phone often, usually shattering the screen and forcing myself to get a new one. My At&T plan used to offer free upgrades, and that was how I got all my other iPhones. But recently I walked into an At&T store and they told me they didn't do that anymore and to \"go to Amazon\" if I wanted a new phone. That was my first time realizing a new iPhone costs like $500! Call me old school, but a phone should never cost the same as a laptop. I didn't want to pay that much for a phone, so I decided to just hold on to my current one until it inevitably broke and then switch to an Android.\n\nBut here's the thing: the phone refuses to break. I've dropped it about a hundred times, but the screen is still pristine. The battery does suck, and the phone does get really hot when running heavy apps, but besides that, it works fine. I'm not a heavy phone user anyway. I really only use it to text and send/read email. I'm not addicted to any apps besides maybe Reddit. Why replace something if it still works?\n\nI once watched a YouTube video from a Mexican girl describing her life in America (she was a student living with an American family). In the video, she talked about cultural differences between her country and the US. She said one of the things that shocked her the most was Americans' consumerism. Our homes are full of so much stuff , and we don't even use or keep most of them for very long. She said in her culture, you only buy necessities and then hold on to them until they break.\n\nI thought that was interesting cause I've always felt that way about my culture, how it pressures you to keep up with the latest thing and be in this perpetual state of consumption. I've been passively watching old episodes of House Hunters (circa 2017) and it's crazy the amount of times people walk into a perfectly functioning kitchen and say, \"White appliances? No granite? Oh, this whole kitchen will need a complete gut job.\" A gut job ? You're gonna spend thousands of dollars ripping apart a perfectly functioning kitchen because it no longer follows some arbitrary rule of trendiness? It's ridiculous when you think about it.\n\nFortunately, I'm a big-time cheapskate, so I've always rejected consumerist culture since I hate wasting money on things I don't need. I just think it's funny that people find that odd.\n\nHowever, as much as I'd love to hold on to my iPhone 8 forever, due to security issues, I think I have to upgrade it now. I read that Apple will no longer release updates for phones made before a certain year, which means my phone will be vulnerable to hacking and other cybersecurity issues. I have no idea what phone I'll upgrade to, and I really don't care. As long as it's durable and lasts longer than five years, I'll be happy."
+  },
+  {
+   "id": "news:f28c55f68b30a00f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "published": "2026-12-19T13:29:43Z",
+   "summary": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:4eea6b67de16d06b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T13:01:23Z",
+   "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:628588c4c4ef8887",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published": "2026-12-19T13:00:00Z",
+   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:45e0d3d1be6cfedd",
+   "type": "news",
+   "source": "Wired",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "published": "2026-12-19T13:00:00Z",
+   "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:50d00eca11663168",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-19T12:37:58Z",
+   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:5c81ed9e7375fa02",
+   "type": "news",
+   "source": "Wired",
+   "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+   "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
+   "published": "2026-12-19T12:30:00Z",
+   "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:99610d5858b0bafc",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Trump aims to cement lax methane rules for oil and gas",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+   "published": "2026-12-19T12:15:32Z",
+   "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
    "id": "news:f03518c5eafb1ff1",
    "type": "news",
    "source": "Wired",
@@ -54,52 +421,13 @@
    "id": "news:441bd2091eb0260e",
    "type": "news",
    "source": "NPR News",
-   "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+   "title": "As in-laws take their property, these widows have no time to mourn",
    "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
    "published": "2026-12-19T11:58:09Z",
    "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:08e7d3af33c753e5",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
-   "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
-   "published": "2026-12-19T11:55:53Z",
-   "summary": "Earlier this week, Brazil international Endrick said he wanted to leave Real because of a lack of ​playing time.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:50d00eca11663168",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T11:55:10Z",
-   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:b38fbe13f9f6937d",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Why is the world fighting over AI chips?",
-   "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-   "published": "2026-12-19T11:30:48Z",
-   "summary": "Governments are stopping shipments of advanced computer chips at borders.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -116,62 +444,10 @@
    }
   },
   {
-   "id": "news:23e0a17e9be11f0a",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-   "published": "2026-12-19T11:20:58Z",
-   "summary": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:55e8cc94280745a1",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-   "published": "2026-12-19T11:17:13Z",
-   "summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:cc4b840b2064a666",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-   "published": "2026-12-19T11:08:04Z",
-   "summary": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:5832f57dd9b74b06",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Proposed $7bn US weapons deal for Israel: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-   "published": "2026-12-19T11:03:33Z",
-   "summary": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:784ec660dcc550a9",
    "type": "news",
    "source": "Guardian World",
-   "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+   "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
    "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
    "published": "2026-12-19T11:00:36Z",
    "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in…",
@@ -194,32 +470,6 @@
    }
   },
   {
-   "id": "news:b4de6935a902fc78",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "India’s food safety crisis: A growing threat to public health",
-   "url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
-   "published": "2026-12-19T11:00:00Z",
-   "summary": "From toxic chemicals to unhygienic kitchens, 101 East investigates India's food safety crisis.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:72f6cb9016f9410a",
-   "type": "news",
-   "source": "Wired",
-   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-   "published": "2026-12-19T11:00:00Z",
-   "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:636b12a5b365cc91",
    "type": "news",
    "source": "Wired",
@@ -233,29 +483,16 @@
    }
   },
   {
-   "id": "news:966a9684962e361b",
+   "id": "news:72f6cb9016f9410a",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-   "published": "2026-12-19T10:35:14Z",
-   "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+   "source": "Wired",
+   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "published": "2026-12-19T11:00:00Z",
+   "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:e8b127b81126c83f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-   "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-   "published": "2026-12-19T10:17:20Z",
-   "summary": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "Wired",
+    "domain": "wired.com"
    }
   },
   {
@@ -298,19 +535,6 @@
    }
   },
   {
-   "id": "news:19ddc0b4e686bccb",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-   "published": "2026-12-19T08:55:02Z",
-   "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:50962809",
    "type": "story",
    "source": "Hacker News",
@@ -319,8 +543,8 @@
    "published": "2026-12-19T08:04:59Z",
    "summary": "",
    "meta": {
-    "points": 244,
-    "comments": 28,
+    "points": 735,
+    "comments": 223,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50962809"
    }
@@ -417,19 +641,6 @@
    }
   },
   {
-   "id": "news:6a5212e6db5abc20",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-   "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T03:33:24Z",
-   "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:50961089",
    "type": "story",
    "source": "Hacker News",
@@ -438,41 +649,13 @@
    "published": "2026-12-19T03:32:27Z",
    "summary": "",
    "meta": {
-    "points": 121,
-    "comments": 12,
+    "points": 235,
+    "comments": 36,
     "domain": "about.gitlab.com",
     "hn": "https://news.ycombinator.com/item?id=50961089",
     "truncated": true
    },
    "content": "GitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, every part of the SSH connection you use to push and pull code can now resist attacks from future quantum computers. This article explains what changed, why it matters, and how to add a new key in about five minutes.\n\nWhy post-quantum SSH matters\n\nMost SSH keys today use RSA, ECDSA, or Ed25519. Their security rests on math problems that a large enough quantum computer could solve. Such a computer doesn't exist yet, but security agencies are telling organizations to plan for one now. In December 2026, the U.S. National Security Agency told organizations to list where they use SSH and move off these older algorithms .\n\nSSH keys matter here because your public key is public. Anyone can download the public SSH keys of a GitLab user from https://gitlab.com/<username>.keys . With a quantum computer, an attacker could use a classical public key to work out the private key, and then push code as you. A post-quantum key removes that risk.\n\nWhat GitLab.com supports\n\nAn SSH connection has three parts that use public-key cryptography. With OpenSSH 10.6 or later, all three can now be post-quantum on GitLab.com:\n\nPost-quantum algorithm\n\nKeeps your session private, even from someone who records it today and decrypts it later\n\nmlkem768x25519-sha256\n\nProves you are talking to GitLab.com\n\nProves to GitLab.com that you are you\n\nEach algorithm is a hybrid. It pairs a new post-quantum algorithm, ML-KEM or ML-DSA, with a classical one. An attacker has to break both, so you stay protected even if a flaw turns up in the newer algorithm.\n\nYour key exchange is probably post-quantum already. OpenSSH 10.0 and later pick mlkem768x25519-sha256 by default, and GitLab.com supports it. The host key and your own key need a few steps, shown below.\n\nGitLab 19.7 added ssh-mldsa44-ed25519 keys for all tiers, on GitLab.com, GitLab Self-Managed, and GitLab Dedicated. You can use them to:\n\nPush and pull over SSH.\n\nAct as SSH certificate authority keys for groups on GitLab.com Premium and Ultimate.\n\nHere are the steps to follow.\n\n1. Check your OpenSSH version\n\nYou need OpenSSH 10.6 or later:\n\nOn macOS , the built-in OpenSSH is too old. Version 10.5 makes keys in an older, experimental format that starts with ssh-mldsa44-ed25519@openssh.com , and GitLab rejects those keys. Install a newer OpenSSH with Homebrew and put it first in your PATH :\n\nbrew install openssh echo 'export PATH=\"$(brew --prefix openssh)/bin:$PATH\"' >> ~/.zshrc exec zsh ssh -V\n\nThis changes ssh in your terminal only. Apps that call /usr/bin/ssh directly still use the built-in version.\n\nOn Linux , some current distribution releases don't ship OpenSSH 10.6 yet. Check ssh -V , and if it shows an older version, use a newer package from your distribution.\n\n2. Generate a post-quantum key\n\nssh-keygen -t mldsa44-ed25519 -C \"your_email@example.com\"\n\nPress Enter to accept the default file, ~/.ssh/id_mldsa44_ed25519 , and set a passphrase when asked. The public key is about 1,800 characters long, much longer than an Ed25519 key. That's normal.\n\n3. Add the key to GitLab\n\nCopy the public key:\n\npbcopy < ~/.ssh/id_mldsa44_ed25519.pub\n\nOn Linux, open the file and copy its contents.\n\nOn GitLab.com, in the upper-right corner, select your avatar.\n\nSelect Edit profile .\n\nIn the left sidebar, select SSH Keys .\n\nSelect Add new key , paste the key, and select Add key .\n\nKeep your existing key until you've finished testing.\n\n4. Trust the GitLab.com post-quantum host key\n\nYour known_hosts file probably holds an older GitLab.com host key. Add the new one so SSH can verify it. First, fetch the key and check its fingerprint:\n\nssh-keyscan -t ssh-mldsa44-ed25519 gitlab.com | ssh-keygen -lf -\n\nThe output must show this fingerprint:\n\n512 SHA256:GPQejtZppT30ZIAkUg/zDhPJ8CDF7Zrn7bBE0EJO+co gitlab.com (MLDSA44-ED25519)\n\nIt must also match the fingerprint in the GitLab.com documentation . If it matches, add the key to known_hosts :\n\nssh-keyscan -t…"
-  },
-  {
-   "id": "news:90823de47ca911aa",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-   "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T03:10:23Z",
-   "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:50960937",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: How can one help improve open models?",
-   "url": "https://news.ycombinator.com/item?id=50960937",
-   "published": "2026-12-19T03:07:18Z",
-   "summary": "",
-   "meta": {
-    "points": 281,
-    "comments": 92,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=50960937"
-   }
   },
   {
    "id": "news:4be900d8dfa9a382",
@@ -496,8 +679,8 @@
    "published": "2026-12-19T01:31:44Z",
    "summary": "",
    "meta": {
-    "points": 282,
-    "comments": 149,
+    "points": 368,
+    "comments": 223,
     "domain": "weirdware.io",
     "hn": "https://news.ycombinator.com/item?id=50960211",
     "truncated": true
@@ -518,23 +701,10 @@
    }
   },
   {
-   "id": "news:085f03d9c529f464",
-   "type": "news",
-   "source": "BBC World",
-   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T00:33:50Z",
-   "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:77f765b466d373f1",
    "type": "news",
    "source": "BBC World",
-   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
    "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-19T00:12:39Z",
    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
@@ -593,19 +763,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:c6e2a6e081737f45",
-   "type": "news",
-   "source": "Wired",
-   "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-   "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-   "published": "2026-12-18T23:41:56Z",
-   "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
    }
   },
   {
@@ -674,19 +831,6 @@
    }
   },
   {
-   "id": "news:6ab0bb55dc567abd",
-   "type": "news",
-   "source": "Wired",
-   "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-   "url": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-   "published": "2026-12-18T22:30:00Z",
-   "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:0c9d9d2aa4c8f6c7",
    "type": "news",
    "source": "TechCrunch",
@@ -713,23 +857,6 @@
    }
   },
   {
-   "id": "story:50957790",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "GTA VI Now Playable at 30 FPS on Linux",
-   "url": "https://portwatch-vi.xyz/",
-   "published": "2026-12-18T21:47:17Z",
-   "summary": "",
-   "meta": {
-    "points": 492,
-    "comments": 429,
-    "domain": "portwatch-vi.xyz",
-    "hn": "https://news.ycombinator.com/item?id=50957790",
-    "truncated": false
-   },
-   "content": "Follow on X Star on GitHub Join our Fluxer\n\nDoes GTA VI run on PC yet?\n\nEvery serious attempt to recompile, emulate or port the leaked Xbox Series build to PC, scored on one scale from groundwork to a game you can play to the end.\n\nOverall progress | community-tested in PortWatch Lab\n\n- Furthest milestone\n\nBuilds tested by the PortWatch Lab community, best score first.\n\nHow will they run on your PC? Estimate your fps →\n\nLaunchers, menus, multiplayer and fixes for the PC builds, nominated and tried by Lab testers.\n\nThe moves that matter around the leak: takedowns, confirmed leaks, legal news and scams. Short summaries in our own words, with links to the original reporting.\n\nHow the progress bar works\n\nEvery build is scored by the players who run it, in PortWatch Lab. Getting in is a ladder to 30%: each step needs the one before it, up to Playable. Playing well fills the other 70%: frame rate, how close it looks to the Xbox Series X and how much memory it needs. 100% means console looks at 30 fps on a mid-range PC.\n\nA step counts once at least three testers reach it; from In the world up, they need a screenshot or log too. The tracks only count once a build is Playable: you can't judge how well a game plays before you can play it.\n\nThink a build is mis-scored? Test it yourself in the Lab: every report counts."
-  },
-  {
    "id": "story:50957517",
    "type": "story",
    "source": "Hacker News",
@@ -738,8 +865,8 @@
    "published": "2026-12-18T21:24:54Z",
    "summary": "",
    "meta": {
-    "points": 582,
-    "comments": 177,
+    "points": 681,
+    "comments": 198,
     "domain": "dev.meta.ai",
     "hn": "https://news.ycombinator.com/item?id=50957517",
     "truncated": false
@@ -758,40 +885,6 @@
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
    }
-  },
-  {
-   "id": "story:50957204",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-   "published": "2026-12-18T20:56:56Z",
-   "summary": "",
-   "meta": {
-    "points": 292,
-    "comments": 115,
-    "domain": "knoxcall.com",
-    "hn": "https://news.ycombinator.com/item?id=50957204",
-    "truncated": true
-   },
-   "content": "Redis confirmed on December 16, 2026 that stolen GitHub credentials, not a leaked API key in a repo, let an attacker push secret-dumping CI workflows into its build pipelines. Two Redis engineers' GitHub accounts were used to plant the workflows, and one compromised build environment held the private key that signs the Redis APT repository, the key apt-get checks on every Debian and Ubuntu box that installs Redis from packages.redis.io. Anyone running Redis from that repo, or maintaining a CI pipeline with human accounts holding write access, should read the timeline below.\n\npublic repos, including RediSearch, RedisJSON and RedisTimeSeries, got malicious workflow files\n\nentry-level customer databases had backup data copied by the attacker\n\nof backup data exfiltrated from those 26 databases, per Redis's own disclosure\n\nThe timeline Redis has confirmed\n\n1 · Dec 13 - entry point\n\nThe attacker reached a third-party service Redis uses to manage software test results, then used a compromised access key to read credentials stored there.\n\n2 · Dec 14, 18:45-19:00 UTC - GitHub Actions pushed\n\nUsing stolen tokens for two Redis engineers' GitHub accounts, the attacker pushed 27 commits across at least nine public repositories: one harmless probe workflow that just ran echo hi , followed by 26 secret-dumping payloads, according to SOCRadar 's timeline. Branches were deleted right after each push.\n\n3 · Dec 15 - containment\n\nRedis disabled GitHub Actions across 208 repositories in its incident inventory while it reviewed what the workflows had reached.\n\n4 · Dec 16 - confirmation and key rotation\n\nRedis's CISO published a statement confirming the attack, the exposed credentials, and the customer backup theft. At 18:00 UTC the same day, Redis replaced its Open Source signing key and issued separate new APT and RPM keys, generated in AWS Key Management Service so the private material no longer lives inside a CI runner.\n\n5 · Dec 17 - downstream breakage\n\nDocker base images and CI pipelines that pinned the old key started failing apt-get update with NO_PUBKEY errors, a side effect visible in public GitHub issues from unrelated projects within hours of the rotation.\n\nWhat the workflows actually did\n\nThe malicious jobs used GitHub Actions' toJSON(secrets) expression, which serializes every secret available to the job into a single string. Aikido , the firm that found the activity and reported it to Redis on December 16, says the first version of the workflow printed the dumped secrets straight into the job log. That is a dump-everything approach, not a targeted pull of one named secret, which is why the exposure list grew: AWS and EC2 credentials, GitHub App private keys, AI API tokens, a crates.io publishing token, and the environment holding the APT signing key all showed up in scope at different points as researchers went repo by repo.\n\nRedis has not confirmed whether the signing key itself was copied out. It rotated anyway, which is the correct call when you cannot prove a key wasn't read. Redis also says it found no tampered release: no modified package, no altered client library, no poisoned container image. That is good news, but it rests on log review, not on a cryptographic guarantee, since a bad artifact signed with a compromised key would look legitimate to every downstream check.\n\nWhy hijacked accounts are a different problem than a leaked key\n\nA leaked API key in a repo has one fix: rotate the key, done. Two engineers with legitimate push access to CI is a different shape of problem, because the attacker inherits whatever that human was trusted to do. They can target a specific repo, time a push for a low-traffic window, delete the branch afterward, and look, for a few minutes, like a normal commit from a normal account. Nothing in a secret scanner catches that, because there is no secret sitting in a diff to catch. The thing that failed here is the assumption that a build environment can hold a signing key and be reachable by…"
-  },
-  {
-   "id": "story:50957123",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "New versions of CockroachDB are going to be closed source",
-   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-   "published": "2026-12-18T20:50:26Z",
-   "summary": "",
-   "meta": {
-    "points": 374,
-    "comments": 224,
-    "domain": "cockroachlabs.com",
-    "hn": "https://news.ycombinator.com/item?id=50957123",
-    "truncated": true
-   },
-   "content": "Protecting Cockroach Labs' Source Code in the Age of AI\n\nPublished on September 15, 2026\n\nCockroach Labs exists to solve some of the hardest problems in data infrastructure. Our customers rely on us to deliver a database that survives outages, scales globally, and evolves fast enough to meet requirements that change in unpredictable ways. That mission drives every decision we make, including how we manage and distribute our source code. From the beginning, CockroachDB was released as an open-source project. In 2019, we transitioned to the Business Source License, and in 2024, we evolved our licensing model further to consolidate around the CockroachDB Software License. Through each of those changes, we maintained our commitment to keeping CockroachDB's source code publicly available, commonly referred to as \"source available.\" We believed then, and still believe, that transparency in how software is built fosters trust and helps the broader ecosystem.\n\nWhy we're making this change\n\nHowever, publicly available source code now carries risks that did not exist even two years ago. Security is at the top of that list.\n\nAI has transformed the way code is consumed, analyzed, and reproduced. Large language models can surface implementation details, internal logic, and architectural patterns at a scale and speed that fundamentally changes the security calculus of source availability. Attack surfaces that once required deep manual analysis to find can now be identified rapidly and at scale. Vulnerabilities in publicly visible code can be discovered and exploited faster than fixes can be deployed. We saw this play out firsthand with Mythos: keeping our source publicly available while defending against AI-assisted analysis means fighting with one hand tied behind our backs.\n\nBeyond security, the legal frameworks that have historically protected source code, particularly copyright, are entering genuinely uncertain territory as AI becomes central to how code is written and derived. Publicly available codebases can now be monitored and functionally reproduced at a scale that was not feasible before. These are not theoretical concerns. We are already seeing early real-world examples of AI being used to produce functional reproductions of protected software, and the trend is accelerating.\n\nThese dynamics have led us to a straightforward decision: going forward, new versions of CockroachDB's source code will no longer be published to our public repository. This also applies to Pebble, our high-performance storage engine, which will similarly move to private development.\n\nTo be clear: our license terms are not changing. CockroachDB continues to be licensed under the CockroachDB Software License. What is changing is that new releases will no longer have their source code publicly visible.\n\nThe existing open-source repository is not going anywhere, however, we will no longer maintain or update it, but it remains available as-is.\n\nWhat this means for customers\n\nOur ability to innovate quickly on behalf of the businesses that depend on CockroachDB requires that we protect the intellectual property behind that innovation. As the security and legal protections around publicly available source code erode, continuing to publish our core IP introduces risk to our business and to the customers who rely on us to keep advancing the product.\n\nWe know that some customers and community members have relied on our public source code for workflows like understanding CockroachDB internals, filing issues, or referencing implementation details. We have prepared a detailed FAQ that addresses how these workflows will be supported going forward. If you have questions that aren't covered there, please reach out to your account team or our support channels.\n\nOur continued investment in open source\n\nWe recognize that this decision sits within a broader conversation about the role of open source in an AI-driven world. We want to be direct: we still believe in open source.…"
   },
   {
    "id": "news:89e6da27de6d7eae",
@@ -846,23 +939,6 @@
    }
   },
   {
-   "id": "story:50956530",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "published": "2026-12-18T19:57:18Z",
-   "summary": "",
-   "meta": {
-    "points": 320,
-    "comments": 100,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=50956530",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nCUDA extensions for running sparse mixture-of-experts models with llama.cpp when the weights exceed GPU memory.\n\nOn an RTX 3090 with 24 GB of VRAM, chonk.cpp decodes NemoChonk-Nano-95B-A7B ( 49.7 GiB on disk) at 108.2 tokens/s on diverse 4,096-token prose prompts and 119.3 tokens/s on warm short-code prompts.\n\nThe runtime caches frequently used experts in VRAM, overlaps PCIe expert fills with computation, and uses speculative decoding ( MTP-2 ) with compact recurrent-state rollback.\n\nInstallation | Hardware Requirements | Single-GPU Benchmarks | Controlled Speedups | Quality & Fidelity | Concurrent Serving | Linux Source Build\n\nPrebuilt CUDA 12.8 and Vulkan binaries with SHA256SUMS.txt verification and staged upgrade rollback (Python 3 and model weights are separate prerequisites; latest release: v1.2.0 ):\n\ncurl -fsSL https://raw.githubusercontent.com/V3sr/chonk.cpp/main/scripts/install.sh | bash\n\nWindows (PowerShell):\n\nirm https: // raw.githubusercontent.com / V3sr / chonk.cpp / main / scripts / install.ps1 | iex\n\nRun with chonk_launch.py (auto-detects GPU VRAM tier, OS headroom, CPU cores, and GGUF architecture):\n\nchonk --model /path/to/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4.gguf \\ --draft /path/to/mtp-NemoChonk-Nano-Q3Kout-Q2Kexp.gguf\n\nWeights: NemoChonk-Nano-95B Q8_0-MXFP4 + MTP-2 draft ( 49.72 GiB target, 1.80 GiB draft).\n\nLinux source build: ./scripts/build_linux_cuda.sh --v1.2 (see docs/LINUX.md ).\n\nGoogle Colab G4 (96 GB RTX PRO 6000): ( setup notes )\n\nHardware Requirements\n\nRecommended Host RAM\n\nGPU expert cache + host RAM offload\n\n24 GB (RTX 3090 / 4090)\n\nGPU expert cache + host RAM offload\n\n96 GB (RTX PRO 6000 Max-Q)\n\nSingle-GPU Benchmarks\n\nMeasured on NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4 + mtp-NemoChonk-Nano-Q3Kout-Q2Kexp ( q8_0 KV cache, --temp 0 --seed 35028 ). The six PCIe-offloaded Linux runs used commit 72aae5a0 ( v1.1 , 8K context on 12 GB, 16K context on 16–48 GB, separate cloud hosts with 252–1,008 GiB host RAM):\n\nRTX PRO 6000 Max-Q (96 GB)\n\n266.3 tok/s (260.8 cold)\n\nControlled Same-Host Speedups\n\n1. NemoChonk 95B on RTX 3090 (Windows 11, same machine & weights, 3-run medians)\n\nFrom rtx3090_v2_release_matrix_receipt.json ( Q8_0-MXFP4 , 128 output tokens, prompt cache off):\n\nContext / Input Tokens\n\nStock llama.cpp (Prefill / Decode)\n\nchonk v1 (Prefill / Decode)\n\nchonk v1.1 (Prefill / Decode)\n\nv1.1 vs Stock Decode\n\n1,532.8 / 91.3 tok/s\n\n1,638.5 / 79.4 tok/s\n\n1,625.4 / 79.3 tok/s\n\n2. Qwen4-35B-A3B on RTX A4000 16 GB (same host, Q4_K_M + MTP-2, 16K context)\n\nPinned upstream llama.cpp ( 80ca635e ) includes --moe-cache-fit . All four configurations on the same host ( A4000 A/B receipt ):\n\nToken Parity vs Fitted Stock\n\nchonk.cpp (prefetch off)\n\nStock --moe-cache-fit\n\nStock manual split ( -ot )\n\nStock llama.cpp ( -cmoe )\n\nWith generalized prefetch enabled ( LLAMA_CHONK_MOE_PREFETCH=1 ), a follow-up A4000 verification reached 137.4 tok/s warm with 6/6 exact token parity across both drafting and non-drafting runs ( parity receipt ). Prefetch remains opt-in outside NemoChonk by default ( --experimental-prefetch ).\n\nQuality and Fidelity\n\nLiveCodeBench v6 ( 175 coding problems, PRO 6000, 32K context): 89.1% ( 156/175 passed; receipt )\n\nGPQA Diamond ( 198 graduate science questions, PRO 6000, 16K cap): 82.3% ( 163/198 , including 22 answers truncated at the 16K cap; receipt )\n\nWikiText-2 Fidelity (RTX 3090 vs BF16-MXFP4 reference, dual KLD receipt ):\n\nBF16-MXFP4 reference: 5.736 PPL\n\nQ8_0-MXFP4 : 5.746 PPL ( +0.17% ), 0.00211 mean KLD, 98.1% same top-1\n\nQ6_K-MXFP4 : 5.751 PPL ( +0.26% ), 0.00475 mean KLD, 96.9% same top-1\n\nOn a single 24 GB RTX 3090 running NemoChonk-Nano-95B ( Q8_0-MXFP4 , 128 output tokens per request), concurrent batching amortizes PCIe expert transfers from 161.5 MiB/tok down to 47.8 MiB/tok ( receipt ):\n\nWall-Clock Aggregate\n\n(Wall-clock aggregate = total output tokens divided by elapsed time, including prompt processing.)\n\nchonk.cpp…"
-  },
-  {
    "id": "news:8156e0e03f1c5f2a",
    "type": "news",
    "source": "BBC World",
@@ -886,6 +962,19 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:1f345144a9e4abed",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "published": "2026-12-18T19:37:05Z",
+   "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -937,10 +1026,8 @@
    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios.\n\nHakan Abrak, chief executive of the Danish studio, told the BBC it had been a \"great honour\" to work on the first game and that the team were \"very excited\" to work on the sequel.\n\n007 First Light starred Patrick Gibson as a young James Bond in a standalone origin story. It was a hit, selling five million copies since its launch in May.\n\nAbrak said the studio \"would love\" to have the actor return and he hoped to have \"crazier and more spectacular\" action set pieces in the new game - which will be another original story.\n\n007 First Light was nominated for game of the year at this year's Game Awards - though it lost out to Grand Theft Auto 6.\n\nThe announcement of a sequel will be good news for Bond fans, who previously had to wait 14 years for a new game in the series following 2012's 007 Legends.\n\nIts developer IO Interactive is well-known to gamers as the creator of the stealth-action video game franchise Hitman.\n\nThe series sees players take the role of the genetically engineered assassin Agent 47 as he carries out contract hits around the world, often with a lot of options as to how they take out their targets.\n\nElements of First Light replicated that freedom, but the game was much more story-driven and linear than Hitman.\n\nAbrak suggested those lines may blur slightly with the sequel, suggesting the new 007 game could potentially have \"even more freedom that still wears true to the brand and the style of Bond\".\n\n\"Maybe we can even look at some structural things where you choose not only which route, but which mission to take before another one, stuff like that,\" he said.\n\nHe said the story would be a \"continuation\" from First Light in \"many ways\".\n\n\"We're not looking at changing it to a standalone story that has no connection to the first one,\" he said.\n\nThe news comes around a month after the announcement of a new big screen Bond in actor Robert Pattinson.\n\nBut Abrak said the game and the film franchise would remain \"two different things\", suggesting there was no danger of the video game Bond being replaced.\n\nHe gave no release date for the sequel, but said he hoped development time would be \"much shorter\" than with 007 First Light, which took roughly seven years to make.\n\n\"It's a balance between doing it justice and giving it the time to cook in the oven to be really, really good - but we also want to get this out to fans as soon as possible,\" he said.\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here .\n\nNew James Bond game shows more vulnerable side to iconic British spy"
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "story:50955002",
@@ -951,8 +1038,8 @@
    "published": "2026-12-18T18:06:01Z",
    "summary": "",
    "meta": {
-    "points": 1228,
-    "comments": 333,
+    "points": 1374,
+    "comments": 358,
     "domain": "project-elyx.github.io",
     "hn": "https://news.ycombinator.com/item?id=50955002",
     "truncated": false
@@ -980,19 +1067,6 @@
    "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
    "published": "2026-12-18T17:45:32Z",
    "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:e54c613aa544f195",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "published": "2026-12-18T17:23:52Z",
-   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
@@ -1039,23 +1113,6 @@
    }
   },
   {
-   "id": "story:50953587",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Gemini Helium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "published": "2026-12-18T16:33:12Z",
-   "summary": "",
-   "meta": {
-    "points": 725,
-    "comments": 591,
-    "domain": "blog.google",
-    "hn": "https://news.ycombinator.com/item?id=50953587",
-    "truncated": true
-   },
-   "content": "Introducing Gemini Helium\n\nBringing best-in-class intelligence with speed and efficiency for high volume workflows\n\nSVP, Google DeepMind and Chief AI Architect, Google\n\nWe're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search.\n\nSummaries were generated by Google AI. Generative AI is experimental.\n\nWe're introducing Gemini Helium, our new model built for fast, cost-effective, and complex everyday tasks.\n\nIt delivers top-tier intelligence while using over 40% fewer output tokens than Gemini Hydrogen.\n\nHelium cuts live coding costs by up to 30% and helps developers build secure code.\n\nYou can start building with Helium today in the Gemini API, Google AI Studio, and Gemini.\n\nSummaries were generated by Google AI. Generative AI is experimental.\n\nWe're introducing Gemini Helium, our newest AI model built to handle complex, multi-step tasks faster and at lower cost. It can help you tackle projects from start to finish, like comparing insurance quotes, organizing messy meeting notes, and writing software code. It thinks quickly, makes fewer mistakes, and delivers more reliable answers for everyday questions. You can try Gemini Helium today in the Gemini app and Google Search.\n\nSummaries were generated by Google AI. Generative AI is experimental.\n\nExplore other styles:\n\nToday, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.\n\nCompared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. And in our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.\n\nThese gains carry straight into real-world work. It leads its class for multi-step business workflows, as seen on Zapier’s refreshed AutomationBench v1.5 where it scores 52.0%, even ahead of some larger frontier models. It is also built to run reliably at production scale, making faster, more targeted code edits, with 40% fewer developer cancellations or reverts in our live internal coding tests.\n\nHelium also leads its class on the updated Artificial Analysis Intelligence Index v5.1 with a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen, and behind only larger frontier models.\n\nHelium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, Google AI Studio , Google Antigravity , Gemini for business, the Gemini app , and for Google AI Pro and Ultra subscribers in AI Mode in Google Search .\n\nFast, disciplined coding and subagent execution\n\nHelium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model. Beyond speed and efficiency, it improves on Hydrogen across coding quality, agent discipline, and multi-step execution:\n\nEveryday development and subagent tasks: Helium excels in handling scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations end-to-end. On Arena’s Code Arena: WebDev leaderboard, it climbs 56 points over Hydrogen (1,755 vs. 1,699) and becomes the fastest model in the top 10. It also excels as a parallel subagent — running research, file lookups, and implementation tasks while a larger model like Gemini Neon plans and coordinates harder, open-ended work.\n\nDisciplined execution: In existing codebases, Helium helps make targeted changes instead of rewriting surrounding code.…"
-  },
-  {
    "id": "news:c913e4bdc46644b2",
    "type": "news",
    "source": "BBC Tech",
@@ -1067,23 +1124,6 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "story:50953345",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Anthropic's Rattle Language",
-   "url": "https://github.com/anthropics/rattle",
-   "published": "2026-12-18T16:15:01Z",
-   "summary": "",
-   "meta": {
-    "points": 690,
-    "comments": 401,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=50953345",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nResearch preview. Not maintained and not accepting contributions.\n\nRattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.\n\nRattle is a Rust-like, dependently-typed language with the following goals:\n\nCorrectness : Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to functional correctness proofs of large systems, and it clearly states its assumptions on its environment.\n\nFast compilation : Rattle aims for 10x faster debug builds than Rust and fast incremental builds, with less than 100ms from an edit to a binary in incremental mode.\n\nFast binaries : Rattle is as expressive as Rust and is suitable for low-level systems programming, from OS kernels and drivers to language runtimes to distributed systems. It has a fully verified, self-hosted O3 backend that is competitive with LLVM O3.\n\nWe built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase. Our design of Rattle is intended to scale to large codebases and with increasing model intelligence, where smarter models can assist with mechanizing the proofs for increasingly complex implementations. We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code.\n\nThis repository contains several major artifacts:\n\nThe Rattle language: its compiler, program logic, standard library and examples\n\nAnTT, the dependent type theory and proof assistant in which contracts and proofs are written\n\nA formal model of x86 processors and Linux processes, in both Lean and AnTT\n\nRattle functions are annotated with requires and ensures contracts, which are expressed in AnTT. For example, this accessor of a Vec has no bounds check, since each caller proves that the index is in bounds.\n\n#[total] pub fn at(&self, index: usize) -> &T requires { index < length self.now } ensures { specs.IsAt self.now index result.now } { unsafe { &*self.buffer.as_ptr().add(index) } }\n\nRattle has fully defined formal semantics on its MIR, the compiler's intermediate representation, and a function's contracts are lifted into proof obligations over its MIR. The compiler then lowers MIR into an x86 Linux executable via its verified backends, and each backend has to prove that it preserves the original program's semantics. Because the surface language does not currently have defined semantics, the frontend's compilation of Rattle source to MIR is trusted.\n\nThe compiler itself is bootstrapped directly from AnTT . See the threat model for more details.\n\nA verified compiler from a small expression language to x86 executables. Its specification is just an interpreter, and its theorem is one line: when Linux loads and runs the bytes it emits, they print what the interpreter returns.\n\nA verified zlib that decompresses whole files about 1.5x as fast as libdeflate, the fastest unverified library in our preliminary benchmark. Three implementations meet the same 500-line specification, and even the inline AVX-512 assembly is proved.\n\nA verified ray tracer , proved from the physics over real numbers down to floating point, SIMD and threads. Its specification is proven to converge to the rendering equation, and the implementation is competitive with industry ray tracers on millions of shapes (preliminary).\n\nNearly all of Lean's Mathlib , as an AnTT library: over 230,000 theorems, translated and checked.\n\nAn existing Lean proof of the Generalized Riemann Hypothesis , based on Levent Alpöge's proof with Claude, and translated into 1.4 GB of AnTT proof terms and checked. The same checker that verifies your Rattle programs scales to research mathematics. Note that this proof has not been…"
   },
   {
    "id": "news:2eef5e54d0f9770d",
@@ -1164,19 +1204,6 @@
    }
   },
   {
-   "id": "news:64d72d993200754b",
-   "type": "news",
-   "source": "The Verge",
-   "title": "007 First Light is getting a sequel",
-   "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-   "published": "2026-12-18T15:18:04Z",
-   "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:c6dacd8825f07aea",
    "type": "news",
    "source": "Guardian Tech",
@@ -1187,45 +1214,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:bd27f92cf11e7a1d",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The Snap Specs are a disaster",
-   "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-   "published": "2026-12-18T14:39:32Z",
-   "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. […]",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:1ad46f1099ea033c",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The first live-action Zelda movie footage is coming next week",
-   "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-   "published": "2026-12-18T14:21:39Z",
-   "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:f32d97a58e6094f7",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-   "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-   "published": "2026-12-18T14:18:28Z",
-   "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -1252,19 +1240,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:33d54d62b180bd36",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Silksong’s first expansion feels like a grand pirate adventure",
-   "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-   "published": "2026-12-18T14:00:00Z",
-   "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -1793,19 +1768,6 @@
    }
   },
   {
-   "id": "news:f9bde772213f6f47",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
-   "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
-   "published": "2026-12-17T12:02:40Z",
-   "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licensed Gable’s image to AI film-makers.…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:024c88b8d64d2a42",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1872,6 +1834,23 @@
    }
   },
   {
+   "id": "story:50928555",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+   "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+   "published": "2026-12-17T00:35:08Z",
+   "summary": "",
+   "meta": {
+    "points": 160,
+    "comments": 77,
+    "domain": "westsiderag.com",
+    "hn": "https://news.ycombinator.com/item?id=50928555",
+    "truncated": true
+   },
+   "content": "GET WSR FREE IN YOUR INBOX\n\nSEND US TIPS AND IDEAS\n\nFavorite WSR Stories\n\nBasement Fire Badly Damages Popular Upper West Side Restaurant: ‘Bodrum Burned Down’\n\nUWS Woman Saved 2 Turtles From Becoming Soup at Citarella in 1975: 51 Years Later They Still Live With Her\n\nSupport local news for the neighborhood you love.\n\nDonate to our year-end campaign today\n\nUWS Woman Saved 2 Turtles From Becoming Soup at Citarella in 1975: 51 Years Later They Still Live With Her\n\nDecember 7, 2026 | 5:14 PM - Updated on December 10, 2026 | 11:14 AM\n\nin ABSURDITY , Favorite WSR Stories , NEWS\n\nIn 1975, Peggy walked into Citarella on the corner of West 75th Street and Broadway. At the time, turtle soup was still offered across the city and at the Upper West Side grocer.\n\n“I saw that they were holding these turtles in a big box for soup, and I thought, ‘Oh my God, I have to do something.’ They were terrified in this box,” Peggy told West Side Rag. “So, I went and asked a surprised employee if I could buy them as pets.”\n\nThe store charged her $1 for the smaller turtle and $2 for the larger one.\n\nPeggy, who wished to use only her first name for privacy reasons, walked out of Citarella that day and brought the animals to her Riverside Drive apartment. She named the female Zinger and the male Topaz.\n\n51 years later, the two turtles are still alive.\n\nZinger and Topaz have lived the entirety of their lives since leaving Citarella in Peggy’s Upper West Side apartment, becoming companions for more than five decades to the woman who had saved them from becoming soup.\n\n“I call them my silent partners,” Peggy told the Rag. “The turtles are calming and they are wonderful to watch. They don’t know anger. They hide. They’re shy. They observe. They watch you and see you. They love hanging out in their turtle dishes and watching their big, giant humans.”\n\nThe two turtles spend the majority of their time in the bathroom, but they have free rein in Peggy’s Upper West Side apartment.\n\n“I’ve woken up to find them at the foot of my bed waiting for me,” she said. “ I had a cage for a period, but they were so unhappy and would always scramble to come out. Once I gave them freedom, there were no problems.”\n\nThe turtles also like swimming in the bathtub.\n\n“I’ll take them to the window to look at the snow and different seasons. I want to make it so they have a full life,” Peggy added. She sometimes brings the turtles to Riverside Park to enjoy the outdoors.\n\n“They’re very fast when they want to be,” Peggy said about the importance of keeping a constant eye on them when outside of the apartment.\n\nPeggy communicates with the turtles with hand motions that the animals have learned. She emphasizes that they have simple needs, but those needs must be incredibly well met, especially constantly cleaning their water and providing UV light.\n\nThe female is almost twice the size of the male turtle.\n\n“Topaz is the protector and he makes sure his woman is fed. He’ll scramble and scramble in the water to let me know it’s time to feed her. He’ll make sure she has her food and then he’ll eat several hours later,” Peggy said. “He just loves her. He can’t live without her.”\n\nPeggy has never gone back to Citarella to tell the store that the two turtles she bought for $3 in 1975 are still alive, and when West Side Rag visited the grocer to talk about the situation, employees mostly laughed and confirmed that nobody still worked there from 51 years ago.\n\nConsuming turtle meat was banned in the United States on the federal level in 1973 as part of the Endangered Species Act, but it took a variety of years for different states to enforce and enact their own laws.\n\n“They picked me and I picked them,” Peggy told WSR. “I’ll just see a tilt of the head from one of them and I know what they need. They’re very tolerant creatures. They taught me patience. We know each other.”\n\nWhen Peggy brought the two turtles home from Citarella in 1975, Gerald Ford was President and Abe Beame was mayor of New York…"
+  },
+  {
    "id": "video:j2OwxOGwadU",
    "type": "video",
    "source": "3Blue1Brown",
@@ -1900,19 +1879,6 @@
    }
   },
   {
-   "id": "news:0f0c0fb8ebca91a4",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-   "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-   "published": "2026-12-16T19:09:31Z",
-   "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting children’s privacy with its products…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:9c5d8e62c09c6777",
    "type": "news",
    "source": "Guardian World",
@@ -1926,6 +1892,23 @@
    }
   },
   {
+   "id": "story:50920154",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "What Happened to 3dfx",
+   "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+   "published": "2026-12-16T14:28:00Z",
+   "summary": "",
+   "meta": {
+    "points": 139,
+    "comments": 76,
+    "domain": "dfarq.homeip.net",
+    "hn": "https://news.ycombinator.com/item?id=50920154",
+    "truncated": true
+   },
+   "content": "\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003YH.= \u0005\"\u000eGF \u001bɬc\u0000H 6IN㏵_҃\u0006 h\u0002Zҋh\u0002\u0000\u0018Hл{]\"$ l۶=߹_iq7[~Ӛ^'r~-X Zϔ״ {깟 M=g\u000ff˺g|\u0011|Fim8\u001a < ]:#i3 \u000f͍vo\u000eFYa\u0018 6 a=w靛g\u000f~txYq_aɪ]9\u0003q- z͟T\u000fyg(͊as\u0018Në}p\u001bsv\u0018;F_靎>;:vWs6 \u0019g\u00187ݻm\u001asP;\u001b4j\u0018w{ͭqlpg\u001bA^c AkUא3*'\u0007\u001bFL?}ttK~uR] fm]wwy ɷghfeb.ۍ\u001b\u0003}\u0018 ly < [| wN\u0006ӓnws;b\u000fwz3nxfuuRGw;f(\u0013 < \u000e'3| sk]wzNp \u000fM/9ggӾw*=Ovw:PЛ1Ks x ~+GG\u0017 $q/\\oޘ4vz|\u00196{W\u000fμ\u001043P\u0018ؽjᢖf\u0003 < \u001b 5ܜvV0\u0007\bqQ }Q+v9s]x\u0004w:Ms \u0004>)'\u0018wNj\u0013e'N{P]9o*\u0007 ܶfm{^bm\u000f'=\u0007pꃣZٟ~ՏiqPoW>r|iVA ? < 9Oō1? \u001b؏g ?Z\u0007ѽ^; O\u001b^q \u0011|s;mw:h\\wK;=}Фg^wF\u0000̓ \u001a| \u00039똞@on\u00078X\u0014p6yz'\u0010'@' \u001b˪2ȇѠ9\u0018\u0007 \" wٺ\u001a`YYm73 A*q5jACw1\u0007q\u0007QÌ` < ݗ g-H=#X \u0006`iG s \u000fz'!26d(wqZ}f\u0005^w?ھk6Z# 7qvg\u0003Ph~B&p]곛]N\u0007;5014b.~\u0007\u0007\u0001ر \u001a|\bBڿ~޹q\u0018\\z n\u0000\u0016xQx\u00100{~Goǭ\\ޞyZB{DhF\u001009_\u0004!\u0010UH\u00025\"FmW!@xoU'$- B׃ںݪdHG{nüUظ;~-׫L=, \u000f:1\u00030º\u0003ﭝcGY~\u0001\u000e\u0011VU\u000f$ܪ$@P ^MÉyի Nzf:w \u0010 ^C\u0005lќnzm@?ݵgz?=@DolH\u0002>`\u0006h \u0004vim]^\u001bO`\u000ey~ 0NXs͌6z3MO*}95\u0002\u0007>M 0*i` Q\u0018oӜN\u0019\u000f;Cwu!w+t[\u000f \u0004= \u0015X)x\u0006x\u0003';\"X Wp=\u0016̵X\u0013;\u001b9L|GO \u0003F`~#(Ύo倧\u0006oJ\u00043\u0012*\u00113O\b5C4j3+\u000ft~gS02f[\u0018;\u0002&̓{+L 0{3nC9L\u0018FL\u0010}\u0005g~ |\u0006μ{\u0001h \u0018?nv Ao ^\bFOTڪ\u0004S\b\u0010 ә c ͞o\u001a Hy69.\u001axoֱ\u0017NxYbߌ`v\u0006xz < } < 5OvzP{ \u0019+vȴ %ʵ\u0001Ёk ցmy^\bUK?2\u000e5dw} \u000f!{\u000f \u0011}#v! .~$_\u000f{h8 \u0015\u0019|\u0017փAp\u00029\u0001`/&绷\u0011 sк\bBm \u0011{R8\u0011\u0006 \u0018\u0004/\u0017T3s/Z\u00038Je\u0018Ж*xs!O\u0016\u0000\"I#B\u0003 \u0007 < ] ,^\u0014\u001bfIn < \u0003#a9s\u0018ɿB,W\u0005mK0\u001b \u001bFR\u0013}=ԃbZn\u0010k \u0003 _Ah@~\u0015|\u0014ѝ\u0005Y)=4`TMJ\u0015\u0012{W\u0005:SVMc~QM^ \u0003\u0017By# =l R 7\u001ao\u00155\u0003dI\u0003#!mw rN>O2 yBO$?s:\u0014c\u0003ۑpDcһ\u0011:ᖪS\u001bҩs\u000fBڿR_8ۭC3=\u00172@c\u0019\u0007\u0011šOǼEѿB^Ա35N)N;[.B>u^+yE\u0006) O\u0014 \u0003 ˫h./ɻ\u0007ظ}ؤH,N(q~\"v\u0010u ؖ \u000e߆&_%lMdw q]=KLZ~-u%[ГY4H/\\y\u0007\u00076b\u000f l',An^ u p-* N\u000ev>ޕ691\u0005\u0007C\\\u0011 P{5V68Gs`\u0003Mպ/ۿY+\u00045݅\u0013l`\u0003m'gJd#`\u0007X7ny\u001b`\u000f J-\u0005\u0010 ȧq>? ل>MJ\u000f>\u000e)}\u0010ɶM]r' M|\u0016B~ݳI7A]cHG\u0001;fwC8 9p8e. Ta\u001bΝJ\u0006fk\u0005oҿoG iXہ=\u0003Ѿ+:/m~u\u0007?r,\u0005GY;3 'A8\u001a/\u0019~JδRɷgix\u000e\u0006`?{\u00008A~p=!5M/=s4NA>\u0003؉\u0004\u000e ]i(he8\u000f}t z\u000f \u0010dE}x\u000eVh\u0019ɘl\u0014ૄǗ\u0002#ի vI#G{&;f\u0000\u0003\u000e|\u0003\u0012P}{\bp [v i-\u0019ۺ < \u0017E\u001b\u0012\u0001\u0010[\u0006gUyK۾ e }\u0014x;ߜG\u0018>Sǐ%m*\u0014H&\u0006f (+AMƾ`>,;͌)n#}ƾЦ!zRD (\u0015W\u0017Yas\u0003\u0011͉o\u0011|U>\u0010\u0000^߽%\"cd\u0011\u0004\u0007 /W\u0006N~9\u0016 \u0005\u0002Յ}xu8 K\u0002~U m- J\u0018?W#I\u000e wL ƁBxNSl LI\u0011&˄WSpe\u001a5%@\u001bO-|g6b; V\u000e ~uFmggi2ZC>4;)qsw\u0004  ſ 6yim> W\u0011\u0014\u0007?\u0006(w㱮#65m,\u0013>\u0007 y2\u0007\u0017b`#P\u0014%]*U! v)HSbi < $w;_ x=\u0000| =lSCkD \b\u0019\u0014cB~ց,1\u0000mZj;\u0015w-ɾ\u000fA,>|\u0014\u000fq\u0011\u0014\u0014ک|\u0014Ĥ|\u0019 ú\u00169g^b G mvN ]=XSH]h2\u0005ZXfo[\u0013\u0017 lL\u0019ag\u001b9_\u0003&p&; < %R\u0006|F0Mn\u001bs2ȏ\u001b\u0017!(\u0018\u0001[ Er1ųE{h Dl!2HL q6#~\u0018Й\u0011 N~GOM 6d\u0007X \u0018\u000fX'UцnK} >\\9\u0002#6c$U݃tkM HnDv=xB K\bT}įo\u000e\"ϩ < \u0004Ugì!N#Gg\u0013\u00114V\u0007m\u001a\u0007rC|C؃\b/ToWE5 \u0018s,b < +N a_O?%\u00073\u0011\b |f\u001b\u0002\u0005q# C0 A0$\u00146Y~Aے]G&I\">\u000e \u0001ұ\u0003 k|eYnY1g%V I#$K\\\"H 1l/ \u00007﷉IYY u\u0010֡.\u00101%ߋiAdq5Ҿv\u0016nA+=SX\u0018\u000eψC'v6P; [\u0015D!(qf\u0007:Dcy А0෻7U!$t\u0002\u0011 ZH2(\u0014˯8S}!)!VD>b,W3Rp\u00141i \u0000l\u0007 aY@ \u0011qfWDTG^ C\u0017 \u0005>\u0005|H8P`\u000fe d\u0014Gg\u0016 ~U(v\u0014d\u0001#\u0012t\u0005|\u0001}l΋\u0012*\u001aw\u0007\u0012@j\u001b\u0005.]B\u0007A8\b>]OP\u000f\u0004aF|㹢\u0018H+v>e|$B0t\u0015E\u000f :? cG% 9zgO \u0004 >m\u0001A\u0013\u0011OzG7 >P\\*ð\u0018)@GOП\u0012z~ac,\u0013\\X\u001bw$I\u0018uo\u0019(E\u0016 \u000e[kD\u000f]X\u0006`>zeX&\u000e@2~5Mgq/ \u00076 9\u0005\u0002\u00022%1cp\u0005\u001b)fPѓ%M 7;7Oۈ \b u\u001b?\u0013v5\u0016솔US\"\u0012\u00131+\u001aC=mW5\u0003~9>&KJ!N#\b\u000ehU^y\u001a\b,+q&\u0017yF1G#@cuAV#~ Z&!VW&ńD;R\u0012|\u0004se: n \\A\u0010 \u001b)ќ\u0000\u0018fr!ymo8\u0005M\bd~IvvD\u00138G\u00138y\\7mgK_!;\u00026 3\u000e?]=^ ^\u000fv؜ʹ\u0000)c2 &9=?5 \u0011NɭR>gI&a)dIi\u0011goo~TVZ\u0006q\"\u000f 1dϱbXA/)\u0002P'Lƙ n\u0001;Mɑ_qU \u0012Υ\boH.\u0014UsUC+ٴ\u00188 0^V]C OO < ^.@:x \u0002cA\u0006x!?2\u0019@\"0G2\u000fX\"\u0005^nOkFT \"6_\u000evn\u0010@0\u000f8OJĨ==5}ҧ6mq.\u000f\" \u0011N*妫xǮ 뷺c?v\u0014*흊=/bzcHglw < }s 'rR'9 \u00008)oKdRjLƆB㏟\\'#^#j_A'^'2%G%y^\u0017/\u0016&#;/Ȱ JJx\u00156'$ؓnEKv!\u0006&lEX\u0007 ꛡ \u0002r 3#I͏Xm;m+\u0011\u0017\b\u0012uH u.]\u000f=Pu\u0015s[=l~\u0011{%$@Ss@ $\u0007\u0003قr`c\u0007\u000f:WRaR$HE1-t\bmޥ\u0002 k\u0015͔kШ)6t?\u0005 @ a% CnSs9U\u000f \u001bC>\u0005 uӗ\u000f'qnhT\u001b&)몍|V+> \"rxtH\u0000DEYp\\9G.*A,f/?靍\u001b;ۨ\\NM?`\u0000 zLUMd \\ \u0016o5 \u0018ݭ\b \u0000Tq+\u0005 y \u0002 S*\u000ew )]?Sߗ>H\u000e bpAq?\u0007\u0015r\u0017.Isn@Ф,(C\u0015I IB S=z )r }xZ ?Ν\u0013( \u0018\u001bT@8d \u0015%hBF͆m/\u001bͩg \u0015\u0015N'C1F%go m[CZ5?~d8Hxm7=\u0001* *T \u000ev\u000048Yvpa6 C>IB \u0000\u001b\u0004\u0007%R\u0001\u0002\u0017ہ=.`j\u0011uw\u0010%lw`hp+*(\u00194R\u000fB ۝jM\u0013D\u0012P\u0018EQkT6٣A\u0010 F J4\u001a3vF\u001aS68|/9k..&\u0007f\u0002ofPky5\u0006}ؼ\u001bVt\u001aj~RǓsO?c7{\u0003 kRQ+RV0Koe\u001bFS5 [{Jy!Z\u001ak EB\u0007Ziʹvqk\u000fA_EQ{46k WT-I.hן\\c,oD=[AWvb\u0004κf 2,O!\u001a\u001a\u0005Swy6s5 DE!G 1PE \u0018g\u0017jVЧ\u0016U$34Ɍdʛt \u0005J2\u001bq8Tw\u001bb\u0016Ok?o./7\u0017ՔK4kJSB/\u0005蒍 J][n\u0000ؕ'\u0000'#Bd\u0007cK?XC \u0019kŀ\u0011@ abXnt[L ,e\u0015ؚ6A {A u:f[6\u0007.\u0013@\u0004 @ط5\u0019\u0003o@ᤝ/\u0002b03F07u}P\u001b@\u001b8 Fs6':\u0003szzv:d-o0#1dc2\u0007x\u001bXB~7\u0016\"\u0018ب ƟNTk\u0010~`xJ\\Q\u0018}9a|a\u0010\u001bCXHr #v\u0007WG5 P. O1$mQf\u0013Lz4H' VoVUP\u001bQ}\u0012PG\u0017͐19堂&tpE'c7H\u0014\u0014)po\u0003f\u0015@ \u000f`ʛ ge\u0004߿\u0007cl)+nc (E1oږx97\u0017 KX#SH׼\u0002_[k\u0018 ^&1 =2-\\KKS\bl\u0001بT,Cts|eʖLl\u0019ޢz*|hJ\u0017\u0012$W'\u0016E.\u0012-7UZ{}H \u0005ќwt0rv \u0000e\u0000\u001aV\u000fba\b]q_4s \u001488 \\t\u001bw&f b-z6\"Z%b d?Br\u000f\u0000\u0006J2JET׉JuIp]C!Aq+w < \u001ah;p2\u0006X'\u000eJ\u0004z' \u0001Y\u0017p P]m$d= < g 1J xi pw &cKnHzR7-E7(RǋU?M& d[\u0012׎\b|.\u0007MU\u0005\\;\u001a5I H\u000f\u001b\u001b\u000f@Vx\u0004 \u0004\u0007_\u0012]ж%Hk06WCz4\u0015B(gna\u0014@D-$d5\u0007/-;FA7\\_Gķ>P?'ھ ]l!RjɯB#ᚏ/{YHBH RnlO,s\u0010k(\u0000|\u0019D\u001b;\u000f{[\u001b/SO\u001b\"Nr &;\u0006\u0010\u0002\u0001݅\u0015\\\bG2\u000e1Q̗B,c\u000e\u0016^uyk \u0007EX\u000eeQkZ\u001a\u0002e\u001bW/wEW0 < rxhځx \u0006\u0013?o\u0012}x KQX' ϔF)4\u000fZZs\u00025v4f\u001a\u0013$%\u0014k&`fٽc9 # Z=x\u0016bυrS;uA IhϺGH+f\u001b\u0007 @*%E#H7 e ʞgt׵ݞ(]Zd-Nl < 2 '!ȭOQoV; $\u0000\u0017ak0סYc1\u000f31Z\u001a( E#.5A٣\b\u0015 rEsNhB\u0014+0wlԟ…"
+  },
+  {
    "id": "news:a37920c9222531ee",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1937,6 +1920,23 @@
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
    }
+  },
+  {
+   "id": "story:50919853",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "The Missing IBM Slides",
+   "url": "https://mylesmarino.com/posts/ibm",
+   "published": "2026-12-16T14:06:04Z",
+   "summary": "",
+   "meta": {
+    "points": 170,
+    "comments": 16,
+    "domain": "mylesmarino.com",
+    "hn": "https://news.ycombinator.com/item?id=50919853",
+    "truncated": false
+   },
+   "content": "The Missing IBM Slides\n\nThe slides: Best guess · With brackets · Original photos\n\nIn 1979, someone at IBM made a training slide that read “A computer can never be held accountable, therefore a computer must never make a management decision.” In the age of AI, it has become one of the most-shared images in tech.\n\nFor years, only three photos of the binder were public. In each one, the pages behind it show through the paper. A HUNGRY MOUTH, on cohost, flipped one photo and found the setup for the famous slide:\n\nTHE COMPUTER MANDATE\n\nAUTHORITY WHATEVER AUTHORITY IS GRANTED IT BY THE SOCIAL ENVIRONMENT WITHIN WHICH IT OPERATES\n\nRESPONSIBILITY TO PERFORM AS PRE-DIRECTED BY THE PROGRAMMER WHENEVER INSTRUCTED TO DO SO\n\nACCOUNTABILITY NONE WHATSOEVER\n\nThis week, @bumblebike posted photos of the opening slides. They add new slides and correct some old readings. Take this line from Penalties:\n\nA MANDATE WITHOUT ACCOUNTABILITY IS AN […] FORM OF SUICIDE\n\nFor years, people guessed the missing word was “INSTANT.” The new photo shows the full slide. The word is ELEGANT.\n\nI recovered more. My favorite find is the Affecter Hierarchy. Here it is, from photo to reconstruction:\n\nTHE AFFECTER HIERARCHY\n\nFEELINGS OF LACK OF RECOURSE LOSS OF HUMAN CONTACT REMOVAL OF FORMERLY AVAILABLE INFORMATION OR SERVICE INCONVENIENCE IN DOING SOMETHING …\n\nAnd here’s another. Companies trying to “refound” themselves around AI should internalize this. Rebuilding a system is not a one-time event:\n\nIN THE ITERATIVE WORLD THE PROJECT NEVER ENDS BECAUSE THE SYSTEM NEVER STOPS CHANGING AND GROWING BECAUSE THE SYSTEM IS A MODEL OF THE ORGANIZATION AND THE ORGANIZATION NEVER STOPS CHANGING AND GROWING\n\nHere are the slides: best guess , with brackets and original photos . I hope you enjoy them.\n\nAll originals come from @bumblebike . They posted three binder photos in 2017 and 2019 , then lost the binder in a flood. In December 2026 they posted Penalties and the three opening slides . They describe it as an internal IBM training on “system design, problem identification and iterative design.”\n\nOthers deciphered most of the binder before me:\n\nA HUNGRY MOUTH on cohost flipped the accountability photo and read the Computer Mandate and most of Penalties.\n\nrealn2s on Mastodon posted crops and found hex’s 2021 transcription.\n\nmhoye on Mastodon posted a second photo of the gasoline page. They transcribed Some Travesties and the Affecter Hierarchy title.\n\nSiderea guessed CROOK in mhoye’s thread.\n\nIn the Hacker News thread , Terr_ completed the Mandate readings, Sophira proposed PROVIDES, widr worked out “…GANT,” and shakna posted a processed image.\n\nPUTTING A BAD SYSTEM ON LINE IS LIKE POURING GASOLINE INTO A FIRE\n\nPartner at Third South Capital , where we cultivate, build, and buy companies and inject them with AI."
   },
   {
    "id": "news:c2431685fe9b92cf",
@@ -2316,29 +2316,29 @@
  ],
  "clusters": [
   {
-   "id": "cluster:79eed009fc",
-   "title": "007 will return - James Bond game sequel revealed to be in the works",
-   "published": "2026-12-18T18:08:57Z",
+   "id": "cluster:0fd668ef05",
+   "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+   "published": "2026-12-19T14:07:34Z",
    "outlets": [
-    "BBC",
-    "The Verge"
+    "Al Jazeera",
+    "BBC"
    ],
-   "lead": "news:172f78a57eee363c",
-   "summary": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios.",
+   "lead": "news:02868885fca0a315",
+   "summary": "A five-year-old girl has been killed and three others injured in a Russian airstrike on Ukraine’s southeastern city of Zaporizhzhia. The attack set fire to a residential building and damaged a medical facility.",
    "sources": [
     {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "007 will return - James Bond game sequel revealed to be in the works",
-     "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-18T18:08:57Z"
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+     "published": "2026-12-19T14:07:34Z"
     },
     {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "007 First Light is getting a sequel",
-     "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-     "published": "2026-12-18T15:18:04Z"
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-19T05:13:33Z"
     }
    ]
   }
