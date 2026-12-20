@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T05:00:07Z",
+ "generatedAt": "2026-12-20T12:17:05Z",
  "count": 168,
  "byType": {
   "news": 110,
@@ -10,16 +10,16 @@
  },
  "bySource": {
   "Al Jazeera": 10,
-  "Hacker News": 12,
-  "BBC World": 10,
-  "BBC Tech": 10,
-  "NPR News": 10,
   "Ars Technica": 10,
-  "TechCrunch": 10,
-  "Guardian World": 10,
-  "The Verge": 10,
-  "Guardian Tech": 10,
   "Wired": 10,
+  "The Verge": 10,
+  "BBC World": 10,
+  "NPR News": 10,
+  "Hacker News": 12,
+  "Guardian World": 10,
+  "BBC Tech": 10,
+  "TechCrunch": 10,
+  "Guardian Tech": 10,
   "Fireship": 4,
   "MIT Tech Review": 10,
   "arXiv cs.CL": 2,
@@ -38,81 +38,392 @@
  "errors": [],
  "items": [
   {
-   "id": "news:3675aeae816b50a0",
+   "id": "news:89add0831e1b02d2",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Australia’s Department of Home Affairs hit by cyberattack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-   "published": "2026-12-20T03:55:02Z",
-   "summary": "Australia’s most powerful government department has come under cyber attack.",
+   "title": "How severe is Iran’s energy crisis as winter sets in?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+   "published": "2026-12-20T12:08:06Z",
+   "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:82045ef90ad8adba",
+   "id": "news:1542d11f4e0dedfc",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+   "published": "2026-12-20T12:05:36Z",
+   "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:58b7a214e5043836",
+   "type": "news",
+   "source": "Wired",
+   "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+   "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+   "published": "2026-12-20T12:00:00Z",
+   "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:c42d35410246bad7",
+   "type": "news",
+   "source": "The Verge",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "published": "2026-12-20T11:59:15Z",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:7dda2a9826a54564",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Jordan executes three men over deadly church shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T11:32:25Z",
+   "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:3e1f7dbaee1fbde5",
+   "type": "news",
+   "source": "Wired",
+   "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+   "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+   "published": "2026-12-20T11:30:00Z",
+   "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:b77423f877a1dfe2",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "US Vice President JD Vance jeered at conservative convention",
-   "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-   "published": "2026-12-20T03:47:48Z",
-   "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+   "published": "2026-12-20T11:22:57Z",
+   "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:c492e8c4ea1c439a",
+   "id": "news:de9754eb250f0e7c",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Thief robs Brazilian reporter live on air",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-   "published": "2026-12-20T03:41:10Z",
-   "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+   "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+   "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+   "published": "2026-12-20T11:22:43Z",
+   "summary": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:00f734c804a6d815",
+   "id": "news:46cf6e6091f12e1e",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+   "url": "https://www.wired.com/story/best-aer-deals-december-2026/",
+   "published": "2026-12-20T11:15:00Z",
+   "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:f6dc2ce22d737ec8",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T11:14:22Z",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "20 December 2026, 00:05 GMT\n\nIsraeli Prime Minister Gadi Eisenkot has told his cabinet \"we will not surrender to violence\" after dozens of police officers were injured in anti-government protests supported by former Prime Minister Benjamin Netanyahu.\n\nThousands of right-wing protesters took to the streets of Tel Aviv overnight, with some seen stamping on photos of Israel's new prime minister or chanting \"death to Arabs\".\n\nNetanyahu has described protests against Eisenkot's coalition government - formed with the support of Arab parties - as a \"fight\" for their home, adding that the government should have a \"solid Jewish majority\".\n\nEisenkot called for calm after recent violence against Arab people and asked his opposition to \"act responsibly\".\n\nThe Times of Israel described Saturday night as the \"largest and most violent\" rally against Eisenkot so far. Citing police figures, it said 34 people were taken to hospital for treatment, including 13 officers.\n\nThe outlet said police declared the protest had ended and roads were reopened at about 03:00 local time.\n\nPolice said 43 officers were injured and 45 people arrested. Water cannon and tear gas were used to disperse crowds.\n\n\"We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence,\" Netanyahu said in a video address to crowds.\n\n\"A government of leftists and terrorism supporters has taken power in Israel, and they are working to destroy Israel,\" he told the rally.\n\nOn Saturday evening, Netanyahu released a video in which he called for his supporters to refrain from violence.\n\nIsrael's new internal security minister Yair Golan accused Netanyahu of \"fanning hatred, violence and chaos\".\n\n\"We will not let him drag Israel into a civil war just because he cannot accept defeat and the loss of power.\"\n\nNetanyahu called Golan \"the fascist minister of domestic dictatorship\" and accused him of using \"unprecedented violence\" against right-wing protesters, Haaretz reported.\n\nEarlier in the day, protesters trapped the speaker of the Knesset Matan Kahana inside a building for around four hours before he was extracted by police, according to local media.\n\nRecent rallies have seen Israeli protesters repeatedly assault Arab citizens , who make up around a fifth of the country's population.\n\nLast week, protests turned violent as Arab motorists were pulled from vehicles to racist chants including: \"Death to Arabs.\"\n\nLocal reports said a motorcyclist had suffered an accident as a result, a car with a woman inside had been smashed, while a bus driver had been assaulted and forced to abandon his vehicle.\n\nEisenkot called on everyone to ease tensions, at the time saying such incidents crossed a \"red line\".\n\nOn Friday, he said: \"Attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable and I condemn it.\"\n\nHe added that protests were a \"fundamental right\" of democracy, which he is in favour of.\n\nSimilarly Golan said Israel allowed \"freedom of protest and freedom of expression\", but warned that there was a \"clear line between protest and lynching\".\n\n\"What has been happening over the past week is a new and dangerous phenomenon. Lynchings of innocent Arab citizens are not protest.\"\n\nForeign Minister Yair Lapid said he was \"ashamed\" and accused the former prime minister and his allies of \"openly trying to set the country on fire\".\n\nNetanyahu also condemned attacks against the Arab population, who often describe themselves as Palestinian citizens of Israel.\n\nGadi Eisenkot is Israel's new PM – how could it change the country?"
+  },
+  {
+   "id": "news:a78e5308cc94d423",
+   "type": "news",
+   "source": "Wired",
+   "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+   "url": "https://www.wired.com/story/best-coffee-subscription/",
+   "published": "2026-12-20T11:06:00Z",
+   "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:b3802bc992b1947a",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "5.7 magnitude earthquake hits eastern Turkiye",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-   "published": "2026-12-20T03:32:09Z",
-   "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+   "title": "New Zealand eye drought-breaking victory in second Test against Australia",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+   "published": "2026-12-20T10:59:25Z",
+   "summary": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:2766c8d9b64b4210",
+   "id": "news:8fa6fff73df0c9a2",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-   "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-   "published": "2026-12-20T03:14:20Z",
-   "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+   "title": "Pakistan and India summon diplomats over border incident",
+   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+   "published": "2026-12-20T10:38:22Z",
+   "summary": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:8306ca844cb4f7d9",
+   "id": "news:92ea739b4fe29525",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-   "published": "2026-12-20T02:47:23Z",
-   "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+   "title": "JD Vance booed and heckled at conservative conference in Arizona",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+   "published": "2026-12-20T10:34:46Z",
+   "summary": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "JD Vance booed and heckled at conservative conference in Arizona\n\nUS Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona, organised by the late Charlie Kirk’s Turning Point USA. Vance challenged one protester to debate face-to-face over the Trump administration’s foreign policy.\n\nPublished On 20 Dec 2026 20 Dec 2026"
+  },
+  {
+   "id": "news:77f0aee425cbb5da",
+   "type": "news",
+   "source": "Wired",
+   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "published": "2026-12-20T10:30:00Z",
+   "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:85b3b0d024db68f4",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+   "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+   "published": "2026-12-20T10:05:09Z",
+   "summary": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:2a14efe3c2733f8f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+   "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+   "published": "2026-12-20T10:01:03Z",
+   "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:caced050b46e4343",
+   "type": "news",
+   "source": "NPR News",
+   "title": "4 million Americans have no vote in Congress. Who represents them?",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+   "published": "2026-12-20T10:00:00Z",
+   "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:6b64617eeb07927b",
+   "type": "news",
+   "source": "NPR News",
+   "title": "What to know about Trump Accounts — and its $1,000 gift",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "published": "2026-12-20T10:00:00Z",
+   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:50975131",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "published": "2026-12-20T09:50:06Z",
+   "summary": "",
+   "meta": {
+    "points": 95,
+    "comments": 46,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=50975131"
+   }
+  },
+  {
+   "id": "news:a2e25a4fcb19ca58",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
+   "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
+   "published": "2026-12-20T09:38:58Z",
+   "summary": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:702c436d8695de53",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T09:37:08Z",
+   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:de54190d9162bf4f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "published": "2026-12-20T09:24:33Z",
+   "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:6832942e3b76230a",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+   "published": "2026-12-20T08:27:10Z",
+   "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:50974454",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "published": "2026-12-20T07:48:49Z",
+   "summary": "",
+   "meta": {
+    "points": 224,
+    "comments": 56,
+    "domain": "colinhacks.com",
+    "hn": "https://news.ycombinator.com/item?id=50974454",
+    "truncated": true
+   },
+   "content": "TypeScript's new Content Mapper API is a big deal\n\nColin McDonnell @colinhacks\n\npublished December 11th, 2026\n\nTypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers . It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic.\n\nThe code below compiles using vanilla TypeScript. Yes, you really can import .sql , .toml , and more directly from a .ts . Hover any variable to see its type signature.\n\nfunction createApp < Props >( rootComponent : DefineComponent < Props >, rootProps ?: Props ) : { mount ( selector : string ) : void ; }\n\ncreateApp } from \"vue\" ; import\n\nconst getAuthor : Query <{ id : number ; }, { id : number ; name : string ; post_count : number ; }, \"maybeOne\" , \"postgres\" >\n\ngetAuthor from \"./get_author.sql\" ; import\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\nconfig from \"./config.toml\" ; import\n\nconst Counter : DefineComponent <{ label : string ; initial : number ; }>\n\nCounter from \"./Counter.vue\" ; const author = await\n\nconst getAuthor : Query <{ id : number ; }, { id : number ; name : string ; post_count : number ; }, \"maybeOne\" , \"postgres\" >\n\nQuery < { id : number; }, { id: number; name: string; post_count: number; }, \"maybeOne\" , \"postgres\" > . run (client: unknown, params: { id: number; }): Promise <{ id : number ; name : string ; post_count : number ; } | null >\n\nrun ( const db : unknown db , { id : number id : 1 });\n\nconst author : { id : number ; name : string ; post_count : number ; } | null\n\ncreateApp <{ label : string ; initial : number ; }>( rootComponent : DefineComponent <{ label : string ; initial : number ; }>, rootProps ?: { label : string ; initial : number ; } | undefined ) : { ... ; }\n\nconst Counter : DefineComponent <{ label : string ; initial : number ; }>\n\nCounter , { label : string label :\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\ncounter : { readonly label : \"Posts\" ; readonly initial : 0 ; }\n\ncounter . label : \"Posts\" label , initial : number initial :\n\nconst author : { id : number ; name : string ; post_count : number ; } | null\n\nauthor ?. post_count : number | undefined post_count ??\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\ncounter : { readonly label : \"Posts\" ; readonly initial : 0 ; }\n\ncounter . initial : 0 initial , });\n\nWhen you edit get_author.sql , config.toml , or Counter.vue and save, any .ts file importing it picks up the new types right away without generating .d.ts files on disk or running a background watcher.\n\nTen years of workarounds\n\nFor TypeScript's entire life, the compiler has only known .ts , .js , and .json . (Okay fine, plus .tsx , .jsx , .mts , .mjs , .cts , .cjs , .d.ts , .d.mts , .d.cts ...you get the idea.)\n\nReal apps aren't made of those formats alone. They're full of .vue , .svelte , .astro , .mdx , .css , .sql , .graphql , .toml , .yaml , and .env files.\n\nSince tsc couldn't read any of them, the ecosystem spent a decade building workarounds:\n\nCodegen watchers ( graphql-codegen , prisma generate , sqlc , typed-css-modules ). Run a daemon that spits out .ts or .d.ts files on disk every time you edit a source file, then spend your week dealing with stale outputs, merge conflicts, and CI drift.\n\nWrapper compilers ( vue-tsc , svelte-check , astro check ). Instead of writing generated files to disk, frontend frameworks monkey-patched tsc in memory and shipped a parallel CLI and editor plugin to check .vue or .svelte files directly. When TypeScript 7 moved to Go, JS monkey-patching stopped working anyway.\n\nRewriting everything in TypeScript . Tagged templates, query builders, ORM DSLs, and typed .env schemas - we kept dragging non-JS formats into .ts files because leaving TypeScript meant losing type…"
+  },
+  {
+   "id": "news:ec3061e474057a72",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+   "published": "2026-12-20T06:27:11Z",
+   "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:334380b7d76d7d47",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+   "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+   "published": "2026-12-20T06:00:59Z",
+   "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:f3e3f99323880688",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T05:26:43Z",
+   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "Australia's Department of Home Affairs is responding to a cyber-incident which it says is \"affecting a limited number of non-core online services\".\n\nThe government department, which is responsible for cyber-security, said on Sunday that, as a precaution, it had taken some online forms and portals offline while investigations continued. The statement didn't specify which services had been impacted.\n\nIt comes amid a series of cyber-attacks targeting Australian organisations in recent weeks.\n\nThose affected include major retailers, including Woolworths, Kmart, Coles, and Aldi, along with Australia Post, National Australia Bank (NAB), and federal and state government departments.\n\nThe department said in a statement that, \"where possible, alternative arrangements have been put in place to allow people to continue accessing affected services\".\n\nHome Affairs and Cyber Security Minister Tony Burke said on Thursday that businesses and governments were dealing with cyber-attacks \"at a rate not previously seen\".\n\nHe said tools powered by artificial intelligence (AI) were linked to the hacks targeting Woolworths and Australia Post, adding that cyber-crime was being globally \"supercharged by criminal gangs\".\n\nBurke also urged Australians to \"only buy what they require\" during the Christmas rush to prevent panic buying and deeper shortages after cyber-attacks disrupted Woolworths' systems and supply line.\n\nThe Australian retail giant said its online services would not be restored until the new year, while supply-chain disruptions in several states have left some shelves bare a week before Christmas.\n\nNew Zealanders, meanwhile, have been encouraged by their government to stock up on three days' worth of food, toilet paper and cash to ensure they are prepared for a significant cyber-attack.\n\nIt wasn't the first attack on a government department, with Australia's federal Attorney-General's Department confirming a cyber-breach on 11 December affecting its family dispute resolution register.\n\nPrime Minister Anthony Albanese reassured Australians at the time that his government was well prepared to deal with cyber-attacks.\n\n\"We have the experts, infrastructure, and systems in place right across Australia, and these systems are working well,\" Albanese told reporters.\n\nAustralian retail giant Woolworths says hacked websites will be down until next year\n\nBurnham warns AI-led cyber attacks could target bank accounts"
+  },
+  {
+   "id": "news:157858c07da2b79f",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T04:15:07Z",
+   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
    }
   },
   {
@@ -124,43 +435,30 @@
    "published": "2026-12-20T02:44:21Z",
    "summary": "",
    "meta": {
-    "points": 104,
-    "comments": 42,
+    "points": 454,
+    "comments": 209,
     "domain": "compute.cheap",
     "hn": "https://news.ycombinator.com/item?id=50972876",
     "truncated": false
    },
-   "content": "Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1 M context · text, image input\n\nPricing USD per million tokens\n\nList prices are USD per million tokens. Real cost is the blended estimate at this model’s typical traffic mix (95.2% cached input).\n\nCached input costs 3.2% of the input price ($0.003 vs $0.0938 per million tokens).\n\nHow is the real cost calculated?\n\nList prices are billed per token. The real cost estimate uses 4.1% new input, 95.2% cached input and 0.72% output from the base DeepSeek V4.1 Flash model’s typical traffic mix. Your bill depends on your actual usage.\n\nCompare uncensored (abliterated) providers\n\nSelected providers with higher real cost for uncensored (abliterated) DeepSeek V4.1 Flash , closest price first. Public list prices, checked December 14, 2026 .\n\nAbliterated DeepSeek V4.1 Flash : Compute Cheap compared with selected providers\n\nCompute Cheap 1214 Get API key\n\nBoundless 1017 · older model\n\nNodecode 1214 Via Dagon"
+   "content": "Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1 M context · text input\n\nPricing USD per million tokens\n\nList prices are USD per million tokens. Real cost is the blended estimate at this model’s typical traffic mix (95.2% cached input).\n\nCached input costs 3.2% of the input price ($0.003 vs $0.0938 per million tokens).\n\nHow is the real cost calculated?\n\nList prices are billed per token. The real cost estimate uses 4.1% new input, 95.2% cached input and 0.72% output from the base DeepSeek V4.1 Flash model’s typical traffic mix. Your bill depends on your actual usage.\n\nCompare uncensored (abliterated) providers\n\nSelected providers with higher real cost for uncensored (abliterated) DeepSeek V4.1 Flash , closest price first. Public list prices, checked December 14, 2026 .\n\nAbliterated DeepSeek V4.1 Flash : Compute Cheap compared with selected providers\n\nCompute Cheap 1214 Get API key\n\nBoundless 1017 · older model\n\nNodecode 1214 Via Dagon"
   },
   {
-   "id": "story:50972693",
+   "id": "story:50972864",
    "type": "story",
    "source": "Hacker News",
-   "title": "Claudnt: A chatbot that refuses every request",
-   "url": "https://www.daniellitt.com/research-preview/",
-   "published": "2026-12-20T02:16:33Z",
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "url": "https://github.com/gianklug/esp-dect",
+   "published": "2026-12-20T02:43:03Z",
    "summary": "",
    "meta": {
-    "points": 182,
-    "comments": 33,
-    "domain": "daniellitt.com",
-    "hn": "https://news.ycombinator.com/item?id=50972693"
-   }
-  },
-  {
-   "id": "news:502d62eb59e88465",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Thousands join Israel’s biggest protest yet against new government",
-   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-   "published": "2026-12-20T02:13:56Z",
-   "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
+    "points": 110,
+    "comments": 32,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50972864",
+    "truncated": true
    },
-   "content": "By Al Jazeera Staff , AFP and AP\n\nPublished On 20 Dec 2026 20 Dec 2026\n\nThousands of Israelis have gathered in Tel Aviv for the largest protest yet against the government of Prime Minister Gadi Eisenkot since he took office earlier this month, lighting bonfires and blocking a major highway.\n\nPolice said 29 officers were hurt and more than 20 people were arrested on Saturday, while authorities warned protesters against targeting Palestinian citizens of Israel.\n\nlist 1 of 3 Netanyahu mobilises supporters against Israel’s new Eisenkot government\n\nlist 2 of 3 ‘Streets on fire’: Political violence grips Israel for another night\n\nlist 3 of 3 Ousted Netanyahu calls new protest following violent rally in Jerusalem\n\nA historic turnout by Palestinian citizens in the October 27 elections helped remove previous Prime Minister Benjamin Netanyahu, who now leads the opposition and has encouraged the protests.\n\nNetanyahu has called for nationwide demonstrations to bring down the new government, which he seeks to paint as illegitimate for not having a “Jewish majority” to govern.\n\nAddressing the crowd by video on Saturday, the former prime minister said: “We will fight in the Knesset, in the streets and everywhere for our identity and our very existence.”\n\nOn Friday, Netanyahu called on supporters to gather on Tel Aviv’s Kaplan Street – a regular meeting point for protesters.\n\nEisenkot, meanwhile, has called for calm following recent violence targeting the Palestinian citizen minority, who make up 20 percent of the population.\n\nProtesters at recent rallies have repeatedly assaulted Arab motorists and passers-by, on occasion trying to pull them out of vehicles while chanting “Death to Arabs!”\n\nWhile pledging to protect the right to protest, Eisenkot’s national security minister, Yair Golan, said that “there is a clear line between protest and lynching”.\n\n“Lynching innocent Arab citizens is not protest,” Golan wrote on X on Saturday.\n\nIn another post, Golan accused Netanyahu of “fueling hatred, violence, and chaos” and said the government “will not let him drag Israel into a civil war just because he cannot come to terms with defeat and losing power”.\n\nProtest turns violent\n\nThe AFP news agency estimated Saturday’s crowd at between 7,000 and 8,000 people as the gathering began.\n\nThe protest spilled onto Tel Aviv’s main highway, which police had closed. Police said hundreds of “rioters” threw stones at officers, set off fireworks and lit bonfires, and officers responded with a water cannon and stun grenades.\n\nAs smoke billowed and horns blared, officers on horseback and on foot worked to disperse the crowd.\n\nIsraeli media said nearby train services were suspended as security forces tried to clear people from the tracks. Netanyahu’s Likud party objected to the move, claiming authorities were trying to prevent protesters from reaching the rally site.\n\nAfter originally saying he would attend in person, Netanyahu addressed the protest by livestream from a nearby location. He encouraged supporters to rally again next Saturday.\n\nNetanyahu spoke out against violence in the protests but did not single out attacks on Palestinian citizens.\n\nSome protesters on Saturday shouted, “You don’t build a government with terrorists!”\n\nOthers were seen trampling a sign bearing the image of Mansour Abbas, leader of the Arab party known by its Hebrew acronym Raam, whose support proved decisive for the new government’s formation.\n\nAfter being unseated as Israel’s longest-serving prime minister, Netanyahu repeatedly made unfounded claims that Arab-led parties stole the vote.\n\nHe accuses Eisenkot, a former military chief, of aligning with “terror supporters”. Arab parties supported Eisenkot’s government in the crucial December 10 parliamentary vote of confidence , but they are not members of his governing coalition."
+   "content": "Open more actions menu\n\nthird_party/ esp-sdr\n\nLICENSE.NoModem-AGPL\n\nRepository files navigation\n\nESP-DECT: a DECT base station on a $5 ESP32-S3\n\nNo DECT chip. No extra radio. A real cordless phone, real calls.\n\nThe ESP32-S3's Wi-Fi radio is driven as a software defined radio and retuned to the DECT band. An ordinary GAP handset (a cordless phone) registers to it and makes calls, and a bridge on a PC routes those calls to an echo test, internet radio, Home Assistant Assist or a SIP account.\n\nBuilt with LLMs. Most of the code and documentation here was written by LLM coding agents (Claude Code and OpenAI Codex) under human direction, and then tested on the hardware listed below. Expect rough edges, and read the code before you rely on it, especially before you transmit.\n\nThis radio is not type-approved for DECT. It is an experiment, and it transmits in a licensed band. See the regulatory note before you run it.\n\n✅ confirmed on the tested hardware · 🧪 implemented, partly tested or untested · ❌ not yet\n\nRegistration: PIN (default 0000 ), DSAA key allocation and authentication, location registration\n\nCalls from the handset, release from either side\n\nTwo-way audio: G.726 32 kbit/s\n\nKeypad digits during a call (dialling, DTMF to services)\n\nCalls to the handset: paging, ringing, caller number on the screen\n\nCaller name : the A415 ignores the name field, so the bridge puts the name in the number field\n\nText on the handset's display during a call\n\nThe handset's \"base station\" menu opening a menu on its screen\n\nServices: echo, test tone, internet radio streams\n\nHome Assistant Assist (speech to text, agent, text to speech), entity menus, service calls\n\nHTTP API: ring the handset (e.g. as a doorbell), play, say, display\n\nSIP: registration, outgoing calls from the handset with audio both ways\n\nSIP: incoming calls ring and connect, but audio doesn't work yet with every caller\n\nGigaset extensions: standby text, clock, vendor display (see docs/gigaset.md )\n\nMore than one handset at a time\n\nCall list, phonebook transfer to the handset\n\nUS DECT 6.0 band ( band us )\n\nHome Assistant and SIP are optional. Without them, calls without digits go to the echo test.\n\nSo far it has only been tested with one setup:\n\nESP32-S3: an M5Stamp S3, with its PCB antenna, on the native USB port.\n\nHandset: a Gigaset A415 (GAP), EU band.\n\nPC: Linux, ESP-IDF v6.1-dev.\n\nFor debugging: a HackRF One, receive only.\n\nAt the lowest TX gain, the range was 5 to 10 m, depending on walls and other obstacles.\n\nOther ESP32-S3 boards should work, as long as their native USB port (USB-Serial-JTAG) is wired to a connector. Range and crystal accuracy will differ: Wi-Fi antennas are tuned for 2.4 GHz, not 1.9 GHz, and every crystal has its own offset (see step 2 ). Other GAP handsets should work for calls; the display features are partly Gigaset-specific. Reports from other boards and handsets are welcome, working or not.\n\nThe original ESP32 and the ESP32-C series have different radios and are not supported.\n\nAn ESP32-S3 board with native USB and at least 4 MB of flash.\n\nA GAP (or CAT-iq) DECT handset that you can register to a new base. Most DECT cordless phones are GAP.\n\nA Linux PC with Python 3, numpy , pyserial , make , a C compiler, and ffmpeg (for radio streams and speech).\n\nESP-IDF 6.1 or newer.\n\nOptional: an SDR that receives 1.88 to 1.90 GHz (a HackRF, for example), to see what the base sends. RTL-SDR sticks usually don't reach that high.\n\nOptional: Home Assistant with Assist, and a SIP account.\n\ngit clone https://github.com/gianklug/esp-dect && cd esp-dect pip install numpy pyserial make -C host test # the stack and bridge tests, on the PC source $IDF_PATH /export.sh # ESP-IDF 6.1+ cd firmware/dect_scan idf.py set-target esp32s3 idf.py build flash # over the S3's native USB; add -p /dev/ttyACM0 if it isn't found cd ../..\n\nUse a new shell (without ESP-IDF's environment) for the bridge: ESP-IDF's Python usually lacks numpy .\n\n2. Set the clock offset\n\nA DECT handset only locks…"
   },
   {
    "id": "news:4803cad61b4beddf",
@@ -176,45 +474,6 @@
    }
   },
   {
-   "id": "news:4c40a9824d02f875",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "13 year old Iranian girl invades pitch to hug favourite player",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-   "published": "2026-12-20T01:41:09Z",
-   "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:15d5fda2d5e0855a",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Why are US servicemen leaving the military?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
-   "published": "2026-12-20T01:12:41Z",
-   "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:83b5a0cc77f4b0dd",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iraqi militias protest government disarmament order",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-   "published": "2026-12-20T01:00:05Z",
-   "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:50972208",
    "type": "story",
    "source": "Hacker News",
@@ -223,8 +482,8 @@
    "published": "2026-12-20T00:59:15Z",
    "summary": "",
    "meta": {
-    "points": 149,
-    "comments": 125,
+    "points": 284,
+    "comments": 233,
     "domain": "alphaxiv.org",
     "hn": "https://news.ycombinator.com/item?id=50972208"
    }
@@ -256,19 +515,6 @@
    }
   },
   {
-   "id": "news:f6dc2ce22d737ec8",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Police officers injured as Israel anti-government protests turn violent",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T00:05:23Z",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:f3ebdae91bc08cd2",
    "type": "news",
    "source": "BBC Tech",
@@ -290,8 +536,8 @@
    "published": "2026-12-19T22:47:07Z",
    "summary": "",
    "meta": {
-    "points": 579,
-    "comments": 274,
+    "points": 815,
+    "comments": 375,
     "domain": "lukasschwab.me",
     "hn": "https://news.ycombinator.com/item?id=50971112",
     "truncated": true
@@ -349,10 +595,8 @@
    "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
    "meta": {
     "outlet": "NPR",
-    "domain": "npr.org",
-    "truncated": false
-   },
-   "content": "Rubio says Somali refugees are a 'threat,' moves to deport thousands Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.\n\nRubio says Somali refugees are a 'threat,' moves to deport thousands\n\nDecember 19, 2026 4:00 PM ET\n\nSecretary of State Marco Rubio speaks during a news conference at the G20 Summit in Doral, Fla., Tuesday, Dec. 15, 2026. Marta Lavandier/AP hide caption\n\nSecretary of State Marco Rubio issued an order on Friday that labeled a cohort of Somali refugees living in the United States as a threat to foreign policy. The determination applies to those who have not yet received a green card, according to a State Department announcement. The White House says the move paves a path for the federal government to deport more than 4,400 Somali nationals who arrived in the U.S. as refugees but have not yet acquired permanent resident status.\n\n\"Terrorists use regions of Somalia as safe havens from which they plan, facilitate, and conduct their operations. Somalia also remains a destination for individuals attempting to join terrorist groups that threaten the national security of the United States,\" said Assistant Secretary Dylan Johnson in a statement. \"Somali refugees disproportionately take federal welfare, and significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia.\"\n\nThe language in the announcement that identifies \"serious adverse foreign policy consequences\" is taken directly from provisions in immigration law that are rarely used, according to Laurie Ball Cooper, vice president of U.S. Legal Programs with the International Refugee Assistance Project. She says those provisions are typically used against individuals rather than a collective group of thousands of people, as in this instance.\n\n\"This is a blanket determination that an entire nationality of refugees who came here at the literal invitation of the United States are somehow against our foreign policy interests,\" she said. She said the Trump administration has targeted the Somali community in the United States, and specifically refugees for the past year, and called this announcement the latest in a \"chain of extremely racist, specifically anti-Somali policies and statements from the government.\"\n\nCooper says the administration's policies around immigration have already meant pending green card applications have been halted, and that many Somali refugees whose legal status has now been changed—from refugee and permanent resident applicant, to national security threat—may only find themselves there because the government put their residency application process on pause last year.\n\n\"We are hearing through community partners who are getting calls from Somali refugees that people are afraid to leave their homes again,\" she said. \"They simply can't understand how the government that approved them and that promised them safety is now turning around and putting them in such tremendous danger.\"\n\nKrish O'Mara Vignarajah, president of Global Refuge, says she expects there will be many legal challenges should the Trump administration pursue mass deportations under the new determination.\n\n\"These are families who fled for their safety and demonstrated a well-founded fear of persecution before they ever board a plane,\" Vignarajah said. \"Our own government tells Americans not to set foot in Somalia, so it's incredibly difficult to reconcile that position with the idea of sending persecuted refugee families back there.\"\n\nNPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
+    "domain": "npr.org"
+   }
   },
   {
    "id": "news:ec58ed4a7e9cc211",
@@ -407,19 +651,6 @@
    }
   },
   {
-   "id": "news:6ade15b25e955493",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T19:07:20Z",
-   "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:1cb18d0a228e5708",
    "type": "news",
    "source": "Guardian World",
@@ -441,8 +672,8 @@
    "published": "2026-12-19T18:29:30Z",
    "summary": "",
    "meta": {
-    "points": 1248,
-    "comments": 408,
+    "points": 1537,
+    "comments": 476,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50968353"
    }
@@ -526,23 +757,6 @@
    }
   },
   {
-   "id": "story:50965782",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "1Password to stop using Linux devices after fake job interview led to breach",
-   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "published": "2026-12-19T15:15:45Z",
-   "summary": "",
-   "meta": {
-    "points": 315,
-    "comments": 282,
-    "domain": "theregister.com",
-    "hn": "https://news.ycombinator.com/item?id=50965782",
-    "truncated": true
-   },
-   "content": "1Password to ditch corporate Linux devices after bogus job interview led to breach\n\nPassword manager's postmortem reveals holes in endpoint security and software release controls\n\nCarly Page Carly Page\n\nPublished fri 18 Dec 2026 // 14:27 UTC\n\nMake us preferred on Google\n\nRedis recovering after attackers creamed creds, boosted backups\n\nCybercrooks go shopping for customer data at The Range, Homebase, and Wilko\n\nUK nuclear fusion agency pulls plug on Microsoft services after cyberattack\n\nNvidia blames ransomware gang's leak on third-party supplier\n\nFortra pulls Cobalt Strike licenses after suspected AI-powered intrusion\n\n1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code.\n\nThe Canadian security biz, which disclosed the breach last month , published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment.\n\nThe trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer.\n\nThe company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools.\n\nHaving pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production.\n\nWhile 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches.\n\nThe malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails.\n\n1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure.\n\nThe company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts.\n\nRecovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters.\n\nUntil its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources.\n\nInbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials.\n\nThe use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers , notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion.\n\nThe password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing. ®\n\ncybercrime security password management password\n\nMake us preferred on Google\n\nBritish space worms splash down…"
-  },
-  {
    "id": "news:55036d1e032c3743",
    "type": "news",
    "source": "The Verge",
@@ -577,8 +791,8 @@
    "published": "2026-12-19T14:10:05Z",
    "summary": "",
    "meta": {
-    "points": 278,
-    "comments": 38,
+    "points": 398,
+    "comments": 46,
     "domain": "quin.fyi",
     "hn": "https://news.ycombinator.com/item?id=50965110",
     "truncated": true
@@ -594,8 +808,8 @@
    "published": "2026-12-19T14:06:24Z",
    "summary": "",
    "meta": {
-    "points": 2191,
-    "comments": 758,
+    "points": 2529,
+    "comments": 854,
     "domain": "twitter.com",
     "hn": "https://news.ycombinator.com/item?id=50965083"
    }
@@ -770,19 +984,6 @@
    }
   },
   {
-   "id": "news:636b12a5b365cc91",
-   "type": "news",
-   "source": "Wired",
-   "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-   "url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
-   "published": "2026-12-19T11:00:00Z",
-   "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:72f6cb9016f9410a",
    "type": "news",
    "source": "Wired",
@@ -809,58 +1010,6 @@
    }
   },
   {
-   "id": "news:03b91129ffd3c3cb",
-   "type": "news",
-   "source": "Wired",
-   "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-   "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
-   "published": "2026-12-19T10:00:00Z",
-   "summary": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:9cd1ec5f14b4cfb5",
-   "type": "news",
-   "source": "Wired",
-   "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
-   "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
-   "published": "2026-12-19T10:00:00Z",
-   "summary": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:dca1a19b3c32b4ea",
-   "type": "news",
-   "source": "NPR News",
-   "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-   "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-   "published": "2026-12-19T07:29:05Z",
-   "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:835e7ea5f91616fe",
-   "type": "news",
-   "source": "BBC World",
-   "title": "US says thousands of Somali refugees could be deported",
-   "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T07:27:23Z",
-   "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:17cdd019e530e24a",
    "type": "news",
    "source": "Guardian World",
@@ -874,58 +1023,6 @@
    }
   },
   {
-   "id": "news:aa5751f1e126f09b",
-   "type": "news",
-   "source": "Wired",
-   "title": "Vevor Coupon Codes & Discounts for January 2027",
-   "url": "https://www.wired.com/story/vevor-promo-code/",
-   "published": "2026-12-19T06:00:00Z",
-   "summary": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:0072626fc8acfabe",
-   "type": "news",
-   "source": "Wired",
-   "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-   "url": "https://www.wired.com/story/dazn-promo-code/",
-   "published": "2026-12-19T06:00:00Z",
-   "summary": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:8aa683f14604d7f4",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T05:13:33Z",
-   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:7b9ddd3405b7b83e",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-   "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T04:47:47Z",
-   "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:50961166",
    "type": "story",
    "source": "Hacker News",
@@ -934,8 +1031,8 @@
    "published": "2026-12-19T03:48:35Z",
    "summary": "",
    "meta": {
-    "points": 246,
-    "comments": 125,
+    "points": 359,
+    "comments": 183,
     "domain": "theguardian.com",
     "hn": "https://news.ycombinator.com/item?id=50961166",
     "truncated": false
@@ -979,19 +1076,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:07d3f0b97438441a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-   "published": "2026-12-18T23:47:40Z",
-   "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1164,16 +1248,16 @@
    }
   },
   {
-   "id": "news:b600dea6435c5afa",
+   "id": "news:1f345144a9e4abed",
    "type": "news",
-   "source": "The Verge",
-   "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-   "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-   "published": "2026-12-18T19:01:12Z",
-   "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by…",
+   "source": "Guardian Tech",
+   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "published": "2026-12-18T19:37:05Z",
+   "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the…",
    "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -1185,8 +1269,8 @@
    "published": "2026-12-18T18:47:10Z",
    "summary": "",
    "meta": {
-    "points": 225,
-    "comments": 64,
+    "points": 303,
+    "comments": 104,
     "domain": "weirdgloop.org",
     "hn": "https://news.ycombinator.com/item?id=50955613",
     "truncated": true
@@ -1217,19 +1301,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:964c096dc9832df6",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-   "published": "2026-12-18T17:59:32Z",
-   "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
    }
   },
   {
@@ -1273,32 +1344,6 @@
    }
   },
   {
-   "id": "news:8478c0e8ab4b6f2f",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-   "published": "2026-12-18T15:53:15Z",
-   "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:dee134d263c2b702",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "published": "2026-12-18T15:52:14Z",
-   "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:e2ef6912a0fd33c9",
    "type": "news",
    "source": "BBC Tech",
@@ -1312,21 +1357,17 @@
    }
   },
   {
-   "id": "story:50951469",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Notes from atop the A.I. summit",
-   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-   "published": "2026-12-18T13:52:39Z",
-   "summary": "",
+   "id": "news:c6dacd8825f07aea",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Anthropic paid UK staff £1.2m on average last year",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+   "published": "2026-12-18T14:57:29Z",
+   "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the…",
    "meta": {
-    "points": 207,
-    "comments": 113,
-    "domain": "idlewords.com",
-    "hn": "https://news.ycombinator.com/item?id=50951469",
-    "truncated": true
-   },
-   "content": "« Cloud Rats and Software Roaches\n\nNotes From Atop the AI Summit\n\nBack in May I attended a summit on “ Community-Centered AI ” at Cornell University in upstate New York.\n\nThe event was part of a wider series of Thought Summits that Cornell has been organizing around AI, part of a race among American universities to seize the commanding heights of the debate around societal impacts of the technology.\n\nThe summit organizers invited me to participate in a panel, where I had the chance to make some opening remarks. Here's what I said, as reconstructed from my notes:\n\nMy name is Maciej Ceglowski; I am a computer programmer and a writer.\n\nToday I feel like a brontosaurus invited to speak at a conference about the coming meteor. I have a lot of thoughts and feelings around the meteor, but it’s not clear to me that sharing them is going to do any good.\n\nI earn my living running a bookmarking website called Pinboard, which I also use to support a public writing habit. Both of these roles are rapidly being made obsolete by AI.\n\nThe first half of what I do, computer programming, is already dead. It has become clear to every software developer that large language models are going to be more competent at writing code than any human being. Our highly specialized field is being automated out from under us.\n\nOn the writing side, I think everyone here can see what's coming. The future is one of LLMs communicating with each other through text that humans are rarely going to examine.\n\nThis is a summit about community, and I want to take that word in the broadest sense, as the connections technological tools allow us to form with other human beings, and the way our tools affect the nature of those connections.\n\nThe present moment reminds me a lot of the mid 1990s. Anyone technically minded back then could see that the internet was coming, but what form that transformation would assume was impossible to imagine. Still, early on it was clear that the web was bringing with it two big changes.\n\nThe first big change was removing the tyranny of distance . People could form and join like-minded groups, for good or bad, wherever in the world they found themselves. Communication went from being expensive to free, and who you could interact with online was not contingent on your physical location.\n\nThe second change was universal access to information . It’s hard to describe the old world, where you couldn’t learn or look up something instantly, to anyone who has grown up in the new one. Easy access to information was lifechanging. I’m here today because I was able to self-publish writing that caught the interest of faraway strangers, and then participate in an online culture that did not discriminate based on location or academic credentials, and where information was freely shared.\n\nWhat the AI-saturated future will look like is just as impossible to imagine today as the modern internet was back then. But again, we can already see two early effects that are going to change everything.\n\nThe first effect is that AI has done away with writing as a proof of effort . Until two or three years ago, if you were given a manuscript, a letter from a colleague, a court filing, or a research paper, you knew that a human being had gone to some trouble to write it. There was an asymmetry between the work it took to generate text and the work it took to read it that is similar to the asymmetry between proof checking and proof production that underpins modern cryptography.\n\nBut large language models can produce high-quality writing of arbitrary length. And we are discovering how many of our institutions have relied on writing as a form of friction, something that requires time and skill to do well. The impacts of this change are rolling through every domain where strangers interact through text, including white-collar work, the legal system, hiring, administration, and of course higher education.\n\nThe second major effect of AI is that it does away with proof of reality…"
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
   },
   {
    "id": "news:927f00e688e8a766",
@@ -1433,23 +1474,6 @@
    }
   },
   {
-   "id": "story:50945868",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "FLAME: Modified LAME MP3 encoder",
-   "url": "https://github.com/marcoarment/flame",
-   "published": "2026-12-18T01:47:45Z",
-   "summary": "",
-   "meta": {
-    "points": 156,
-    "comments": 62,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=50945868",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nFLAME-COMPARISON.html\n\nRepository files navigation\n\nFLAME is Forecast ’s modifications of the LAME MP3 encoder, optimized for podcasts.\n\nFLAME achieves a significant leap in quality, especially in the 64–128 kbit/s range. The output is standard CBR MP3, playable by everything, everywhere.\n\nThis repository contains the source for Forecast’s libmp3lame.dylib . FLAME’s modifications and most of this documentation were written by AI.\n\nFLAME quality compared to LAME\n\nFor each of the cross-codec measures (outlined in greater detail below), we estimate the bitrate at which stock LAME reaches the same mean score on the same material. The graph shows the median of those estimates:\n\nDownload the interactive comparison and open it in a browser, or open the file in this repository locally.\n\nFLAME effectively matches LAME's 128k quality at 96k, and is extremely competitive even at 80k and 64k.\n\nFLAME closes much of the gap between MP3 and the much more advanced Opus , while still generating standard MP3 files.\n\nThe vast majority of major podcasts are encoded at 128k today.\n\nWith FLAME, they can perceptually match their current quality at 96k, and most listeners wouldn't notice any difference at 80k. Speech podcasts without complex stereo music even encode well at 64k.\n\nAnd it's faster, too.\n\nFLAME is the built-in encoder in Forecast already.\n\nOr with the command-line encoder built from this repository, encode a 64 kbps podcast with\n\nlame/frontend/lame --cbr -b 64 input.wav output.mp3\n\nFLAME is enabled by default for CBR encoding—no extra flags or library calls are needed. For example, these settings encode stereo PCM at 44.1 kHz.\n\nlame_t enc = lame_init (); lame_set_in_samplerate ( enc , 44100 ); lame_set_num_channels ( enc , 2 ); lame_set_mode ( enc , JOINT_STEREO ); lame_set_VBR ( enc , vbr_off ); lame_set_brate ( enc , 64 ); lame_init_params ( enc );\n\nThe CLI, library and Forecast share the same CBR defaults, selected from the bitrate, output channel count and sample rate during lame_init_params() . Explicit settings take precedence, including zero-valued overrides. Forecast separately handles tags, progress and reservoir resets when joining independently encoded segments.\n\nAt 44.1 and 48 kHz, FLAME keeps the input sample rate and runs its quantizer through 160 kbps per output channel. Input above 48 kHz is resampled to 48 kHz, or to 44.1 kHz if it is a multiple of that, and encoded the same way. Input below 44.1 kHz is left to LAME’s standard encoder. At 32 kHz or above that bitrate per channel it uses the fallback CBR loop (the \"enabled\" option allows explicit quantizer activation at 32 kHz, or setting \"enabled\" to 0 disables FLAME and restores LAME’s standard CBR defaults). VBR and ABR modes are unchanged.\n\nWhat FLAME changes in LAME\n\nDefault CBR tuning. lame_init_params() applies FLAME’s CBR defaults automatically for vbr_off , covering frequency cutoffs, masking, transient detection, joint stereo, noise shaping and the reservoir.\n\nRate–distortion optimization. The quantizer estimates the bit cost and audible error of multiple ways to encode each frequency band. It searches global gain, scalefactors, rounding, subblock gains and other coding choices together, sharing a bit budget across channels and both granules of the frame.\n\n48 frames of lookahead. A dynamic program estimates how much each byte in the MP3 bit reservoir will help later frames. This lets the encoder save bits during easy passages for difficult sounds such as the start of a theme song.\n\nExact Huffman costs. The encoder checks the cost of changing individual coefficients, pairs and groups of four. It can complete sparse count1 groups, trim trailing zeros, reconsider region boundaries and refine short blocks.\n\nScalefactor representation. FLAME checks whether shorter scalefactor representations free more bits. It can also search for scalefactors the two granules can share using MP3’s scfsi flags, but this is off by default: a decoder that…"
-  },
-  {
    "id": "news:52b21c7294e5f24e",
    "type": "news",
    "source": "BBC Tech",
@@ -1483,19 +1507,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
    "published": "2026-12-17T21:58:47Z",
    "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:dc4d4192a8d0db79",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "published": "2026-12-17T19:15:50Z",
-   "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1806,19 +1817,6 @@
    }
   },
   {
-   "id": "news:6a383742a38d4db2",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-   "published": "2026-12-17T13:16:11Z",
-   "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:70c82f5999215d57",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1882,6 +1880,21 @@
    "meta": {
     "duration": 2241,
     "audio": "https://traffic.megaphone.fm/SCIM7141271032.mp3"
+   }
+  },
+  {
+   "id": "story:50929628",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "The reconstructed Simula 1986 standard is now available",
+   "url": "https://news.ycombinator.com/item?id=50929628",
+   "published": "2026-12-17T02:15:52Z",
+   "summary": "",
+   "meta": {
+    "points": 91,
+    "comments": 5,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=50929628"
    }
   },
   {
@@ -2004,19 +2017,6 @@
    "meta": {
     "duration": 2101,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/c7eef31c-f204-4e77-9dda-b16e7208f6f5/darknet-diaries-ep184-noirnet-2.mp3"
-   }
-  },
-  {
-   "id": "news:b4ea1732909a0afc",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-   "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-   "published": "2026-12-15T05:00:12Z",
-   "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -2316,29 +2316,83 @@
  ],
  "clusters": [
   {
-   "id": "cluster:494dd2bf79",
-   "title": "Thousands join Israel’s biggest protest yet against new government",
-   "published": "2026-12-20T02:13:56Z",
+   "id": "cluster:c35121689c",
+   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "published": "2026-12-20T11:14:22Z",
+   "outlets": [
+    "BBC",
+    "NPR"
+   ],
+   "lead": "news:f6dc2ce22d737ec8",
+   "summary": "Israeli Prime Minister Gadi Eisenkot has told his cabinet \"we will not surrender to violence\" after dozens of police officers were injured in anti-government protests supported by former Prime Minister Benjamin Netanyahu.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T11:14:22Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "published": "2026-12-20T06:27:11Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:ad703c257c",
+   "title": "JD Vance booed and heckled at conservative conference in Arizona",
+   "published": "2026-12-20T10:34:46Z",
    "outlets": [
     "Al Jazeera",
     "BBC"
    ],
-   "lead": "news:502d62eb59e88465",
-   "summary": "Thousands of Israelis have gathered in Tel Aviv for the largest protest yet against the government of Prime Minister Gadi Eisenkot since he took office earlier this month, lighting bonfires and blocking a major highway.",
+   "lead": "news:92ea739b4fe29525",
+   "summary": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona, organised by the late Charlie Kirk’s Turning Point USA. Vance challenged one protester to debate face-to-face over the Trump administration’s foreign policy.",
    "sources": [
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Thousands join Israel’s biggest protest yet against new government",
-     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-     "published": "2026-12-20T02:13:56Z"
+     "title": "JD Vance booed and heckled at conservative conference in Arizona",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+     "published": "2026-12-20T10:34:46Z"
     },
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "Police officers injured as Israel anti-government protests turn violent",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-20T00:05:23Z"
+     "title": "Vance calls out hecklers as he's booed at conservative conference",
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T04:15:07Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:9d095bbb7a",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "published": "2026-12-20T05:26:43Z",
+   "outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "lead": "news:f3e3f99323880688",
+   "summary": "Australia's Department of Home Affairs is responding to a cyber-incident which it says is \"affecting a limited number of non-core online services\".",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T05:26:43Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+     "published": "2026-12-18T08:22:11Z"
     }
    ]
   },
@@ -2366,33 +2420,6 @@
      "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
      "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
      "published": "2026-12-19T12:30:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:b09fe17546",
-   "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-   "published": "2026-12-19T21:00:36Z",
-   "outlets": [
-    "BBC",
-    "NPR"
-   ],
-   "lead": "news:545d38e47f042f93",
-   "summary": "Rubio says Somali refugees are a 'threat,' moves to deport thousands Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for…",
-   "sources": [
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-     "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-     "published": "2026-12-19T21:00:36Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "US says thousands of Somali refugees could be deported",
-     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-19T07:27:23Z"
     }
    ]
   }
