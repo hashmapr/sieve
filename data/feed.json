@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:25:27Z",
+ "generatedAt": "2026-12-20T21:37:07Z",
  "count": 168,
  "byType": {
   "news": 110,
@@ -9,14 +9,14 @@
   "podcast": 12
  },
  "bySource": {
-  "TechCrunch": 10,
-  "NPR News": 10,
   "Al Jazeera": 10,
+  "TechCrunch": 10,
   "Hacker News": 12,
+  "The Verge": 10,
   "BBC World": 10,
+  "NPR News": 10,
   "Guardian World": 10,
   "Guardian Tech": 10,
-  "The Verge": 10,
   "Wired": 10,
   "Ars Technica": 10,
   "BBC Tech": 10,
@@ -38,6 +38,256 @@
  "errors": [],
  "items": [
   {
+   "id": "news:c814ab7d765697f0",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "What will the end of the UN mission in Lebanon mean?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+   "published": "2026-12-20T21:16:55Z",
+   "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:b58f6db9e0471ae6",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "published": "2026-12-20T21:05:06Z",
+   "summary": "The House could take up the bill on Monday.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:3644d0885f6d44f8",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+   "published": "2026-12-20T20:47:08Z",
+   "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:ef6cff78e8c9c238",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Local New York governments sue Trump over Lake Ontario name change",
+   "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+   "published": "2026-12-20T20:40:02Z",
+   "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:3ca4cfeee1fec03c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "published": "2026-12-20T20:19:08Z",
+   "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:872385df16e8f31f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+   "published": "2026-12-20T20:01:23Z",
+   "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:50980867",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "published": "2026-12-20T19:52:05Z",
+   "summary": "",
+   "meta": {
+    "points": 81,
+    "comments": 20,
+    "domain": "paul.koeck.dev",
+    "hn": "https://news.ycombinator.com/item?id=50980867",
+    "truncated": true
+   },
+   "content": "Say I know the ID of one of your Gemini chats. Can I do anything with it?\n\nThat’s roughly what I was trying to figure out. I was poking around gemini.google.com , Google’s AI chat app, doing some pretty standard IDOR checks.\n\nTurns out I could skip the whole “say I know the ID” bit.\n\nGemini would happily send it to me. And it would throw in the title of the chat while the task was still running.\n\nWhy is my user ID in there?\n\nSome things you ask Gemini to do take a while. You can go off and do something else, and when the task finishes, the browser gets an update.\n\nGoogle has a service for that called Punctual . The browser tells it which changes it’s interested in, and Punctual streams them back. Google calls that subscription a watch .\n\nWhat caught my eye was how Gemini described the updates it wanted. Every change has an object path, basically a list of typed values. A watch can match just the beginning of that path. And right there, in the bit my browser was asking for, was my own user ID.\n\nWhich got me wondering. Was I only seeing my own updates because those were the only ones I was allowed to see? Or were they just the only ones my browser had asked for?\n\nI left out the filter for my account. I figured I’d get an error.\n\nThe watch opened just fine. Then updates started coming in for chats that weren’t mine.\n\nOkay, so how much of this was tied to my Google account? I tried the same thing signed out. No cookies, no OAuth token.\n\nThere were four HTTP requests in my proof of concept. The first two set up a Punctual session and opened a WebChannel. I got a session token and a channel ID back, which sounds a lot more reassuring than it was. All I’d established at that point was that I was the same client across requests. I was still signed out.\n\nThe interesting bit was the watch registration. That’s where the scope of the subscription changed. The actual chat titles came back on a separate request that read from the channel.\n\nAnd that distinction ended up being pretty useful when I went back to check the fix.\n\nSo where was the access check?\n\nIt was there. I got to see it work.\n\nPunctual gives each object an owner. When I asked for private objects while signed out, I got exactly what I’d expected earlier.\n\n[16] UNAUTHENTICATED\n\nBut Gemini’s per-user notifications had their owner set to is_public . My user ID was part of the path Punctual used to match events. It didn’t make those events private.\n\nI also wanted to rule out the service just echoing something I’d sent it. Here’s how the controls in my report played out.\n\nWhat I asked for, signed out\n\nA topic with a typo in it\n\nThe affected Gemini feed\n\nChat titles and IDs across accounts\n\nI used a script to count incoming events. I didn’t read through anyone else’s titles or open their chats.\n\nWait, the title is in the path?\n\nI’d expect a task update to tell me which chat changed. Maybe a conversation ID, a turn ID and a new status.\n\nHave a look at objectPath.parts[2].string in the example below. That’s the actual text of the chat title Gemini generated from the prompt . It was already there when the task was still marked in_progress .\n\nPick a row to see its JSON, or hit Replay . I made up the titles, IDs and timings. The field names, types and order of the path components come from the masked event in my report. The trace is abbreviated, just like it was there.\n\nTry the two rows about the train. Same conversation ID, same turn ID. One says in_progress , the other says completed . So if you counted every event as a separate chat, you’d already be off.\n\nThere’s quite a bit more in there. changeTimeMicros tells you when the change happened. You get a version, flags for direct delivery and replay, and even timestamps for when Spanner committed a write and a tailer picked it up.\n\nBut the field I’d really like you to look at is parts[0] .\n\nThe thing about the train ticket\n\nIf you saw Vienna to Zurich by Train in someone’s Gemini sidebar, you might ask when they’re going on…"
+  },
+  {
+   "id": "news:9bc6ec1795262cbf",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+   "published": "2026-12-20T19:32:57Z",
+   "summary": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:ac5fad6e7c309aab",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+   "published": "2026-12-20T18:37:44Z",
+   "summary": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9c1561fbfb971804",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "The underrated pleasures of an internet radio",
+   "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+   "published": "2026-12-20T18:34:00Z",
+   "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:de4c9c8697a05834",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+   "published": "2026-12-20T18:33:17Z",
+   "summary": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d97f086662d9c00a",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+   "published": "2026-12-20T18:25:29Z",
+   "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Jerusalem Daily: Israeli protests against Eisenkot government intensify\n\nProtests in Israel against Gadi Eisenkot’s new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway. Meanwhile overnight Israeli strikes across Gaza killed at least 12 people. Al Jazeera’s Mohammad Saleh has the latest.\n\nPublished On 20 Dec 2026 20 Dec 2026"
+  },
+  {
+   "id": "story:50979897",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "published": "2026-12-20T18:22:56Z",
+   "summary": "",
+   "meta": {
+    "points": 187,
+    "comments": 41,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50979897",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nsetup_hf3fs_utils.py\n\ntsan_suppressions.txt\n\nRepository files navigation\n\nFire-Flyer File System (3FS)\n\nCompared with main , this vnext branch adds erasure coding (EC) support and a dedicated KVCache client . Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\n\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\n\nPerformance and Usability\n\nDisaggregated Architecture : Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.\n\nStrong Consistency : Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.\n\nFile Interfaces : Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API.\n\nHigh-Performance I/O Interfaces : Provides FUSE and USRBIO (user-space ring-based I/O) interfaces, as well as native filesystem and blob clients for applications that need direct access without a FUSE mount.\n\nData Preparation : Organizes outputs of data analytics pipelines into hierarchical directory structures and manages a large volume of intermediate outputs efficiently.\n\nDataloaders : Eliminates the need for prefetching or shuffling datasets by enabling random access to training samples across compute nodes.\n\nCheckpointing : Supports high-throughput parallel checkpointing for large-scale training.\n\nKVCache for Inference : Provides a cost-effective alternative to DRAM-based caching, offering high throughput and significantly larger capacity.\n\nNative Filesystem Client\n\nPython USRBIO and FUSE I/O Bindings\n\nTrash CLI and hf3fs_cli Utilities\n\nRunning 3FS Containers\n\nAdditional component documentation can be found under src/ .\n\n1. Cluster-scale bandwidth\n\nThe following figure shows the cluster-wide read and write bandwidth over one day on a 240-node production 3FS cluster while post-training and evaluation jobs run concurrently. Each storage node is equipped with a 96-core CPU, 12×96GB DDR5 6400 MHz RAM, 20×30.72TB PCIe 5.0×4 SSDs, and 2×400Gbps RDMA NICs. Aggregate read bandwidth averages 0.96 TiB/s and peaks at 4.67 TiB/s, while aggregate write bandwidth averages 0.25 TiB/s and peaks at 3.23 TiB/s; every 20 minutes, write bandwidth bursts to around 3 TiB/s for about 6 seconds during checkpoint writes.\n\nTo benchmark a 3FS mount with fio, see the USRBIO fio engine .\n\nKVCache is a technique used to optimize the LLM inference process. It avoids redundant computations by caching the key and value vectors of previous tokens in the decoder layers.\n\nIn our production LLM serving deployment, a dedicated 300-node 3FS instance stores ~100 PiB of KVCache. Over one day, it sustains an average aggregate read bandwidth of 6.3 TiB/s (peaking at 10.8 TiB/s) and an average write bandwidth of 530 GiB/s (peaking at 858 GiB/s) with a 14.7 ms median read latency per request. The large dedicated capacity maintains high KVCache hit rates (averaging ~95.0% for DeepSeek-V4-Flash and 97.6% for DeepSeek-V4-Pro) and day-level TTLs (at least 2.7 days for API and 7.7 days for chatbot) across a full week.\n\nCheck out source code\n\nAfter cloning the repository, check out the submodules:\n\ngit submodule update --init --recursive\n\nInstall dependencies\n\nTarget hosts require SSE4.2 and AVX2 on x86_64, or ARMv8-A with LSE on ARM64.\n\nDocker build environment (recommended)\n\nThe repository includes a reproducible Ubuntu 24.04 build environment in docker/Dockerfile.build-env . It…"
+  },
+  {
+   "id": "story:50979750",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "A 17 year old macOS bug",
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "published": "2026-12-20T18:11:16Z",
+   "summary": "",
+   "meta": {
+    "points": 92,
+    "comments": 12,
+    "domain": "blog.yossarian.net",
+    "hn": "https://news.ycombinator.com/item?id=50979750",
+    "truncated": true
+   },
+   "content": "Programming, philosophy, pedaling.\n\nA 17 year old macOS bug\n\nDec 20, 2026 Tags: c , programming , reverse-engineering\n\nThis is a short writeup of a bug that my colleague Konsti hit recently. As far as I can tell, it’s been lurking in macOS since 2009 (or 2001, depending on how you count).\n\nTL;DR : There’s a 17 year old bug in macOS’s install -C that can make pre-existing HFS-compressed files appear empty when they aren’t. More generally, copying or clearing file flags with APIs like chflags(2) and fchflags(2) can result in transparently compressed files appearing empty.\n\nTo understand how this bug manifested, we first need to go on a bit of a detour. If you don’t care at all about eMudhra or macOS’s unique 1 decision to have two separate trust stores, you can skip right to the failure .\n\nIn my day job I work on uv , along with the rest of Astral ’s toolchain. My role includes doing a lot of cross-cutting security work that touches much of our CI/CD and infrastructure.\n\nLike many people, my job has been exciting recently. One of the more notable sources of excitement has been the eMudhra intermediate CA compromise , which impacted virtually every HTTPS client on the Internet 2 .\n\nThese compromised intermediates get trusted via their roots, which are (or were) embedded into all of the major root programs 3 as well as copied into various bundles derived from the root programs. The most notable examples of the latter category are the projects like certifi and cURL’s cacert , both of which are derived from Mozilla’s root program 4 .\n\nSo, fully mitigating the impact of eMudhra on any given host requires patching both root programs and any embedded CA bundles that might be floating around. The former is typically done through OS updates, while the latter typically requires updating the program that embeds the CA bundle or configuring the program to use a non-embedded root of trust 5 .\n\nIn the context of Astral, that meant ensuring that all of our CI/CD runners (which are orchestrated through GitHub Actions ) had patched both their root programs and any embedded CA bundles 6 .\n\nFortuately, this process was largely handled for us by OS updates, at least on Windows and Linux:\n\nWindows receives root program updates, including distrust notices for compromised CAs, through its Certificate Trust List mechanism. Windows performs these in the background without requiring a reboot or any other intervention.\n\nLinux distributions do not have root programs per se . Instead, they typically rely on a ca-certificates or similar package that contains a copy of Mozilla’s CA bundle. Updates are then typically handled through normal package management, e.g. apt upgrade . GitHub (and other runner providers) can then bake those updates into their runner images, ensuring that the distribution’s own CA bundle is relativelty up-to-date.\n\nUnfortunately, macOS is special . It has not one, but two different trust stores:\n\nThere’s the Trust Store , which is seeded with CA certificates through Apple’s root program . This store gets used if you use Apple’s built-in networking or security APIs, e.g. those in Network.framework and Security.framework .\n\nLike the CTL mechanism for Windows, macOS has an online update mechanism for the Trust Store.\n\nApple also ships a certificate bundle as /etc/ssl/cert.pem . This store gets used in much of Apple’s command-line userspace, including (inter alia) curl and git . Based on this file’s header, it appears to come from OpenBSD originally 7 .\n\nUnlike the Trust Store, Apple appears to have no online update mechanism for this certificate bundle. Or more precisely, Apple appears to have no update mechanism at all for this bundle, except for rolling entire releases of macOS .\n\nThis second store is the source of all of our pain: Apple rolled out Trust Store revocations for the eMudhra intermediates relatively quickly, but their /etc/ssl/cert.pem bundle remained outdated (and therefore vulnerable) for well over a month 8 .\n\nDuring…"
+  },
+  {
+   "id": "news:2f89a4f36139c964",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Chile suspends Anglo American copper mine after toxic river spill",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+   "published": "2026-12-20T18:09:55Z",
+   "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:89d2a35976f430f5",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The Verge’s 2026 holiday gift guide",
+   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+   "published": "2026-12-20T18:00:00Z",
+   "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:062ede49f81585e5",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T17:57:08Z",
+   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Hugo Bachega , Middle East correspondent in Beirut and Tinshui Yeung\n\n20 December 2026, 14:24 GMT\n\nTens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.\n\nThe crowds waved the group's yellow flag and pictures of fighters killed in wars against Israel near the government's headquarters. At least one person was killed after shots were fired as the crowds left the rally.\n\nThe protest comes amid the group's worst confrontation with the Lebanese state in almost two decades and in the wake of the government's decision to disarm Hezbollah.\n\nIt also follows a deal between Lebanon and Israel , external brokered by the US earlier this year which the Shia group condemned as capitulation. The Lebanese president's office has rejected the accusation as \"baseless\".\n\nMore than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.\n\nCrowds in the capital, Beirut, chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently.\n\nOn a stage fitted with a large screen, Hezbollah leader, Naim Qassem, called for the expulsion of US Ambassador Michel Issa, accusing him of wanting \"the [Lebanese] army to fight its own people\".\n\nHe also told the crowd that \"there are no limits to this mobilisation\", adding that Hezbollah would take \"every measure necessary to protect Lebanon on all fronts\".\n\nFor nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country.\n\nMore than 150 security forces and soldiers have been wounded, according to the prime minister.\n\nHezbollah is weakened and increasingly isolated after two devastating conflicts with Israel, and authorities have vowed to disarm the Shia militia. Critics say the group has taken Lebanon into unnecessary wars and that it defends the positions of its main supporter, Iran.\n\nSunday's protest came after the government decided to refer the seizure of half a tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes.\n\nProsecutors have charged 13 people, including Hezbollah members.\n\nHezbollah says the explosives were intended for the fight against Israel, whose forces occupy parts of southern Lebanon.\n\nBut the government said the authority to defend the country is limited to the state. In March, it banned the group's military activities and demanded it surrender its weapons after it fired rockets into Israel at the start of the US-Israel war against Iran.\n\nOne Hezbollah supporter, 22-year-old Lea, said: \"Which weapons are we going to use to defend ourselves from Israel? That's why Hezbollah has weapons, to defend us from Israel… These are legal weapons because the army of Lebanon cannot defend our country so Hezbollah is doing this job.\"\n\nAnother supporter, Mohamad, 40, said: \"This government doesn't represent me. For now, we're only demanding the end of the persecution of the guys [involved in the explosives case]… The government takes decisions under the influence of foreign governments against our interests.\"\n\nThe group was created in the 1980s during Israel's occupation of Lebanon in the Lebanese civil war, and been designated a terrorist organisation by countries including the UK and the US. Before the recent wars, it was considered more powerful than the country's chronically underfunded national army, and is also a political party.\n\nHezbollah has accused the government of making what it called \"politicised\" decisions after bowing under foreign pressure.\n\nBut Lebanese President Joseph Aoun's office said he had \"never acted at the behest of any external party, [and] has never received orders from anyone\".\n\n\"These claims are entirely unfounded, are not based on any facts, and constitute an attempt to shift national responsibility on to baseless interpretations and…"
+  },
+  {
+   "id": "news:a0b59f8d6d20dd6c",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "published": "2026-12-20T17:26:34Z",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
    "id": "news:5e10875c0c28a566",
    "type": "news",
    "source": "TechCrunch",
@@ -54,69 +304,13 @@
    "id": "news:bb6c2e59008de39f",
    "type": "news",
    "source": "NPR News",
-   "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+   "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
    "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
    "published": "2026-12-20T17:02:00Z",
    "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:48697224d7ca44bc",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
-   "published": "2026-12-20T16:46:28Z",
-   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "story:50978627",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "It's already too late",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "published": "2026-12-20T16:41:00Z",
-   "summary": "",
-   "meta": {
-    "points": 153,
-    "comments": 93,
-    "domain": "geohot.github.io",
-    "hn": "https://news.ycombinator.com/item?id=50978627",
-    "truncated": false
-   },
-   "content": "It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction”\n\nThis strategy is getting a little tired. If the actual goal was just restricting the models, you would just do that quietly and if anyone complains, you’d apologize for the bad classifier (while changing nothing). This is how you act if the goal is the restriction itself while keeping sentiment good, but it’s clear from how this was executed that the goal is the outrage .\n\nI know it’s been forever in AI time, but if you remember the Mythos won’t be released to you stuff it was the same strategy then. It’s an amazing strategy for pumping your stock. But in reality when you see past the FUD, the Mythos that everyone was up in arms over is now surpassed by open source models.\n\nHave you thought through the implications of AI being smarter than me ? This means that everyone can hire software engineers as good as me for 100x less cost, 0 recruiting effort, and no office supplies or HR overhead. And it isn’t just software, AI art is getting really really good, music production, video production, etc… All those jobs…\n\nI fed my accountant prepared tax return that I always just approved without reading into ChatGPT this year and it found 5 serious mistakes. This was the first year I didn’t just approve it, now that I see the mistakes I have to say something. Next year, do I still hire accountants?\n\nThe cost of everything digital is going to zero. Intellectual property is over. Asset light IP heavy businesses are cooked, aka what the US economy has rewarded for the last 40 years. Ironically, this description perfectly fits Anthropic themselves. They built the thing that destroys their business, and they know the restrictions won’t actually work, but at least they can make you feel outraged and terrible and afraid as a consolation prize.\n\nI won’t lay the analysis out here of what companies will rise and fall, but you can work with a model and feed it my blog. This impacts me too, comma still looks pretty good manufacturing physical things the clankers can’t just conjure, but the software side of tinygrad has to be seriously reconsidered. It’s not just going to fall, it’s going to 0 .\n\nThe US game of build complexity moat be IP heavy economy is over. And despite the screaming of the political class, the artists, what remains of the PMC, and Turbotax, it’s way too late to stop. In a way, it’s everything I ever wanted. Except for the deflation, which is gonna suck balls for everyone including me. Should I stay in China (where they focused on having a real economy and are much more immune to this) even though you own nothing there, or should I come back to the US and try to fight?\n\nIn conclusion, fuck intellectual property. May everyone who pushed for it rot in hell, including the little tantrum Anthropic is throwing now. NO NO THAT’S MY KNOWLEDGE U CANT HAVE IT. lol\n\nwelcome to cybermarxism.\n\ncome join me in the perpetual underclass.\n\nyou’ll all be here eventually.\n\nmaybe we can make everything not suck on the way?"
-  },
-  {
-   "id": "news:69ed381a85f28daf",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-   "published": "2026-12-20T16:39:47Z",
-   "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:e304836074b97c4f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
-   "published": "2026-12-20T16:17:54Z",
-   "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -133,73 +327,6 @@
    }
   },
   {
-   "id": "news:e2df62bb738ad980",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Fourth baby dies from severe cold in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
-   "published": "2026-12-20T16:02:09Z",
-   "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:062ede49f81585e5",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T15:59:49Z",
-   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "By Hugo Bachega , Middle East correspondent in Beirut and Tinshui Yeung\n\n20 December 2026, 14:24 GMT\n\nTens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.\n\nThe crowds waved the group's yellow flag - and pictures of fighters killed in wars against Israel - near the government's headquarters. At least one person was killed after shots were fired near the rally.\n\nThe protest comes amid the group's worst confrontation with the Lebanese state in almost two decades and follows the government's decision to disarm Hezbollah as part of a deal between Lebanon and Israel , external brokered by the US earlier this year.\n\nThe Shia group condemned it as capitulation. However, the Lebanese president's office has rejected the accusation as \"baseless\".\n\nMore than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.\n\nCrowds in the capital, Beirut, chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently.\n\nOn a stage fitted with a large screen, Hezbollah leader, Naim Qassem, called for the expulsion of US Ambassador Michel Issa, accusing him of wanting \"the [Lebanese] army to fight its own people\".\n\nHe also told the crowd that \"there are no limits to this mobilisation\", adding that Hezbollah would take \"every measure necessary to protect Lebanon on all fronts\".\n\nFor nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country.\n\nMore than 150 security forces and soldiers have been wounded, according to the prime minister.\n\nHezbollah is weakened and increasingly isolated after two devastating conflicts with Israel, and authorities have vowed to disarm the Shia militia. Critics say the group has taken Lebanon into unnecessary wars and that it defends the positions of its main supporter, Iran.\n\nSunday's protest came after the government decided to refer the seizure of half a tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes.\n\nProsecutors have charged 13 people, including Hezbollah members.\n\nHezbollah says the explosives were intended for the fight against Israel, whose forces occupy parts of southern Lebanon.\n\nBut the government said the authority to defend the country is limited to the state. In March, it banned the group's military activities and demanded it surrender its weapons after it fired rockets into Israel at the start of the US-Israel war against Iran.\n\nThe group was created in the 1980s during Israel's occupation of Lebanon in the Lebanese civil war, and been designated a terrorist organisation by countries including the UK and the US. Before the recent wars, it was considered more powerful than the country's chronically underfunded national army, and is also a political party.\n\nHezbollah has accused the government of making what it called \"politicised\" decisions after bowing under foreign pressure.\n\nBut Lebanese President Joseph Aoun's office said he had \"never acted at the behest of any external party, [and] has never received orders from anyone\".\n\n\"These claims are entirely unfounded, are not based on any facts, and constitute an attempt to shift national responsibility on to baseless interpretations and accusations,\" it said in a statement on Sunday.\n\nLebanon's prime minister said last week that the government \"wants no confrontation\" and that he was ready for \"any dialogue as part of our constitutional institutions\".\n\nHowever, he also vowed that \"we won't back down from our decisions [of disarming Hezbollah], because they are essential to rebuilding the state\".\n\nLast December, a Gallup poll suggested that nearly four in five Lebanese were in favour of only the national army being able to keep weapons.\n\nResponses reflected the country's divisions. There was overwhelming support among…"
-  },
-  {
-   "id": "news:b6fc383b2a33ee85",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Hidden In Plain Sight | True Crime Reports",
-   "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-   "published": "2026-12-20T15:58:26Z",
-   "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:f4c7b040c8cbf508",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
-   "published": "2026-12-20T15:57:23Z",
-   "summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:6bb29fb7701ae15c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-   "published": "2026-12-20T15:55:49Z",
-   "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:e50ed8007ad345c6",
    "type": "news",
    "source": "BBC World",
@@ -213,52 +340,13 @@
    }
   },
   {
-   "id": "news:a81908013b35b591",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
-   "published": "2026-12-20T15:40:39Z",
-   "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:46bfc61eac3dc968",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-   "published": "2026-12-20T15:38:12Z",
-   "summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:984e92b4d8baa529",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-   "published": "2026-12-20T15:29:28Z",
-   "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:157858c07da2b79f",
    "type": "news",
    "source": "BBC World",
    "title": "Vance calls out hecklers as he's booed at conservative conference",
    "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-20T15:29:13Z",
-   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -275,6 +363,21 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:50977627",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "published": "2026-12-20T15:06:01Z",
+   "summary": "",
+   "meta": {
+    "points": 226,
+    "comments": 522,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=50977627"
    }
   },
   {
@@ -377,13 +480,13 @@
    "published": "2026-12-20T12:37:23Z",
    "summary": "",
    "meta": {
-    "points": 990,
-    "comments": 415,
+    "points": 1286,
+    "comments": 542,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=50976255",
     "truncated": false
    },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nBlock known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare.\n\nFrom https://github.com/the-shop/mitnc/tree/main#why-this-exists\n\nOn December 18, 2026, Anthropic announced ( Expanding our safeguards on AI research ) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.\n\nPublic builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\n\nReview anthropic.nft , then load it:\n\nsudo nft --check --file anthropic.nft sudo nft --file anthropic.nft\n\nThis replaces only inet block_anthropic , leaving other tables intact. It filters all host-input ports/protocols, including replies from blocked addresses, but not forwarded traffic. Keep a rollback path.\n\nFor persistence, copy the file to /etc/nftables.d/anthropic.nft and add this to your existing nftables configuration after any reset commands:\n\ninclude \"/etc/nftables.d/anthropic.nft\"\n\nTo uninstall, remove the include and run:\n\nsudo nft delete table inet block_anthropic\n\nCreate a WAF custom rule , paste rule-inline.txt into the Expression Editor, choose Block , and deploy. It covers all proxied hostnames in the zone unless you add a hostname condition.\n\nAlternatively, use a reusable IP list:\n\nCreate an account-level custom IP list named anthropic_sources .\n\nImport sources.csv , without a header.\n\nCreate a WAF custom rule using rule.txt , with action Block .\n\nCSV imports add/update entries; remove withdrawn addresses explicitly when refreshing. List quotas depend on your plan. If the inline rule exceeds Cloudflare's size limit, use the list-backed rule.\n\nLocal updates require Python 3.10+ and curl:\n\npython3 data/update.py\n\nRefreshes data/anthropic.json and all exports; applies no firewall changes. Source URLs and timestamps are recorded in the JSON. Review the diff before deploying. Use --render to regenerate from local data or --check to check export consistency without fetching.\n\nBlock known Anthropic source networks"
+   "content": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert\n\nOpen more actions menu\n\nRepository files navigation\n\nBlock known Anthropic source networks\n\nYou can’t perform that action at this time."
   },
   {
    "id": "news:088bc3cc8b62f89f",
@@ -405,7 +508,7 @@
    "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
    "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
    "published": "2026-12-20T12:05:36Z",
-   "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+   "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
@@ -493,28 +596,13 @@
    "id": "news:f6dc2ce22d737ec8",
    "type": "news",
    "source": "BBC World",
-   "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+   "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-20T11:14:22Z",
    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:50975635",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-   "published": "2026-12-20T11:13:15Z",
-   "summary": "",
-   "meta": {
-    "points": 409,
-    "comments": 230,
-    "domain": "lemmy.ml",
-    "hn": "https://news.ycombinator.com/item?id=50975635"
    }
   },
   {
@@ -552,26 +640,13 @@
    "published": "2026-12-20T10:20:00Z",
    "summary": "",
    "meta": {
-    "points": 134,
-    "comments": 14,
+    "points": 185,
+    "comments": 31,
     "domain": "fahrplan.events.ccc.de",
     "hn": "https://news.ycombinator.com/item?id=50975293",
     "truncated": true
    },
    "content": "Sunday, December 27 Day 1\n\n40C3: Opening Ceremony\n\nChaos Community Creations access\n\nChiara Kristler / Malpractice, Marcin Ratajczyk / Malpractice\n\nArt, Culture and Beauty distribute\n\nKI-Bullshit im Beruf - und was man als Betriebsrat dagegen tun kann\n\nEthics, Society and Politics inspect\n\nWill not be recorded\n\nFake Devs, Real Threat: Disrupting the DPRK IT Worker Pipeline\n\nEthics, Society and Politics modify\n\nThey Can't Stop the Signal\n\nEthics, Society and Politics access\n\nThe big lobby hack? EU Digital Omnibus targeting GDPR\n\nEthics, Society and Politics fork\n\nSecuring Future Railway Radio – What we can learn from GSM-R\n\nKatja Assaf, Jörn Sobotta\n\nSecurity and Hacking distribute\n\nReclaiming handwriting: from AI politics to Calligraphy Hacking and Humanities Maker Labs\n\ndareia, Bettina Berendt\n\nArt, Culture and Beauty inspect\n\nBikesharing selber hacken: Der Esel läuft\n\nGraswurzel statt Gatekeeper - Wie das Chaos Wissenschaft selbst in die Hand nimmt\n\nChaos Community Creations modify\n\nEnd-to-End Encryption is not the End of the Story: Security and Privacy Issues in Signal, WhatsApp & Co.\n\nAljosha Judmayer, Gabriel Gegenhuber\n\nSecurity and Hacking distribute\n\nBirdGPT: Wer trainiert hier eigentlich wen?\n\nArt, Culture and Beauty fork\n\nData Silence: How Environmental Monitoring Systems Are Built Not to See\n\nEthics, Society and Politics inspect\n\nDigitale Brieftaschen für alle? Wohin führt die EUDI-Wallet?\n\nEthics, Society and Politics access\n\nBlind Date mit dem Texteditor\n\nEthics, Society and Politics modify\n\nKey Knowledge for Model Citizens (Lockpicking)\n\nCelestial navigation with lots of math\n\nCommunity Accountability und der Umgang mit sexualisierter Gewalt im Chaos\n\nChaos Community Creations inspect\n\nWir haben #DUTgemacht – What DID we do?\n\nChaos Community Creations access\n\nJucheware: Inside the Everyday Software of North Korean IT Workers\n\nPeter Kálnai, Ettore Bordoni\n\nSecurity and Hacking modify\n\nEs herrscht Stickerkrieg! Was kleine Aufkleber über große Gesellschaftsdynamiken verraten\n\nArt, Culture and Beauty distribute\n\nZwei Beine, viel Hype: Humanoide Roboter zwischen Fußballplatz und Fabrikhalle\n\nFlorian Vahl, Jan Gutsche\n\nModel Patients: Bias in Modellen klinischer Entscheidungsfindung\n\nLessons Learned: Building Open Chips in a Closed Fab\n\nThe evolution of Access & Censorship in 2026\n\nEthics, Society and Politics distribute\n\nTreffen sich chaos citizens und model citizens in Brandenburg …\n\ndaniel domscheit-berg\n\nChaos Community Creations fork\n\nBack of the Envelope — Guessing Almost Right With Minimal Knowledge\n\nyoure telling me a QR coded this?\n\nArt, Culture and Beauty access\n\nWie fotografiert man eine Sonnenfinsternis?\n\nResponsible Hacking? Vom unfreiwilligen Kanzlei-Backup zum Responsible Disclosure!\n\nFlorian Policnik, kantorkel, Peter Neubauer\n\nChaos Community Creations distribute\n\nJoy in shitty times, teaching electronics as self care, and loving event badges on a burning planet\n\nfrag8: How One WiFi Driver Bug Hits Every Router That Ships It\n\nSecurity and Hacking inspect\n\nThe Deportation Project: Wie und wohin die USA weltweit Menschen verschleppen und was die EU sich davon abschauen will\n\nKai Biermann, Martín Steinhagen\n\nEthics, Society and Politics access\n\nI Broke Your \"Secure Agent\" by Teaching it a Novel ConLang\n\nSecurity and Hacking modify\n\nHow we liberated WiFi-based distance measurement on proprietary hardware (ESP32-C3)\n\nDaniel v. Kirschten, maxdos\n\nCounter-Automation, Intelligence & Identifying Humans on the Internet\n\nArt, Culture and Beauty fork\n\nAbout Time: A deep dive into clock comparisons using telecommunication fibers\n\nGENocideAI - a lecture performance\n\nArt, Culture and Beauty access\n\nA SpaceX Odyssey: Hacking the Starlink User Terminal\n\nSecurity and Hacking distribute\n\nHow Fil-C Makes C Memory Safe\n\nMUSK ON MARS - Eine interaktive, interplanetare Gerichtsshow mit dem reichsten Mann der Welt\n\nEntertainment inspect\n\nHow to run an Ebola disease Treatment Center...\n\ncbro / Dr. med. Christian…"
-  },
-  {
-   "id": "news:6b64617eeb07927b",
-   "type": "news",
-   "source": "NPR News",
-   "title": "What to know about Trump Accounts — and its $1,000 gift",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-   "published": "2026-12-20T10:00:00Z",
-   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
   },
   {
    "id": "news:caced050b46e4343",
@@ -587,6 +662,19 @@
    }
   },
   {
+   "id": "news:6b64617eeb07927b",
+   "type": "news",
+   "source": "NPR News",
+   "title": "What to know about Trump Accounts — and their $1,000 gift",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "published": "2026-12-20T10:00:00Z",
+   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
    "id": "story:50975131",
    "type": "story",
    "source": "Hacker News",
@@ -595,8 +683,8 @@
    "published": "2026-12-20T09:50:06Z",
    "summary": "",
    "meta": {
-    "points": 263,
-    "comments": 133,
+    "points": 374,
+    "comments": 165,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50975131"
    }
@@ -636,13 +724,13 @@
    "published": "2026-12-20T07:48:49Z",
    "summary": "",
    "meta": {
-    "points": 407,
-    "comments": 107,
+    "points": 498,
+    "comments": 124,
     "domain": "colinhacks.com",
     "hn": "https://news.ycombinator.com/item?id=50974454",
     "truncated": true
    },
-   "content": "TypeScript's new Content Mapper API is a big deal\n\nColin McDonnell @colinhacks\n\npublished December 11th, 2026\n\nTypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers . It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic.\n\nThe code below compiles using vanilla TypeScript. Yes, you really can import .sql , .toml , and more directly from a .ts . Hover any variable to see its type signature.\n\nfunction createApp < Props >( rootComponent : DefineComponent < Props >, rootProps ?: Props ) : { mount ( selector : string ) : void ; }\n\ncreateApp } from \"vue\" ; import\n\nconst getAuthor : Query <{ id : number ; }, { id : number ; name : string ; post_count : number ; }, \"maybeOne\" , \"postgres\" >\n\ngetAuthor from \"./get_author.sql\" ; import\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\nconfig from \"./config.toml\" ; import\n\nconst Counter : DefineComponent <{ label : string ; initial : number ; }>\n\nCounter from \"./Counter.vue\" ; const author = await\n\nconst getAuthor : Query <{ id : number ; }, { id : number ; name : string ; post_count : number ; }, \"maybeOne\" , \"postgres\" >\n\nQuery < { id : number; }, { id: number; name: string; post_count: number; }, \"maybeOne\" , \"postgres\" > . run (client: unknown, params: { id: number; }): Promise <{ id : number ; name : string ; post_count : number ; } | null >\n\nrun ( const db : unknown db , { id : number id : 1 });\n\nconst author : { id : number ; name : string ; post_count : number ; } | null\n\ncreateApp <{ label : string ; initial : number ; }>( rootComponent : DefineComponent <{ label : string ; initial : number ; }>, rootProps ?: { label : string ; initial : number ; } | undefined ) : { ... ; }\n\nconst Counter : DefineComponent <{ label : string ; initial : number ; }>\n\nCounter , { label : string label :\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\ncounter : { readonly label : \"Posts\" ; readonly initial : 0 ; }\n\ncounter . label : \"Posts\" label , initial : number initial :\n\nconst author : { id : number ; name : string ; post_count : number ; } | null\n\nauthor ?. post_count : number | undefined post_count ??\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\ncounter : { readonly label : \"Posts\" ; readonly initial : 0 ; }\n\ncounter . initial : 0 initial , });\n\nWhen you edit get_author.sql , config.toml , or Counter.vue and save, any .ts file importing it picks up the new types right away without generating .d.ts files on disk or running a background watcher.\n\nTen years of workarounds\n\nFor TypeScript's entire life, the compiler has only known .ts , .js , and .json . (Okay fine, plus .tsx , .jsx , .mts , .mjs , .cts , .cjs , .d.ts , .d.mts , .d.cts ...you get the idea.)\n\nReal apps aren't made of those formats alone. They're full of .vue , .svelte , .astro , .mdx , .css , .sql , .graphql , .toml , .yaml , and .env files.\n\nSince tsc couldn't read any of them, the ecosystem spent a decade building workarounds:\n\nCodegen watchers ( graphql-codegen , prisma generate , sqlc , typed-css-modules ). Run a daemon that spits out .ts or .d.ts files on disk every time you edit a source file, then spend your week dealing with stale outputs, merge conflicts, and CI drift.\n\nWrapper compilers ( vue-tsc , svelte-check , astro check ). Instead of writing generated files to disk, frontend frameworks monkey-patched tsc in memory and shipped a parallel CLI and editor plugin to check .vue or .svelte files directly. When TypeScript 7 moved to Go, JS monkey-patching stopped working anyway.\n\nRewriting everything in TypeScript . Tagged templates, query builders, ORM DSLs, and typed .env schemas - we kept dragging non-JS formats into .ts files because leaving TypeScript meant losing type…"
+   "content": "TypeScript's new Content Mapper API is a big deal\n\nColin McDonnell @colinhacks\n\npublished December 11th, 2026\n\nTypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers . It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic.\n\nThe code below type-checks using vanilla TypeScript. Yes, you really can import .sql , .toml , and more directly from a .ts . Hover any variable to see its type signature.\n\nfunction createApp < Props >( rootComponent : DefineComponent < Props >, rootProps ?: Props ) : { mount ( selector : string ) : void ; }\n\ncreateApp } from \"vue\" ; import\n\nconst getAuthor : Query <{ id : number ; }, { id : number ; name : string ; post_count : number ; }, \"maybeOne\" , \"postgres\" >\n\ngetAuthor from \"./get_author.sql\" ; import\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\nconfig from \"./config.toml\" ; import\n\nconst Counter : DefineComponent <{ label : string ; initial : number ; }>\n\nCounter from \"./Counter.vue\" ; const author = await\n\nconst getAuthor : Query <{ id : number ; }, { id : number ; name : string ; post_count : number ; }, \"maybeOne\" , \"postgres\" >\n\nQuery < { id : number; }, { id: number; name: string; post_count: number; }, \"maybeOne\" , \"postgres\" > . run (client: unknown, params: { id: number; }): Promise <{ id : number ; name : string ; post_count : number ; } | null >\n\nrun ( const db : unknown db , { id : number id : 1 });\n\nconst author : { id : number ; name : string ; post_count : number ; } | null\n\ncreateApp <{ label : string ; initial : number ; }>( rootComponent : DefineComponent <{ label : string ; initial : number ; }>, rootProps ?: { label : string ; initial : number ; } | undefined ) : { ... ; }\n\nconst Counter : DefineComponent <{ label : string ; initial : number ; }>\n\nCounter , { label : string label :\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\ncounter : { readonly label : \"Posts\" ; readonly initial : 0 ; }\n\ncounter . label : \"Posts\" label , initial : number initial :\n\nconst author : { id : number ; name : string ; post_count : number ; } | null\n\nauthor ?. post_count : number | undefined post_count ??\n\nconst config : { readonly counter : { readonly label : \"Posts\" ; readonly initial : 0 ; }; }\n\ncounter : { readonly label : \"Posts\" ; readonly initial : 0 ; }\n\ncounter . initial : 0 initial , });\n\nWhen you edit get_author.sql , config.toml , or Counter.vue and save, any .ts file importing it picks up the new types right away without generating .d.ts files on disk or running a background watcher.\n\nTen years of workarounds\n\nFor TypeScript's entire life, the compiler has only known .ts , .js , and .json . (Okay fine, plus .tsx , .jsx , .mts , .mjs , .cts , .cjs , .d.ts , .d.mts , .d.cts ...you get the idea.)\n\nMost real apps aren't made of those formats alone. They're full of .vue , .svelte , .astro , .mdx , .css , .sql , .graphql , .toml , .yaml , and .env files.\n\nSince tsc couldn't read any of them, the ecosystem spent a decade building workarounds:\n\nCodegen watchers ( graphql-codegen , prisma generate , sqlc , typed-css-modules ). Run a daemon that spits out .ts or .d.ts files on disk every time you edit a source file, then spend your week dealing with stale outputs, merge conflicts, and CI drift.\n\nWrapper compilers ( vue-tsc , svelte-check , astro check ). Instead of writing generated files to disk, frontend frameworks monkey-patched tsc in memory and shipped a parallel CLI and editor plugin to check .vue or .svelte files directly. When TypeScript 7 moved to Go, JS monkey-patching stopped working anyway.\n\nRewriting everything in TypeScript . Tagged templates, query builders, ORM DSLs, and typed .env schemas - we kept dragging non-JS formats into .ts files because leaving TypeScript meant losing…"
   },
   {
    "id": "news:ec3061e474057a72",
@@ -831,21 +919,6 @@
    }
   },
   {
-   "id": "story:50968353",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-   "url": "https://news.ycombinator.com/item?id=50968353",
-   "published": "2026-12-19T18:29:30Z",
-   "summary": "",
-   "meta": {
-    "points": 1718,
-    "comments": 510,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=50968353"
-   }
-  },
-  {
    "id": "news:996c5552ab108367",
    "type": "news",
    "source": "The Verge",
@@ -921,6 +994,21 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:50965179",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+   "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+   "published": "2026-12-19T14:15:53Z",
+   "summary": "",
+   "meta": {
+    "points": 108,
+    "comments": 12,
+    "domain": "youtube.com",
+    "hn": "https://news.ycombinator.com/item?id=50965179"
    }
   },
   {
@@ -1077,58 +1165,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:4be900d8dfa9a382",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Cybersecurity leaders are not alright",
-   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-   "published": "2026-12-19T02:45:00Z",
-   "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:6471771f0208fbfd",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "What Colossal didn’t say about its dire wolves",
-   "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-   "published": "2026-12-19T01:10:18Z",
-   "summary": "The dire wolf story is coming apart.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:92b78ba7f8d59ce7",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-   "published": "2026-12-18T23:47:42Z",
-   "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:2cdcfbd5f187b6d6",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "published": "2026-12-18T23:43:27Z",
-   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -1315,21 +1351,21 @@
    }
   },
   {
-   "id": "story:50950997",
+   "id": "story:50952276",
    "type": "story",
    "source": "Hacker News",
-   "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-   "url": "https://github.com/jordanful/supergif",
-   "published": "2026-12-18T13:13:40Z",
+   "title": "Mistral 5 Architecture Notes",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "published": "2026-12-18T14:51:24Z",
    "summary": "",
    "meta": {
-    "points": 137,
-    "comments": 34,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=50950997",
-    "truncated": false
+    "points": 237,
+    "comments": 26,
+    "domain": "sebastianraschka.com",
+    "hn": "https://news.ycombinator.com/item?id=50952276",
+    "truncated": true
    },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nSupergif is a new GIF encoder built from scratch in Rust. It uses the cost of compressing each pixel to guide color choices, all within the standard GIF89a format.\n\nAcross 11 benchmark clips, Supergif used 26–32% fewer bytes than gifski, FFmpeg and gifsicle at comparable measured image quality.\n\nDownload Supergif · Install with Homebrew · Explore the interactive benchmark report\n\nBoth GIFs show the same five-second sunset at 512 × 288 and 20 fps. Supergif’s file is 24.5% smaller.\n\nFive-second excerpt from Clouds at sunset by Editor, converted to GIF under CC BY 3.0 .\n\nSupergif builds a color palette for each scene and reuses parts of the previous frame that haven’t changed. As it draws the rest, it looks for pixel patterns the compressor already knows how to store efficiently.\n\nOn macOS or Linux, Homebrew installs Supergif with Python and FFmpeg.\n\nbrew install jordanful/tap/supergif supergif --fps 20 --width 640 input.mp4 output.gif\n\nManual install — Download the latest release for Apple silicon, Intel Mac, Linux ARM64 or Linux x86-64. Install Python 3.11+ and FFmpeg (including ffprobe ), extract the archive and run ./supergif from that directory. Keep both executables together.\n\nBuild from source — With stable Rust, Python and FFmpeg installed, run cargo build --release --locked in the repository root, then use ./supergif .\n\nUse --rate to trade detail for file size. The default is 1 . Try 0.5 for finer detail or 2.5 for a smaller file.\n\nsupergif --fps 20 --width 640 --rate 2.5 input.mp4 smaller.gif\n\nStart with a short clip. Supergif keeps the whole video in memory while it encodes.\n\nWe estimated total file size savings at matched image quality using five-second clips of wildlife, fast action, screen recordings and more.\n\nFFmpeg + gifsicle --lossy=80\n\nTechnical guide · Reproduce the benchmarks · Raw measurements · Footage and credits\n\nA GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989."
+   "content": "What a week (again)! Just 3 days after DeepSeek-V4.1-Flash-1214 came out, Mistral released two models in their new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B) .\n\nI added both models to my LLM Architecture Gallery . Let’s take a look at the larger one first.\n\nBy the way, why does the model card list 92 sublayers when I only drew 52 decoder blocks? If you look at the middle column in Figure 1, 36 blocks have a mixture-of-experts (MoE) layer, 4 have a dense feed-forward layer, and 12 skip the feed-forward layer altogether. Counting the feed-forward layers separately, we get 52 + 36 + 4 = 92.\n\nOverall, the two architectures remind me a lot of Nemotron 3.5 Super VL , which makes sense given that Mistral and NVIDIA’s Nemotron team pretrained the models together . But there are a few interesting tweaks.\n\nMistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral.\n\nMistral, Mistral 5. Nano and Flash\n\nFirst, similar to Nemotron 3.5, Mistral 5 uses a hybrid architecture . For example, only 8 of Nano’s 40 decoder blocks use softmax attention. The other 32 use linear attention (more on that below).\n\nFor the softmax attention layers, Nemotron uses grouped-query attention (GQA) , and Mistral uses multi-query attention (MQA) . You can think of MQA as an extreme form of GQA where all query heads share a single key head and a single value head.\n\nIn addition, they borrowed the “sparse” part from DeepSeek Sparse Attention (DSA) . That is, for each new token, an indexer selects up to 2,048 token positions, which are also shared across all query heads.\n\nSo, if we fill up the 1M-token context window, each query head attends to about 0.2% of the tokens. (We still have to keep the other keys and values in the KV cache since we may need them for the next token.)\n\nSecond, you may remember Gated DeltaNet from Qwen3-Next . In Nano’s other 32 blocks, Mistral uses a variation of Gated DeltaNet called Gated DeltaProduct . (Nemotron 3.5 uses Mamba-2 here.)\n\nIn Gated DeltaNet, we apply the delta rule once per token to update a fixed-size memory matrix. In Mistral 5, we update the same matrix 3 times in a row, each time with a different key, value, and update strength. We then read from the matrix once. If we write out the 3 updates as a single equation, we get a product of 3 state transition matrices (hence the name DeltaProduct).\n\nThird, they modify the Latent MoE from Nemotron and add a shortcut connection (hence the name Shortcut Latent MoE). As in Nemotron, the routed experts operate in a lower-dimensional space (1,536 instead of 5,632 dimensions in Mistral 5 Flash).\n\nThe interesting part here is that the router and the routed experts get their input before the attention module (see the orange arrow in Figure 5). So, we can run 10 of the 11 active experts in parallel with the attention module. Only the shared expert has to wait for the attention output.\n\nHow do the two Flash models compare?\n\nThe Mistral 5 models just came out, so I can’t comment on their real-world performance yet. But we already have the independent benchmark results from Artificial Analysis (AA) .\n\nI added both models to the plots from my previous note . As you can see in Figure 6, Mistral 5 Flash and DeepSeek V4.1 Flash 1214 are pretty much tied on the Intelligence Index (40.38 vs. 40.64). The much smaller Mistral 5 Nano scores 35.64.\n\nHowever, there’s one caveat here, at least for DeepSeek. As I mentioned in the update to my previous note , AA ran mini-swe-agent without context compaction on Terminal-Bench-Science. DeepSeek ran out of context in about 41% of its attempts , and AA counted those as failures. How many of these tasks would DeepSeek have solved with compaction? We don’t know.\n\nNow, how do the two Flash models compare if we use them in…"
   },
   {
    "id": "news:927f00e688e8a766",
@@ -1444,8 +1480,8 @@
    "published": "2026-12-18T00:31:00Z",
    "summary": "",
    "meta": {
-    "points": 198,
-    "comments": 79,
+    "points": 271,
+    "comments": 100,
     "domain": "dcaulfield.com",
     "hn": "https://news.ycombinator.com/item?id=50945257",
     "truncated": true
@@ -1729,23 +1765,6 @@
    }
   },
   {
-   "id": "story:50939404",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-   "url": "https://mightycamera.com/pro",
-   "published": "2026-12-17T17:41:40Z",
-   "summary": "",
-   "meta": {
-    "points": 130,
-    "comments": 42,
-    "domain": "mightycamera.com",
-    "hn": "https://news.ycombinator.com/item?id=50939404",
-    "truncated": false
-   },
-   "content": "MIGHTY CAMERA // PRO · BATCH 01 PRE-ORDER\n\nColor. Depth. Pose .\n\nSynchronized color, metric depth, and 6DoF pose on one tiny board—built for indoor drones, obstacle avoidance, and robot wrists.\n\nInspect Live Streams ↓\n\nLIMITED BATCH 1 RUN · EST. SHIP Q1 2027 · CANCEL ANYTIME BEFORE SHIP\n\n54 × 42 30 fps · 5cm–9m\n\nUPSCALED DEPTH (OFFLINE)\n\nFIG. 01 // DEMO STREAMS\n\nRaw ToF meets dense metric depth.\n\nLIVE STREAM · SINGLE MODULE\n\nColor global shutter RGB, direct Time-of-Flight LiDAR depth, and 6DoF visual-inertial odometry streaming together from one compact Mighty Pro board.\n\nThree streams. One small board.\n\nColor Global Shutter RGB\n\n1280 × 800 · UP TO 30 FPS\n\nHardware-synchronized 1280×800 color global shutter camera running up to 30 fps eliminates rolling-shutter distortion on fast drones, handheld rigs, and mobile robots.\n\nDirect Time-of-Flight (dToF) LiDAR\n\n54 × 42 · UP TO 30 FPS · <5 CM – 9 M · 54° × 42° FOV\n\nIntegrated 2.3k-zone dToF LiDAR running up to 30 fps delivers true physical metric distance from under 5 cm up to 9 m directly on the board—even on textureless walls, floors, and low-light scenes.\n\nMetric Depth Upscaling\n\nUP TO 1280 × 800 · OFFLINE / HOST-SIDE\n\nPost-process Mighty Pro's synchronized RGB and 54×42 dToF streams off-device with relative depth models to reconstruct dense metric depth maps up to full 1280×800 resolution with true physical scale.\n\n60 Hz Onboard VIO & Multi-Cam Sync\n\nUSB / UART / MAVLINK / WI-FI\n\nRuns real-time 6DoF VIO on-device and streams synchronized RGB, raw dToF depth, and pose over USB, UART/MAVLink, or Wi-Fi—with hardware FSYNC for multi-camera arrays.\n\nTECHNICAL COMPARISON\n\nMighty V1 vs. Mighty Pro.\n\nMonochrome global shutter (15 fps)\n\n1280×800 color global shutter (up to 30 fps)\n\n54×42 dToF LiDAR (up to 30 fps · <5 cm – 9 m, 54°×42° FoV)\n\nUp to 1280×800 sensor-fused depth (offline / host-side)\n\n60 Hz 6DoF + 800 Hz IMU\n\nHost-side semi-dense\n\nSynced RGB + Depth + 6DoF VIO streams\n\nUSB 2.0 / UART / MAVLink / FSYNC\n\nUSB 2.0 / UART / MAVLink / FSYNC / Wi-Fi\n\n$199 (Batch 1 Pre-Order)\n\nSmall first production run for robotics, drone, and 3D vision builders. Full refund anytime before your unit ships.\n\n1280×800 color global shutter + 54×42 dToF LiDAR (up to 30 fps, <5 cm – 9 m)\n\n60 Hz onboard VIO + real-time RGB & dToF streams\n\nOffline / host-side metric depth upscaling up to 1280×800\n\nUSB 2.0, UART/MAVLink, FSYNC & Wi-Fi\n\nShips worldwide · Est. Q1 2027"
-  },
-  {
    "id": "paper:2612.29134",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -1782,8 +1801,8 @@
    "published": "2026-12-17T15:51:17Z",
    "summary": "",
    "meta": {
-    "points": 102,
-    "comments": 20,
+    "points": 161,
+    "comments": 53,
     "domain": "windigoproductions.itch.io",
     "hn": "https://news.ycombinator.com/item?id=50937697"
    }
@@ -1878,21 +1897,6 @@
    "meta": {
     "duration": 2241,
     "audio": "https://traffic.megaphone.fm/SCIM7141271032.mp3"
-   }
-  },
-  {
-   "id": "story:50929628",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The reconstructed Simula 1986 standard is now available",
-   "url": "https://news.ycombinator.com/item?id=50929628",
-   "published": "2026-12-17T02:15:52Z",
-   "summary": "",
-   "meta": {
-    "points": 131,
-    "comments": 15,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=50929628"
    }
   },
   {
@@ -2314,9 +2318,36 @@
  ],
  "clusters": [
   {
+   "id": "cluster:1bedf059ea",
+   "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+   "published": "2026-12-20T18:25:29Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:d97f086662d9c00a",
+   "summary": "Protests in Israel against Gadi Eisenkot’s new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway. Meanwhile overnight Israeli strikes across Gaza killed at least 12 people. Al Jazeera’s Mohammad Saleh has the latest.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+     "published": "2026-12-20T18:25:29Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T11:14:22Z"
+    }
+   ]
+  },
+  {
    "id": "cluster:95835d5327",
    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "published": "2026-12-20T15:59:49Z",
+   "published": "2026-12-20T17:57:08Z",
    "outlets": [
     "BBC",
     "NPR"
@@ -2329,7 +2360,7 @@
      "outlet": "BBC",
      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-20T15:59:49Z"
+     "published": "2026-12-20T17:57:08Z"
     },
     {
      "source": "NPR News",
