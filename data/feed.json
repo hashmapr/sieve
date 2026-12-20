@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:17:05Z",
+ "generatedAt": "2026-12-20T17:25:27Z",
  "count": 168,
  "byType": {
   "news": 110,
@@ -9,17 +9,17 @@
   "podcast": 12
  },
  "bySource": {
-  "Al Jazeera": 10,
-  "Ars Technica": 10,
-  "Wired": 10,
-  "The Verge": 10,
-  "BBC World": 10,
-  "NPR News": 10,
-  "Hacker News": 12,
-  "Guardian World": 10,
-  "BBC Tech": 10,
   "TechCrunch": 10,
+  "NPR News": 10,
+  "Al Jazeera": 10,
+  "Hacker News": 12,
+  "BBC World": 10,
+  "Guardian World": 10,
   "Guardian Tech": 10,
+  "The Verge": 10,
+  "Wired": 10,
+  "Ars Technica": 10,
+  "BBC Tech": 10,
   "Fireship": 4,
   "MIT Tech Review": 10,
   "arXiv cs.CL": 2,
@@ -38,16 +38,364 @@
  "errors": [],
  "items": [
   {
-   "id": "news:89add0831e1b02d2",
+   "id": "news:5e10875c0c28a566",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+   "published": "2026-12-20T17:05:00Z",
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:bb6c2e59008de39f",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+   "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+   "published": "2026-12-20T17:02:00Z",
+   "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:48697224d7ca44bc",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "How severe is Iran’s energy crisis as winter sets in?",
-   "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-   "published": "2026-12-20T12:08:06Z",
-   "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+   "published": "2026-12-20T16:46:28Z",
+   "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:50978627",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "It's already too late",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "published": "2026-12-20T16:41:00Z",
+   "summary": "",
+   "meta": {
+    "points": 153,
+    "comments": 93,
+    "domain": "geohot.github.io",
+    "hn": "https://news.ycombinator.com/item?id=50978627",
+    "truncated": false
+   },
+   "content": "It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction”\n\nThis strategy is getting a little tired. If the actual goal was just restricting the models, you would just do that quietly and if anyone complains, you’d apologize for the bad classifier (while changing nothing). This is how you act if the goal is the restriction itself while keeping sentiment good, but it’s clear from how this was executed that the goal is the outrage .\n\nI know it’s been forever in AI time, but if you remember the Mythos won’t be released to you stuff it was the same strategy then. It’s an amazing strategy for pumping your stock. But in reality when you see past the FUD, the Mythos that everyone was up in arms over is now surpassed by open source models.\n\nHave you thought through the implications of AI being smarter than me ? This means that everyone can hire software engineers as good as me for 100x less cost, 0 recruiting effort, and no office supplies or HR overhead. And it isn’t just software, AI art is getting really really good, music production, video production, etc… All those jobs…\n\nI fed my accountant prepared tax return that I always just approved without reading into ChatGPT this year and it found 5 serious mistakes. This was the first year I didn’t just approve it, now that I see the mistakes I have to say something. Next year, do I still hire accountants?\n\nThe cost of everything digital is going to zero. Intellectual property is over. Asset light IP heavy businesses are cooked, aka what the US economy has rewarded for the last 40 years. Ironically, this description perfectly fits Anthropic themselves. They built the thing that destroys their business, and they know the restrictions won’t actually work, but at least they can make you feel outraged and terrible and afraid as a consolation prize.\n\nI won’t lay the analysis out here of what companies will rise and fall, but you can work with a model and feed it my blog. This impacts me too, comma still looks pretty good manufacturing physical things the clankers can’t just conjure, but the software side of tinygrad has to be seriously reconsidered. It’s not just going to fall, it’s going to 0 .\n\nThe US game of build complexity moat be IP heavy economy is over. And despite the screaming of the political class, the artists, what remains of the PMC, and Turbotax, it’s way too late to stop. In a way, it’s everything I ever wanted. Except for the deflation, which is gonna suck balls for everyone including me. Should I stay in China (where they focused on having a real economy and are much more immune to this) even though you own nothing there, or should I come back to the US and try to fight?\n\nIn conclusion, fuck intellectual property. May everyone who pushed for it rot in hell, including the little tantrum Anthropic is throwing now. NO NO THAT’S MY KNOWLEDGE U CANT HAVE IT. lol\n\nwelcome to cybermarxism.\n\ncome join me in the perpetual underclass.\n\nyou’ll all be here eventually.\n\nmaybe we can make everything not suck on the way?"
+  },
+  {
+   "id": "news:69ed381a85f28daf",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+   "published": "2026-12-20T16:39:47Z",
+   "summary": "Jordan has executed nine people convicted of terrorism-related crimes.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e304836074b97c4f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+   "published": "2026-12-20T16:17:54Z",
+   "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:727ee636288c657c",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "published": "2026-12-20T16:10:00Z",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:e2df62bb738ad980",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Fourth baby dies from severe cold in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+   "published": "2026-12-20T16:02:09Z",
+   "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:062ede49f81585e5",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T15:59:49Z",
+   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Hugo Bachega , Middle East correspondent in Beirut and Tinshui Yeung\n\n20 December 2026, 14:24 GMT\n\nTens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.\n\nThe crowds waved the group's yellow flag - and pictures of fighters killed in wars against Israel - near the government's headquarters. At least one person was killed after shots were fired near the rally.\n\nThe protest comes amid the group's worst confrontation with the Lebanese state in almost two decades and follows the government's decision to disarm Hezbollah as part of a deal between Lebanon and Israel , external brokered by the US earlier this year.\n\nThe Shia group condemned it as capitulation. However, the Lebanese president's office has rejected the accusation as \"baseless\".\n\nMore than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.\n\nCrowds in the capital, Beirut, chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently.\n\nOn a stage fitted with a large screen, Hezbollah leader, Naim Qassem, called for the expulsion of US Ambassador Michel Issa, accusing him of wanting \"the [Lebanese] army to fight its own people\".\n\nHe also told the crowd that \"there are no limits to this mobilisation\", adding that Hezbollah would take \"every measure necessary to protect Lebanon on all fronts\".\n\nFor nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country.\n\nMore than 150 security forces and soldiers have been wounded, according to the prime minister.\n\nHezbollah is weakened and increasingly isolated after two devastating conflicts with Israel, and authorities have vowed to disarm the Shia militia. Critics say the group has taken Lebanon into unnecessary wars and that it defends the positions of its main supporter, Iran.\n\nSunday's protest came after the government decided to refer the seizure of half a tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes.\n\nProsecutors have charged 13 people, including Hezbollah members.\n\nHezbollah says the explosives were intended for the fight against Israel, whose forces occupy parts of southern Lebanon.\n\nBut the government said the authority to defend the country is limited to the state. In March, it banned the group's military activities and demanded it surrender its weapons after it fired rockets into Israel at the start of the US-Israel war against Iran.\n\nThe group was created in the 1980s during Israel's occupation of Lebanon in the Lebanese civil war, and been designated a terrorist organisation by countries including the UK and the US. Before the recent wars, it was considered more powerful than the country's chronically underfunded national army, and is also a political party.\n\nHezbollah has accused the government of making what it called \"politicised\" decisions after bowing under foreign pressure.\n\nBut Lebanese President Joseph Aoun's office said he had \"never acted at the behest of any external party, [and] has never received orders from anyone\".\n\n\"These claims are entirely unfounded, are not based on any facts, and constitute an attempt to shift national responsibility on to baseless interpretations and accusations,\" it said in a statement on Sunday.\n\nLebanon's prime minister said last week that the government \"wants no confrontation\" and that he was ready for \"any dialogue as part of our constitutional institutions\".\n\nHowever, he also vowed that \"we won't back down from our decisions [of disarming Hezbollah], because they are essential to rebuilding the state\".\n\nLast December, a Gallup poll suggested that nearly four in five Lebanese were in favour of only the national army being able to keep weapons.\n\nResponses reflected the country's divisions. There was overwhelming support among…"
+  },
+  {
+   "id": "news:b6fc383b2a33ee85",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Hidden In Plain Sight | True Crime Reports",
+   "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+   "published": "2026-12-20T15:58:26Z",
+   "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f4c7b040c8cbf508",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+   "published": "2026-12-20T15:57:23Z",
+   "summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:6bb29fb7701ae15c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+   "published": "2026-12-20T15:55:49Z",
+   "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e50ed8007ad345c6",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T15:50:30Z",
+   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:a81908013b35b591",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+   "published": "2026-12-20T15:40:39Z",
+   "summary": "In its waning days, Republican-controlled Senate lets more than 100 Trump nominations sail through.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:46bfc61eac3dc968",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+   "published": "2026-12-20T15:38:12Z",
+   "summary": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:984e92b4d8baa529",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+   "published": "2026-12-20T15:29:28Z",
+   "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:157858c07da2b79f",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T15:29:13Z",
+   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:0d1d6059bb87f141",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+   "published": "2026-12-20T15:23:20Z",
+   "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:77f7a126462ee3a2",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+   "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+   "published": "2026-12-20T14:12:40Z",
+   "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:bc60099d7ea567dd",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+   "published": "2026-12-20T14:09:17Z",
+   "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:58dc13e8be4e789a",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+   "published": "2026-12-20T14:00:07Z",
+   "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:2e082e72b9a34076",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+   "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+   "published": "2026-12-20T14:00:00Z",
+   "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:0831dc0313aa1d9b",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "published": "2026-12-20T13:41:34Z",
+   "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:9c0c78942bc260ac",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-20T13:11:23Z",
+   "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:b676e89ec31daddd",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The US is supercharging car dependency",
+   "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+   "published": "2026-12-20T13:00:00Z",
+   "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:50976255",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "published": "2026-12-20T12:37:23Z",
+   "summary": "",
+   "meta": {
+    "points": 990,
+    "comments": 415,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50976255",
+    "truncated": false
+   },
+   "content": "Open more actions menu\n\nRepository files navigation\n\nBlock known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare.\n\nFrom https://github.com/the-shop/mitnc/tree/main#why-this-exists\n\nOn December 18, 2026, Anthropic announced ( Expanding our safeguards on AI research ) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.\n\nPublic builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\n\nReview anthropic.nft , then load it:\n\nsudo nft --check --file anthropic.nft sudo nft --file anthropic.nft\n\nThis replaces only inet block_anthropic , leaving other tables intact. It filters all host-input ports/protocols, including replies from blocked addresses, but not forwarded traffic. Keep a rollback path.\n\nFor persistence, copy the file to /etc/nftables.d/anthropic.nft and add this to your existing nftables configuration after any reset commands:\n\ninclude \"/etc/nftables.d/anthropic.nft\"\n\nTo uninstall, remove the include and run:\n\nsudo nft delete table inet block_anthropic\n\nCreate a WAF custom rule , paste rule-inline.txt into the Expression Editor, choose Block , and deploy. It covers all proxied hostnames in the zone unless you add a hostname condition.\n\nAlternatively, use a reusable IP list:\n\nCreate an account-level custom IP list named anthropic_sources .\n\nImport sources.csv , without a header.\n\nCreate a WAF custom rule using rule.txt , with action Block .\n\nCSV imports add/update entries; remove withdrawn addresses explicitly when refreshing. List quotas depend on your plan. If the inline rule exceeds Cloudflare's size limit, use the list-backed rule.\n\nLocal updates require Python 3.10+ and curl:\n\npython3 data/update.py\n\nRefreshes data/anthropic.json and all exports; applies no firewall changes. Source URLs and timestamps are recorded in the JSON. Review the diff before deploying. Use --render to regenerate from local data or --check to check export consistency without fetching.\n\nBlock known Anthropic source networks"
+  },
+  {
+   "id": "news:088bc3cc8b62f89f",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+   "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
+   "published": "2026-12-20T12:30:00Z",
+   "summary": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
    }
   },
   {
@@ -61,6 +409,19 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:0472c5380cdf6702",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "How long can organisations keep your data, and should you be concerned?",
+   "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+   "published": "2026-12-20T12:00:05Z",
+   "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -116,32 +477,6 @@
    }
   },
   {
-   "id": "news:b77423f877a1dfe2",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-   "published": "2026-12-20T11:22:57Z",
-   "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:de9754eb250f0e7c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-   "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-   "published": "2026-12-20T11:22:43Z",
-   "summary": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:46cf6e6091f12e1e",
    "type": "news",
    "source": "Wired",
@@ -158,16 +493,29 @@
    "id": "news:f6dc2ce22d737ec8",
    "type": "news",
    "source": "BBC World",
-   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-20T11:14:22Z",
    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "20 December 2026, 00:05 GMT\n\nIsraeli Prime Minister Gadi Eisenkot has told his cabinet \"we will not surrender to violence\" after dozens of police officers were injured in anti-government protests supported by former Prime Minister Benjamin Netanyahu.\n\nThousands of right-wing protesters took to the streets of Tel Aviv overnight, with some seen stamping on photos of Israel's new prime minister or chanting \"death to Arabs\".\n\nNetanyahu has described protests against Eisenkot's coalition government - formed with the support of Arab parties - as a \"fight\" for their home, adding that the government should have a \"solid Jewish majority\".\n\nEisenkot called for calm after recent violence against Arab people and asked his opposition to \"act responsibly\".\n\nThe Times of Israel described Saturday night as the \"largest and most violent\" rally against Eisenkot so far. Citing police figures, it said 34 people were taken to hospital for treatment, including 13 officers.\n\nThe outlet said police declared the protest had ended and roads were reopened at about 03:00 local time.\n\nPolice said 43 officers were injured and 45 people arrested. Water cannon and tear gas were used to disperse crowds.\n\n\"We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence,\" Netanyahu said in a video address to crowds.\n\n\"A government of leftists and terrorism supporters has taken power in Israel, and they are working to destroy Israel,\" he told the rally.\n\nOn Saturday evening, Netanyahu released a video in which he called for his supporters to refrain from violence.\n\nIsrael's new internal security minister Yair Golan accused Netanyahu of \"fanning hatred, violence and chaos\".\n\n\"We will not let him drag Israel into a civil war just because he cannot accept defeat and the loss of power.\"\n\nNetanyahu called Golan \"the fascist minister of domestic dictatorship\" and accused him of using \"unprecedented violence\" against right-wing protesters, Haaretz reported.\n\nEarlier in the day, protesters trapped the speaker of the Knesset Matan Kahana inside a building for around four hours before he was extracted by police, according to local media.\n\nRecent rallies have seen Israeli protesters repeatedly assault Arab citizens , who make up around a fifth of the country's population.\n\nLast week, protests turned violent as Arab motorists were pulled from vehicles to racist chants including: \"Death to Arabs.\"\n\nLocal reports said a motorcyclist had suffered an accident as a result, a car with a woman inside had been smashed, while a bus driver had been assaulted and forced to abandon his vehicle.\n\nEisenkot called on everyone to ease tensions, at the time saying such incidents crossed a \"red line\".\n\nOn Friday, he said: \"Attacking citizens, striking and injuring them, whether they are Jews or Arabs, is totally unacceptable and I condemn it.\"\n\nHe added that protests were a \"fundamental right\" of democracy, which he is in favour of.\n\nSimilarly Golan said Israel allowed \"freedom of protest and freedom of expression\", but warned that there was a \"clear line between protest and lynching\".\n\n\"What has been happening over the past week is a new and dangerous phenomenon. Lynchings of innocent Arab citizens are not protest.\"\n\nForeign Minister Yair Lapid said he was \"ashamed\" and accused the former prime minister and his allies of \"openly trying to set the country on fire\".\n\nNetanyahu also condemned attacks against the Arab population, who often describe themselves as Palestinian citizens of Israel.\n\nGadi Eisenkot is Israel's new PM – how could it change the country?"
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:50975635",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "published": "2026-12-20T11:13:15Z",
+   "summary": "",
+   "meta": {
+    "points": 409,
+    "comments": 230,
+    "domain": "lemmy.ml",
+    "hn": "https://news.ycombinator.com/item?id=50975635"
+   }
   },
   {
    "id": "news:a78e5308cc94d423",
@@ -183,47 +531,6 @@
    }
   },
   {
-   "id": "news:b3802bc992b1947a",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-   "published": "2026-12-20T10:59:25Z",
-   "summary": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:8fa6fff73df0c9a2",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Pakistan and India summon diplomats over border incident",
-   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-   "published": "2026-12-20T10:38:22Z",
-   "summary": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:92ea739b4fe29525",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "JD Vance booed and heckled at conservative conference in Arizona",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-   "published": "2026-12-20T10:34:46Z",
-   "summary": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "JD Vance booed and heckled at conservative conference in Arizona\n\nUS Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona, organised by the late Charlie Kirk’s Turning Point USA. Vance challenged one protester to debate face-to-face over the Trump administration’s foreign policy.\n\nPublished On 20 Dec 2026 20 Dec 2026"
-  },
-  {
    "id": "news:77f0aee425cbb5da",
    "type": "news",
    "source": "Wired",
@@ -237,29 +544,33 @@
    }
   },
   {
-   "id": "news:85b3b0d024db68f4",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-   "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-   "published": "2026-12-20T10:05:09Z",
-   "summary": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
+   "id": "story:50975293",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "40C3 – Schedule Calendar",
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "published": "2026-12-20T10:20:00Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "points": 134,
+    "comments": 14,
+    "domain": "fahrplan.events.ccc.de",
+    "hn": "https://news.ycombinator.com/item?id=50975293",
+    "truncated": true
+   },
+   "content": "Sunday, December 27 Day 1\n\n40C3: Opening Ceremony\n\nChaos Community Creations access\n\nChiara Kristler / Malpractice, Marcin Ratajczyk / Malpractice\n\nArt, Culture and Beauty distribute\n\nKI-Bullshit im Beruf - und was man als Betriebsrat dagegen tun kann\n\nEthics, Society and Politics inspect\n\nWill not be recorded\n\nFake Devs, Real Threat: Disrupting the DPRK IT Worker Pipeline\n\nEthics, Society and Politics modify\n\nThey Can't Stop the Signal\n\nEthics, Society and Politics access\n\nThe big lobby hack? EU Digital Omnibus targeting GDPR\n\nEthics, Society and Politics fork\n\nSecuring Future Railway Radio – What we can learn from GSM-R\n\nKatja Assaf, Jörn Sobotta\n\nSecurity and Hacking distribute\n\nReclaiming handwriting: from AI politics to Calligraphy Hacking and Humanities Maker Labs\n\ndareia, Bettina Berendt\n\nArt, Culture and Beauty inspect\n\nBikesharing selber hacken: Der Esel läuft\n\nGraswurzel statt Gatekeeper - Wie das Chaos Wissenschaft selbst in die Hand nimmt\n\nChaos Community Creations modify\n\nEnd-to-End Encryption is not the End of the Story: Security and Privacy Issues in Signal, WhatsApp & Co.\n\nAljosha Judmayer, Gabriel Gegenhuber\n\nSecurity and Hacking distribute\n\nBirdGPT: Wer trainiert hier eigentlich wen?\n\nArt, Culture and Beauty fork\n\nData Silence: How Environmental Monitoring Systems Are Built Not to See\n\nEthics, Society and Politics inspect\n\nDigitale Brieftaschen für alle? Wohin führt die EUDI-Wallet?\n\nEthics, Society and Politics access\n\nBlind Date mit dem Texteditor\n\nEthics, Society and Politics modify\n\nKey Knowledge for Model Citizens (Lockpicking)\n\nCelestial navigation with lots of math\n\nCommunity Accountability und der Umgang mit sexualisierter Gewalt im Chaos\n\nChaos Community Creations inspect\n\nWir haben #DUTgemacht – What DID we do?\n\nChaos Community Creations access\n\nJucheware: Inside the Everyday Software of North Korean IT Workers\n\nPeter Kálnai, Ettore Bordoni\n\nSecurity and Hacking modify\n\nEs herrscht Stickerkrieg! Was kleine Aufkleber über große Gesellschaftsdynamiken verraten\n\nArt, Culture and Beauty distribute\n\nZwei Beine, viel Hype: Humanoide Roboter zwischen Fußballplatz und Fabrikhalle\n\nFlorian Vahl, Jan Gutsche\n\nModel Patients: Bias in Modellen klinischer Entscheidungsfindung\n\nLessons Learned: Building Open Chips in a Closed Fab\n\nThe evolution of Access & Censorship in 2026\n\nEthics, Society and Politics distribute\n\nTreffen sich chaos citizens und model citizens in Brandenburg …\n\ndaniel domscheit-berg\n\nChaos Community Creations fork\n\nBack of the Envelope — Guessing Almost Right With Minimal Knowledge\n\nyoure telling me a QR coded this?\n\nArt, Culture and Beauty access\n\nWie fotografiert man eine Sonnenfinsternis?\n\nResponsible Hacking? Vom unfreiwilligen Kanzlei-Backup zum Responsible Disclosure!\n\nFlorian Policnik, kantorkel, Peter Neubauer\n\nChaos Community Creations distribute\n\nJoy in shitty times, teaching electronics as self care, and loving event badges on a burning planet\n\nfrag8: How One WiFi Driver Bug Hits Every Router That Ships It\n\nSecurity and Hacking inspect\n\nThe Deportation Project: Wie und wohin die USA weltweit Menschen verschleppen und was die EU sich davon abschauen will\n\nKai Biermann, Martín Steinhagen\n\nEthics, Society and Politics access\n\nI Broke Your \"Secure Agent\" by Teaching it a Novel ConLang\n\nSecurity and Hacking modify\n\nHow we liberated WiFi-based distance measurement on proprietary hardware (ESP32-C3)\n\nDaniel v. Kirschten, maxdos\n\nCounter-Automation, Intelligence & Identifying Humans on the Internet\n\nArt, Culture and Beauty fork\n\nAbout Time: A deep dive into clock comparisons using telecommunication fibers\n\nGENocideAI - a lecture performance\n\nArt, Culture and Beauty access\n\nA SpaceX Odyssey: Hacking the Starlink User Terminal\n\nSecurity and Hacking distribute\n\nHow Fil-C Makes C Memory Safe\n\nMUSK ON MARS - Eine interaktive, interplanetare Gerichtsshow mit dem reichsten Mann der Welt\n\nEntertainment inspect\n\nHow to run an Ebola disease Treatment Center...\n\ncbro / Dr. med. Christian…"
   },
   {
-   "id": "news:2a14efe3c2733f8f",
+   "id": "news:6b64617eeb07927b",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "War and poverty put pregnant women’s lives at risk in Yemen",
-   "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-   "published": "2026-12-20T10:01:03Z",
-   "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+   "source": "NPR News",
+   "title": "What to know about Trump Accounts — and its $1,000 gift",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "published": "2026-12-20T10:00:00Z",
+   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "NPR",
+    "domain": "npr.org"
    }
   },
   {
@@ -276,19 +587,6 @@
    }
   },
   {
-   "id": "news:6b64617eeb07927b",
-   "type": "news",
-   "source": "NPR News",
-   "title": "What to know about Trump Accounts — and its $1,000 gift",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-   "published": "2026-12-20T10:00:00Z",
-   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "story:50975131",
    "type": "story",
    "source": "Hacker News",
@@ -297,23 +595,10 @@
    "published": "2026-12-20T09:50:06Z",
    "summary": "",
    "meta": {
-    "points": 95,
-    "comments": 46,
+    "points": 263,
+    "comments": 133,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50975131"
-   }
-  },
-  {
-   "id": "news:a2e25a4fcb19ca58",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-   "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-   "published": "2026-12-20T09:38:58Z",
-   "summary": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -327,19 +612,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:de54190d9162bf4f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "published": "2026-12-20T09:24:33Z",
-   "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -364,8 +636,8 @@
    "published": "2026-12-20T07:48:49Z",
    "summary": "",
    "meta": {
-    "points": 224,
-    "comments": 56,
+    "points": 407,
+    "comments": 107,
     "domain": "colinhacks.com",
     "hn": "https://news.ycombinator.com/item?id=50974454",
     "truncated": true
@@ -411,54 +683,7 @@
     "domain": "bbc.co.uk",
     "truncated": false
    },
-   "content": "Australia's Department of Home Affairs is responding to a cyber-incident which it says is \"affecting a limited number of non-core online services\".\n\nThe government department, which is responsible for cyber-security, said on Sunday that, as a precaution, it had taken some online forms and portals offline while investigations continued. The statement didn't specify which services had been impacted.\n\nIt comes amid a series of cyber-attacks targeting Australian organisations in recent weeks.\n\nThose affected include major retailers, including Woolworths, Kmart, Coles, and Aldi, along with Australia Post, National Australia Bank (NAB), and federal and state government departments.\n\nThe department said in a statement that, \"where possible, alternative arrangements have been put in place to allow people to continue accessing affected services\".\n\nHome Affairs and Cyber Security Minister Tony Burke said on Thursday that businesses and governments were dealing with cyber-attacks \"at a rate not previously seen\".\n\nHe said tools powered by artificial intelligence (AI) were linked to the hacks targeting Woolworths and Australia Post, adding that cyber-crime was being globally \"supercharged by criminal gangs\".\n\nBurke also urged Australians to \"only buy what they require\" during the Christmas rush to prevent panic buying and deeper shortages after cyber-attacks disrupted Woolworths' systems and supply line.\n\nThe Australian retail giant said its online services would not be restored until the new year, while supply-chain disruptions in several states have left some shelves bare a week before Christmas.\n\nNew Zealanders, meanwhile, have been encouraged by their government to stock up on three days' worth of food, toilet paper and cash to ensure they are prepared for a significant cyber-attack.\n\nIt wasn't the first attack on a government department, with Australia's federal Attorney-General's Department confirming a cyber-breach on 11 December affecting its family dispute resolution register.\n\nPrime Minister Anthony Albanese reassured Australians at the time that his government was well prepared to deal with cyber-attacks.\n\n\"We have the experts, infrastructure, and systems in place right across Australia, and these systems are working well,\" Albanese told reporters.\n\nAustralian retail giant Woolworths says hacked websites will be down until next year\n\nBurnham warns AI-led cyber attacks could target bank accounts"
-  },
-  {
-   "id": "news:157858c07da2b79f",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T04:15:07Z",
-   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:50972876",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-   "published": "2026-12-20T02:44:21Z",
-   "summary": "",
-   "meta": {
-    "points": 454,
-    "comments": 209,
-    "domain": "compute.cheap",
-    "hn": "https://news.ycombinator.com/item?id=50972876",
-    "truncated": false
-   },
-   "content": "Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1 M context · text input\n\nPricing USD per million tokens\n\nList prices are USD per million tokens. Real cost is the blended estimate at this model’s typical traffic mix (95.2% cached input).\n\nCached input costs 3.2% of the input price ($0.003 vs $0.0938 per million tokens).\n\nHow is the real cost calculated?\n\nList prices are billed per token. The real cost estimate uses 4.1% new input, 95.2% cached input and 0.72% output from the base DeepSeek V4.1 Flash model’s typical traffic mix. Your bill depends on your actual usage.\n\nCompare uncensored (abliterated) providers\n\nSelected providers with higher real cost for uncensored (abliterated) DeepSeek V4.1 Flash , closest price first. Public list prices, checked December 14, 2026 .\n\nAbliterated DeepSeek V4.1 Flash : Compute Cheap compared with selected providers\n\nCompute Cheap 1214 Get API key\n\nBoundless 1017 · older model\n\nNodecode 1214 Via Dagon"
-  },
-  {
-   "id": "story:50972864",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-   "url": "https://github.com/gianklug/esp-dect",
-   "published": "2026-12-20T02:43:03Z",
-   "summary": "",
-   "meta": {
-    "points": 110,
-    "comments": 32,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=50972864",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nthird_party/ esp-sdr\n\nLICENSE.NoModem-AGPL\n\nRepository files navigation\n\nESP-DECT: a DECT base station on a $5 ESP32-S3\n\nNo DECT chip. No extra radio. A real cordless phone, real calls.\n\nThe ESP32-S3's Wi-Fi radio is driven as a software defined radio and retuned to the DECT band. An ordinary GAP handset (a cordless phone) registers to it and makes calls, and a bridge on a PC routes those calls to an echo test, internet radio, Home Assistant Assist or a SIP account.\n\nBuilt with LLMs. Most of the code and documentation here was written by LLM coding agents (Claude Code and OpenAI Codex) under human direction, and then tested on the hardware listed below. Expect rough edges, and read the code before you rely on it, especially before you transmit.\n\nThis radio is not type-approved for DECT. It is an experiment, and it transmits in a licensed band. See the regulatory note before you run it.\n\n✅ confirmed on the tested hardware · 🧪 implemented, partly tested or untested · ❌ not yet\n\nRegistration: PIN (default 0000 ), DSAA key allocation and authentication, location registration\n\nCalls from the handset, release from either side\n\nTwo-way audio: G.726 32 kbit/s\n\nKeypad digits during a call (dialling, DTMF to services)\n\nCalls to the handset: paging, ringing, caller number on the screen\n\nCaller name : the A415 ignores the name field, so the bridge puts the name in the number field\n\nText on the handset's display during a call\n\nThe handset's \"base station\" menu opening a menu on its screen\n\nServices: echo, test tone, internet radio streams\n\nHome Assistant Assist (speech to text, agent, text to speech), entity menus, service calls\n\nHTTP API: ring the handset (e.g. as a doorbell), play, say, display\n\nSIP: registration, outgoing calls from the handset with audio both ways\n\nSIP: incoming calls ring and connect, but audio doesn't work yet with every caller\n\nGigaset extensions: standby text, clock, vendor display (see docs/gigaset.md )\n\nMore than one handset at a time\n\nCall list, phonebook transfer to the handset\n\nUS DECT 6.0 band ( band us )\n\nHome Assistant and SIP are optional. Without them, calls without digits go to the echo test.\n\nSo far it has only been tested with one setup:\n\nESP32-S3: an M5Stamp S3, with its PCB antenna, on the native USB port.\n\nHandset: a Gigaset A415 (GAP), EU band.\n\nPC: Linux, ESP-IDF v6.1-dev.\n\nFor debugging: a HackRF One, receive only.\n\nAt the lowest TX gain, the range was 5 to 10 m, depending on walls and other obstacles.\n\nOther ESP32-S3 boards should work, as long as their native USB port (USB-Serial-JTAG) is wired to a connector. Range and crystal accuracy will differ: Wi-Fi antennas are tuned for 2.4 GHz, not 1.9 GHz, and every crystal has its own offset (see step 2 ). Other GAP handsets should work for calls; the display features are partly Gigaset-specific. Reports from other boards and handsets are welcome, working or not.\n\nThe original ESP32 and the ESP32-C series have different radios and are not supported.\n\nAn ESP32-S3 board with native USB and at least 4 MB of flash.\n\nA GAP (or CAT-iq) DECT handset that you can register to a new base. Most DECT cordless phones are GAP.\n\nA Linux PC with Python 3, numpy , pyserial , make , a C compiler, and ffmpeg (for radio streams and speech).\n\nESP-IDF 6.1 or newer.\n\nOptional: an SDR that receives 1.88 to 1.90 GHz (a HackRF, for example), to see what the base sends. RTL-SDR sticks usually don't reach that high.\n\nOptional: Home Assistant with Assist, and a SIP account.\n\ngit clone https://github.com/gianklug/esp-dect && cd esp-dect pip install numpy pyserial make -C host test # the stack and bridge tests, on the PC source $IDF_PATH /export.sh # ESP-IDF 6.1+ cd firmware/dect_scan idf.py set-target esp32s3 idf.py build flash # over the S3's native USB; add -p /dev/ttyACM0 if it isn't found cd ../..\n\nUse a new shell (without ESP-IDF's environment) for the bridge: ESP-IDF's Python usually lacks numpy .\n\n2. Set the clock offset\n\nA DECT handset only locks…"
+   "content": "20 December 2026, 05:26 GMT\n\nAustralia's Department of Home Affairs is responding to a cyber-incident which it says is \"affecting a limited number of non-core online services\".\n\nThe government department, which is responsible for cyber-security, said on Sunday that, as a precaution, it had taken some online forms and portals offline while investigations continued. The statement didn't specify which services had been impacted.\n\nIt comes amid a series of cyber-attacks targeting Australian organisations in recent weeks.\n\nThose affected include major retailers, including Woolworths, Kmart, Coles, and Aldi, along with Australia Post, National Australia Bank (NAB), and federal and state government departments.\n\nThe department said in a statement that, \"where possible, alternative arrangements have been put in place to allow people to continue accessing affected services\".\n\nHome Affairs and Cyber Security Minister Tony Burke said on Thursday that businesses and governments were dealing with cyber-attacks \"at a rate not previously seen\".\n\nHe said tools powered by artificial intelligence (AI) were linked to the hacks targeting Woolworths and Australia Post, adding that cyber-crime was being globally \"supercharged by criminal gangs\".\n\nBurke also urged Australians to \"only buy what they require\" during the Christmas rush to prevent panic buying and deeper shortages after cyber-attacks disrupted Woolworths' systems and supply line.\n\nThe Australian retail giant said its online services would not be restored until the new year, while supply-chain disruptions in several states have left some shelves bare a week before Christmas.\n\nNew Zealanders, meanwhile, have been encouraged by their government to stock up on three days' worth of food, toilet paper and cash to ensure they are prepared for a significant cyber-attack.\n\nIt wasn't the first attack on a government department, with Australia's federal Attorney-General's Department confirming a cyber-breach on 11 December affecting its family dispute resolution register.\n\nPrime Minister Anthony Albanese reassured Australians at the time that his government was well prepared to deal with cyber-attacks.\n\n\"We have the experts, infrastructure, and systems in place right across Australia, and these systems are working well,\" Albanese told reporters.\n\nAustralian retail giant Woolworths says hacked websites will be down until next year\n\nBurnham warns AI-led cyber attacks could target bank accounts"
   },
   {
    "id": "news:4803cad61b4beddf",
@@ -471,21 +696,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:50972208",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-   "published": "2026-12-20T00:59:15Z",
-   "summary": "",
-   "meta": {
-    "points": 284,
-    "comments": 233,
-    "domain": "alphaxiv.org",
-    "hn": "https://news.ycombinator.com/item?id=50972208"
    }
   },
   {
@@ -526,23 +736,6 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "story:50971112",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Don't pay Claude API rates",
-   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "published": "2026-12-19T22:47:07Z",
-   "summary": "",
-   "meta": {
-    "points": 815,
-    "comments": 375,
-    "domain": "lukasschwab.me",
-    "hn": "https://news.ycombinator.com/item?id=50971112",
-    "truncated": true
-   },
-   "content": "If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up.\n\nI think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether. Maybe you’re spending your employer’s money and you’re indifferent; I’m spending my own. Yikes!\n\nAll model-picking advice is squidgy and subject to change. Labs release new models all the time, and pricing changes as a matter of commercial strategy. Maybe these APIs will be cheap tomorrow, or Dario will start letting you use your Claude subscription with other harnesses. 1 My goal is to foreground the cost-intelligence frontier, shifty as it is.\n\nBenchmarks are also a notoriously sloppy way of discussing model capabilities. Sometimes they’re cheatable. Sometimes they’re full of unreviewed garbage. Either they’re open (i.e. saturated) or closed (i.e. inscrutable). Most of the people I’ve worked with read benchmarks, but still take them with a grain of salt — rather than follow the marketing, we follow the market. Choosing a model for a task is some mix of hype, anecdote, homegrown experimentation, and personal taste. 2\n\nWho am I to issue blanket injunctions, then? When you venture out to the cost-intelligence frontier, this choice isn’t very complicated. At fixed capability, the difference in cost per task is so extreme it presents a category error: Anthropic’s API isn’t priced to be a platform.\n\nArtificial Analysis publishes an Intelligence Index aggregated from an enormous number of narrower task-focused benchmarks. If you want to quibble with my choice of meta-benchmark, quibble with this footnote. 3\n\nWhat does the Intelligence Index say about Anthropic’s API pricing? It publishes standard benchmark style scatter plots: costs to run the full evaluation panel on the x-axis, Index scores on the y-axis.\n\nAnthropic’s models are expensive. Only Fable 5.2 sits on the dotted Pareto frontier (and only because it ekes out the highest index score). Every other Claude model is being beaten on cost and intelligence by something else.\n\nHow much more expensive are they? It’s hard tell because the cost axis of this plot is logarithmic, not linear. This is a common practice in model benchmark data visualization, even though it visualizes cost-differences inconsistently to a decision-maker, because it keeps the inexpensive models visually separable on the same axis as the ultra-expensive high end.\n\nWe can do better: express costs on a per-task basis (which better approximates how we, as end users, pick models for jobs) and linearize the plot. I’d also add bands of color to indicate which provider leads intelligence at a given price, since we choose providers — not particular models — when we negotiate contracts and buy subscriptions. Click and drag to zoom.\n\nA linear scale clarifies the cost difference between Anthropic’s models and their closest competitors in the index. It’s also a better visual aid for decisions: if you want to budget anywhere between $0.25 and $25.00 for an Intelligence-Index-shaped task, OpenAI’s models offer the most int for your buck. Beyond that point, Claude Fable 5.2 grants +0.74 int for 4.3×(!!) the price of GPT-6.3 Astra.\n\nNote that OpenAI and Anthropic charge the same prices per token right now ( $40/M input, $8/M output for Fable and Astra). Differences in tokens-per-task drive the cost-per-task numbers above. Claude models use many, many more tokens to complete the same work. I don’t really care about token counts or token prices in isolation; if you’re doing tasks, look to cost per task.\n\nConclusions? (Dubious.)\n\nIf you’re paying API rates for Anthropic models and Dario isn’t holding your dog at gunpoint, consider switching.\n\nIf you’re…"
   },
   {
    "id": "news:5bcfa7391895f867",
@@ -586,19 +779,6 @@
    }
   },
   {
-   "id": "news:545d38e47f042f93",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-   "published": "2026-12-19T21:00:36Z",
-   "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:ec58ed4a7e9cc211",
    "type": "news",
    "source": "TechCrunch",
@@ -609,19 +789,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:b6d539caec915fbd",
-   "type": "news",
-   "source": "BBC World",
-   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T20:38:17Z",
-   "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -672,8 +839,8 @@
    "published": "2026-12-19T18:29:30Z",
    "summary": "",
    "meta": {
-    "points": 1537,
-    "comments": 476,
+    "points": 1718,
+    "comments": 510,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50968353"
    }
@@ -718,19 +885,6 @@
    }
   },
   {
-   "id": "news:107863f83488ace9",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T17:22:40Z",
-   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:0a5d666f9e613012",
    "type": "news",
    "source": "Guardian Tech",
@@ -741,19 +895,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:b4e566b4bf8d7c2f",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-19T15:59:59Z",
-   "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -780,38 +921,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "story:50965110",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "What code looks like when you're blind",
-   "url": "https://quin.fyi/posts/what-code-looks-like.html",
-   "published": "2026-12-19T14:10:05Z",
-   "summary": "",
-   "meta": {
-    "points": 398,
-    "comments": 46,
-    "domain": "quin.fyi",
-    "hn": "https://news.ycombinator.com/item?id=50965110",
-    "truncated": true
-   },
-   "content": "Someone on Lobsters suggested I write a post about my programming setup , in the thread about how I rewrote Paperback in Rust . I'm completely blind, and I suspect they were expecting something a little more interesting than Notepad2 and a command prompt.\n\nI got as far as explaining how I have my screen reader configured before it occurred to me that I'd spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like. Which is a shame, because it turns out I have some fairly strong opinions about what it looks like for someone who's never seen a line of it.\n\nHere's a line of C++ from that post.\n\ndata-> doc = doc. get ();\n\nOn Windows I use NVDA with a speech synthesizer called Eloquence, at about 910 words a minute and a pitch of 55, a little lower than most people seem to like it. On the Mac I use VoiceOver with Alex at God knows what rate, but it sounds about the same to me.\n\nNVDA has a setting for how much punctuation you want it to read. You can also go in and change the level at which it'll read an individual symbol, and what it'll say when it encounters one. This is the part where I suspect a few of the blind programmers reading this are going to think I'm nuts. I have mine set to \"some\", with one concession to the fact that I write software for a living. I've told it to read braces.\n\nTake the get() in that line of C++. I know doc is a std::unique_ptr , I know get is a method, and I've called the damn thing often enough that I don't need to hear \"left paren right paren\" to know how to spell it. My brain fills in the punctuation automagically as I'm reading. If I want to find out what I actually typed, which occasionally bears some resemblance to what I meant to type, I can arrow through it a character at a time.\n\nThere's one bit of formatting I do want to hear, and I want to hear it on pretty much every line. Take this extremely useful Rust program that prints the even numbers from 0 through 8.\n\nfn main () { for i in 0 .. 10 { if i % 2 == 0 { println!(\" {i} \"); } } }\n\nAs I arrow down through that, NVDA reads each line and plays a tone whose pitch depends on how far indented the line is. The println! gets the highest pitch, and the closing braces walk back down through the same pitches I heard on the way up. The tone plays while NVDA's speaking the line, which is a fairly important detail if you'd like this to sound even remotely pleasant.\n\nA few people asked what all of this actually sounds like, so here's a couple of minutes of me going through an fmt::Debug impl in libhlp , at two different speech rates, and explaining a couple of things along the way:\n\nIf the player doesn't work for you, you can download the recording instead.\n\nIf I stop and picture doc.get() in my head, it's in braille. I do the same thing with math. You can read me an equation over the phone and I'll sit there working it out in braille in my head, despite neither of us having touched a piece of braille in the process.\n\nFor the braille nerds among you, it's six-dot braille, mostly English Braille, American Edition (EBAE) and Nemeth, with Unified English Braille (UEB) parentheses, square brackets, and braces. For everyone else, I should probably explain how I managed to need three braille codes to call a function that takes no arguments.\n\nA braille cell has two columns of three dots each. Any given dot can be raised or flat, so we have 64 possible combinations to play with, assuming we're feeling generous and counting the one where we haven't bothered to raise any of them. That's a space.\n\nLet's say we'd like to represent the uppercase and lowercase letters of the English alphabet and the digits 0 through 9. That's 62. Throw in the space and we've got one left. I'm going to use it for a semicolon, since I'd like to finish that line of C++ at some point.\n\nFortunately, nobody put me in charge of designing English braille. In actual English braille, a lowercase a is a single dot in the upper left corner of…"
-  },
-  {
-   "id": "story:50965083",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "url": "https://twitter.com/mark_k/status/2134189805395120497",
-   "published": "2026-12-19T14:06:24Z",
-   "summary": "",
-   "meta": {
-    "points": 2529,
-    "comments": 854,
-    "domain": "twitter.com",
-    "hn": "https://news.ycombinator.com/item?id=50965083"
    }
   },
   {
@@ -932,19 +1041,6 @@
    }
   },
   {
-   "id": "news:441bd2091eb0260e",
-   "type": "news",
-   "source": "NPR News",
-   "title": "As in-laws take their property, these widows have no time to mourn",
-   "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-   "published": "2026-12-19T11:58:09Z",
-   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:28590cb50d9131ad",
    "type": "news",
    "source": "Wired",
@@ -971,45 +1067,6 @@
    }
   },
   {
-   "id": "news:9d8bf11a5f7e5fc8",
-   "type": "news",
-   "source": "NPR News",
-   "title": "High fuel costs are eating into city budgets, which has a domino effect",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-   "published": "2026-12-19T11:00:00Z",
-   "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:72f6cb9016f9410a",
-   "type": "news",
-   "source": "Wired",
-   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-   "published": "2026-12-19T11:00:00Z",
-   "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:4980d15ecb357811",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "published": "2026-12-19T10:00:00Z",
-   "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:17cdd019e530e24a",
    "type": "news",
    "source": "Guardian World",
@@ -1021,23 +1078,6 @@
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
-  },
-  {
-   "id": "story:50961166",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-   "published": "2026-12-19T03:48:35Z",
-   "summary": "",
-   "meta": {
-    "points": 359,
-    "comments": 183,
-    "domain": "theguardian.com",
-    "hn": "https://news.ycombinator.com/item?id=50961166",
-    "truncated": false
-   },
-   "content": "Woman experienced ‘hibernation-like’ state in winter for more than 30 years\n\nScientists investigate patient who became torpid every winter and displayed traits found in hibernating animals\n\nI n winter many animals go into hibernation, a state of reduced metabolic activity with markedly low body temperature. This adaptation helps them survive the cold weather and reduced food supply. As a rule primates, including humans, do not hibernate.\n\nThis is why a recent finding by the Amsterdam University Medical Centre was so remarkable. Chun-Xia Yi, an associate professor, reported a case in which a patient became torpid every winter throughout her adult life, which Yi termed a “hibernation-like syndrome”.\n\n“She had experienced recurrent episodes of hypothermia and reduced activity during winter for more than 30 years,” said Yi.\n\nIn these episodes the patient’s body temperature sometimes fell to 31C (87.8F). This would cause organ failure and death in most people, but the patient repeatedly recovered without complications. She died at 57 from pneumonia not related to the hibernation syndrome.\n\nA postmortem showed low levels of a chemical called synaptophysin in the patient’s hypothalamus, which is also found in hibernating animals.\n\nYi’s team is now sequencing the patient’s genome to investigate whether a mutation caused the syndrome. Ultimately researchers hope to learn how to induce hibernation in humans, to help severely ill patients survive long enough to receive treatment. Artificial hibernation would also give the rest of us a new way to cope with winter.\n\nExplore more on these topics"
   },
   {
    "id": "news:4be900d8dfa9a382",
@@ -1105,19 +1145,6 @@
    }
   },
   {
-   "id": "news:2fe628f83eba969f",
-   "type": "news",
-   "source": "The Verge",
-   "title": "ChatGPT’s Skydive voice control is now on Windows",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "published": "2026-12-18T23:04:08Z",
-   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:c4eafe5620a7d392",
    "type": "news",
    "source": "Ars Technica",
@@ -1128,45 +1155,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:d2f963af8d6bf8f7",
-   "type": "news",
-   "source": "The Verge",
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "published": "2026-12-18T22:37:33Z",
-   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\"…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:45481d8b15ab7121",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-   "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-   "published": "2026-12-18T22:30:13Z",
-   "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:0c9d9d2aa4c8f6c7",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "published": "2026-12-18T22:19:44Z",
-   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -1261,23 +1249,6 @@
    }
   },
   {
-   "id": "story:50955613",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "City Wikis could make the internet kinda fun again",
-   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-   "published": "2026-12-18T18:47:10Z",
-   "summary": "",
-   "meta": {
-    "points": 303,
-    "comments": 104,
-    "domain": "weirdgloop.org",
-    "hn": "https://news.ycombinator.com/item?id=50955613",
-    "truncated": true
-   },
-   "content": "I think City Wikis could make the internet kinda fun again\n\n18 December 2026 · cookmeplox (Jonathan Lee)\n\nHear me out. What if there was something kinda like Wikipedia, but for all the little things in [New York City]?\n\nYou might be wondering what the heck would go on a “city wiki” that isn’t just on Wikipedia already. This is an extremely good question, and to answer it, I need to tell you about the greatest city wiki of all time .\n\nDavis, California! Quirky college town, like 90,000 people. DavisWiki was started by some UC Davis undergrads in 2004 , and over the next few years it became (imo) the most wildly successful experiment in online collaboration, ever. At its peak, about 70% of the city’s population visited the site regularly, and like 25,000 Davis residents (a quarter of the population!!) contributed something to the wiki.\n\nWhat did those 25,000 people make? This place had everything…\n\nGreat pages for every hobby: bird watching , photography , tree climbing\n\nGood Ideas for Dates , an excellent page on Dumpster Diving , a “wish list” of things Davis was lacking\n\nEvery piece of public art , every type of plant , all the potholes , perpetual puddles , cool bathrooms in the city\n\nInfrastructure for everyone’s niche interests: the Bee Collective , a Minecraft group … The people running Humans vs. Zombies even kept their rules and scoreboard on the wiki!\n\nLocal legends and history: the belligerent turkey named “Downtown Tom” that terrorized Davis residents, the $5,000 Pita incident , a list of everything ever banned by the city …\n\nThey built an actual real-life community ! BBQs , concerts (!?)\n\n15,000 pages! Just written by random people living in Davis, for fun. Used by nearly everyone in the city\n\nDoesn’t that sound kind of awesome?? When I first heard about DavisWiki, I was struck by how useful this must have been for everyday life there. But city wikis never really took off elsewhere. DavisWiki circa 2004–10 is the only city wiki in the history of the internet (at least that I know of) that regular people around town actually used.\n\nI want to make city wikis happen! Doing this in 2026 sounds cool as fuck. I think wikis are one of the greatest inventions ever, and I’ve spent like half of my life running a bunch of video game wikis ( RuneScape [1] , Minecraft , League of Legends , GTA …). Making wikis with a bunch of video game nerds has made me unabashedly optimistic about the incredible things people can build together when they have a shared weird interest .\n\nAm I crazy for thinking this could kinda pop off somewhere like New York City? Or any number of other places? I’ll host it.\n\nWhy do people edit wikis?\n\nI said earlier that ~25% of the people in Davis contributed something to the wiki. I’m not sure if that seems like a lot or a little to you, so here are two comparison points:\n\nWikipedia’s gotten edits from ~60 million people (wow!) against somewhere around ~3 billion readers. 2% participation rate\n\nI’ve spent the last ~10 years experimenting with UI design and project design [2] to nerdsnipe RuneScape players into editing the wiki. Despite being the most popular English-language wiki other than Wikipedia (somehow this is actually true), we’re still at only ~600,000 editors out of ~20 million RuneScape players. 3% participation rate, and that’s unusually high for video game wikis\n\nSo the 25% participation rate in editing DavisWiki(!) is literally an order of magnitude higher than anything else I can compare it to [3] . WTF was Davis doing so well?\n\nI spent months thinking about this. Months! Then I was reading Aaron Swartz’s excellent essay [4] about why early Wikipedia was successful, and suddenly everything made sense:\n\n… everyone has a bunch of obscure things that, for one reason or another, they’ve come to know well. So they share them, clicking the edit link and adding a paragraph or two to Wikipedia.\n\nThe most fun part of editing a wiki is when you get to add some weird thing nobody’s written down yet…"
-  },
-  {
    "id": "news:9e2add8012de2a90",
    "type": "news",
    "source": "Ars Technica",
@@ -1301,19 +1272,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:bb76c48a67975ed1",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-   "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-   "published": "2026-12-18T17:18:16Z",
-   "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1357,17 +1315,21 @@
    }
   },
   {
-   "id": "news:c6dacd8825f07aea",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Anthropic paid UK staff £1.2m on average last year",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-   "published": "2026-12-18T14:57:29Z",
-   "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the…",
+   "id": "story:50950997",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+   "url": "https://github.com/jordanful/supergif",
+   "published": "2026-12-18T13:13:40Z",
+   "summary": "",
    "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
+    "points": 137,
+    "comments": 34,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=50950997",
+    "truncated": false
+   },
+   "content": "Open more actions menu\n\nRepository files navigation\n\nSupergif is a new GIF encoder built from scratch in Rust. It uses the cost of compressing each pixel to guide color choices, all within the standard GIF89a format.\n\nAcross 11 benchmark clips, Supergif used 26–32% fewer bytes than gifski, FFmpeg and gifsicle at comparable measured image quality.\n\nDownload Supergif · Install with Homebrew · Explore the interactive benchmark report\n\nBoth GIFs show the same five-second sunset at 512 × 288 and 20 fps. Supergif’s file is 24.5% smaller.\n\nFive-second excerpt from Clouds at sunset by Editor, converted to GIF under CC BY 3.0 .\n\nSupergif builds a color palette for each scene and reuses parts of the previous frame that haven’t changed. As it draws the rest, it looks for pixel patterns the compressor already knows how to store efficiently.\n\nOn macOS or Linux, Homebrew installs Supergif with Python and FFmpeg.\n\nbrew install jordanful/tap/supergif supergif --fps 20 --width 640 input.mp4 output.gif\n\nManual install — Download the latest release for Apple silicon, Intel Mac, Linux ARM64 or Linux x86-64. Install Python 3.11+ and FFmpeg (including ffprobe ), extract the archive and run ./supergif from that directory. Keep both executables together.\n\nBuild from source — With stable Rust, Python and FFmpeg installed, run cargo build --release --locked in the repository root, then use ./supergif .\n\nUse --rate to trade detail for file size. The default is 1 . Try 0.5 for finer detail or 2.5 for a smaller file.\n\nsupergif --fps 20 --width 640 --rate 2.5 input.mp4 smaller.gif\n\nStart with a short clip. Supergif keeps the whole video in memory while it encodes.\n\nWe estimated total file size savings at matched image quality using five-second clips of wildlife, fast action, screen recordings and more.\n\nFFmpeg + gifsicle --lossy=80\n\nTechnical guide · Reproduce the benchmarks · Raw measurements · Footage and credits\n\nA GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989."
   },
   {
    "id": "news:927f00e688e8a766",
@@ -1472,6 +1434,23 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
+  },
+  {
+   "id": "story:50945257",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "We Still Need to Memorise",
+   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+   "published": "2026-12-18T00:31:00Z",
+   "summary": "",
+   "meta": {
+    "points": 198,
+    "comments": 79,
+    "domain": "dcaulfield.com",
+    "hn": "https://news.ycombinator.com/item?id=50945257",
+    "truncated": true
+   },
+   "content": "Memorisation Still Matters in the Age of ChatGPT\n\nInformation is instantly accessible and with the coming of ChatGPT, now everyting is instantly understandable. I can type \"Explain quantum physics to me like I'm a five year old\" and I get back a cohesive answer. Is it correct? I don't know - who cares!\n\nSince we have instant access to information we can instantly understand, can't we remove the need for memorising? We never liked it in school anyway. What was the point of learning multiplication tables or essays about historical events except to regurgitate it in an exam? These poisonous memories of memorizing unimportant information surely proves we don't need to memorise anything!\n\nLet's look how the brain works:\n\nWorking memory is the stuff that we're consciously thinking about right now. Our working memory receives information from the environment and interacts with our long-term memory. When information isn't available in our long-term memory, or we can't 'reach' it, we need to find an answer, so we might look it up online. This is an example of an \"External Resource\".\n\nIn essence our working memory pulls information from the environment and long-term memory. If something isn't available in long-term memory, we need to find it somewhere else.\n\nFor example, if I'm in a quiz and get asked the question \"What year did world war two end?\", I can either access my long-term memory to pull that information, or I can sneak my phone out under the desk to look it up.\n\nAdvantages of Long-term memory over outsourcing.\n\nWorking memory always attempts to access long-term memory first . If it can't find anything (ie. we're not sure about the answer or how to solve the problem) then we need to get the information elsewhere. So we go externally.\n\nHaving that knowledge stored and available in our long-term memory for instant access acts as a multiplier on our ability to think and solve problems fast. If I have the information in my long-term memory (ie. I've learned it previously), then I can answer the question or problem immediately.\n\nMoreover, knowledge is not stored in a vacuum, but in a web. Each piece of knowledge is connected to another piece of knowledge. So the more I know, the faster I can learn and the easier it is to connect information together.\n\nHere's what learning about a new topic might look like for someone unfamiliar with the information:\n\nUnsure how to integrate new piece of info.\n\nAdds a little, but not much to the understanding of the topic.\n\nAnd here's how a master's knowledge structure evolves with a new piece of knowledge:\n\nNew information immediately hooks onto prior knowledge.\n\nLots of connections to the new piece of information, making it much more memorable.\n\nPotentially makes connections between prior islands of understanding, leading to more 'eureka' moments.\n\nSo do we need to \"memorise\"?\n\nGiven our allergy to the word \"memorise\", as it evokes images of late nights learning flashcards off-by heart, I think it's important to define good memorisation and not-so-good memorisation techniques.\n\nNot-so-good memorisation\n\nRote learning is one of the least effective methods of learning. It involves forcing your brain to remember something, usually based on tedious repetition. Rote learning attempts to force information into your brain that your brain simply doesn't want to learn. Particularly if the information is unimportant to you, your brain will always struggle to commit it to long-term memory and prefer to delete it to make space for more useful things.\n\nWhat's something you enjoy talking about? History? Politics? Music?\n\nNow think of something you know about this topic. Did you have to learn that off-by-heart, or did your brain just commit it to memory without much effort?\n\nGood memorisation involves a desire to understand . We need to tell our brain \"We want to know this\".\n\nGood memorisation comes from understanding, not learning facts off by heart. In other words, by understanding the content, we commit that…"
   },
   {
    "id": "news:52b21c7294e5f24e",
@@ -1695,19 +1674,6 @@
    }
   },
   {
-   "id": "news:d52fbafa160ab048",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
-   "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood",
-   "published": "2026-12-17T18:44:07Z",
-   "summary": "Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus travel for 16- and 17-year-olds were among measures intended to “reclaim childhood” in Andy Burnham’s 10-year…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:43560fdc0124a46f",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1763,6 +1729,23 @@
    }
   },
   {
+   "id": "story:50939404",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+   "url": "https://mightycamera.com/pro",
+   "published": "2026-12-17T17:41:40Z",
+   "summary": "",
+   "meta": {
+    "points": 130,
+    "comments": 42,
+    "domain": "mightycamera.com",
+    "hn": "https://news.ycombinator.com/item?id=50939404",
+    "truncated": false
+   },
+   "content": "MIGHTY CAMERA // PRO · BATCH 01 PRE-ORDER\n\nColor. Depth. Pose .\n\nSynchronized color, metric depth, and 6DoF pose on one tiny board—built for indoor drones, obstacle avoidance, and robot wrists.\n\nInspect Live Streams ↓\n\nLIMITED BATCH 1 RUN · EST. SHIP Q1 2027 · CANCEL ANYTIME BEFORE SHIP\n\n54 × 42 30 fps · 5cm–9m\n\nUPSCALED DEPTH (OFFLINE)\n\nFIG. 01 // DEMO STREAMS\n\nRaw ToF meets dense metric depth.\n\nLIVE STREAM · SINGLE MODULE\n\nColor global shutter RGB, direct Time-of-Flight LiDAR depth, and 6DoF visual-inertial odometry streaming together from one compact Mighty Pro board.\n\nThree streams. One small board.\n\nColor Global Shutter RGB\n\n1280 × 800 · UP TO 30 FPS\n\nHardware-synchronized 1280×800 color global shutter camera running up to 30 fps eliminates rolling-shutter distortion on fast drones, handheld rigs, and mobile robots.\n\nDirect Time-of-Flight (dToF) LiDAR\n\n54 × 42 · UP TO 30 FPS · <5 CM – 9 M · 54° × 42° FOV\n\nIntegrated 2.3k-zone dToF LiDAR running up to 30 fps delivers true physical metric distance from under 5 cm up to 9 m directly on the board—even on textureless walls, floors, and low-light scenes.\n\nMetric Depth Upscaling\n\nUP TO 1280 × 800 · OFFLINE / HOST-SIDE\n\nPost-process Mighty Pro's synchronized RGB and 54×42 dToF streams off-device with relative depth models to reconstruct dense metric depth maps up to full 1280×800 resolution with true physical scale.\n\n60 Hz Onboard VIO & Multi-Cam Sync\n\nUSB / UART / MAVLINK / WI-FI\n\nRuns real-time 6DoF VIO on-device and streams synchronized RGB, raw dToF depth, and pose over USB, UART/MAVLink, or Wi-Fi—with hardware FSYNC for multi-camera arrays.\n\nTECHNICAL COMPARISON\n\nMighty V1 vs. Mighty Pro.\n\nMonochrome global shutter (15 fps)\n\n1280×800 color global shutter (up to 30 fps)\n\n54×42 dToF LiDAR (up to 30 fps · <5 cm – 9 m, 54°×42° FoV)\n\nUp to 1280×800 sensor-fused depth (offline / host-side)\n\n60 Hz 6DoF + 800 Hz IMU\n\nHost-side semi-dense\n\nSynced RGB + Depth + 6DoF VIO streams\n\nUSB 2.0 / UART / MAVLink / FSYNC\n\nUSB 2.0 / UART / MAVLink / FSYNC / Wi-Fi\n\n$199 (Batch 1 Pre-Order)\n\nSmall first production run for robotics, drone, and 3D vision builders. Full refund anytime before your unit ships.\n\n1280×800 color global shutter + 54×42 dToF LiDAR (up to 30 fps, <5 cm – 9 m)\n\n60 Hz onboard VIO + real-time RGB & dToF streams\n\nOffline / host-side metric depth upscaling up to 1280×800\n\nUSB 2.0, UART/MAVLink, FSYNC & Wi-Fi\n\nShips worldwide · Est. Q1 2027"
+  },
+  {
    "id": "paper:2612.29134",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -1788,6 +1771,21 @@
     "authors": "Mojtaba Moazen, David Spielmann, Luca Di Grazia, Matteo Biagiola, et al.",
     "pdf": "https://arxiv.org/pdf/2612.29095v1",
     "arxiv": "2612.29095v1"
+   }
+  },
+  {
+   "id": "story:50937697",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Rome: Rise and Fall – A new C64 strategy game",
+   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+   "published": "2026-12-17T15:51:17Z",
+   "summary": "",
+   "meta": {
+    "points": 102,
+    "comments": 20,
+    "domain": "windigoproductions.itch.io",
+    "hn": "https://news.ycombinator.com/item?id=50937697"
    }
   },
   {
@@ -1891,8 +1889,8 @@
    "published": "2026-12-17T02:15:52Z",
    "summary": "",
    "meta": {
-    "points": 91,
-    "comments": 5,
+    "points": 131,
+    "comments": 15,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=50929628"
    }
@@ -2316,56 +2314,29 @@
  ],
  "clusters": [
   {
-   "id": "cluster:c35121689c",
-   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-   "published": "2026-12-20T11:14:22Z",
+   "id": "cluster:95835d5327",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "published": "2026-12-20T15:59:49Z",
    "outlets": [
     "BBC",
     "NPR"
    ],
-   "lead": "news:f6dc2ce22d737ec8",
-   "summary": "Israeli Prime Minister Gadi Eisenkot has told his cabinet \"we will not surrender to violence\" after dozens of police officers were injured in anti-government protests supported by former Prime Minister Benjamin Netanyahu.",
+   "lead": "news:062ede49f81585e5",
+   "summary": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.",
    "sources": [
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-20T11:14:22Z"
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-20T15:59:49Z"
     },
     {
      "source": "NPR News",
      "outlet": "NPR",
-     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-     "published": "2026-12-20T06:27:11Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:ad703c257c",
-   "title": "JD Vance booed and heckled at conservative conference in Arizona",
-   "published": "2026-12-20T10:34:46Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:92ea739b4fe29525",
-   "summary": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona, organised by the late Charlie Kirk’s Turning Point USA. Vance challenged one protester to debate face-to-face over the Trump administration’s foreign policy.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "JD Vance booed and heckled at conservative conference in Arizona",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-     "published": "2026-12-20T10:34:46Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Vance calls out hecklers as he's booed at conservative conference",
-     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-20T04:15:07Z"
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "published": "2026-12-20T13:41:34Z"
     }
    ]
   },
