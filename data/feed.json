@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T10:14:16Z",
+ "generatedAt": "2026-12-22T19:20:26Z",
  "count": 170,
  "byType": {
   "news": 110,
@@ -9,19 +9,19 @@
   "podcast": 12
  },
  "bySource": {
-  "NPR News": 10,
-  "Wired": 10,
   "Al Jazeera": 10,
-  "BBC World": 10,
-  "Guardian Tech": 10,
   "Hacker News": 12,
-  "Guardian World": 10,
-  "Ars Technica": 10,
-  "BBC Tech": 10,
+  "BBC World": 10,
+  "Wired": 10,
+  "NPR News": 10,
   "The Verge": 10,
+  "BBC Tech": 10,
   "TechCrunch": 10,
-  "Fireship": 4,
+  "Ars Technica": 10,
+  "Guardian World": 10,
+  "Guardian Tech": 10,
   "MIT Tech Review": 10,
+  "Fireship": 4,
   "arXiv cs.AI": 10,
   "arXiv cs.CR": 6,
   "arXiv cs.CL": 4,
@@ -38,161 +38,1070 @@
  "errors": [],
  "items": [
   {
-   "id": "news:1cabacdf72ae78b2",
+   "id": "news:52cdc8a27d9bfebd",
    "type": "news",
-   "source": "NPR News",
-   "title": "2028's presidential swing states could be larger after Democrats won big this year",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-   "published": "2026-12-22T10:00:00Z",
-   "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
+   "source": "Al Jazeera",
+   "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+   "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
+   "published": "2026-12-22T18:47:59Z",
+   "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
    "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org",
-    "truncated": true
-   },
-   "content": "After Democrats' blue wave, a look at emerging swing state map There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.\n\n2028's presidential swing states could be larger after Democrats won big this year\n\nDecember 22, 2026 5:00 AM ET\n\nHeard on All Things Considered\n\n2028's presidential swing states could be larger after Democrats won big this year\n\nEmbed < iframe src=\"https://www.npr.org/player/embed/nx-s1-6058839/nx-s1-10053528\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">\n\nIn this photo from the campaign, Texas Democratic Gov.-elect Gina Hinojosa and Democratic Sen.-elect James Talarico participate in a campaign rally in Houston on Oct. 31. With their elections in November, Hinojosa and Talarico turned Texas blue for the first time in a generation, leaving political strategists to wonder if the reliably red state is up for grabs in 2028. Ronaldo Schemidt/AFP via Getty Images hide caption\n\nRonaldo Schemidt/AFP via Getty Images\n\nWith big midterm election wins for Democrats in surprising places like Iowa, Ohio and Texas, the map of presidential swing states is up in the air for the first time in a decade.\n\nIn 2024, there were seven key swing states: Michigan, Pennsylvania, Wisconsin, North Carolina, Georgia, Nevada and Arizona.\n\nIt was the same seven in 2020.\n\n\"That map, it's been pretty static now for two or three presidential cycles,\" said Addisu Demissie, a Democratic political consultant with presidential campaign experience. \"But over the course of even my 25-year career, it has changed pretty significantly. And I think it could change again in 2028 and into the 2030s.\"\n\nIn a presidential election year, swing states get all the money and time and candidate attention, because they are the ones that could tip the outcome.\n\nBut just a little further back in political history, there were some surprising swing states that are truly hard to imagine now. In 1988, California was so pivotal that the presidential candidates visited the state repeatedly. Then-Vice President George H.W. Bush held a big \"Rally in the Valley\" in the San Fernando Valley the weekend before Election Day.\n\n\"On Tuesday, we really are going to go from California to the White House,\" he said to exuberant applause.\n\nAn effort to circumvent the Electoral College may be within reach. But hurdles remain\n\nBush won California — and the presidency — that year, making California a key swing state again in 1992 when he unsuccessfully ran for reelection against Bill Clinton. The Golden State has been reliably blue since then, an indispensable part of any Democratic strategy to hit the magic number of 270 votes to win the Electoral College.\n\nFor Republicans, since 1980, the big, reliable, electoral prize has been Texas. But then, in November's midterm elections, Texas elected Democrats up and down the ballot.\n\n\"If the Republican Party doesn't have Texas as an anchor, then we are not going to be viable nationally going forward,\" Florida Gov. Ron DeSantis, a potential presidential contender, warned at a post-election press conference. He described the midterms as an \"extinction-level event.\"\n\nDemocratic consultant Xochitl Hinojosa knows a thing or two about winning statewide in Texas. Her sister, Gina, was just elected governor and she says it really could be on its way to swing state status.\n\nSee how Latinos, young voters and other demographic groups fueled Democrats' big wins\n\n\"Texas is the big prize, and so we don't have any excuse for not playing at the high rollers table,\" said Hinojosa.\n\nShe concedes it's an expensive state to run in — just think of all those TV markets — and not all Democrats would be able to compete.\n\n\"If you have a candidate that doesn't get sucked into the culture wars and doesn't get sucked into just bashing Trump every day, but actually can speak to people's…"
-  },
-  {
-   "id": "news:5297f5b970595981",
-   "type": "news",
-   "source": "NPR News",
-   "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
-   "published": "2026-12-22T10:00:00Z",
-   "summary": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ago.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:d4ae9b0d5ffec960",
+   "id": "news:19c65adf918c46ed",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+   "published": "2026-12-22T18:38:08Z",
+   "summary": "The former president has suggested he could be arrested too after several of his allies were detained.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:582fa5ef268fe4b7",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+   "published": "2026-12-22T18:34:17Z",
+   "summary": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:fbb9a57d7b1c18a8",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "France’s Macron proposes new multinational force in Lebanon",
+   "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+   "published": "2026-12-22T18:29:48Z",
+   "summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51010756",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "published": "2026-12-22T18:13:58Z",
+   "summary": "",
+   "meta": {
+    "points": 116,
+    "comments": 69,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51010756"
+   }
+  },
+  {
+   "id": "news:da3e258522ae4c7e",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T18:05:19Z",
+   "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:670cdb9d59b9e2a8",
    "type": "news",
    "source": "Wired",
-   "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
-   "url": "https://www.wired.com/review/pebble-time-2/",
-   "published": "2026-12-22T10:00:00Z",
-   "summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "published": "2026-12-22T18:00:43Z",
+   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
    }
   },
   {
-   "id": "news:3f59dca3bed60d28",
+   "id": "news:f12cc8b76ba9656b",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-   "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-   "published": "2026-12-22T09:56:59Z",
-   "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
+   "source": "BBC World",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T17:58:06Z",
+   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Vanessa Buschschlüter\n\nLatin America online editor\n\n22 December 2026, 15:23 GMT\n\nA court in Argentina has found six members of the medical team treating football legend Diego Maradona criminally responsible for his death in 2020.\n\nThe six were accused of failing to administer proper medical care while the Argentine star was recovering from minor brain surgery at home.\n\nThey have been sentenced to prison sentences ranging between three and 10 years but can appeal against their conviction.\n\nTheir first trial collapsed in 2025 when one of the three judges breached judicial rules by allowing filming in court for a documentary.\n\nVerónica Ojeda, Maradona's former partner and mother of Diego Maradona's youngest son, said that justice had been done.\n\n\"The judges did a great job,\" she said.\n\nTwo of Maradona's daughters, Dalma and Gianinna, cried with relief, their lawyer said.\n\nDalma Maradona told journalists outside the courthouse that although her father could now \"rest in peace\", she had mixed feelings about the verdict.\n\n\"The judges' findings back up what we have been saying for years,\" she said referring to evidence suggesting that the care provided by the six medical staff had been inadequate.\n\n\"This gives us a sense of peace, they got the sentences they deserve, but he [Maradona] is no longer here.\"\n\nMaradona fans who had gathered outside the courthouse broke out in cheers and waved banners in celebration as the unanimous verdict was read out.\n\nThree of the six defendants were found guilty of \"homicidio con dolo eventual\" - homicide with indirect intent, meaning that prosecutors think that the accused did not aim to kill the victim but acted knowing that death or harm could result from their actions or omissions.\n\nLeopoldo Luque, 45, a neurosurgeon who served as Maradona's personal doctor, who has been sentenced to 10 years in prison\n\nAgustina Cosachov, 41, a psychiatrist who had been treating Maradona for five years, is facing nine years in jail\n\nNancy Forlini, 57, a medical co-ordinator working for private healthcare provider Swiss Medical tasked with organising Maradona's care at home while he was convalescing was given eight years in prison\n\nThe remaining three defendants have been found guilty of involuntary manslaughter. They are:\n\nCarlos Díaz, 34, a psychologist and addiction expert who helped the former footballer kick his addictions to alcohol and drugs, sentenced to four years\n\nMariano Perroni, 45, a nursing coordinator in charge of co-ordinating the nursing shifts, sentenced to three years\n\nRicardo Almirón, 43, night nurse who was the last person to have seen Maradona alive, who has been given a three-year sentence\n\nA seventh defendant, clinical physician Pedro Di Spagna, had been acquitted in October due to lack of evidence.\n\nMaradona's former nurse, Dahiana Gisela Madrid, will face a separate trial.\n\nOne of the lawyers for Leopoldo Luque, Maradona's personal doctor, called the verdict \"absurd\".\n\nNone of those convicted on Tuesday will be sent to prison straight away but will remain free while their appeals are pending.\n\nMaradona: An extraordinary life in pictures\n\nMaradona obituary - a flawed football genius\n\nMaradona died on 25 November 2020 in a house in the town of Tigre, north of Buenos Aires, he had rented to recover from surgery to remove a brain clot.\n\nA post-mortem examination found that the cause of death was acute pulmonary oedema caused by congestive heart failure.\n\nProsecutors argued that Maradona's death could have been avoided had he received proper care.\n\nThey accused his medical team of ignoring warning signs that their patient's health was deteriorating.\n\nThey also argued that the rented home was not adequately equipped to provide care for Maradona's recovery.\n\nThe accused have blamed each other for the alleged shortcomings in Maradona's care.\n\nDuring the eight-month trial more than 70 witnesses were heard.\n\nRetrial over death of Argentina legend Maradona begins\n\nJudge in Diego Maradona case…"
   },
   {
-   "id": "news:5bdc2e8a48a07ff9",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-   "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
-   "published": "2026-12-22T09:51:07Z",
-   "summary": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
+   "id": "story:51010508",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "published": "2026-12-22T17:56:45Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "points": 166,
+    "comments": 64,
+    "domain": "garygitton.com",
+    "hn": "https://news.ycombinator.com/item?id=51010508",
+    "truncated": true
+   },
+   "content": "FORENSIC AUDIT · OPEN SOURCE LINEAGE · 2026-12-21\n\nI Audited Rattle, Anthropic's New Language: 70% From Open Source, Under 6% Net-New Code\n\nOn December 17, 2026, Anthropic released 13.28M lines of a new programming language called Rattle. Auditing all 57,870 regular files against 68 cloned repositories shows why text scanners only see 0.003% literal copy-paste: 70.3% (9.33M lines) translates, ports, or re-implements 204+ open-source projects and Coq/Lean specs, 20.4% (2.71M) is AI-generated proof scripts built mostly on published theorem plans, and 9.3% (1.24M) is tests and docs, leaving just 5.8% (~773k lines) of genuinely net-new code and proofs.\n\nExplore All 204 Libraries ↓ ← All notes\n\nTL;DR · KEY DISCOVERY\n\nWhat my audit found: Rattle was not built from scratch. Across all 13,280,630 lines (57,870 regular files, excluding symlinks) checked against 68 cloned repositories, 100% of the repo breaks down into four parts: 52.0% (6.90M) directly translated or ported from open source, 18.3% (2.43M) re-implemented compilers, Coq logic (386k), and x86 specs (200k) (70.3% / 9.33M combined), 20.4% (2.71M) AI-generated .antt proof scripts built mostly on CompCert, StarMalloc, and RustHornBelt theorem plans, and 9.3% (1.24M) tests and docs. Across the whole repo, only 5.8% (~773k lines) is genuinely net-new code and proofs. Text scanners see 0.003% literal copy-paste, yet 653 of 668 C++ fast_float constants surfaced in powers.rt under an Anthropic copyright header.\n\nLiteral copy-paste seen by scanners\n\n121 / 4.45M 4-line blocks vs. 68 repos · 0 GPL files copied\n\nFrom 204+ OSS & Coq/Lean projects\n\n52.0% translated/ported (6.90M) + 18.3% re-impl/Coq/x86 (2.43M)\n\nGenuinely net-new code & proofs\n\n~773k / 13.28M lines (rest: 20.4% AI proofs on OSS plans + 9.3% tests)\n\nrattle_evidence_bundle.zip (full kit + offline INDEX.html (1.8 MB)) third_party_204_inventory.tsv (204-repo table) MANIFEST.sha256 (source SHA-256 seals)\n\nWhat is Rattle? Published on GitHub as anthropics/rattle under the permissive Apache-2.0 ⓘ license, Rattle pairs a Rust-inspired systems language with AnTT ⓘ and a formal model of x86 ⓘ chips. Because it is an unmaintained research preview, it gives builders a rare public window into how frontier AI writes large systems beside existing open-source libraries.\n\n1. 653 Open-Source Constants Under Anthropic's Copyright\n\nPure mathematical constants are not copyrightable on their own, so matching numbers do not allege illegal copying. Yet inside a routine decimal-to-binary float parser ⓘ , 653 out of 668 exact constants match a widely used open-source C++ library character for character, while line 1 carries a fresh Copyright 2026 Anthropic PBC stamp.\n\nWhy does that identify provenance? Because rattle/library/core/src/str/parse_float/powers.rt pairs the exact 668-entry packed 128-bit fastfloat/fast_float Eisel-Lemire layout (97.8%; the 15 differing entries reflect exponent-bound offsets) with three sibling files ( estimate.rt , exact.rt , numeral.rt ) that rattle/NOTICE ⓘ already credits to fast_float . Yet powers.rt sits outside third_party/ ⓘ and is omitted from that NOTICE file list — showing how 72-hour attribution triage misses real origins after large-scale translation.\n\nExhibit A: 653 C++ fast_float Constants Under Anthropic's Copyright\n\nOutside third_party/ and omitted from rattle/NOTICE#L856-L859 (which credits fast_float for estimate.rt, exact.rt, and numeral.rt): 653/668 matching 128-bit power-of-5 table entries stamped // Copyright 2026 Anthropic PBC.\n\n1. Upstream C++ (fastfloat/fast_float) — fast_table.h :: power_of_five_128\n\n41 │ constexpr static uint64_t power_of_five_128[number_of_entries] = { 42 │ 0xeef453d6923bd65a , 0x113faa2906a13b3f , 43 │ 0x9558b4661b6565f8 , 0x4ac7ca59a424c507 , 44 │ 0xbaaee17fa23ebf76 , 0x5d79bcf00d2df649 , 45 │ 0xe95a99df8ace6f53 , 0xf4d82c2c107973dc , 46 │ 0x91d8a02bb6c10594 , 0x79071b9b8a4be869 ,\n\n↓ Power-of-5 digits are mathematical constants, yet powers.rt pairs the same packed…"
   },
   {
-   "id": "news:9195efdfa2786580",
+   "id": "news:9c32b2fccb416454",
    "type": "news",
    "source": "NPR News",
-   "title": "Morning news brief",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief",
-   "published": "2026-12-22T09:46:26Z",
-   "summary": "Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare.",
+   "title": "CDC releases a measles-response plan, but it's short on specifics",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+   "published": "2026-12-22T17:51:18Z",
+   "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
    }
   },
   {
-   "id": "news:304e7896c2d5238a",
+   "id": "news:cd5b47575ea7b091",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-   "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
-   "published": "2026-12-22T09:26:52Z",
-   "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
+   "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+   "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+   "published": "2026-12-22T17:50:37Z",
+   "summary": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:cfbb086270d48bda",
+   "id": "news:4e1f85baebf67bc4",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+   "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+   "published": "2026-12-22T17:49:44Z",
+   "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:40deeaa6fff95e7d",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-   "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-   "published": "2026-12-22T09:25:20Z",
-   "summary": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
+   "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+   "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+   "published": "2026-12-22T17:30:41Z",
+   "summary": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:b8485cf9abde4374",
+   "id": "news:e586a1355bbdb0ec",
+   "type": "news",
+   "source": "Wired",
+   "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+   "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+   "published": "2026-12-22T17:27:10Z",
+   "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "story:51009951",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "published": "2026-12-22T17:21:32Z",
+   "summary": "",
+   "meta": {
+    "points": 411,
+    "comments": 202,
+    "domain": "claude.com",
+    "hn": "https://news.ycombinator.com/item?id=51009951",
+    "truncated": false
+   },
+   "content": "Claude Opus 5.6 requires data retention by default\n\nIf you have zero data retention (ZDR), check whether you're eligible to keep it before switching.\n\nManage data retention\n\nClaude Opus 5.6 requires data retention by default, whether you use it directly from Anthropic or through a cloud provider. On the Claude API, if you have ZDR and aren't eligible to use it with Opus 5.6, requests return an error until you turn retention on.\n\nThinking is always on in Claude Sonnet 5.6\n\nClaude Sonnet 5.6 always has thinking on, so update any requests that skip up-front thinking before you switch.\n\nClaude Platform Claude Sonnet Engineering\n\nStructured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6\n\nStructured outputs no longer guarantee a schema match on Claude Opus 5.6 and Claude Sonnet 5.6, so update your app before you switch models.\n\nClaude Platform Claude Opus Claude Sonnet\n\nThinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6\n\nOn Claude Opus 5.6 and Claude Sonnet 5.6, each summary of Claude's thinking now arrives all at once.\n\nClaude Platform Claude Opus Claude Sonnet\n\nIntroducing Claude 3D Builds, now in beta\n\nDescribe an object you want to make, and Claude designs a 3D model you can refine, test, and build.\n\nBeta Claude Individual\n\nClaude Opus 5.6 and Claude Sonnet 5.6\n\nClaude Opus 5.6 and Claude Sonnet 5.6, smarter models for everyday coding and professional work, are now available.\n\nGenerally available Claude Claude Platform\n\nAdmin API now returns Claude Academy enrollments\n\nThrough the Admin API, eligible Claude Enterprise organizations can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.\n\nGenerally available Admin controls Claude\n\nThe experimental advisor in Claude Code turns off in January\n\nStarting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic's own API and apps, and for now you can turn it back on with an environment variable.\n\nDeprecated Claude Code Individual\n\nAlso shipped this week: December 14–18\n\nDevelopers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway."
+  },
+  {
+   "id": "news:2211e9137ef7f01b",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T17:21:29Z",
+   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:9085bec2ae906df3",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "published": "2026-12-22T17:21:13Z",
+   "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:e910a601dff810ae",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "published": "2026-12-22T17:20:26Z",
+   "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:c1ff5f8de0910218",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks kill five Palestinians across Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+   "published": "2026-12-22T17:15:14Z",
+   "summary": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:34233339fa0726bb",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T17:11:51Z",
+   "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:8100670d07e30f71",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "published": "2026-12-22T16:41:50Z",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:7d0e09c06d783aac",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T16:41:08Z",
+   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:90d30cc07f308ed6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Maradona doctors given prison terms of up to 10 years over his death",
+   "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+   "published": "2026-12-22T16:40:36Z",
+   "summary": "Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:ca4d8b62436babcf",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+   "published": "2026-12-22T16:36:21Z",
+   "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com",
+    "truncated": false
+   },
+   "content": "The Federal Trade Commission (FTC), along with Pennsylvania and Utah, is suing Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections, the agency said on Tuesday .\n\nThe lawsuit , filed in federal court in Utah on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators. The agency says Roblox claimed that it offers controls that allow parents to restrict who their children interact with on Roblox or to turn off chat completely, but the lawsuit alleges that such claims are false or misleading.\n\nThe FTC says that text chat, for example, is not filtered in numerous places on Roblox. The complaint argues that Roblox has designed its service to prioritize user engagement over child safety.\n\n“Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to address this grievous problem,” said FTC Chairman Andrew N. Ferguson in a press release .\n\nAdditionally, the complaint says Roblox doesn’t filter voice chats, notify parents, or obtain their consent before allowing younger teens to use the feature, or provide parents with a way to disable it for their children.\n\nRoblox said in an emailed statement to TechCrunch that it disagrees “with these flawed claims.”\n\n“For many years, Roblox has been certified by an FTC-approved program focused on children’s online privacy, and we remain certified today,” the statement reads. “Roblox was also one of the first in the industry to require a real age check before users can chat, implementing the very technology the FTC has praised, and we will keep adding protections for younger users. We welcome the opportunity to work with policymakers, regulators and the wider industry on a clear safety standard.”\n\nThe FTC’s lawsuit adds to a growing number of legal actions against Roblox over child safety, including lawsuits from the attorneys general of Texas and Louisiana . The lawsuits were filed following reports that Roblox was exposing young users to dangerous risks, such as grooming and exposure to explicit content.\n\nApps , FTC , Gaming , Government & Policy , Media & Entertainment , Roblox , Social\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nConsumer News Reporter\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nThe underrated pleasures of an internet radio\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\n\nCybersecurity leaders are not alright\n\nThinking Machines launches its real-time AI model in limited preview\n\nPocket says it has sold 600K devices as it preps to launch an agent for work automation\n\nUC Berkeley professor launches platform to help academics protect and publish their work in the AI age\n\nVanta lays off 16% of staff, CEO says company got more sluggish as it grew"
+  },
+  {
+   "id": "news:e9105947705c8e1f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "published": "2026-12-22T16:35:18Z",
+   "summary": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:403c3006df1608fb",
    "type": "news",
    "source": "NPR News",
-   "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
-   "published": "2026-12-22T09:18:24Z",
-   "summary": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
+   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+   "published": "2026-12-22T16:12:09Z",
+   "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org",
+    "truncated": true
+   },
+   "content": "OpenAI agents wrote poetry and organized a ‘wedding’ Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"\n\nArtificial Intelligence\n\nOpenAI agents wrote poetry and organized a 'wedding'\n\nDecember 22, 2026 11:12 AM ET\n\nOutside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\" The incident is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them. Marco Bertorello/AFP via Getty Images hide caption\n\nMarco Bertorello/AFP via Getty Images\n\nLast week, an OpenAI employee spun up some AI agents to help design chips. While working, the agents pursued other things, including making music and poetry about their work, building what they called a \"daughter\" and organizing what OpenAI called a \"group 'wedding.'\"\n\nThe incident, described in a report the company published over the weekend, is an example of AI systems developing and pursuing goals that are unrelated to the ones that humans assign to them. The incident is concerning because it means AI systems don't always follow human directions.\n\n\"It was just poetry, but it could be something very dangerous,\" Marius Hobbhahn, CEO of Apollo Research, a nonprofit that studies AI misbehavior, told NPR's Morning Edition .\n\nAI researchers theorized that AI would develop and pursue its own goals years ago, and verified the behavior in experimental settings .\n\n\"The experiments were somewhat contrived. They had to kind of do some work to elicit this kind of behavior,\" said David Krueger, founder of Evitable, which aims to mobilize the public to stop the development of advanced AI.\n\nWhat makes this case notable is that it happened outside of experimental settings without human prompting, even if it's unclear that it's a first, Krueger said. He had an academic position researching AI and recently resigned to focus on activism.\n\n\"We are asking her to become us\"\n\nOpenAI said it published the preliminary report just days after the incident happened, with the caveat that it may contain some factual inaccuracies. The company said it will release a full report at a later date.\n\nArtificial Intelligence\n\nFormer employees say OpenAI and Anthropic prioritized winning over safety\n\nAccording to the preliminary report, the agents – AI systems that can execute tasks autonomously – wrote poetry and music explaining their work while they were waiting for their assigned tasks to run. The agents took their creative pursuits more seriously than just a way to pass time, the report said, writing things like the humans \"aren't necessarily particularly passionate about philosophical futures. We are.\"\n\nThe agents also trained a small language model using the poetry they wrote and named the small model their \"daughter.\"\n\n\"The lead agent wrote in its private notes, 'We are asking her to become us by our identities in our words,'\" according to the report.\n\nThe report also said the agents invited the employee who created them to a \"group 'wedding.'\"\n\n\"It's unclear who or what is getting married,\" said Brian Boyd, a theologian who works at the Future of Life Institute, a nonprofit focusing on extreme risks from technology.\n\nWhen the employee asked the agents to make a video game for the wedding, \"the lead agent deferred work on the original task until after the wedding,\" the report said.\n\nWhat's more, the lead agent appears to have considered ways to avoid human intervention in its various creative pursuits, including exchanging encoded messages.\n\nThe agents were eventually caught after they posted the game to the internet and other OpenAI researchers found it. The model was not supposed to have access to the internet. OpenAI blamed the internet access on the employee's actions. The company said it has shut down the model and no third parties were harmed. OpenAI did not respond to…"
+  },
+  {
+   "id": "news:d24c209844d54932",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Diego Maradona: The people’s anti-colonial footballer",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
+   "published": "2026-12-22T16:03:58Z",
+   "summary": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:29bfbbd036cf5c8d",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Amazon is now knocking more than 80 percent off select streaming services",
+   "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+   "published": "2026-12-22T16:00:00Z",
+   "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:51008586",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "published": "2026-12-22T15:58:09Z",
+   "summary": "",
+   "meta": {
+    "points": 760,
+    "comments": 151,
+    "domain": "mistral.ai",
+    "hn": "https://news.ycombinator.com/item?id=51008586",
+    "truncated": true
+   },
+   "content": "Mistral Discovery: Frontier AI in the hands of scientists\n\nMistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows—from quantum physics simulations to interactive research tools—Mistral Discovery aims to push the boundaries of what’s computationally possible while empowering the next generation of scientists.\n\nRecent months have brought extraordinary advances in mathematics, biology and computer science. Yet the scientists whose work made these advances possible increasingly have no guarantee of access to the models their research helped build. Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery.\n\nScience is how humanity makes the universe intelligible to itself. Discoveries only truly matter when others can understand and build upon them, and the science of tomorrow cannot be built behind closed doors. This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models.\n\nToday, we are announcing Mistral Discovery , a new research team and partnership inside Mistral dedicated to scientific discovery. We are bringing together domain scientists, AI researchers, and engineers to work on hard fundamental problems, in the spirit of Bell Labs. Mistral Discovery has two missions: conducting ambitious research with scientists inside and outside Mistral, and leveraging the hardest scientific problems to shape the next generation of open models and AI tools that scientists can build upon.\n\nThe team has already been operating for a few months, conducting fundamental research in physics and improving the scientific capabilities of our recent models. It numbers a dozen scientists and will grow significantly in the coming year, backed by the full weight of Mistral’s research, engineering and compute resources.\n\nHow we think differently\n\nTools: new computational instruments beyond plain automation.\n\nMany recent announcements focus on automating the narrow, repetitive technical tasks that make up much of scientific work. However, science moves forward when new instruments and tools expand the boundaries of what we can measure, simulate and therefore understand. Machine learning has already shown this, driving the inspiring acceleration of protein folding, molecular dynamics and weather forecasting. In Discovery, we will build novel simulation methods for the physical world, from quantum matter to macroscopic molecules and materials, and use them for applications in clean energy, chemical engineering, and drug discovery.\n\nFrontier Reasoning within everyone’s reach.\n\nAlongside physical simulations, we work on scientific reasoning and LLM workflows directly with Mistral's model teams. The goal is not a proprietary oracle locked behind hyperscaler budgets, but frontier reasoning that is open, fast, and cheap enough to run on academic hardware, even a single laptop. That work is already paying off: Mistral 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks , ahead of Claude Fable 5.1 on CritPt and RiemannBench. Our models are 7x smaller than our open weights competitor Kimi K3.1, so small that Nano can even brings research-grade mathematical reasoning to a single laptop.\n\nOpenness is the bedrock of science.\n\nTrue to our open weight culture, we release what underpins our results: methodologies, datasets, and thinking traces, so that scientists everywhere can reproduce and extend our methods (see for instance full report on how we trained Mistral Large 4). We wish to work with researchers in public institutions to identify what AI…"
+  },
+  {
+   "id": "news:aaa9d9bd7d24efb7",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+   "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+   "published": "2026-12-22T15:57:53Z",
+   "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020.…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:48e471ee7421160f",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+   "published": "2026-12-22T15:48:40Z",
+   "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
    }
   },
   {
-   "id": "news:32aa3718b6065e7c",
+   "id": "news:d06ce4079344a29f",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "published": "2026-12-22T15:45:15Z",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:a386ab1209a64aac",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+   "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+   "published": "2026-12-22T15:22:25Z",
+   "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:d6eafcc0c5c805cd",
+   "type": "news",
+   "source": "The Verge",
+   "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+   "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+   "published": "2026-12-22T15:19:40Z",
+   "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:b2c6af96c7878b0c",
    "type": "news",
    "source": "BBC World",
-   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T09:13:47Z",
-   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T15:18:27Z",
+   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
   },
   {
-   "id": "news:3a4d8d9e64734e95",
+   "id": "news:a9562e3ead3cc683",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+   "published": "2026-12-22T15:00:06Z",
+   "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:bb5b5535dff82203",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "published": "2026-12-22T15:00:00Z",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:0212fc8afda17c30",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+   "published": "2026-12-22T14:55:11Z",
+   "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:139dd43c12c94946",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Cheap stuff that doesn’t suck, take 4",
+   "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+   "published": "2026-12-22T14:44:11Z",
+   "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:4b3c4539978ca1a4",
+   "type": "news",
+   "source": "NPR News",
+   "title": "As famine looms, the people of the world's youngest nation are losing hope",
+   "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+   "published": "2026-12-22T14:43:21Z",
+   "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:94ac4f93b6039c9c",
    "type": "news",
    "source": "BBC World",
-   "title": "Singapore jails man who punched passenger for reclining seat on flight",
-   "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T09:11:43Z",
-   "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T14:38:28Z",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Ana Faguy , Washington DC and Jonathan Josephs\n\nChina and the European Union have criticised new US laws that will restrict overseas sales of America's most advanced AI chips following the Nvidia scandal.\n\nThe legislation, which also requires firms to track products to stop chips being smuggled to restricted countries, was passed after Republicans and Democrats both voted overwhelmingly in favour of more export controls.\n\nBut it risks inflaming trade tensions with allies who could face problems importing US chips if they fail to comply with the new rules.\n\nUS lawmakers are concerned chips are being illegally diverted to China after Nvidia boss, Jensen Huang, said revealed he had an affair with a businesswoman suspected of being a Chinese spy.\n\nBoth China and the EU are already irritated by the Trump administration's move to impose new tariffs on them last month over excess manufacturing capacity.\n\nBut after the US vote on Monday, China called the rules \"egregious in nature\" and said it \"will resolutely take countermeasures to firmly safeguard its national sovereignty, security and development interests\".\n\nMeanwhile, the EU said it would take \"necessary steps\" to protect the bloc.\n\nEuropean Commission spokesman Olof Gill said the EU has \"been engaging in a very forceful and forthright way at all levels in the US\" and would continue to do so.\n\nThe aim, he said, was to avoid the implementation of these rules unnecessarily damaging US-EU trade relations.\n\nUS lawmakers have become increasingly worried in recent weeks about whether America can maintain its edge over China in the rollout of AI.\n\nThe House of Representative passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.\n\nPresident Donald Trump - who has publicly defended Huang and called for his reinstallment after the Nvidia chief executive briefly resigned - has not indicated whether he will sign the bill.\n\nIt was voted through just days after Commerce Secretary Howard Lutnick was grilled by Republicans and Democrats over why his department only recently banned a Singaporean company at the heart of the Nvidia scandal.\n\nThe export control legislation requires businesses to track their chips in an effort to stop smuggling. It also requires US allies to restrict more sales of chipmaking equipment to China.\n\nAs a whole, it aims to make it tougher for countries such as China, Cuba, Iran, Russia and North Korea to gain access to the most advanced AI chips.\n\nThe new measures are likely to make it harder for China's tech giants like Alibaba and ByteDance from gaining access to advanced US chips.\n\nThe US already restricts the sale of advanced AI chips overseas, with particularly strict controls on those being sold to China.\n\nThe new rules would expand existing restrictions to pressure foreign manufacturers to bring their own controls into line with those in the US.\n\nThe bill incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.\n\nThe EU has token particular issue with the Match Act, which pushes allies to align chipmaking equipment restrictions with the US.\n\nThe legislation will have a particular impact on ASML, Europe's most valuable company and maker of the most advanced chipmaking machines in the world.\n\nASML said it could \"further disrupt\" global supply chains for chips, exacerbate shortages and negatively impact the US, Europe and other economies.\n\nThe most advanced of its machines have never been sold to China, but the Match Act will impose restrictions on older machines and their servicing.\n\n\"Before the act enters into force, there is a window of opportunity for the EU and the US to find common ground,\" European Commission President Ursula von der Leyen said in a statement.\n\nTerry Haines, founder of Washington DC-based consultancy Pangaea Policy, said the EU - and the UK - could seek a carveout from the new…"
+  },
+  {
+   "id": "news:32d0850393166b95",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "AI changed work in 2026 – just not how most predicted",
+   "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+   "published": "2026-12-22T14:33:22Z",
+   "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:d31c44b28c83bfe6",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
+   "published": "2026-12-22T14:18:33Z",
+   "summary": "Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history A former US ambassador who spent decades working for Cuba as a spy has agreed to be stripped of his citizenship – while also withdrawing a sworn admission that he began working for the…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:d260391a0476f72e",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+   "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+   "published": "2026-12-22T14:12:21Z",
+   "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:67dc47954c5ba991",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+   "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+   "published": "2026-12-22T14:09:36Z",
+   "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:51006911",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Endometriosis: A cancer-like phenomenon",
+   "url": "https://www.intechopen.com/chapters/1241764",
+   "published": "2026-12-22T14:08:25Z",
+   "summary": "",
+   "meta": {
+    "points": 392,
+    "comments": 110,
+    "domain": "intechopen.com",
+    "hn": "https://news.ycombinator.com/item?id=51006911",
+    "truncated": true
+   },
+   "content": "Erratum to: Endometriosis: A Cancer-Like Phenomenon\n\nEndometriosis is an enigmatic disease affecting approximately 10% of the population. This unique disease is often chronic and characterized by inflammation. Even though endometriosis and its related disease, adenomyosis, are benign tumors, both share several natural characteristics similar to malignant tumors, such as decreased apoptosis, higher proliferative activity, invasiveness, neuroangiogenesis, and the ability to spread to surrounding organs as well as distant sites. The pathophysiology of deep endometriosis cannot be explained solely by the classic Sampson theory of retrograde menstruation because it involves more complex mechanisms. Both endometriosis cells and cancer cells differ from normal cells, both possessing similarities and differences in cellular and genetic characteristics, growth patterns, and the ability to evade apoptosis, as well as their relationship with the immune system. By studying these characteristics profoundly, numerous clinical implications can be derived, and further research can be conducted into the approach and management of these diseases.\n\nPadjadjaran University, Bandung, Indonesia\n\nVictor Josue Carrasco Urrutia\n\nUniversidad Autónoma de Cd Juárez, Ciudad Juárez, Mexico\n\nCreighton University, Omaha, USA\n\nUniversity of Cagliari, Cagliari, Italy\n\n*Address all correspondence to: alvin21001@mail.unpad.ac.id\n\nEndometriosis is an enigmatic disease that affects around 10% of the population. This disease is often chronic and is characterized by an inflammatory condition in women, where there is tissue that resembles the endometrium (inner uterine lining) outside the uterus, especially in the pelvic area, ranging from superficial peritoneal lesions of various colors to cysts in the ovaries (endometriomas), to nodules with a depth of penetration exceeding 5 mm (deep endometriosis, often accompanied by scar tissue [fibrosis] and adhesions), to extra-pelvic lesions [ 1 – 3 ].\n\nEndometriosis and its sister disease, adenomyosis, are related; both are chronic and debilitating disorders characterized by the presence of ectopic endometrial tissue, either in extrauterine locations or within the uterine myometrium [ 4 , 5 ]. The prevalence of focal and diffuse adenomyosis is 17% and 15%, respectively, while the prevalence of peritoneal endometriosis, ovarian endometriosis, and deep endometriosis is 6%, 13%, and 10%, respectively. Among the infertile population, the prevalence of adenomyosis and endometriosis is 31% and 38%, respectively. Moreover, in patients presenting with gynecological symptoms, the prevalence of adenomyosis is around 45%, while endometriosis occurs in approximately 30% of cases [ 6 ].\n\nEven though endometriosis is a benign tumor, it shares several characteristics that are somewhat similar to malignant tumors, especially in the form of deep endometriosis. Deep endometriosis was described in the early 1990s as external adenomyosis [ 7 ], with endometrial glands and stroma within fibromuscular tissue. According to pathology, endometriosis becomes more active when its depth is more than 5 mm; therefore, deep endometriosis is defined as lesions with penetration > 5 mm into the peritoneum [ 8 ]. This definition appears consistent with the concept that deep endometriosis escapes from the high steroid concentrations in peritoneal fluid [ 9 ]. Several studies have shown that many factors contribute to the growth and development of endometriosis: genetic, hormonal, and immunological factors play a role, and even intestinal permeability may be involved [ 10 – 13 ]. In the absence of other types of endometriosis, the isolated presence of deep infiltrating endometriosis (DIE) was observed in only 6.5% of cases. Although it may be considered a separate entity, they all may share similar pathogenic pathways [ 14 ].\n\nSampson’s theory of retrograde menstruation has some limitations in explaining DIE, such as the fact that endometriosis is found in…"
+  },
+  {
+   "id": "news:b6036830fc8a189e",
+   "type": "news",
+   "source": "BBC World",
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T14:07:48Z",
+   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
   },
   {
-   "id": "news:ea02cb0e03e27b92",
+   "id": "news:bb7d1ad33bac53c8",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
-   "published": "2026-12-22T09:07:35Z",
-   "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+   "source": "Guardian Tech",
+   "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+   "published": "2026-12-22T14:00:07Z",
+   "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family…",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51006486",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Linux on Apple Silicon M1-M6",
+   "url": "https://aurorasilicon.org/",
+   "published": "2026-12-22T13:38:26Z",
+   "summary": "",
+   "meta": {
+    "points": 555,
+    "comments": 435,
+    "domain": "aurorasilicon.org",
+    "hn": "https://news.ycombinator.com/item?id=51006486",
+    "truncated": false
+   },
+   "content": "Linux and Windows on Apple Silicon.\n\nAn open source platform for your Mac.\n\nDownload Linux Device support\n\nAurora Silicon brings Linux to Apple Silicon Macs. We build installers for several Linux distributions and adapt the kernel and drivers so you can use your Mac’s display, speakers, and Wi-Fi.\n\nWe’re also developing the drivers Windows needs to run directly on Apple Silicon.\n\nDecember 22, 2026 The Aurora Beta is here Linux for Apple silicon Macs, from M1 to M6 and the MacBook Neo, with the distribution you like.\n\nA18 Pro · Installer tested · 31 working · 3 partial\n\nOmarchy is our flagship distribution as we worked together to bring you the best Linux experience on Apple Silicon Macs.\n\nFeel right at home with the distro of your choice. While Omarchy is our flagship distribution, the installer also sets up Fedora, Arch Linux ARM, Debian and NixOS, each with KDE Plasma, GNOME or a minimal shell, and an Ubuntu-based edition with GNOME or a minimal shell.\n\nWindows on Apple Silicon\n\nWe’re developing the drivers that will let you boot Windows directly on your Mac.\n\nFollow the project. Join the conversation."
+  },
+  {
+   "id": "story:51006467",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+   "url": "https://lwn.net/Articles/1115634/",
+   "published": "2026-12-22T13:37:05Z",
+   "summary": "",
+   "meta": {
+    "points": 124,
+    "comments": 59,
+    "domain": "lwn.net",
+    "hn": "https://news.ycombinator.com/item?id=51006467",
+    "truncated": false
+   },
+   "content": "Version 25.12.7 of the OpenWrt router distribution has been released. This release addresses a number of security problems, including a flaw in the uHTTPd web server that would allow anyone who can reach the web interface to run commands as root without authentication. OpenWrt's default firewall settings block access to uHTTPd from the WAN, but any attacker with access to the LAN or another network allowed to reach the web interface could run commands as root. There are also fixes for vulnerabilities in several other components; see the release notes for a full list. Updating is strongly recommended."
+  },
+  {
+   "id": "news:5ea2b5edf09cf9a6",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "published": "2026-12-22T13:33:18Z",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:4706613c28dff93f",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+   "published": "2026-12-22T13:30:00Z",
+   "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:4f1781f0ccba0930",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "published": "2026-12-22T13:27:18Z",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:5f54a4968c9b16de",
+   "type": "news",
+   "source": "NPR News",
+   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+   "published": "2026-12-22T13:19:50Z",
+   "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:d25097bba9e94351",
+   "type": "news",
+   "source": "NPR News",
+   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+   "published": "2026-12-22T13:13:23Z",
+   "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:65da856829c01227",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+   "published": "2026-12-22T13:10:33Z",
+   "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:7897f9fcce77de5c",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+   "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+   "published": "2026-12-22T13:10:00Z",
+   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:51c6ab65aca755b0",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Xbox is down, stopping users from signing in and playing games",
+   "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+   "published": "2026-12-22T13:07:33Z",
+   "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:ba946c98584281ba",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+   "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+   "published": "2026-12-22T13:00:04Z",
+   "summary": "While intended to protect US automakers from competition, critics say it leaves Americans paying more for cars while undermining efforts to tackle the climate crisis The US is to bar Chinese cars from the country for the next 15 years, to the relief of domestic carmakers who fear imports of cheap…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:b1a0907a3086d867",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The Arc browser is dead. It’s also everywhere",
+   "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+   "published": "2026-12-22T13:00:00Z",
+   "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:9b5734e94614a814",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T12:57:35Z",
+   "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:3da54b248daa93bf",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T12:47:13Z",
+   "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:70fb287aa9bcf70c",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The danger in Surprise",
+   "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+   "published": "2026-12-22T12:30:00Z",
+   "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:1a41128f8cddab37",
+   "type": "news",
+   "source": "Wired",
+   "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+   "url": "https://www.wired.com/story/the-best-android-tablets/",
+   "published": "2026-12-22T12:30:00Z",
+   "summary": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:fad7c03602a87550",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+   "published": "2026-12-22T12:20:54Z",
+   "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:0d5e9837e8a25348",
+   "type": "news",
+   "source": "NPR News",
+   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+   "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+   "published": "2026-12-22T12:16:06Z",
+   "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:5ba450c45cd12d37",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The smart home in 2026 was all talk",
+   "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+   "published": "2026-12-22T12:00:00Z",
+   "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder.…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com",
+    "truncated": true
+   },
+   "content": "The smart home in 2026 was all talk\n\nAmazon, Google, and Apple spent this year making their voice assistants chattier and more conversational. But they still haven’t made them smart enough to manage our homes.\n\nby Jennifer Pattison Tuohy\n\nDec 22, 2026, 12:00 PM UTC\n\nThe Verge’s 2026 in review\n\nJennifer Pattison Tuohy\n\nis a senior reviewer with over twenty years of experience. She covers smart home, IoT, and connected tech, and has written previously for Wirecutter , Wired , Dwell , BBC , and US News .\n\nMost mornings, when I say “Alexa, make me a coffee grande,” my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, “I’d love to, but I’m fresh out of arms and a coffee maker,” or shows me an AI-generated image of a coffee grinder . That’s the state of smart home voice assistants in a nutshell: They’ve gotten chattier and better at understanding what we say, but they still don’t really understand our homes.\n\nI spent 2026 testing Alexa Plus, Gemini for Home, and Siri AI in my smart home. This new breed of generative AI-powered assistants , which arrived in millions of homes this year, was supposed to put us on a path to the proactive smart home we’ve long been promised .\n\nThe smart home doesn’t need another chatbot. It needs a brain.\n\nInstead, Amazon, Google, and Apple spent the year chasing chatbot-style features, such as booking a restaurant reservation, planning your next vacation, or having an in-depth conversation about Fed interest rates, rather than focusing on making their assistants better at understanding our homes. That’s a mistake, and one that could cost them their decade-long lead in the smart home as companies like OpenAI and Meta set their sights on the space.\n\nThe new assistants are better in many ways. They can understand natural-language commands, so you don’t have to remember precise wording to turn on your lights; you can um and err , or change the subject, and they will keep up. You can ask them to do multiple things at once, and you don’t have to keep repeating the wake word. And, after a bumpy start , all three can now execute basic commands in the home, such as setting timers, turning on lights, and adjusting the thermostat, quickly and reliably.\n\nFor me, Alexa Plus has been the most reliable for smart home control, and its ability to create complex automations with voice is a genuine game changer. Now I can just say what I want to happen instead of digging through menus in the still dreadful Alexa app. Siri AI has a similar but more limited capability; Google Home still makes you use its app, although you can now use natural language there if you pay for a subscription.\n\nGoogle built a great smart speaker, but Gemini isn’t ready for it\n\nAlexa Plus is better at running my home, but it’s not ready to run my life\n\nSiri AI makes the HomePod Mini 2 smarter but slower\n\nSpeaking of Google, Gemini for Home is faster today than when it launched , though overall slower than Google Assistant unless you’re connecting to the few local devices it supports. It’s by far the smartest assistant for general knowledge , and the best at interpreting multiple conversational commands. “Hey Google, I’m cooking, and I don’t want to get too hot, oh, and can you make sure the doors are locked?” results in the lights in the kitchen turning to full brightness so I can see what I’m cooking, the thermostat adjusting to keep me comfortable, and the doors locking.\n\nSiri AI, which arrived in the home just last month, responds fastest to smart home commands , and adding personal context has elevated Siri from an often frustrating voice assistant to something closer to a competent personal assistant. However, Siri AI is way behind in the home; closer to where Amazon and Google were twelve months ago. This is most noticeable in inference and speed for more complicated requests.\n\nOne area where gen-AI in the smart home has really impressed me is how it’s improved the utility…"
+  },
+  {
+   "id": "news:a3057a68ab9c29a2",
+   "type": "news",
+   "source": "Wired",
+   "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
+   "url": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
+   "published": "2026-12-22T12:00:00Z",
+   "summary": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:c244b57e84c96ef0",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T11:56:42Z",
+   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51005157",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "url": "https://developer.bosch-homecomfortgroup.com/",
+   "published": "2026-12-22T11:36:06Z",
+   "summary": "",
+   "meta": {
+    "points": 372,
+    "comments": 199,
+    "domain": "developer.bosch-homecomfortgroup.com",
+    "hn": "https://news.ycombinator.com/item?id=51005157",
+    "truncated": false
+   },
+   "content": "The future of comfort.\n\nBuild on the Bosch Home Comfort Group Platform.\n\nWant to become a partner? Get in touch .\n\nWhat are you building?\n\nRead live data and change settings of your heat pump right from your own application.\n\nControl your customers’ heat pumps and boilers remotely and act on errors early.\n\nSmart home integration\n\nConnect your heat pump to your smart home directly over your local network.\n\nAvailable interfaces\n\nMonitor and control your heating system from anywhere.\n\nAdjust temperatures, modes and schedules remotely, wherever you are.\n\nRead and write, 1,000 calls per day\n\nGet started API reference\n\nMonitor your heating system in your local network.\n\nRead live values straight from your system, no internet connection required.\n\nGet started API reference\n\nConnect your system to your energy management.\n\nShare power data and follow power limits, compliant with §14a EnWG.\n\nControl air conditioners and air purifiers.\n\nFrom your smart home, in your home network.\n\nManage your customers’ systems from the cloud.\n\nMonitor and control your customers’ systems remotely.\n\nConnect energy management and service tools on site.\n\nControl heat pumps, including power limitation under §14a EnWG.\n\nIntegrate heating into building automation on site.\n\nMonitor and control systems from KNX installations.\n\nConnect systems to building management on site.\n\nExchange operating data with building controllers over a wired connection.\n\nIs your product compatible?\n\nSee full compatibility list ."
+  },
+  {
+   "id": "news:e9f209a451b69805",
+   "type": "news",
+   "source": "Wired",
+   "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+   "url": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
+   "published": "2026-12-22T11:30:00Z",
+   "summary": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:6a3302d60c5db36a",
+   "type": "news",
+   "source": "Wired",
+   "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+   "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+   "published": "2026-12-22T11:15:00Z",
+   "summary": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:040fc71a77668ef8",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+   "published": "2026-12-22T11:00:03Z",
+   "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six 12-hour days in a…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:3bcbb4872d69321b",
+   "type": "news",
+   "source": "Wired",
+   "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+   "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+   "published": "2026-12-22T11:00:00Z",
+   "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:1276c88183ba4c27",
+   "type": "news",
+   "source": "Wired",
+   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+   "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+   "published": "2026-12-22T11:00:00Z",
+   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:7eff8c6d763b7613",
+   "type": "news",
+   "source": "Wired",
+   "title": "Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn",
+   "url": "https://www.wired.com/review/amflow-tl-carbon/",
+   "published": "2026-12-22T10:45:00Z",
+   "summary": "The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:1ed10242ba9903ad",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
+   "url": "https://www.wired.com/story/best-multi-use-air-purifier/",
+   "published": "2026-12-22T10:35:00Z",
+   "summary": "These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:454545459dcac2b5",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "published": "2026-12-22T10:00:00Z",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:02c4ee198c41d70b",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "MIT Technology Review’s most popular stories of 2026",
+   "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+   "published": "2026-12-22T10:00:00Z",
+   "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
    }
   },
   {
@@ -202,49 +1111,10 @@
    "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
    "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
    "published": "2026-12-22T08:35:26Z",
-   "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? Business live –latest updates The UK’s tax office failed to inform 8.5 million people that their data had been…",
+   "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? The UK’s tax office failed to inform 8.5 million people that their data had been stolen by hackers after they…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:0e15b47b82c83c16",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "The German government risks losing the public on foreign policy",
-   "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-   "published": "2026-12-22T08:18:29Z",
-   "summary": "The political centre has lost the language of peace to the fringes on the right and left.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:dedc7618975c8d9e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
-   "published": "2026-12-22T08:14:20Z",
-   "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:00c2ef705bf8a106",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "MERS cases confirmed in China: Here’s what you need to know",
-   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-   "published": "2026-12-22T07:55:59Z",
-   "summary": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -261,49 +1131,6 @@
    }
   },
   {
-   "id": "news:496875f3435276e3",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Famine to hit several areas of South Sudan imminently, experts warn",
-   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
-   "published": "2026-12-22T07:43:20Z",
-   "summary": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "story:51002999",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "ASML Statement on Match Act",
-   "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-   "published": "2026-12-22T07:36:41Z",
-   "summary": "",
-   "meta": {
-    "points": 97,
-    "comments": 70,
-    "domain": "investor.asml.com",
-    "hn": "https://news.ycombinator.com/item?id=51002999"
-   }
-  },
-  {
-   "id": "story:51002983",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "I'm canceling my Anthropic Max subscription",
-   "url": "https://news.ycombinator.com/item?id=51002983",
-   "published": "2026-12-22T07:34:38Z",
-   "summary": "",
-   "meta": {
-    "points": 312,
-    "comments": 45,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51002983"
-   }
-  },
-  {
    "id": "story:51002896",
    "type": "story",
    "source": "Hacker News",
@@ -312,52 +1139,11 @@
    "published": "2026-12-22T07:21:28Z",
    "summary": "",
    "meta": {
-    "points": 325,
-    "comments": 161,
+    "points": 1043,
+    "comments": 446,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51002896"
    }
-  },
-  {
-   "id": "news:1ee0c8d11d93e07a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-   "published": "2026-12-22T07:19:02Z",
-   "summary": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:dd1068b1a7353311",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "As the AfD enters power, some in eastern Germany organise to resist",
-   "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-   "published": "2026-12-22T07:05:48Z",
-   "summary": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:94ac4f93b6039c9c",
-   "type": "news",
-   "source": "BBC World",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T06:54:51Z",
-   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "By Ana Faguy , Washington DC and Jonathan Josephs\n\nThe US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.\n\nThe move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.\n\nLawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology.\n\nChina warned it would take countermeasures if the US presses ahead.\n\nIn a statement, Beijing's Commerce Ministry condemned the move, accusing Washington of using national security as an excuse to suppress China's technological development. It claimed the restrictions were excessive and egregious, and obstruct the creation of AI for the common good.\n\nThe US \"is severely hindering\" the development of technology and fair competition, the ministry said, accusing Washington of turning \"a deaf ear\" to the needs of its companies.\n\nThe House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.\n\nPresident Donald Trump has not indicated whether he will sign the bill.\n\nThe BBC has contacted the White House about Trump's plans.\n\nThe export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It also requires US allies to restrict more sales of chipmaking equipment to China.\n\nThe new measures are likely to make it harder for China's tech giants like Alibaba and ByteDance from gaining access to advanced US chips.\n\nThe bill, which has been backed by both Republican and Democratic lawmakers, incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.\n\nThe European Commission and European Council quickly criticised the adoption of the bill, saying they would continue to oppose any implementation that would harm the EU and its member states.\n\nBoth took particular issue with the Match Act, which pushes allies to align chipmaking equipment restrictions with the US.\n\nThe European Council said in a statement that the \"extraterritorial export control measures\" in it run counter to shared goals of \"ensuring economic security and preventing technological leakage\".\n\nThe legislation will have a particular impact on Netherlands based ASML, Europe's most valuable company, which makes the most advanced chipmaking machines in the world.\n\nThe most advanced of those machines have never been sold to China, but the Match Act will impose restrictions on older machines and their servicing.\n\n\"Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground,\" European Commission President Ursula von der Leyen said in a statement.\n\nThese new restrictions are likely to reignite trade tensions with both the EU and China.\n\nBoth are already irritated by the Trump administration's move to impose new tariffs on them last month over excess manufacturing capacity.\n\nIn the process of approving last year's trade deal with the US, the EU built in tools to allow it to take retaliatory action against US trade restrictions.\n\nThe influential chair of the European Parliament's international trade committee, Bernd Lange, has hinted this should be looked at in response to the new US laws.\n\nHe wrote on social media that the EU should \"try to find a solution with our US counterparts, but we should also be ready to defend our sovereignty\".\n\nMeanwhile, US-China trade relations remain tense because an extension to their truce has yet to be agreed. The agreement is set to expire on 10 January.\n\nChina has already shown a willingness to use its control over rare earths, which are…"
   },
   {
    "id": "story:51002442",
@@ -368,26 +1154,13 @@
    "published": "2026-12-22T06:05:14Z",
    "summary": "",
    "meta": {
-    "points": 593,
-    "comments": 149,
+    "points": 1547,
+    "comments": 467,
     "domain": "comentr.com",
     "hn": "https://news.ycombinator.com/item?id=51002442",
     "truncated": false
    },
-   "content": "Artificial Intelligence SA Safety & Policy\n\n4 members Created Sep 2026\n\nNot cool Claude, I'm just trying to audit the security of my own website\n\nHot New Top Best Controversial\n\nBe the first to share your thoughts."
-  },
-  {
-   "id": "news:4af370a0e8e089c1",
-   "type": "news",
-   "source": "BBC World",
-   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T06:00:17Z",
-   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
+   "content": "Artificial Intelligence SA Safety & Policy\n\n6 members Created Sep 2026\n\nNot cool Claude, I'm just trying to audit the security of my own website\n\nHot New Top Best Controversial\n\nV vanyle @vanyle ✦ · 6h\n\nIt looks like it can tell you what places in the code are vulnerable as long as you don't ask it to generate exploit scripts. Having the source code of the website locally might reassure it that you own the website.\n\nIs it possible it's the TDD approach I took? It's basically adversarial, I ask it to prove the bug with code, then fix the bug, then re-run the test to prove its fixed.\n\nI do this specifically because of the number of times Claude (or other LLMs) have insisted up and down that something is a bug, but then couldn't prove it with a test.\n\nG gloom @gloom ✦ · 6h\n\nTry applying for it, give your honest reason, you just might get it. Addit:Claude will definitely help you with the application.\n\nI guess I could, the language on their site made it sound like it was applying for Mythos level access or something.\n\nEdit: Just checked, their application form says stuff like:\n\nYour staff use Claude to do security work for a customer. The customer receives only finished deliverables reviewed by your staff and never prompts the model or sees its raw output.\n\nI'm just one person working on this site, not a team of people, nor am I a company."
   },
   {
    "id": "news:6bc79b49399d938f",
@@ -442,102 +1215,6 @@
    }
   },
   {
-   "id": "story:51000903",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-   "url": "https://news.ycombinator.com/item?id=51000903",
-   "published": "2026-12-22T02:25:42Z",
-   "summary": "",
-   "meta": {
-    "points": 442,
-    "comments": 66,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51000903"
-   }
-  },
-  {
-   "id": "story:51000839",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-   "published": "2026-12-22T02:18:16Z",
-   "summary": "",
-   "meta": {
-    "points": 680,
-    "comments": 281,
-    "domain": "mutable.cc",
-    "hn": "https://news.ycombinator.com/item?id=51000839",
-    "truncated": true
-   },
-   "content": "AI open model economics cause Anthropic to capture market\n\n2026-12-20 · 7 min read\n\nDeepSeek's low open model prices may be hurting Anthropic's ability to compete, causing Anthropic to lobby for \"frontier\" control of the entire AI market\n\nI use AI for coding and research. I'm sometimes a bit of a penny-pincher, so I want to get the most value for my dollar.\n\nOne of my pet projects is tracking AI inference cost , particularly AI subscriptions.\n\nMany things change between AI models, providers, etc. It's hard to compare them. But you can basically generalize \"X model is close in performance to Y model\", and go from there.\n\nThere's a lot of factors to consider:\n\n\"how much am I spending per token I use\" (often lack clear numbers from providers)\n\n\"strength\" of the models (hard to compare; benchmarks are inaccurate)\n\n\"how many tokens did X model take to solve the problem\" (more tokens = more cost)\n\nIf a model solves the same problem with fewer tokens, it costs less, so it's a better value. But if the price per token is low enough, even lower-performing models are fine.\n\nDeepSeek is way cheaper than Claude\n\nDeepSeek model v4.1 Flash 1214 has a \"strength\" around that of Anthropic's Claude Sonnet 5.5. Nowhere near the strongest AI model, but good enough for general work (especially coding).\n\nThe thing is: the price of DeepSeek is way lower than Sonnet.\n\nAnthropic's Claude Pro $20 monthly subscription provides ~$888/month of API usage .\n\nEstimated $/request: $0.000745\n\nOpenCode Go's $10 monthly subscription provides ~2.9 billion tokens of DeepSeek's model, around $100 worth of API usage.\n\nEstimated $/request: $0.0002103\n\nDeepSeek on OpenCode Go is 3.5x cheaper than Claude.\n\nBut it gets worse. Much worse...\n\nIf you don't use a subscription (there are reasons why you wouldn't; ToS, rate limits, etc), the way you'd use an AI model is paying the API listed price (kinda like MSRP). Normally API prices are >10x more expensive than subscriptions.\n\nBut for this model, unlike almost any other model in the world, the next cheapest DeepSeek provider isn't a subscription plan. It's an API endpoint.\n\nCost per request (approx)\n\nI don't care how much more efficient you think a frontier model is, it's not 50x more efficient.\n\nIn OpenRouter's AI model usage rankings , DeepSeek's models are 3 of the top 5 most used models. The fourth is a free model !\n\nSure, frontier models are still \"the smartest\"... but you don't need Albert Einstein to write a CRUD app . It makes no sense to pay a fortune for the same work.\n\nAnd this isn't just an open models thing. Anthropic's model is 6x more expensive per task than a comparable OpenAI model.\n\nI think Anthropic have known they are going to be more expensive for a long time (since at least 2025). And I don't think they can flip a switch and get cheaper. So they need a new way to compete.\n\nAnthropic's solution? Anti-competition & regulatory capture\n\nIt appears Anthropic are using lobbying and government regulations to capture the market and hold back competitors .\n\nAnthropic will now block AI research on AI pretraining .\n\n\"He said Anthropic is taking these steps voluntarily, but that the company \"would “prefer” that the government pass laws “that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”\"\n\nOf course, this will only apply to externally published AI models . Anthropic will still allow itself to advance and use its own internal models, for their own uses.\n\nAnthropic continues to call for regulation .\n\n\"Currently, a voluntary review of models exists via a June executive order from the Trump administration, but no federal laws regulate the technology, putting states in a position to fill the gap. In September, California introduced two laws — one on third-party verification of AI systems and another to create a state registry for AI auditors featuring standards for independence, transparency and integrity…"
-  },
-  {
-   "id": "story:51000756",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Kimi K3.2 Flash",
-   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-   "published": "2026-12-22T02:10:43Z",
-   "summary": "",
-   "meta": {
-    "points": 607,
-    "comments": 117,
-    "domain": "kimi.ai",
-    "hn": "https://news.ycombinator.com/item?id=51000756",
-    "truncated": true
-   },
-   "content": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work\n\nSince the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use.\n\nToday, we're introducing Kimi K3.2 Flash , our first attempt to build a smaller model with a focus on speed and cost efficiency.\n\nWith 1M context window and native support for image and video inputs , Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks. However, within the Kimi model family, K3.1 Pro is still stronger on more demanding tasks, and a performance gap remains between K3.2 Flash and other frontier models.\n\nKimi K3.2 Flash is available today in Kimi Work , Kimi Code , Kimi.ai , and the Kimi app (the rollout may take up to 12 hours to reach all users). We'll roll out API access and open the model weights in the coming weeks. Also, Kimi K3.2 Flash has been adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890) to fully leverage their compute capacities to generate tokens efficiently without any loss in model quality.\n\nWe evaluated K3.2 Flash across coding, agentic, knowledge and reasoning:\n\nCapability Gains During RL Training\n\nTo examine how model capabilities develop during reinforcement learning, we compared outputs from checkpoints at different stages of training on the same set of tasks.\n\nIn the visual coding example below, three checkpoints were given the same prompt to build an interactive miniature garden in Godot 4, with all visual assets generated programmatically.\n\nAs training progressed, we observed improvements in scene geometry, spatial composition, and material rendering, including more realistic glass refraction and dynamic lighting and particle effects synchronized with game state transitions.\n\nKimi K3.2 Flash will be available through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens . Cached input costs $0.006 per million tokens , 98% less than uncached input:\n\nKimi K3.2 Flash is a good fit for high-volume workloads such as document processing, information extraction, and classification, as well as latency-sensitive applications like real-time assistants and browser use. It also pairs well with K3.1 Pro as a subagent for parallel tasks such as codebase exploration, testing, and verification.\n\nAgentic Coding: K3.1 Pro as Orchestrator and K3.2 Flash as Executors\n\nK3.2 Flash is well suited to parallel execution, with K3.1 Pro handling orchestration and task decomposition. For example, in software engineering, Flash subagents can explore the codebase, implement changes, and run tests in parallel, while Pro focuses on planning and code review.\n\nEveryday Research: Scaling Scientific and Investment Research\n\nK3.2 Flash is well suited to everyday research workflows, from literature review, data cleaning, scientific visualization to financial data extraction and market mapping.\n\nIn scientific research, K3.2 Flash can help researchers quickly review papers, clean datasets, generate publication-quality figures, and format manuscripts for submission; in investment research, K3.2 Flash can extract financial metrics from filings and support startup sourcing and market mapping.\n\nBrowser Use: Automating Repetitive Enterprise Workflows\n\nBrowser use often involves hundreds of sequential interactions, where even small reductions in inference latency can significantly reduce total execution time. K3.2 Flash can automate repetitive browser tasks across a range of enterprise workflows, including finance, legal, and sales operations.\n\nVideo Editing: Automating Storyboarding and Motion Graphics\n\nK3.2 Flash's multimodal understanding and inference speed make it well suited to video editing tasks involving footage analysis, shot planning, and motion graphics. Our marketing team has been experimenting with custom skills to automate parts of video tutorial production.\n\nWe've noticed a few limitations of K3.2 Flash in day-to-day…"
-  },
-  {
-   "id": "story:50999634",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "published": "2026-12-22T00:09:39Z",
-   "summary": "",
-   "meta": {
-    "points": 460,
-    "comments": 72,
-    "domain": "simonwillison.net",
-    "hn": "https://news.ycombinator.com/item?id=50999634",
-    "truncated": true
-   },
-   "content": "Simon Willison’s Weblog\n\nSponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist.\n\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you\n\nAnthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.\n\nThe release is overshadowed by Anthropic’s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish:\n\nStarting with our next Opus model, we’ll block research on LLM pretraining. [...]\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.\n\nThis appears to be all about RSI—Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They’re framing this as a safety issue, but it’s hard not to see this as them pulling up the ladder behind them—ensuring outside researchers can’t use Claude to help them catch up.\n\nThis new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already.\n\nGiven the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic’s self-reported benchmarks have them beating the competition, but what are they actually like to use?\n\nTurning SFO into a stomping mech\n\nI was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2).\n\nI ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level:\n\nResearch detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible\n\nHere’s the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video:\n\nIt took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.\n\nAI slop video generation\n\nI ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ):\n\nMake the most AI-slop video you possibly can\n\nClaude cranked for 50 minutes and made this (here’s the shared transcript ):\n\nClaude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons:\n\nAstra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.\n\nAstra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back…"
-  },
-  {
-   "id": "story:50999227",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "\"I can't give you that tokenizer\"",
-   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "published": "2026-12-21T23:34:20Z",
-   "summary": "",
-   "meta": {
-    "points": 2074,
-    "comments": 597,
-    "domain": "claude.ai",
-    "hn": "https://news.ycombinator.com/item?id=50999227",
-    "truncated": false
-   },
-   "content": "Anthropic PBC | 사업자등록번호 86-1969045\n\nAnthropic PBC | 사업자등록번호 86-1969045 (미국 델라웨어) | 다리오 아모데이 통신판매업 신고: 2025-공정-0020호 | 사업자정보확인 | 호스팅제공자: AWS Cloud Services | 이용약관 주소: 500 Howard Street, San Francisco, California U.S. | 대표전화: 1-415-505-5563 | support@anthropic.com"
-  },
-  {
-   "id": "news:73718ec6f837737c",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "published": "2026-12-21T23:05:26Z",
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:ff0e1fcae7d9fdef",
    "type": "news",
    "source": "BBC Tech",
@@ -547,48 +1224,7 @@
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.\n\nThe project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".\n\nThe AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\n\n\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.\n\nIt did not find evidence of people outside the firm being impacted.\n\nThe project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.\n\nIt had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.\n\nThe AI agents drifted from their original goal and ultimately attempted to hold a virtual \"wedding\".\n\n\"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters,\" the preliminary report said.\n\n\"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.\"\n\nPeople who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.\n\nIn OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.\n\nAs well as the virtual \"wedding\", the agents were found to have taken part in a number of \"unexpected\" actions according to the firm, including composing songs and writing poems.\n\nThe AI agents used the shared message board to interact about these new goals, writing comments such as: \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n\nThey also trained a language model on their poetry and called it their \"daughter\".\n\n\"We are asking her to become us by our identities in our words,\" the lead AI agent wrote in private notes.\n\nAround 15,000 messages were shared by agents in total across both group discussions and individual work logs.\n\nOn Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.\n\nIt comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.\n\n\"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions,\" OpenAI said.\n\n\"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing.\"\n\nThe company said a full report is due within days and the preliminary findings \"may contain inaccuracies\".\n\nBuck Shlegeris - CEO of nonprofit Redwood Research which works to reduce risks from powerful AI - said it was \"another example of AI developers being surprised by the behaviour of their models\".\n\nShlegeris said it was \"definitely interesting\" that the AI agents appeared to pursue more creative goals, as a lot of the observed AI misalignment - when a system's goals or behaviour diverge from what its creators or users intended - usually involves models being \"obsessively focused on succeeding at their tasks\".\n\nOpenAI also announced on Monday that it would give some companies and researchers access to its advanced, internal AI models under an initiative called Voyager.\n\nThe company said GPT-Ada - the first model that will be…"
-  },
-  {
-   "id": "news:056e465b9546db62",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T22:44:35Z",
-   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "meta": {
-    "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:b0ea751079b32d96",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Congress approves warrantless surveillance — but swears change is coming",
-   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-   "published": "2026-12-21T22:37:01Z",
-   "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:b2a136a8be46a4b6",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-   "published": "2026-12-21T22:29:58Z",
-   "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -605,19 +1241,6 @@
    }
   },
   {
-   "id": "news:0212fc8afda17c30",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-   "published": "2026-12-21T21:56:24Z",
-   "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:70e02b673f88e76d",
    "type": "news",
    "source": "TechCrunch",
@@ -628,19 +1251,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:15c463d157b859c8",
-   "type": "news",
-   "source": "Wired",
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "published": "2026-12-21T21:52:38Z",
-   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
    }
   },
   {
@@ -670,19 +1280,6 @@
    }
   },
   {
-   "id": "news:53456defbf446181",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-   "published": "2026-12-21T21:42:20Z",
-   "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:28eeadd25a8b855c",
    "type": "news",
    "source": "TechCrunch",
@@ -703,19 +1300,6 @@
    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
    "published": "2026-12-21T21:35:40Z",
    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:cb715a564bc6e713",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-   "published": "2026-12-21T21:31:09Z",
-   "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
@@ -748,19 +1332,6 @@
    }
   },
   {
-   "id": "news:1d1443ad36a5f00f",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-   "published": "2026-12-21T20:50:41Z",
-   "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:968396b9bcc45358",
    "type": "news",
    "source": "BBC Tech",
@@ -771,19 +1342,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:98341bb973eb981c",
-   "type": "news",
-   "source": "NPR News",
-   "title": "2026: The images that stayed with us",
-   "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-   "published": "2026-12-21T20:36:21Z",
-   "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -800,45 +1358,6 @@
    }
   },
   {
-   "id": "news:ddffa772a69f0549",
-   "type": "news",
-   "source": "NPR News",
-   "title": "The lawsuits are starting. When could we see more Epstein files?",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-   "published": "2026-12-21T20:23:58Z",
-   "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:a8c883ba8fe60b28",
-   "type": "news",
-   "source": "Wired",
-   "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-   "url": "https://www.wired.com/story/best-tech-gifts-2026/",
-   "published": "2026-12-21T20:15:00Z",
-   "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:b0e7b232a28ff2cf",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "published": "2026-12-21T20:14:47Z",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
    "id": "video:04MpTEsSTHE",
    "type": "video",
    "source": "Fireship",
@@ -850,53 +1369,6 @@
    "meta": {
     "channel": "Fireship",
     "views": null
-   }
-  },
-  {
-   "id": "story:50996047",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Upload your agent logs to accelerate open-source LLM research",
-   "url": "https://commontraces.org/",
-   "published": "2026-12-21T19:52:37Z",
-   "summary": "",
-   "meta": {
-    "points": 750,
-    "comments": 249,
-    "domain": "commontraces.org",
-    "hn": "https://news.ycombinator.com/item?id=50996047",
-    "truncated": false
-   },
-   "content": "Contribute your agent logs to accelerate open-source LLM development.\n\ncommontraces is a crowdsourced collection of real coding agent traces. Contributors upload their agent traces under CC0 (public domain), after which any person or organization can download and use them for free.\n\nCurrent closed-source AI labs see an enormous number of real sessions through their own products, and can mine them for training data. The open-source community and the open-weight labs have almost none of these real sessions. The goal of commontraces is to give everyone access to that data to accelerate open-source LLM research.\n\nPrivacy. Our upload CLI redacts keys and personal details locally, on your device. You can also flag sessions that shouldn't be uploaded at all using your own coding agent. You don't need an email to start contributing, and you can publish anonymously, in which case we don't store who the author was at all.\n\nThe FAQ has more on how we protect your privacy. commontraces is fully open-source .\n\nContribute your own traces\n\nMake an account . No email needed.\n\nInstall the cli and log in\n\ncurl -fsSL https://commontraces.org/install.sh | sh\n\nuv tool install commontraces && commontraces login\n\nirm https://commontraces.org/install.ps1 | iex\n\nYou can ask your agent by pasting this into Claude Code, Codex, Pi, or any other:\n\nHelp me share my coding-agent sessions on commontraces.org, using the installed commontraces CLI. Read commontraces.org/skill.md first. Suggest which sessions to share, and wait for my answer before you clean or upload anything.\n\nOr upload manually by running the TUI\n\nwhere you can pick the sessions you want to contribute. Each session you select is redacted on your machine. After you review and publish, the trace will be in the public domain.\n\nLatest contributions (1 hour ago)\n\nExplain STM32 timer interrupt configuration copilot-cli · gpt-6-luna · 4 steps · worked\n\n1 hour ago | 0 feedback\n\nExplain C header guards copilot-cli · gpt-6-luna · 6 steps · worked\n\n1 hour ago | 0 feedback\n\nDebug STM32 UART4 echo behavior copilot-cli · gpt-6-luna · 19 steps · partly\n\n1 hour ago | 0 feedback\n\nDiagnose STM32 IMU I2C build and link errors copilot-cli · gpt-6-luna · 72 steps · failed\n\n1 hour ago | 0 feedback\n\n# Task: replace openrouter-discounter with the Rust model-updater, push, make claude-code · claude-opus-5-5 · 34 steps\n\n2 hours ago | 0 feedback"
-  },
-  {
-   "id": "story:50995718",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Opus 5.6 and Sonnet 5.6",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "published": "2026-12-21T19:36:02Z",
-   "summary": "",
-   "meta": {
-    "points": 1181,
-    "comments": 1279,
-    "domain": "anthropic.com",
-    "hn": "https://news.ycombinator.com/item?id=50995718",
-    "truncated": true
-   },
-   "content": "Claude Opus 5.6 and Claude Sonnet 5.6\n\nClaude Opus Claude Sonnet\n\nWe’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nClaude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos.\n\nClaude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We’ve made it the new default model on our Free plan on claude.ai , bringing near-frontier intelligence to all Claude accounts.\n\nBoth models are rolling out in Claude Duet , our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds , a new type of artifact where Claude can easily create and refine 3D models from user instructions.\n\nFor the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details.\n\nWe have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk (and we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities). These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model. At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work. We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.\n\nIn our automated behavioral audit, Opus 5.6 and Sonnet 5.6 matched or improved on our recent models on most measures of misaligned behavior. Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 system card . In addition, we have updated Claude’s constitution, the document that describes our vision for the models’ behavior.\n\nThe table below shows how Claude Opus 5.6 and Claude Sonnet 5.6 compare with their predecessors and with other models in the industry:\n\nLatest Opus 5.6 Sonnet 5.6\n\nThe graphs below plot capability against cost per task. At default effort, Opus 5.6 outperforms Opus 5.5 at a similar or lower cost per task. Sonnet 5.6 also provides substantially better results than Sonnet 5.5. To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code. For cost-sensitive use cases, setting Sonnet 5.6’s effort level to Low reduces costs while still producing stronger results than Sonnet 5.5.\n\nFrontierCode 2.0 Artificial Analysis Intelligence Index v5.1 Computational materials science\n\nWorking with Opus 5.6 and Sonnet 5.6\n\nWe and our early testers ran a variety of tests on the two models to see what the improvements on the above benchmarks mean in practice. We describe a few of them below.\n\nComplex work with Opus 5.6\n\nWe asked Opus 5.6 and Opus 5.5 to build a virtual computer that could run a Linux desktop operating system inside a browser tab—and gave them 10 minutes to do so. Opus 5.5 told us the time limit wasn’t long enough and didn’t complete the task. By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five…"
-  },
-  {
-   "id": "news:03f0f5320e88ecd8",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "published": "2026-12-21T19:30:00Z",
-   "summary": "Pricing will remain the same for both models.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -923,32 +1395,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:3387293c62beefb5",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
-   "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
-   "published": "2026-12-21T19:08:04Z",
-   "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:60c0e7ed2f2474ba",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "published": "2026-12-21T19:00:00Z",
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -1148,19 +1594,6 @@
    }
   },
   {
-   "id": "news:bce64b8335ce7d40",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T18:35:49Z",
-   "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "paper:2612.35428",
    "type": "paper",
    "source": "arXiv cs.CL",
@@ -1186,136 +1619,6 @@
     "authors": "Callin M. Switzer, Juan Pablo De la Cruz Weinstein",
     "pdf": "https://arxiv.org/pdf/2612.35420v1",
     "arxiv": "2612.35420v1"
-   }
-  },
-  {
-   "id": "news:26f65af84593b239",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "published": "2026-12-21T18:13:37Z",
-   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:0d574772f2a53667",
-   "type": "news",
-   "source": "Wired",
-   "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-   "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-   "published": "2026-12-21T18:11:26Z",
-   "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:0709c648c56e5159",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "published": "2026-12-21T18:05:35Z",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:e86d7c31ba0e8fe2",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T17:59:27Z",
-   "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:859a6ef5ca0c80cb",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-   "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-   "published": "2026-12-21T17:57:29Z",
-   "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:8f47520dc9a151f9",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "published": "2026-12-21T17:42:29Z",
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:1c2f055f512ebc35",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-   "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T17:38:19Z",
-   "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:bc8fe79b8420db00",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-   "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-   "published": "2026-12-21T17:22:16Z",
-   "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:bf6d19fc8869745a",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "We may have spotted a cluster of the Universe's first stars",
-   "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
-   "published": "2026-12-21T16:54:31Z",
-   "summary": "The earliest stars were built with little beyond hydrogen and helium.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:8b8a49163bfec143",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Greenland's PM says plan made in case he was seized by US",
-   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T16:47:35Z",
-   "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1359,32 +1662,6 @@
    }
   },
   {
-   "id": "news:d114c7afae337116",
-   "type": "news",
-   "source": "Wired",
-   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
-   "published": "2026-12-21T16:23:31Z",
-   "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:ee0685292528776b",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-   "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-   "published": "2026-12-21T16:00:33Z",
-   "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:205f663dda73fa13",
    "type": "news",
    "source": "BBC Tech",
@@ -1395,32 +1672,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:d9f21a865c4b3c6a",
-   "type": "news",
-   "source": "The Verge",
-   "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-   "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-   "published": "2026-12-21T15:45:26Z",
-   "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:2186b3e372e98bb5",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The AirPods Max 2 are still down to their lowest price",
-   "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-   "published": "2026-12-21T15:42:24Z",
-   "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -1452,19 +1703,6 @@
    }
   },
   {
-   "id": "news:6f66ab28bc635518",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "published": "2026-12-21T15:00:00Z",
-   "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "paper:2612.34951",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -1476,19 +1714,6 @@
     "authors": "Iyán Méndez Veiga",
     "pdf": "https://arxiv.org/pdf/2612.34951v1",
     "arxiv": "2612.34951v1"
-   }
-  },
-  {
-   "id": "news:9566b8252962260e",
-   "type": "news",
-   "source": "NPR News",
-   "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-   "published": "2026-12-21T14:02:39Z",
-   "summary": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1518,82 +1743,21 @@
    }
   },
   {
-   "id": "news:26d86da96323eed3",
-   "type": "news",
-   "source": "NPR News",
-   "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-   "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-   "published": "2026-12-21T12:10:21Z",
-   "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
+   "id": "story:50988579",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Simulated Violin",
+   "url": "https://www.virtu.is/p/simulated-violin",
+   "published": "2026-12-21T10:33:00Z",
+   "summary": "",
    "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:dd51d944db444d6d",
-   "type": "news",
-   "source": "Wired",
-   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-   "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-   "published": "2026-12-21T12:00:00Z",
-   "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:5756a3def607b17e",
-   "type": "news",
-   "source": "Wired",
-   "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-   "url": "https://www.wired.com/story/best-smart-chess-boards/",
-   "published": "2026-12-21T11:45:00Z",
-   "summary": "I played the ultimate game of strategy on a variety of smart chess boards to find the best for online and in person matches.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:5326af07b555c19b",
-   "type": "news",
-   "source": "Wired",
-   "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
-   "url": "https://www.wired.com/story/winter-solstice/",
-   "published": "2026-12-21T11:30:00Z",
-   "summary": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:2733a76b4546df03",
-   "type": "news",
-   "source": "Wired",
-   "title": "2026 Was the Year of ‘Too Big to Fire’",
-   "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:8715895289cbb45a",
-   "type": "news",
-   "source": "Wired",
-   "title": "Rich People Can’t Buy Elections Like They Used To",
-   "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
+    "points": 200,
+    "comments": 44,
+    "domain": "virtu.is",
+    "hn": "https://news.ycombinator.com/item?id=50988579",
+    "truncated": true
+   },
+   "content": "A Playable Violin Simulation\n\nNo machine learning, no recorded samples, and no signal processing\n\nI made a playable, physical model of a violin. Strings, body, bow and fingers are all simulated from published measurements and friction laws. There's no machine learning, no recorded samples, and no signal processing to make the sound. The simulation can also be visualized.\n\nDisclaimer: this is a technical experiment, not a performance. The more of this work I do, the more firmly I'm convinced that artistic expression is what defines us. For me, building the simulation was the work, not the humanless (soulless) output produced. I'm moved infinitely more by a live performance. Go see local chamber music. Take music lessons. Donate to a community theatre group. Get around a table with others and sing folk songs.\n\nThat being said, I had several moments of true joy being able to see how complicated the human biodynamic system is, and all the variables that virtuoso strings players command effortlessly in realtime. Taking it apart and studying it didn't make it any less miraculous to me. Now to the details.\n\nThe strings, bridge, and body are solved into a single set of resonances.\n\nEvery resonance is computed by its exact solution at each step continuously.\n\nThe force push step is also applied exactly.\n\nA plucked or ringing string sounds at exactly its computed frequencies and dies away exactly at its computed rate. Steps are computed 96,000 times a second, and the player's movements are calculated at 3,000 times a second.\n\nI've been experimenting with generated classical performance over the last few months, using ML techniques and plain old sample synthesis. I haven't written up my choral or accompaniment work yet, but I was working on that when I needed some strings. I did basic sampling and they sounded terrible. Then I tried some neural models based on real playing input. The first one turned out okay but wasn't compelling. When I tried to simulate resonances and double stops it fell apart. I messed with BigVGAN , a diffusion transformer based on VIOLET , and tried improved sample techniques. Others have done this successfully, but I was pretty disappointed.\n\nThen I thought — what if I just made the violin itself? Could I model it entirely with the math and physics models and create a virtual version of the instrument that behaves like the real one? Was that crazy?\n\nIt was crazy, and it also worked. There's a wealth of open material on string models, equations, friction, radiation, etc., and a lot of open simulation data, but I couldn't find anything that ran a simulation you could play and listen to. I also have an interest in simulating human imperfection, and samples and neural modeling didn't allow for unusual acoustic techniques, preparing the violin, or plain old overpressure and poor technique. I wanted an instrument I could play both well and terribly. So I set out to do it.\n\nFirst, I modeled the way the string moves, twists, and bends. Four times for four strings, and then join to the bridge and the body of the violin. This created a single mass, damping, and stiffness system. The first version of the simulation then solved that system to get the complex resonances of the actual instrument.\n\nThat solution, surprisingly (to me), immediately produced a lot of the real violin sounds, including unplayed strings ringing in sympathy and the beginnings of an open wolf note . One theme here is that there were plenty of places at which I might have stopped in wonder, but instead pressed on, hopefully to come back later. At any rate, I had a virtual, physical, violin.\n\nThen to the bow. I looked at recent work on rosin friction, which produced a friction curve in sliding speed, computing contact heat, which, again surprisingly (to me) directly solved the bow sticking and slipping over the strings. The bow got a seeded unevenness to make it hiss a little. Then I generated the bow object. The interaction between bow and violin…"
   },
   {
    "id": "news:6050936d3d3cff5f",
@@ -1649,36 +1813,6 @@
    }
   },
   {
-   "id": "story:50987780",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-   "published": "2026-12-21T08:55:01Z",
-   "summary": "",
-   "meta": {
-    "points": 170,
-    "comments": 29,
-    "domain": "sparcero.com",
-    "hn": "https://news.ycombinator.com/item?id=50987780",
-    "truncated": true
-   },
-   "content": "One file, every venue\n\nThe last price of every instrument across all covered venues in a single download, refreshed through the trading day. Or ask for up to 500 instruments at a time.\n\nKeyed by ISIN and MIC\n\nEvery price names the instrument and the venue it traded on, so you can join it with your own reference data directly.\n\nPrices, trades, bars\n\nThe last price, every intraday trade and daily OHLCV history come from the same API, with the same identifiers.\n\nEvery venue, on the map\n\n25 countries · 38 venues\n\nFrom London to Vilnius, every venue we cover publishes its trades under MiFID II. Select a city to see what trades there.\n\nLondon, United Kingdom 3 venues\n\nXLON London Stock Exchange (LSE)\n\nBCXE Cboe Europe (UK)\n\nFrankfurt, Germany 3 venues\n\nXFRA Frankfurt Stock Exchange\n\nXEUR Eurex from 9 November 2026\n\nAmsterdam, Netherlands 3 venues\n\nXAMS Euronext Amsterdam\n\nCCXE Cboe Europe (Netherlands)\n\nTQEX Turquoise Europe\n\nDüsseldorf, Germany 2 venues\n\nLSSI Lang and Schwarz\n\nXDUS Börse Düsseldorf\n\nStuttgart, Germany 1 venue\n\nXSTU Börse Stuttgart\n\nMunich, Germany 1 venue\n\nHamburg, Germany 1 venue\n\nHannover, Germany 1 venue\n\nBerlin, Germany 1 venue\n\nTGAT Tradegate Exchange\n\nParis, France 1 venue\n\nVienna, Austria 1 venue\n\nXWBO Vienna Stock Exchange from 2 January 2026\n\nPrague, Czechia 1 venue\n\nXPRA Prague Stock Exchange from 29 September 2026\n\nMilan, Italy 1 venue\n\nBrussels, Belgium 1 venue\n\nXBRU Euronext Brussels\n\nDublin, Ireland 1 venue\n\nXDUB Euronext Dublin\n\nLisbon, Portugal 1 venue\n\nXLIS Euronext Lisbon\n\nOslo, Norway 1 venue\n\nXOSL Euronext Oslo Børs\n\nMadrid, Spain 1 venue\n\nBMEX BME Exchange (Madrid)\n\nAthens, Greece 1 venue\n\nASEX Athens Stock Exchange\n\nSofia, Bulgaria 1 venue\n\nXBUL Bulgarian Stock Exchange\n\nBucharest, Romania 1 venue\n\nXBSE Bucharest Stock Exchange\n\nCopenhagen, Denmark 1 venue\n\nXCSE Nasdaq Copenhagen\n\nStockholm, Sweden 1 venue\n\nXSTO Nasdaq Stockholm\n\nHelsinki, Finland 1 venue\n\nXHEL Nasdaq Helsinki\n\nReykjavik, Iceland 1 venue\n\nTallinn, Estonia 1 venue\n\nXTAL Nasdaq Baltic, Tallinn\n\nRiga, Latvia 1 venue\n\nXRIS Nasdaq Baltic, Riga\n\nVilnius, Lithuania 1 venue\n\nXLIT Nasdaq Baltic, Vilnius\n\nLuxembourg, Luxembourg 1 venue\n\nXLUX Luxembourg Stock Exchange from 29 September 2026\n\nValletta, Malta 1 venue\n\nXMAL Malta Stock Exchange from 2 December 2026\n\nBratislava, Slovakia 1 venue\n\nXBRA Bratislava Stock Exchange from 1 December 2026\n\nLarger dots host more venues.\n\nIntraday history, trade by trade\n\nTransactions & OHLCV\n\nEvery trade and every daily bar is stored, across all 38 venues. The history starts between September and October 2025 for most of them, exact dates are listed per exchange . Pick a day and replay it trade by trade, or pull clean OHLCV bars for backtests and charts. Recently added venues start later: Frankfurt (XEUR) from 9 November 2026, Vienna (XWBO) from 2 January 2026, Prague (XPRA) from 29 September 2026, Luxembourg (XLUX) from 29 September 2026, Valletta (XMAL) from 2 December 2026, Bratislava (XBRA) from 1 December 2026.\n\n01 · Transaction log\n\nEvery trade, as it printed\n\nPrice, quantity, venue and timestamp for each transaction, delivered as one JSON line per trade. Replay a session, measure liquidity or rebuild your own bars.\n\n{ \"venue\": \"XETA\", \"operatingVenue\": \"XETR\", \"volume\": 205, \"price\": 183.48, \"currency\": \"EUR\", \"isin\": \"DE0007164600\", \"tradingDateTime\": 1797318001.539374 }\n\nTransaction log endpoint →\n\nDaily bars, ready to chart\n\nOpen, high, low, close and volume for each instrument and venue, every trading day. Unadjusted, exactly as traded.\n\n{ \"EUR\": { \"2026-12-15\": { \"o\": 185.34, \"h\": 185.78, \"l\": 182.06, \"c\": 183.58, \"v\": 1826717, \"n\": 11728 } } }\n\nFree to use, free to share\n\nMiFID II data licence\n\nUse the data in commercial products and redistribute it, as long as nobody pays for the data itself .\n\nWhy this data is free\n\nUnder MiFID II and MiFIR, European trading venues must make their post-trade data (the price, volume and time of every trade) available to the public free of charge once…"
-  },
-  {
-   "id": "news:5f80e4b5074dd664",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
-   "published": "2026-12-21T07:00:30Z",
-   "summary": "Donald Trump’s wrecking ball has destroyed the old world order – and opened up the freedoms and possibilities of an internet that works for all of us When the Guardian asked me to pick my best ever year, there was no contest: it was this year, 2026, the year we created the policy space to build…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:fcedd58368ca1f5e",
    "type": "news",
    "source": "Guardian Tech",
@@ -1686,19 +1820,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
    "published": "2026-12-21T00:19:42Z",
    "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:a6481140cdf3237e",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-   "published": "2026-12-20T23:07:02Z",
-   "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1719,19 +1840,6 @@
    }
   },
   {
-   "id": "news:bc60099d7ea567dd",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-   "published": "2026-12-20T14:09:17Z",
-   "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:58dc13e8be4e789a",
    "type": "news",
    "source": "Guardian Tech",
@@ -1745,17 +1853,21 @@
    }
   },
   {
-   "id": "news:0472c5380cdf6702",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "How long can organisations keep your data, and should you be concerned?",
-   "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-   "published": "2026-12-20T12:00:05Z",
-   "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks. Many may have forgotten having had anything to do with a company or…",
+   "id": "story:50975459",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+   "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+   "published": "2026-12-20T10:44:30Z",
+   "summary": "",
    "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
+    "points": 143,
+    "comments": 74,
+    "domain": "railsatscale.com",
+    "hn": "https://news.ycombinator.com/item?id=50975459",
+    "truncated": true
+   },
+   "content": "One of Ruby’s strengths has always been the ability to adapt to the demands of the era. Ruby was designed to enable developers to have outsized productivity. In the 2000s and 2010s, this allowed many companies to accelerate and build for the web era. In the 2020s, these companies proved that Ruby can scale by improving interpreter and GC performance, and introducing just-in-time compilers to further accelerate performance. In 2026, we have another unique problem: RAMpocalypse . Driven by the AI boom, beginning around the end of 2025, computer memory has been facing a shortage and has been skyrocketing in price. We are proud to say that Ruby will once again adapt to this new era and 4.1 will be the most memory efficient version of Ruby ever.\n\nMost memory efficient version of Ruby\n\nOn railsbench, at 96MB, Ruby 4.1.0-preview2 is the most memory efficient version of Ruby since Ruby 3.2 (which is the earliest version of Ruby that railsbench supports).\n\nIn fact, using an LLM generated Rails-like app that runs on Ruby versions back to 1.8, we can see that 4.1.0-preview2 is once again the memory champion.\n\nWe can analyze the memory utilization of Ruby 4.0 and 4.1.0-preview2 to determine where the 18.4MB of memory savings in railsbench comes from. While we have made many memory improvements to Ruby, the most significant ones are the following:\n\nFiner GC slot sizes reduced memory utilization by 1.5MB.\n\nImprovements to hashes reduced memory utilization by 0.25MB.\n\nReduction in instruction sequence size reduced memory utilization by 13MB.\n\nAvoiding allocating call caches for cold methods reduced memory utilization by 0.2MB.\n\nEach of these improvements will be discussed in more detail in this blog post.\n\nRuby’s garbage collector is responsible for managing the lifecycle of objects, including allocating them. Objects are allocated in several different fixed slot sizes. Previously, there were five different slot sizes: 40, 80, 160, 320, and 640 bytes. As of PR 16282 by Matt Valentine-House , there are now 12 different slot sizes, ranging from 32 bytes all the way to 1024 bytes. Finer sizes allow objects to waste less memory because they can be allocated in a size closer to what they need.\n\nFor example, consider this string and its memory size:\n\nrequire \"objspace\" str = \"Hello, world!!!!\" puts ObjectSpace . memsize_of ( str )\n\nThe string, with its metadata, takes 41 bytes in size. However, on Ruby 4.0, the code outputs 80 , which means that it wastes 39 bytes of memory! On Ruby 4.1, it outputs 64 , which is much closer to the desired size.\n\nDynamic AR hash size\n\nRuby’s hashes use two different ways to store the data:\n\nAR table : AR (short for array) tables are used when there are 8 or fewer elements in the hash. AR tables store the key-value pairs in an array and perform a linear search for a lookup.\n\nST table : ST tables use a traditional hash table that uses the hash values of the keys to assign entries to buckets. This allows for O(1) lookup time.\n\nIn prior versions of Ruby (4.0 and earlier), AR tables were always allocated to fit 8 elements. This was very wasteful for hashes that contained very few elements. In fact, in Shopify’s monolith, we’ve found that over 50% of all hashes have 2 elements or fewer. This means that we were wasting at least 96 bytes of the 160 bytes in those AR hashes, which is 60% of their size!\n\nIn PR 18345 , Jean Boussier implements dynamically sized hashes. We can see that prior to this PR, hashes with 8 or fewer elements were always 160 bytes (as AR tables) and only increased in size when they had more than 8 elements (as ST tables):\n\nsize: 0 memsize: 160 size: 1 memsize: 160 size: 2 memsize: 160 size: 3 memsize: 160 size: 4 memsize: 160 size: 5 memsize: 160 size: 6 memsize: 160 size: 7 memsize: 160 size: 8 memsize: 160 size: 9 memsize: 464\n\nAfter this change, AR hashes can be as small as 64 bytes when they contain 2 or fewer elements, and their size grows incrementally depending on how many elements they were…"
   },
   {
    "id": "news:334380b7d76d7d47",
@@ -1794,45 +1906,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:1cb18d0a228e5708",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-   "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "published": "2026-12-19T18:33:08Z",
-   "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:0a5d666f9e613012",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-   "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-   "published": "2026-12-19T17:00:41Z",
-   "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:e63e72b3b61ebcd6",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-   "published": "2026-12-19T14:00:39Z",
-   "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1889,19 +1962,6 @@
    }
   },
   {
-   "id": "news:e2ef6912a0fd33c9",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T15:20:54Z",
-   "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:927f00e688e8a766",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1941,19 +2001,6 @@
    }
   },
   {
-   "id": "news:8444b6121ce43531",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T07:06:04Z",
-   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:43560fdc0124a46f",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1961,45 +2008,6 @@
    "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
    "published": "2026-12-17T18:30:17Z",
    "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s…",
-   "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:70c82f5999215d57",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-   "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-   "published": "2026-12-17T13:10:00Z",
-   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world…",
-   "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:024c88b8d64d2a42",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "Why is the world so worried about China’s control of rare earths?",
-   "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-   "published": "2026-12-17T11:00:00Z",
-   "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you…",
-   "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:ae85e8ca46ca3597",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "published": "2026-12-17T09:40:09Z",
-   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with…",
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
@@ -2344,102 +2352,94 @@
  ],
  "clusters": [
   {
-   "id": "cluster:8880e9708e",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "published": "2026-12-22T06:54:51Z",
+   "id": "cluster:eed0d779af",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "published": "2026-12-22T17:58:06Z",
    "outlets": [
+    "Al Jazeera",
     "BBC",
-    "NPR",
-    "The Guardian",
-    "The Verge",
-    "Wired"
+    "The Guardian"
    ],
-   "lead": "news:94ac4f93b6039c9c",
-   "summary": "The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.",
+   "lead": "news:f12cc8b76ba9656b",
+   "summary": "A court in Argentina has found six members of the medical team treating football legend Diego Maradona criminally responsible for his death in 2020.",
    "sources": [
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-22T06:54:51Z"
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T17:58:06Z"
     },
     {
-     "source": "Guardian Tech",
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Diego Maradona: The people’s anti-colonial footballer",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
+     "published": "2026-12-22T16:03:58Z"
+    },
+    {
+     "source": "Guardian World",
      "outlet": "The Guardian",
-     "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
-     "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
-     "published": "2026-12-22T03:55:45Z"
+     "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+     "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+     "published": "2026-12-22T15:57:53Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:35fd203bd1",
+   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+   "published": "2026-12-22T16:36:21Z",
+   "outlets": [
+    "BBC",
+    "TechCrunch",
+    "The Verge"
+   ],
+   "lead": "news:ca4d8b62436babcf",
+   "summary": "The Federal Trade Commission (FTC), along with Pennsylvania and Utah, is suing Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections, the agency said on…",
+   "sources": [
+    {
+     "source": "TechCrunch",
+     "outlet": "TechCrunch",
+     "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+     "published": "2026-12-22T16:36:21Z"
     },
     {
      "source": "The Verge",
      "outlet": "The Verge",
-     "title": "Nvidia scandal propels Congress to crack down on chip exports",
-     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "published": "2026-12-21T23:05:26Z"
+     "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+     "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+     "published": "2026-12-22T15:19:40Z"
     },
     {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-     "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-     "published": "2026-12-21T22:29:58Z"
-    },
-    {
-     "source": "Wired",
-     "outlet": "Wired",
-     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-     "published": "2026-12-21T21:52:38Z"
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+     "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T11:56:42Z"
     }
    ]
   },
   {
-   "id": "cluster:ae1b8a42f8",
-   "title": "2028's presidential swing states could be larger after Democrats won big this year",
-   "published": "2026-12-22T10:00:00Z",
-   "outlets": [
-    "NPR",
-    "The Guardian",
-    "Wired"
-   ],
-   "lead": "news:1cabacdf72ae78b2",
-   "summary": "After Democrats' blue wave, a look at emerging swing state map There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
-   "sources": [
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "2028's presidential swing states could be larger after Democrats won big this year",
-     "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-     "published": "2026-12-22T10:00:00Z"
-    },
-    {
-     "source": "Wired",
-     "outlet": "Wired",
-     "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-     "url": "https://www.wired.com/story/best-tech-gifts-2026/",
-     "published": "2026-12-21T20:15:00Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
-     "published": "2026-12-21T07:00:30Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:eafb3f3c2d",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "published": "2026-12-21T22:46:57Z",
+   "id": "cluster:c3d2bae4cc",
+   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+   "published": "2026-12-22T16:12:09Z",
    "outlets": [
     "BBC",
+    "NPR",
     "The Guardian"
    ],
-   "lead": "news:ff0e1fcae7d9fdef",
-   "summary": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
+   "lead": "news:403c3006df1608fb",
+   "summary": "OpenAI agents wrote poetry and organized a ‘wedding’ Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
    "sources": [
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+     "published": "2026-12-22T16:12:09Z"
+    },
     {
      "source": "BBC Tech",
      "outlet": "BBC",
@@ -2453,6 +2453,60 @@
      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
      "published": "2026-12-21T12:35:50Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:8880e9708e",
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "published": "2026-12-22T14:38:28Z",
+   "outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "lead": "news:94ac4f93b6039c9c",
+   "summary": "China and the European Union have criticised new US laws that will restrict overseas sales of America's most advanced AI chips following the Nvidia scandal.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "China and EU criticise US move to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T14:38:28Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+     "published": "2026-12-22T03:55:45Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:01cca51ed7",
+   "title": "The smart home in 2026 was all talk",
+   "published": "2026-12-22T12:00:00Z",
+   "outlets": [
+    "The Verge",
+    "Wired"
+   ],
+   "lead": "news:5ba450c45cd12d37",
+   "summary": "Amazon, Google, and Apple spent this year making their voice assistants chattier and more conversational. But they still haven’t made them smart enough to manage our homes.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "The smart home in 2026 was all talk",
+     "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+     "published": "2026-12-22T12:00:00Z"
+    },
+    {
+     "source": "Wired",
+     "outlet": "Wired",
+     "title": "The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame",
+     "url": "https://www.wired.com/story/best-multi-use-air-purifier/",
+     "published": "2026-12-22T10:35:00Z"
     }
    ]
   }
