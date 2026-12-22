@@ -1,32 +1,32 @@
 {
- "generatedAt": "2026-12-22T00:36:19Z",
- "count": 169,
+ "generatedAt": "2026-12-22T10:14:16Z",
+ "count": 170,
  "byType": {
-  "news": 109,
+  "news": 110,
   "story": 12,
   "video": 16,
-  "podcast": 12,
-  "paper": 20
+  "paper": 20,
+  "podcast": 12
  },
  "bySource": {
-  "Al Jazeera": 10,
-  "Hacker News": 12,
-  "The Verge": 10,
-  "BBC World": 10,
   "NPR News": 10,
-  "Ars Technica": 10,
-  "Guardian Tech": 10,
-  "TechCrunch": 10,
   "Wired": 10,
-  "BBC Tech": 9,
+  "Al Jazeera": 10,
+  "BBC World": 10,
+  "Guardian Tech": 10,
+  "Hacker News": 12,
+  "Guardian World": 10,
+  "Ars Technica": 10,
+  "BBC Tech": 10,
+  "The Verge": 10,
+  "TechCrunch": 10,
   "Fireship": 4,
   "MIT Tech Review": 10,
-  "Guardian World": 10,
+  "arXiv cs.AI": 10,
+  "arXiv cs.CR": 6,
+  "arXiv cs.CL": 4,
   "Huberman Lab": 3,
   "Lex Fridman Podcast": 3,
-  "arXiv cs.CR": 5,
-  "arXiv cs.AI": 10,
-  "arXiv cs.CL": 5,
   "3Blue1Brown": 2,
   "Kurzgesagt – In a Nutshell": 2,
   "Veritasium": 2,
@@ -38,94 +38,486 @@
  "errors": [],
  "items": [
   {
-   "id": "news:6983d6f76398dd75",
+   "id": "news:1cabacdf72ae78b2",
+   "type": "news",
+   "source": "NPR News",
+   "title": "2028's presidential swing states could be larger after Democrats won big this year",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+   "published": "2026-12-22T10:00:00Z",
+   "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org",
+    "truncated": true
+   },
+   "content": "After Democrats' blue wave, a look at emerging swing state map There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.\n\n2028's presidential swing states could be larger after Democrats won big this year\n\nDecember 22, 2026 5:00 AM ET\n\nHeard on All Things Considered\n\n2028's presidential swing states could be larger after Democrats won big this year\n\nEmbed < iframe src=\"https://www.npr.org/player/embed/nx-s1-6058839/nx-s1-10053528\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">\n\nIn this photo from the campaign, Texas Democratic Gov.-elect Gina Hinojosa and Democratic Sen.-elect James Talarico participate in a campaign rally in Houston on Oct. 31. With their elections in November, Hinojosa and Talarico turned Texas blue for the first time in a generation, leaving political strategists to wonder if the reliably red state is up for grabs in 2028. Ronaldo Schemidt/AFP via Getty Images hide caption\n\nRonaldo Schemidt/AFP via Getty Images\n\nWith big midterm election wins for Democrats in surprising places like Iowa, Ohio and Texas, the map of presidential swing states is up in the air for the first time in a decade.\n\nIn 2024, there were seven key swing states: Michigan, Pennsylvania, Wisconsin, North Carolina, Georgia, Nevada and Arizona.\n\nIt was the same seven in 2020.\n\n\"That map, it's been pretty static now for two or three presidential cycles,\" said Addisu Demissie, a Democratic political consultant with presidential campaign experience. \"But over the course of even my 25-year career, it has changed pretty significantly. And I think it could change again in 2028 and into the 2030s.\"\n\nIn a presidential election year, swing states get all the money and time and candidate attention, because they are the ones that could tip the outcome.\n\nBut just a little further back in political history, there were some surprising swing states that are truly hard to imagine now. In 1988, California was so pivotal that the presidential candidates visited the state repeatedly. Then-Vice President George H.W. Bush held a big \"Rally in the Valley\" in the San Fernando Valley the weekend before Election Day.\n\n\"On Tuesday, we really are going to go from California to the White House,\" he said to exuberant applause.\n\nAn effort to circumvent the Electoral College may be within reach. But hurdles remain\n\nBush won California — and the presidency — that year, making California a key swing state again in 1992 when he unsuccessfully ran for reelection against Bill Clinton. The Golden State has been reliably blue since then, an indispensable part of any Democratic strategy to hit the magic number of 270 votes to win the Electoral College.\n\nFor Republicans, since 1980, the big, reliable, electoral prize has been Texas. But then, in November's midterm elections, Texas elected Democrats up and down the ballot.\n\n\"If the Republican Party doesn't have Texas as an anchor, then we are not going to be viable nationally going forward,\" Florida Gov. Ron DeSantis, a potential presidential contender, warned at a post-election press conference. He described the midterms as an \"extinction-level event.\"\n\nDemocratic consultant Xochitl Hinojosa knows a thing or two about winning statewide in Texas. Her sister, Gina, was just elected governor and she says it really could be on its way to swing state status.\n\nSee how Latinos, young voters and other demographic groups fueled Democrats' big wins\n\n\"Texas is the big prize, and so we don't have any excuse for not playing at the high rollers table,\" said Hinojosa.\n\nShe concedes it's an expensive state to run in — just think of all those TV markets — and not all Democrats would be able to compete.\n\n\"If you have a candidate that doesn't get sucked into the culture wars and doesn't get sucked into just bashing Trump every day, but actually can speak to people's…"
+  },
+  {
+   "id": "news:5297f5b970595981",
+   "type": "news",
+   "source": "NPR News",
+   "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+   "published": "2026-12-22T10:00:00Z",
+   "summary": "Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ago.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:d4ae9b0d5ffec960",
+   "type": "news",
+   "source": "Wired",
+   "title": "Pebble Time 2 Review: Long Battery Life and Open-Source Fun",
+   "url": "https://www.wired.com/review/pebble-time-2/",
+   "published": "2026-12-22T10:00:00Z",
+   "summary": "Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:3f59dca3bed60d28",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Sirens sound as Kuwait comes under Iranian attack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-   "published": "2026-12-22T00:20:07Z",
-   "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+   "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+   "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+   "published": "2026-12-22T09:56:59Z",
+   "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:59b4d63f47ee266a",
+   "id": "news:5bdc2e8a48a07ff9",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "published": "2026-12-22T00:00:00Z",
-   "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+   "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+   "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+   "published": "2026-12-22T09:51:07Z",
+   "summary": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:be318b0caf1adb7d",
+   "id": "news:9195efdfa2786580",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief",
+   "published": "2026-12-22T09:46:26Z",
+   "summary": "Christmas week storms could dampen holiday travel, Israeli Prime Minister Gadi Eisenkot to meet with President Trump, Trump administration proposes paying stay-at-home parents for childcare.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:304e7896c2d5238a",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-   "published": "2026-12-21T23:43:42Z",
-   "summary": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
+   "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+   "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+   "published": "2026-12-22T09:26:52Z",
+   "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:b35f4edd35788f87",
+   "id": "news:cfbb086270d48bda",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-   "published": "2026-12-21T23:42:12Z",
-   "summary": "Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.",
+   "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+   "published": "2026-12-22T09:25:20Z",
+   "summary": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:ba2e87eaaaa7efc9",
+   "id": "news:b8485cf9abde4374",
+   "type": "news",
+   "source": "NPR News",
+   "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+   "published": "2026-12-22T09:18:24Z",
+   "summary": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:32aa3718b6065e7c",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+   "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T09:13:47Z",
+   "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:3a4d8d9e64734e95",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Singapore jails man who punched passenger for reclining seat on flight",
+   "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T09:11:43Z",
+   "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:ea02cb0e03e27b92",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Iraq condemns drone strike amid suspicion of assassination",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-   "published": "2026-12-21T23:38:01Z",
-   "summary": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
+   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+   "published": "2026-12-22T09:07:35Z",
+   "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:5ccd3806603e1d5e",
+   "id": "news:f8583bed32a6a372",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+   "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+   "published": "2026-12-22T08:35:26Z",
+   "summary": "Watchdog reprimands tax office after millions of names and addresses were accessed by a ‘threat actor’ in 2023 How long can organisations keep your data, and should you be concerned? Business live –latest updates The UK’s tax office failed to inform 8.5 million people that their data had been…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:0e15b47b82c83c16",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-   "published": "2026-12-21T23:35:31Z",
-   "summary": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
+   "title": "The German government risks losing the public on foreign policy",
+   "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+   "published": "2026-12-22T08:18:29Z",
+   "summary": "The political centre has lost the language of peace to the fringes on the right and left.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
+  },
+  {
+   "id": "news:dedc7618975c8d9e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+   "published": "2026-12-22T08:14:20Z",
+   "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:00c2ef705bf8a106",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "MERS cases confirmed in China: Here’s what you need to know",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+   "published": "2026-12-22T07:55:59Z",
+   "summary": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:23cc1021b8d4e4e7",
+   "type": "news",
+   "source": "BBC World",
+   "title": "India bans foreigners from joining anti-government protests",
+   "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T07:46:08Z",
+   "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:496875f3435276e3",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+   "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+   "published": "2026-12-22T07:43:20Z",
+   "summary": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51002999",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "ASML Statement on Match Act",
+   "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+   "published": "2026-12-22T07:36:41Z",
+   "summary": "",
+   "meta": {
+    "points": 97,
+    "comments": 70,
+    "domain": "investor.asml.com",
+    "hn": "https://news.ycombinator.com/item?id=51002999"
+   }
+  },
+  {
+   "id": "story:51002983",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "I'm canceling my Anthropic Max subscription",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "published": "2026-12-22T07:34:38Z",
+   "summary": "",
+   "meta": {
+    "points": 312,
+    "comments": 45,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51002983"
+   }
+  },
+  {
+   "id": "story:51002896",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "published": "2026-12-22T07:21:28Z",
+   "summary": "",
+   "meta": {
+    "points": 325,
+    "comments": 161,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51002896"
+   }
+  },
+  {
+   "id": "news:1ee0c8d11d93e07a",
+   "type": "news",
+   "source": "NPR News",
+   "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+   "published": "2026-12-22T07:19:02Z",
+   "summary": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:dd1068b1a7353311",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "As the AfD enters power, some in eastern Germany organise to resist",
+   "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+   "published": "2026-12-22T07:05:48Z",
+   "summary": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:94ac4f93b6039c9c",
+   "type": "news",
+   "source": "BBC World",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T06:54:51Z",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Ana Faguy , Washington DC and Jonathan Josephs\n\nThe US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.\n\nThe move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.\n\nLawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology.\n\nChina warned it would take countermeasures if the US presses ahead.\n\nIn a statement, Beijing's Commerce Ministry condemned the move, accusing Washington of using national security as an excuse to suppress China's technological development. It claimed the restrictions were excessive and egregious, and obstruct the creation of AI for the common good.\n\nThe US \"is severely hindering\" the development of technology and fair competition, the ministry said, accusing Washington of turning \"a deaf ear\" to the needs of its companies.\n\nThe House passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously passed the package. This is considered to be a veto-proof majority.\n\nPresident Donald Trump has not indicated whether he will sign the bill.\n\nThe BBC has contacted the White House about Trump's plans.\n\nThe export control legislation includes new requirements for businesses to track their chips in an effort to stop smuggling. It also requires US allies to restrict more sales of chipmaking equipment to China.\n\nThe new measures are likely to make it harder for China's tech giants like Alibaba and ByteDance from gaining access to advanced US chips.\n\nThe bill, which has been backed by both Republican and Democratic lawmakers, incorporates parts of three separate proposed bills: the AI Overwatch act, the Chip Security act and the Match act.\n\nThe European Commission and European Council quickly criticised the adoption of the bill, saying they would continue to oppose any implementation that would harm the EU and its member states.\n\nBoth took particular issue with the Match Act, which pushes allies to align chipmaking equipment restrictions with the US.\n\nThe European Council said in a statement that the \"extraterritorial export control measures\" in it run counter to shared goals of \"ensuring economic security and preventing technological leakage\".\n\nThe legislation will have a particular impact on Netherlands based ASML, Europe's most valuable company, which makes the most advanced chipmaking machines in the world.\n\nThe most advanced of those machines have never been sold to China, but the Match Act will impose restrictions on older machines and their servicing.\n\n\"Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground,\" European Commission President Ursula von der Leyen said in a statement.\n\nThese new restrictions are likely to reignite trade tensions with both the EU and China.\n\nBoth are already irritated by the Trump administration's move to impose new tariffs on them last month over excess manufacturing capacity.\n\nIn the process of approving last year's trade deal with the US, the EU built in tools to allow it to take retaliatory action against US trade restrictions.\n\nThe influential chair of the European Parliament's international trade committee, Bernd Lange, has hinted this should be looked at in response to the new US laws.\n\nHe wrote on social media that the EU should \"try to find a solution with our US counterparts, but we should also be ready to defend our sovereignty\".\n\nMeanwhile, US-China trade relations remain tense because an extension to their truce has yet to be agreed. The agreement is set to expire on 10 January.\n\nChina has already shown a willingness to use its control over rare earths, which are…"
+  },
+  {
+   "id": "story:51002442",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "published": "2026-12-22T06:05:14Z",
+   "summary": "",
+   "meta": {
+    "points": 593,
+    "comments": 149,
+    "domain": "comentr.com",
+    "hn": "https://news.ycombinator.com/item?id=51002442",
+    "truncated": false
+   },
+   "content": "Artificial Intelligence SA Safety & Policy\n\n4 members Created Sep 2026\n\nNot cool Claude, I'm just trying to audit the security of my own website\n\nHot New Top Best Controversial\n\nBe the first to share your thoughts."
+  },
+  {
+   "id": "news:4af370a0e8e089c1",
+   "type": "news",
+   "source": "BBC World",
+   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T06:00:17Z",
+   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:6bc79b49399d938f",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+   "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+   "published": "2026-12-22T05:00:56Z",
+   "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:d67985c77bf88902",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+   "published": "2026-12-22T03:55:45Z",
+   "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:7a602a63a818ef9b",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+   "published": "2026-12-22T03:49:39Z",
+   "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:b09918d89a4d6358",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-22T02:55:57Z",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51000903",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "published": "2026-12-22T02:25:42Z",
+   "summary": "",
+   "meta": {
+    "points": 442,
+    "comments": 66,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51000903"
+   }
+  },
+  {
+   "id": "story:51000839",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "published": "2026-12-22T02:18:16Z",
+   "summary": "",
+   "meta": {
+    "points": 680,
+    "comments": 281,
+    "domain": "mutable.cc",
+    "hn": "https://news.ycombinator.com/item?id=51000839",
+    "truncated": true
+   },
+   "content": "AI open model economics cause Anthropic to capture market\n\n2026-12-20 · 7 min read\n\nDeepSeek's low open model prices may be hurting Anthropic's ability to compete, causing Anthropic to lobby for \"frontier\" control of the entire AI market\n\nI use AI for coding and research. I'm sometimes a bit of a penny-pincher, so I want to get the most value for my dollar.\n\nOne of my pet projects is tracking AI inference cost , particularly AI subscriptions.\n\nMany things change between AI models, providers, etc. It's hard to compare them. But you can basically generalize \"X model is close in performance to Y model\", and go from there.\n\nThere's a lot of factors to consider:\n\n\"how much am I spending per token I use\" (often lack clear numbers from providers)\n\n\"strength\" of the models (hard to compare; benchmarks are inaccurate)\n\n\"how many tokens did X model take to solve the problem\" (more tokens = more cost)\n\nIf a model solves the same problem with fewer tokens, it costs less, so it's a better value. But if the price per token is low enough, even lower-performing models are fine.\n\nDeepSeek is way cheaper than Claude\n\nDeepSeek model v4.1 Flash 1214 has a \"strength\" around that of Anthropic's Claude Sonnet 5.5. Nowhere near the strongest AI model, but good enough for general work (especially coding).\n\nThe thing is: the price of DeepSeek is way lower than Sonnet.\n\nAnthropic's Claude Pro $20 monthly subscription provides ~$888/month of API usage .\n\nEstimated $/request: $0.000745\n\nOpenCode Go's $10 monthly subscription provides ~2.9 billion tokens of DeepSeek's model, around $100 worth of API usage.\n\nEstimated $/request: $0.0002103\n\nDeepSeek on OpenCode Go is 3.5x cheaper than Claude.\n\nBut it gets worse. Much worse...\n\nIf you don't use a subscription (there are reasons why you wouldn't; ToS, rate limits, etc), the way you'd use an AI model is paying the API listed price (kinda like MSRP). Normally API prices are >10x more expensive than subscriptions.\n\nBut for this model, unlike almost any other model in the world, the next cheapest DeepSeek provider isn't a subscription plan. It's an API endpoint.\n\nCost per request (approx)\n\nI don't care how much more efficient you think a frontier model is, it's not 50x more efficient.\n\nIn OpenRouter's AI model usage rankings , DeepSeek's models are 3 of the top 5 most used models. The fourth is a free model !\n\nSure, frontier models are still \"the smartest\"... but you don't need Albert Einstein to write a CRUD app . It makes no sense to pay a fortune for the same work.\n\nAnd this isn't just an open models thing. Anthropic's model is 6x more expensive per task than a comparable OpenAI model.\n\nI think Anthropic have known they are going to be more expensive for a long time (since at least 2025). And I don't think they can flip a switch and get cheaper. So they need a new way to compete.\n\nAnthropic's solution? Anti-competition & regulatory capture\n\nIt appears Anthropic are using lobbying and government regulations to capture the market and hold back competitors .\n\nAnthropic will now block AI research on AI pretraining .\n\n\"He said Anthropic is taking these steps voluntarily, but that the company \"would “prefer” that the government pass laws “that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.”\"\n\nOf course, this will only apply to externally published AI models . Anthropic will still allow itself to advance and use its own internal models, for their own uses.\n\nAnthropic continues to call for regulation .\n\n\"Currently, a voluntary review of models exists via a June executive order from the Trump administration, but no federal laws regulate the technology, putting states in a position to fill the gap. In September, California introduced two laws — one on third-party verification of AI systems and another to create a state registry for AI auditors featuring standards for independence, transparency and integrity…"
+  },
+  {
+   "id": "story:51000756",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "published": "2026-12-22T02:10:43Z",
+   "summary": "",
+   "meta": {
+    "points": 607,
+    "comments": 117,
+    "domain": "kimi.ai",
+    "hn": "https://news.ycombinator.com/item?id=51000756",
+    "truncated": true
+   },
+   "content": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work\n\nSince the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use.\n\nToday, we're introducing Kimi K3.2 Flash , our first attempt to build a smaller model with a focus on speed and cost efficiency.\n\nWith 1M context window and native support for image and video inputs , Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks. However, within the Kimi model family, K3.1 Pro is still stronger on more demanding tasks, and a performance gap remains between K3.2 Flash and other frontier models.\n\nKimi K3.2 Flash is available today in Kimi Work , Kimi Code , Kimi.ai , and the Kimi app (the rollout may take up to 12 hours to reach all users). We'll roll out API access and open the model weights in the coming weeks. Also, Kimi K3.2 Flash has been adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890) to fully leverage their compute capacities to generate tokens efficiently without any loss in model quality.\n\nWe evaluated K3.2 Flash across coding, agentic, knowledge and reasoning:\n\nCapability Gains During RL Training\n\nTo examine how model capabilities develop during reinforcement learning, we compared outputs from checkpoints at different stages of training on the same set of tasks.\n\nIn the visual coding example below, three checkpoints were given the same prompt to build an interactive miniature garden in Godot 4, with all visual assets generated programmatically.\n\nAs training progressed, we observed improvements in scene geometry, spatial composition, and material rendering, including more realistic glass refraction and dynamic lighting and particle effects synchronized with game state transitions.\n\nKimi K3.2 Flash will be available through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens . Cached input costs $0.006 per million tokens , 98% less than uncached input:\n\nKimi K3.2 Flash is a good fit for high-volume workloads such as document processing, information extraction, and classification, as well as latency-sensitive applications like real-time assistants and browser use. It also pairs well with K3.1 Pro as a subagent for parallel tasks such as codebase exploration, testing, and verification.\n\nAgentic Coding: K3.1 Pro as Orchestrator and K3.2 Flash as Executors\n\nK3.2 Flash is well suited to parallel execution, with K3.1 Pro handling orchestration and task decomposition. For example, in software engineering, Flash subagents can explore the codebase, implement changes, and run tests in parallel, while Pro focuses on planning and code review.\n\nEveryday Research: Scaling Scientific and Investment Research\n\nK3.2 Flash is well suited to everyday research workflows, from literature review, data cleaning, scientific visualization to financial data extraction and market mapping.\n\nIn scientific research, K3.2 Flash can help researchers quickly review papers, clean datasets, generate publication-quality figures, and format manuscripts for submission; in investment research, K3.2 Flash can extract financial metrics from filings and support startup sourcing and market mapping.\n\nBrowser Use: Automating Repetitive Enterprise Workflows\n\nBrowser use often involves hundreds of sequential interactions, where even small reductions in inference latency can significantly reduce total execution time. K3.2 Flash can automate repetitive browser tasks across a range of enterprise workflows, including finance, legal, and sales operations.\n\nVideo Editing: Automating Storyboarding and Motion Graphics\n\nK3.2 Flash's multimodal understanding and inference speed make it well suited to video editing tasks involving footage analysis, shot planning, and motion graphics. Our marketing team has been experimenting with custom skills to automate parts of video tutorial production.\n\nWe've noticed a few limitations of K3.2 Flash in day-to-day…"
+  },
+  {
+   "id": "story:50999634",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "published": "2026-12-22T00:09:39Z",
+   "summary": "",
+   "meta": {
+    "points": 460,
+    "comments": 72,
+    "domain": "simonwillison.net",
+    "hn": "https://news.ycombinator.com/item?id=50999634",
+    "truncated": true
+   },
+   "content": "Simon Willison’s Weblog\n\nSponsored by: Coder — Build AI governance into your stack in 5 steps. Check out Coder's AI Operating Layer checklist.\n\nClaude 5.6 Sonnet and Opus, provided Anthropic will let them work for you\n\nAnthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They’re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.\n\nThe release is overshadowed by Anthropic’s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish:\n\nStarting with our next Opus model, we’ll block research on LLM pretraining. [...]\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.\n\nThis appears to be all about RSI—Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They’re framing this as a safety issue, but it’s hard not to see this as them pulling up the ladder behind them—ensuring outside researchers can’t use Claude to help them catch up.\n\nThis new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for “MIT + NO CLAUDE” has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already.\n\nGiven the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic’s self-reported benchmarks have them beating the competition, but what are they actually like to use?\n\nTurning SFO into a stomping mech\n\nI was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2).\n\nI ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level:\n\nResearch detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible\n\nHere’s the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video:\n\nIt took “make sure the physics of the animation are credible” very seriously, adding a mode to the animation that illustrates the center of mass.\n\nAI slop video generation\n\nI ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ):\n\nMake the most AI-slop video you possibly can\n\nClaude cranked for 50 minutes and made this (here’s the shared transcript ):\n\nClaude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons:\n\nAstra had access to ChatGPT’s image generation model to create assets; Claude had to generate everything entirely with code.\n\nAstra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back…"
   },
   {
    "id": "story:50999227",
    "type": "story",
    "source": "Hacker News",
-   "title": "Opus 5.6 can't write a tokenizer",
+   "title": "\"I can't give you that tokenizer\"",
    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
    "published": "2026-12-21T23:34:20Z",
    "summary": "",
    "meta": {
-    "points": 329,
-    "comments": 85,
+    "points": 2074,
+    "comments": 597,
     "domain": "claude.ai",
     "hn": "https://news.ycombinator.com/item?id=50999227",
     "truncated": false
@@ -142,41 +534,13 @@
    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the…",
    "meta": {
     "outlet": "The Verge",
-    "domain": "theverge.com",
-    "truncated": true
-   },
-   "content": "Nvidia scandal propels Congress to crack down on chip exports\n\nLegislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.\n\nDec 21, 2026, 11:05 PM UTC\n\nInvestigations deepen around Nvidia and Jensen Huang\n\nis a senior policy reporter at The Verge, covering the intersection of Silicon Valley and Capitol Hill. She spent 5 years covering tech policy at CNBC, writing about antitrust, privacy, and content moderation reform.\n\nCongress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\n\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate’s passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.\n\nCollectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export. The legislation codifies stricter requirements and protective mechanisms to prevent US chips from making their way to foreign adversaries. Nvidia said late last month that it would require neocloud customers outside the US to use a tracking tool to keep tabs on where its products end up.\n\nIt’s not yet clear whether Trump will sign the package, and the White House did not immediately respond to a request for comment, but Congress appears to have the votes to override a veto.\n\nThe export control bills’ passage signals lawmakers’ determination to place stronger enforcement guardrails over the sale of AI chips like those sold by Nvidia. Many lawmakers blame members of the Trump administration for failing to adequately act to prevent advanced US technology from reaching foreign adversaries like China.\n\n“This is just the first step of many we will take against Nvidia…”\n\nThe bills gained momentum after news that Nvidia CEO Jensen Huang had an affair with a Singaporean data center executive suspected by US officials of being linked to chip smuggling and Chinese intelligence, though she has not yet been indicted. The scandal set off a brief period of resignation for Huang, followed by his return to Nvidia and hours of public and private sworn testimony in front of federal lawmakers. Last week, Commerce Secretary Howard Lutnick testified before the Senate Banking Committee, and was rebuked by lawmakers on both sides of the aisle for his suggestion that it was irrelevant that his the agency didn’t put Megaspeed on its official export blacklist until November because Nvidia had already placed it on an internal “no sell” list over a year earlier.\n\nDemocrats, who are set to take control of both chambers of Congress in January, pledged that this wouldn’t be the last action on export controls. “This is just the first step of many we will take against Nvidia, Huang, and anyone else who sells us out by sending our most advanced chips, manufacturing equipment, and other critical technology to China,” incoming Senate Majority Leader Chuck Schumer (D-NY) said in a statement.\n\n“Today, Congress showed we can work together and take a step forward to ensure AI technology is not used against us,” incoming Senate Banking Committee Chair Elizabeth Warren (D-MA) said in a statement. Sen. Andy Kim (D-NJ), a member of the banking committee, wrote on X , “The Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there’s no time to wait.”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nMore in: Investigations deepen around Nvidia and Jensen Huang\n\nTop Democrats warn Nvidia’s Hugging Face deal could consolidate its power.\n\nLauren…"
-  },
-  {
-   "id": "news:1d0b3932261fd5b9",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Why Canada is asking citizens to keep cash on hand",
-   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T23:02:47Z",
-   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:94ac4f93b6039c9c",
-   "type": "news",
-   "source": "BBC World",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T22:52:24Z",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
+    "domain": "theverge.com"
    }
   },
   {
    "id": "news:ff0e1fcae7d9fdef",
    "type": "news",
-   "source": "BBC World",
+   "source": "BBC Tech",
    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-21T22:46:57Z",
@@ -241,19 +605,6 @@
    }
   },
   {
-   "id": "news:5c5e94943768f4c3",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-   "published": "2026-12-21T22:07:32Z",
-   "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:0212fc8afda17c30",
    "type": "news",
    "source": "Guardian Tech",
@@ -264,19 +615,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:c9c8b6b59c0dd40e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-   "published": "2026-12-21T21:55:59Z",
-   "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -312,7 +650,7 @@
    "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
    "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
    "published": "2026-12-21T21:46:02Z",
-   "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+   "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
@@ -345,19 +683,6 @@
    }
   },
   {
-   "id": "news:4a4f741418896b5f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Famine threatens South Sudan as millions face worsening hunger",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-   "published": "2026-12-21T21:41:29Z",
-   "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:28eeadd25a8b855c",
    "type": "news",
    "source": "TechCrunch",
@@ -368,19 +693,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:2621dfe6c8262b20",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-   "published": "2026-12-21T21:37:11Z",
-   "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -436,21 +748,6 @@
    }
   },
   {
-   "id": "story:50997270",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Portugal's largest bank shuts website and app after cyberattack",
-   "url": "https://www.cgd.pt/",
-   "published": "2026-12-21T20:57:27Z",
-   "summary": "",
-   "meta": {
-    "points": 178,
-    "comments": 89,
-    "domain": "cgd.pt",
-    "hn": "https://news.ycombinator.com/item?id=50997270"
-   }
-  },
-  {
    "id": "news:1d1443ad36a5f00f",
    "type": "news",
    "source": "The Verge",
@@ -475,23 +772,6 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "story:50997088",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Don't cancel your subscriptions, open-source your traces",
-   "url": "https://www.jonat.li/writing/share-your-traces",
-   "published": "2026-12-21T20:45:25Z",
-   "summary": "",
-   "meta": {
-    "points": 534,
-    "comments": 127,
-    "domain": "jonat.li",
-    "hn": "https://news.ycombinator.com/item?id=50997088",
-    "truncated": false
-   },
-   "content": "don't cancel your subscriptions, open-source your traces\n\nRecently, many people have been outraged at Anthropic for blocking use of their models to pretrain new LLMs .\n\nA few people have even canceled their Anthropic plans.\n\nHowever, I think the pragmatic move is to keep your subscription and share your coding-agent traces publicly. This reduces the frontier labs' leads much more than canceling a subscription, since it helps close the gap in real-world data between frontier and open modeling labs.\n\nI don't think Anthropic is obligated to allow every use, or even to make its models public at all. However, I do think that putting power over what frontier intelligence can be used for in the hands of a few people is scary. Unlike past consolidations of power in large companies, consolidation of intelligence seems like it will have a much larger impact on our livelihoods.\n\nOne way to prevent this future is to support open-source LLM development as much as possible. I started commontraces , a place to upload your traces under a CC0 license, as a tiny step towards that goal."
   },
   {
    "id": "news:98341bb973eb981c",
@@ -542,10 +822,8 @@
    "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
    "meta": {
     "outlet": "Wired",
-    "domain": "wired.com",
-    "truncated": false
-   },
-   "content": "Techy gizmos make great stocking stuffers or Secret Santa gifts for friends, family, or coworkers. In fact, we've collected them in our comprehensive list of the Best 40 Techy Gifts under $100 —that should give you plenty to parse through for impulse buys and stocking stuffers.\n\nBut this list is not that. These are the big tech products that really got us amped up—many of which launched this year. They're more expensive than what you'd buy for an acquaintance, but if you're looking for a big reaction on Christmas morning from your kids, spouse, or significant other, one of these should do the trick.\n\nUpdated December 2026: I've added the Dell XPS 13 and Kindle Aluminum, as well as updated prices as needed.\n\nPhotograph: Boutayna Chokrane\n\nOura has a lock on the world of smart rings , and we've been loving the latest model, which came out this July. Because the Ring 5 is smaller and more comfortable than before, WIRED reviewer Boutayna Chokrane says she often forgets she's even wearing it. That's crucial for something you're supposed to wear at all times, including while sleeping or during workouts. It's billed as a “proactive” health and fitness platform, giving you data on everything from sleep patterns to predictive blood pressure signals. It's likely not worth upgrading from the previous version, but for the fitness and health nut in your life who doesn't own one yet, the Oura Ring 5 is the best smart ring you can buy.\n\nFor Tech-Friendly Families\n\nPhotograph: Nena Farrell\n\nSkylight (With Plus Plan)\n\nWe already have smart speakers. We have iPads. We have digital photo frames (or, at least, your parents do). So, a dedicated device that serves merely as a digital calendar might seem superfluous. Maybe it is, but reviewer Nena Farrell absolutely swears by them. As someone with a busy family who struggles to sync our calendars, I get the appeal: a calendar on a larger screen in your kitchen or living room, visible to everyone who walks by, certainly sounds convenient. It's not just a list of events, either. It also has a meals page to plan and organize family dinners, plus tasks to keep everyone on top of chores. And this latest 15-inch model, the Skylight Calendar 2 , is the best so far.\n\nAn Affordable Laptop\n\nPhotograph: Luke Larsen"
+    "domain": "wired.com"
+   }
   },
   {
    "id": "news:b0e7b232a28ff2cf",
@@ -583,13 +861,13 @@
    "published": "2026-12-21T19:52:37Z",
    "summary": "",
    "meta": {
-    "points": 348,
-    "comments": 40,
+    "points": 750,
+    "comments": 249,
     "domain": "commontraces.org",
     "hn": "https://news.ycombinator.com/item?id=50996047",
     "truncated": false
    },
-   "content": "Contribute your agent logs to accelerate open-source LLM development.\n\ncommontraces is a crowdsourced collection of real coding agent traces. Contributors upload their agent traces under CC0 (public domain), after which any person or organization can download and use them for free.\n\nCurrent closed-source AI labs see an enormous number of real sessions through their own products, and can mine them for training data. The open-source community and the open-weight labs have almost none of these real sessions. The goal of commontraces is to give everyone access to that data to accelerate open-source LLM research.\n\nPrivacy. Our upload CLI redacts keys and personal details locally, on your device. You can also flag sessions that shouldn't be uploaded at all using your own coding agent. You don't need an email to start contributing, and you can publish anonymously, in which case we don't store who the author was at all.\n\nThe FAQ has more on how we protect your privacy. commontraces is fully open-source .\n\nContribute your own traces\n\nMake an account . No email needed.\n\nInstall the cli and log in\n\ncurl -fsSL https://commontraces.org/install.sh | sh\n\nuv tool install commontraces && commontraces login\n\nirm https://commontraces.org/install.ps1 | iex\n\nYou can ask your agent by pasting this into Claude Code, Codex, Pi, or any other:\n\nHelp me share my coding-agent sessions on commontraces.org, using the installed commontraces CLI. Read commontraces.org/skill.md first. Suggest which sessions to share, and wait for my answer before you clean or upload anything.\n\nOr upload manually by running the TUI\n\nwhere you can pick the sessions you want to contribute. Each session you select is redacted on your machine. After you review and publish, the trace will be in the public domain.\n\nLatest contributions (27 minutes ago)\n\nFollow-up review of a rule that attributes anonymous 18th-century music by comparing opening bars codex · gpt-6.2-astra · 31 steps · worked\n\n27 minutes ago | 0 feedback\n\nReview a pull request of seven medieval liturgical fragment identifications for claims beyond the evidence codex · gpt-6.2-astra · 49 steps · worked\n\n37 minutes ago | 0 feedback\n\n# AGENTS.md instructions for /home/[USER_1]/Projects/FoxTerminal codex · gpt-6.3-astra · 145 steps\n\n2 hours ago | 0 feedback\n\n# AGENTS.md instructions for /home/[USER_1]/Projects/FoxTerminal codex · codex-auto-review · 19 steps\n\n2 hours ago | 0 feedback\n\ncan you create a small app on my macos to connect to my casio ps x1100 codex · 154 steps\n\n2 hours ago | 0 feedback"
+   "content": "Contribute your agent logs to accelerate open-source LLM development.\n\ncommontraces is a crowdsourced collection of real coding agent traces. Contributors upload their agent traces under CC0 (public domain), after which any person or organization can download and use them for free.\n\nCurrent closed-source AI labs see an enormous number of real sessions through their own products, and can mine them for training data. The open-source community and the open-weight labs have almost none of these real sessions. The goal of commontraces is to give everyone access to that data to accelerate open-source LLM research.\n\nPrivacy. Our upload CLI redacts keys and personal details locally, on your device. You can also flag sessions that shouldn't be uploaded at all using your own coding agent. You don't need an email to start contributing, and you can publish anonymously, in which case we don't store who the author was at all.\n\nThe FAQ has more on how we protect your privacy. commontraces is fully open-source .\n\nContribute your own traces\n\nMake an account . No email needed.\n\nInstall the cli and log in\n\ncurl -fsSL https://commontraces.org/install.sh | sh\n\nuv tool install commontraces && commontraces login\n\nirm https://commontraces.org/install.ps1 | iex\n\nYou can ask your agent by pasting this into Claude Code, Codex, Pi, or any other:\n\nHelp me share my coding-agent sessions on commontraces.org, using the installed commontraces CLI. Read commontraces.org/skill.md first. Suggest which sessions to share, and wait for my answer before you clean or upload anything.\n\nOr upload manually by running the TUI\n\nwhere you can pick the sessions you want to contribute. Each session you select is redacted on your machine. After you review and publish, the trace will be in the public domain.\n\nLatest contributions (1 hour ago)\n\nExplain STM32 timer interrupt configuration copilot-cli · gpt-6-luna · 4 steps · worked\n\n1 hour ago | 0 feedback\n\nExplain C header guards copilot-cli · gpt-6-luna · 6 steps · worked\n\n1 hour ago | 0 feedback\n\nDebug STM32 UART4 echo behavior copilot-cli · gpt-6-luna · 19 steps · partly\n\n1 hour ago | 0 feedback\n\nDiagnose STM32 IMU I2C build and link errors copilot-cli · gpt-6-luna · 72 steps · failed\n\n1 hour ago | 0 feedback\n\n# Task: replace openrouter-discounter with the Rust model-updater, push, make claude-code · claude-opus-5-5 · 34 steps\n\n2 hours ago | 0 feedback"
   },
   {
    "id": "story:50995718",
@@ -600,8 +878,8 @@
    "published": "2026-12-21T19:36:02Z",
    "summary": "",
    "meta": {
-    "points": 919,
-    "comments": 1088,
+    "points": 1181,
+    "comments": 1279,
     "domain": "anthropic.com",
     "hn": "https://news.ycombinator.com/item?id=50995718",
     "truncated": true
@@ -648,23 +926,6 @@
    }
   },
   {
-   "id": "story:50995231",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-   "published": "2026-12-21T19:10:16Z",
-   "summary": "",
-   "meta": {
-    "points": 99,
-    "comments": 66,
-    "domain": "frontiermodelforum.org",
-    "hn": "https://news.ycombinator.com/item?id=50995231",
-    "truncated": false
-   },
-   "content": "Announcement: NVIDIA and SpaceXSI join the Frontier Model Forum\n\nFrontier Model Forum\n\nThe Frontier Model Forum (FMF) is pleased to welcome NVIDIA and SpaceXSI as its newest members. As frontier AI systems grow more capable, it is critical that firms across the industry help foster a consistent and coherent approach to safety, so that safeguards keep pace with capabilities and the most significant risks are identified and managed effectively across the entire AI ecosystem.\n\nNVIDIA and SpaceXSI join existing members Amazon, Anthropic, Google, Meta, Microsoft and OpenAI. With deep experience developing and deploying highly capable models and a full-stack view of how these systems and agents are built and run, they will strengthen the FMF’s work to identify risks early, understand how safeguards hold up across the model’s life cycle and the agent stack, and develop best practices that apply across organizations.\n\nChris Meserole, Executive Director of the Frontier Model Forum said: “ We are pleased to welcome NVIDIA and SpaceXSI as members of the FMF, joining with frontier firms from across the industry to help shape a consistent approach to safety. Their participation will strengthen and enrich our work .”\n\nJustin Boitano, Vice President, Enterprise at NVIDIA said: “ Transparency and open collaboration are key to making models accessible and safe for all. As a member of the Frontier Model Forum, NVIDIA will contribute to strengthening safeguards for models as well as the broader software stack needed to run agents securely. ”\n\nMike Nicolls, President at SpaceXSI, said: “ Building superintelligence safely requires strong engineering and meaningful standards that hold up across both models and the systems that run them. We look forward to working with the Frontier Model Forum and its members to identify risks early and strengthen safeguards across the industry .”\n\nThe FMF is a nonprofit industry-safety body dedicated to developing best practices and standards for managing the risks of frontier AI systems. Our work focuses on significant risks to public safety and security, including chemical, biological, radiological, and nuclear (CBRN) threats and advanced cyber threats. To support this work, the FMF facilitates information sharing on vulnerabilities, threats and capabilities of concern unique to frontier AI, and advances the science of AI safety through targeted grants and shared resources.\n\nWe work directly with technical safety and security experts across our member firms, capturing insights that are not often shared within industry and turning them into shared learnings that benefit the wider AI ecosystem. Grounding best practices in rigorous science remains central to that effort, and we look forward to the expertise and perspectives NVIDIA and SpaceXSI bring.\n\nAnnouncement: NVIDIA and SpaceXSI join the Frontier Model Forum\n\nFrontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments\n\nIntroducing the FMF Jailbreak Rating Framework for Frontier Cyber Threats"
-  },
-  {
    "id": "news:3387293c62beefb5",
    "type": "news",
    "source": "Ars Technica",
@@ -691,16 +952,199 @@
    }
   },
   {
-   "id": "news:870d6b5a5770cff7",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
-   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T18:58:37Z",
-   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+   "id": "paper:2612.35528",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+   "url": "https://arxiv.org/abs/2612.35528v1",
+   "published": "2026-12-21T18:59:59Z",
+   "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map…",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
+    "authors": "Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35528v1",
+    "arxiv": "2612.35528v1"
+   }
+  },
+  {
+   "id": "paper:2612.35527",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+   "url": "https://arxiv.org/abs/2612.35527v1",
+   "published": "2026-12-21T18:59:57Z",
+   "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile, adjacent queries select largely overlapping tokens, and retrieving every other step matches per-step top-1 predictions on 99.4% of decoding steps. We introduce StrideKV, which retrieves KV entries once every s steps on a fixed schedule shared across the batch. Retrieval steps select entries using…",
+   "meta": {
+    "authors": "Bin Xiao, Yuanhao Guo, Li Yuan, Yonghong Tian, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35527v1",
+    "arxiv": "2612.35527v1"
+   }
+  },
+  {
+   "id": "paper:2612.35519",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+   "url": "https://arxiv.org/abs/2612.35519v1",
+   "published": "2026-12-21T18:59:27Z",
+   "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to accelerate decoding. To support incremental refinement across loops while keeping cross-loop transitions lightweight for decoding acceleration, we propose Cross-Loop Residual (CLR) updates, which extend standard pre-norm residuals across loops via an identity residual stream. We complement CLR with a Stochastic Loop Training strategy that distributes supervision across all loop depths within…",
+   "meta": {
+    "authors": "Jingbo Zhou, Huan Ma, Xinjiang Lu, Yihao Lv, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35519v1",
+    "arxiv": "2612.35519v1"
+   }
+  },
+  {
+   "id": "paper:2612.35509",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Signals and Limits of Black-Box Text Watermark Detection",
+   "url": "https://arxiv.org/abs/2612.35509v1",
+   "published": "2026-12-21T18:58:36Z",
+   "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such as \"I ate 1111 ___.\" A watermark that biases the next token using recent context can make the same digits favor the same fruit across verbs. SRI measures this agreement relative to variation across verbs. We show that the resulting threshold can conceal a watermark even with unlimited repetitions. On Qwen3-4B, SynthID changed fruit probabilities but fell below the threshold for 12 of 20 key mixtures. On Gemma 2-2B, intrinsic prefix preferences produced three false positives in twelve unwatermarked tests. We then applied SRI to Gemini and Claude. At temperature one, Gemini 3.1 Flash-Lite tested positive for runs of three to nine identical digits and negative for shorter and longer runs. Twelve mixed digits still yielded a positive test, consistent with a watermark that skips repeated contexts. We reproduced the result for four repeated digits five…",
+   "meta": {
+    "authors": "Haonan Huang",
+    "pdf": "https://arxiv.org/pdf/2612.35509v1",
+    "arxiv": "2612.35509v1"
+   }
+  },
+  {
+   "id": "paper:2612.35488",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+   "url": "https://arxiv.org/abs/2612.35488v1",
+   "published": "2026-12-21T18:53:11Z",
+   "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2) Cross-stage co-optimization. Building the tool in a single codebase allows the agent to jointly optimize placement and routing for each design. (3) Recursive self-improvement and transfer. Across five public designs, the agent continually refines a shared scaffold comprising the tool codebase and a playbook of engineering skills. On an unseen design, the agent uses this scaffold to beat the…",
+   "meta": {
+    "authors": "Ming Chen, Chengrui Gao, Rong-Xi Tan, Peng Xie, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35488v1",
+    "arxiv": "2612.35488v1"
+   }
+  },
+  {
+   "id": "paper:2612.35479",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+   "url": "https://arxiv.org/abs/2612.35479v1",
+   "published": "2026-12-21T18:50:39Z",
+   "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repairs the solver rewrites its own weights to produce the next generation. We instantiate all three roles with Qwen3.8-27B. Over three generations, mean repair scores on MATH-Hard and BBH rise by 56.8% on the selection panel and by 8.3% with fresh sampling seeds, while the editor's own thinking-mode accuracy changes by at most 0.5 percentage points. An editor evolved solely on small control networks transfers to an unseen control environment and, more surprisingly, to mathematics. Its edit raises a 9B solver's accuracy on 490 held-out math problems by 2.24 percentage points, compared with 0.82 for…",
+   "meta": {
+    "authors": "Shenxi Wu, Zihe Ji, Xuansheng Wu, Guanting Dong, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35479v1",
+    "arxiv": "2612.35479v1"
+   }
+  },
+  {
+   "id": "paper:2612.35473",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+   "url": "https://arxiv.org/abs/2612.35473v1",
+   "published": "2026-12-21T18:49:04Z",
+   "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative sentiments towards other agents. Our results highlight role framing and model choice as consequential design decisions in LLM-based social simulation and emphasize that only outcome-oriented metrics, such as performance, can mask agents' behavior.",
+   "meta": {
+    "authors": "Yanru Jiang, Jay Patel",
+    "pdf": "https://arxiv.org/pdf/2612.35473v1",
+    "arxiv": "2612.35473v1"
+   }
+  },
+  {
+   "id": "paper:2612.35465",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+   "url": "https://arxiv.org/abs/2612.35465v1",
+   "published": "2026-12-21T18:47:52Z",
+   "summary": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice is based on a collection of technical constructions that provide enough security. For example, while it is imperative to base hash-based signature schemes on well-analyzed hash primitives (such as SHA-256), the security offered by such primitives vastly exceeds the security needs for the application considered: to authenticate and authorize a token transfer. Using a structure in which hash outputs are truncated to a length corresponding to a security parameter, and where public keys are only disclosed at the time of a transfer, we obtain a signature that meets the security needs to protect against forgery for a duration that conservatively exceeds the time between a signature being submitted to the mempool of a blockchain until the slowest plausible network having logged it. Furthermore, if each key pair is only used for one transaction, a practice advocated in the original Bitcoin white paper, additional…",
+   "meta": {
+    "authors": "Markus Jakobsson, Chanathip Namprempre, Keir Finlow-Bates",
+    "pdf": "https://arxiv.org/pdf/2612.35465v1",
+    "arxiv": "2612.35465v1"
+   }
+  },
+  {
+   "id": "paper:2612.35462",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.35462v1",
+   "published": "2026-12-21T18:46:13Z",
+   "summary": "When the answer may use only $T$ visual tokens, a label-free gradient on a finer view that the answer never sees places those tokens better than uniform resize and better than relative attention. The model answers from two images: a low-resolution view of the whole image ($T/2$ tokens) and one square crop ($T/2$). The 1024-token view used to build the map is discarded. Choice log-odds $|e \\cdot \\partial J/\\partial e|$ and next-token entropy $\\|\\partial H/\\partial e\\|$ tie. On held-out V* ($n=95$) with Qwen2.5-VL-7B, choice log-odds reaches 76.8% at $T=256$, against 44.2% for uniform resize and 63.2% for relative attention on the same discarded view (21 items to 8, $p=0.024$). The entropy gradient reaches 73.7% and does not separate (6/9, $p=0.607$). The same placement gap appears on the single-object questions of HR-Bench 8K. On Qwen3-VL-8B, attention on the finer view stays at the uniform accuracy, and the gradient rises above it. Both fine maps cost 53.3 analytic TFLOP at $T=256$, against 5.3 for uniform resize. The method does not help when the image already fits in $T$, and on POPE at $T=1024$ every crop, including a random crop and a center crop, drops about four points.",
+   "meta": {
+    "authors": "Roy Abel, Shimon Ullman",
+    "pdf": "https://arxiv.org/pdf/2612.35462v1",
+    "arxiv": "2612.35462v1"
+   }
+  },
+  {
+   "id": "paper:2612.35459",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
+   "url": "https://arxiv.org/abs/2612.35459v1",
+   "published": "2026-12-21T18:45:44Z",
+   "summary": "Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late. We link 1,862 amendment units from 130 Federal Law Gazette (German: Bundesgesetzblatt) documents to changes across 149 dated LotI snapshot pairs of four statutes (June 2019 to July 2025). Among 1,776 units effective on or after publication, LotI still showed old text after the effective date for at least 32.5% (Income Tax Act 52.5%, Criminal Code 26.5%, Commercial Code 9.0%, Civil Code 6.1%). Because automatic consolidation is not yet error-free, we target selective automation: our staged large language model (LLM) pipeline records the failing stage of 350 unapplied units for manual completion and applies 1,512 (81.2%), matching the later snapshot exactly for 1,050 (56.4%), versus 37.2% for direct editing with the same LLM without planning or verification and 16.0% for rules only. Of 462 mismatches, 183 missed provisions or changed extra ones, 35 changed the right ones in the wrong way, and 244 differed in text. Two legally trained authors accepted the pipeline's text in all 196…",
+   "meta": {
+    "authors": "Max Prior, Felix Fricke, Niklas Wais, Julius Vernie, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35459v1",
+    "arxiv": "2612.35459v1"
+   }
+  },
+  {
+   "id": "paper:2612.35455",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
+   "url": "https://arxiv.org/abs/2612.35455v1",
+   "published": "2026-12-21T18:45:23Z",
+   "summary": "A learning goal states what pupils should know and be able to do, on the assumption that the work is the pupil's own. Generative artificial intelligence (AI) weakens this assumption, because a summary, explanation, calculation, or draft can now be supplied for almost any school task. This article argues that a learning goal should therefore state the intellectual work that pupils must undertake themselves, the knowledge and evidence on which that work depends, and the support available to them. Developing the capacity for justified judgment is a central aim across the curriculum, grounded in understanding and exercised in reasoning and in constructing and refining a response. A conceptual curriculum framework for ages 6-13 is proposed, informed by a purposive synthesis of developmental and classroom studies. It comprises five core literacies (i.e., language and communication, quantitative and data reasoning, scientific inquiry and explanation, information and technology use, and social, ethical, and civic judgment), three cognitive processes, and four age bands. A literacy is defined by a recurring question and its own standard of evidence, which places the framework between…",
+   "meta": {
+    "authors": "Jinsong Chen, Yifan Deng, Xingyu Chen",
+    "pdf": "https://arxiv.org/pdf/2612.35455v1",
+    "arxiv": "2612.35455v1"
+   }
+  },
+  {
+   "id": "paper:2612.35454",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Martel: A Persistent 3D World Generator",
+   "url": "https://arxiv.org/abs/2612.35454v1",
+   "published": "2026-12-21T18:45:22Z",
+   "summary": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into an explicit, persistent 3D world. Starting from Atlas, an autoregressive diffusion model trained to generate posed images, we extend the same generative framework to directly model 3D geometry and appearance. A central challenge in scaling native 3D generation is the scarcity of 3D training data. We address this limitation by bringing both 3D assets and RGB-D captures into a common volumetric representation, granting us access to a larger training set than with explicit 3D assets alone. Martel generates worlds hierarchically by first laying out their large-scale structure and then filling in fine-scale detail. From a single image, we demonstrate the generation of scenes spanning 80 m blocks, represented as 3D Gaussians or meshes with physically based rendering (PBR) materials. We also demonstrate layout block tiling allowing us to extend our generations indefinitely. We further demonstrate how these worlds…",
+   "meta": {
+    "authors": "Martel Team, Zixuan Huang, Shreya Sharma, Mandy Xia, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35454v1",
+    "arxiv": "2612.35454v1"
+   }
+  },
+  {
+   "id": "paper:2612.35449",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+   "url": "https://arxiv.org/abs/2612.35449v1",
+   "published": "2026-12-21T18:44:21Z",
+   "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous…",
+   "meta": {
+    "authors": "Sharpa, :, Shuai Chen, Yiming Chen, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35449v1",
+    "arxiv": "2612.35449v1"
+   }
+  },
+  {
+   "id": "paper:2612.35444",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
+   "url": "https://arxiv.org/abs/2612.35444v1",
+   "published": "2026-12-21T18:41:35Z",
+   "summary": "Planning with a learned world model has become a common way for robots to act: the planner imagines the outcomes of many candidate plans and executes the one with the best imagined score, called the leader. However, imagination is imperfect, and near contact a small imagination error can make the leader fail when executed. A slower but more accurate checker, such as a simulator, a digital twin or a larger world model, can expose such failures, yet its cost allows only a few checks per decision. The planner must therefore decide which candidates to check before knowing which of them can improve on the leader. Existing allocation rules check the candidates that the world model ranks highest, re-imagine them, or rerank them using the world model's own outputs. All of these share the world model's error, and a check can change the decision only where the checked candidate errs differently from the leader. To address this gap, we introduce YODO (You Only Dream Once), a training-free check-allocation algorithm that imagines every candidate once, checks the leader, and gives the remaining checks to candidates from other sources, such as scripts, policies or other planners, whose…",
+   "meta": {
+    "authors": "Bo Yan, Qi Zhang, Ziwen Kan, Zhen Tan, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35444v1",
+    "arxiv": "2612.35444v1"
    }
   },
   {
@@ -717,21 +1161,32 @@
    }
   },
   {
-   "id": "story:50994499",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-   "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-   "published": "2026-12-21T18:23:27Z",
-   "summary": "",
+   "id": "paper:2612.35428",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Intellect-4",
+   "url": "https://arxiv.org/abs/2612.35428v1",
+   "published": "2026-12-21T18:33:03Z",
+   "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding…",
    "meta": {
-    "points": 96,
-    "comments": 37,
-    "domain": "theguardian.com",
-    "hn": "https://news.ycombinator.com/item?id=50994499",
-    "truncated": true
-   },
-   "content": "Lost John le Carré novella featuring George Smiley ‘at his most subtle’ discovered in Oxford\n\nThe End of the Line, written in 1968, was found by an academic researching a forgotten TV play and will be published next year\n\nAn unpublished George Smiley novella by John le Carré has been found in the author’s archive at the University of Oxford’s Bodleian Libraries, almost 60 years after he wrote it.\n\nThe End of the Line is a complete, polished manuscript dated 3 October 1968. The academic Joseph Oldham found it by chance while researching television adaptations of Le Carré’s work. Penguin Random House will publish it in the UK and US on 19 October 2027, which would have been Le Carré’s 96th birthday.\n\nOldham was looking for materials about Le Carré’s first television play, a little-known 1970 episode of ITV’s Armchair Theatre, also titled The End of the Line. Among the script pages was the novella, with Smiley, Le Carré’s most famous creation, at its centre.\n\n“Sifting through a pile of documents while researching the TV adaptation of The End of the Line, I was astonished to find an original version of a novella written in 1968 and featuring the character of George Smiley,” Oldham said. “Smiley has always been something of an inspiration in my work, and so it was incredibly exciting to realise that I’d uncovered one of the great spymaster’s lost cases.”\n\nLe Carré wrote the novella, which sees Smiley as an interrogator and follows the same storyline as the television play, between The Looking Glass War (1965) and Tinker Tailor Soldier Spy (1974), in which Smiley hunts a Soviet mole inside “the Circus”.\n\nThe mild-mannered, bespectacled spymaster – often viewed as the antithesis to James Bond – first appeared in le Carré’s 1961 debut, Call for the Dead, and went on to feature in nine of his novels. Mick Herron, author of the Slough House spy novels, wrote that Smiley is to the spy thriller “what Holmes is to the detective story, except (whisper this) altogether more credible”.\n\nNick Harkaway, Le Carré’s son, published his second Smiley novel, The Taper Man, last month. He says of the novella: “It’s got the lot – seduction, betrayal, madness and detection, Smiley in his most self-effacing, most devious, most subtle mode, drawing out the shape of the truth with a word here, an implication there, giving a masterclass in Circus interrogation.”\n\nFor readers following how Smiley developed after his debut in Call for the Dead, Harkaway added, it offers “a rare vision of the perfect reasoner of the Circus after his creation but before we arrive at his fullest expression in Tinker Tailor Soldier Spy”.\n\nJonny Geller, chief executive of the Curtis Brown Group and Le Carré’s agent for many years, said the find came as a shock. “We knew that The End of the Line had been a TV play, but to find that it was originally conceived of as a novella and with Smiley in the lead role was extraordinary.”\n\nHarriet Bourton, publishing director at Viking, called the book “a literary gift”. “It is rare to uncover a manuscript after an author’s death; rarer still to find one from such a formative moment in their career,” she said.\n\nLe Carré was born David Cornwell in Poole, Dorset, in 1931, and worked for MI5 and MI6 before he wrote full-time. He died in December 2020, aged 89. His 26 novels include The Spy Who Came in from the Cold, The Constant Gardener and The Night Manager, and they have sold more than 50m copies worldwide. More than 20 film and television productions have been made from his work.\n\nThe Bodleian holds Le Carré’s archive permanently. It runs to more than 1,200 boxes of material covering his life and career. The library put them on public display for the first time in an exhibition, John le Carré: Tradecraft, which closed in April.\n\nInterest in his writing shows no sign of fading. A second series of the BBC’s The Night Manager came out in January. Legacy of Spies, a forthcoming series for the BBC and MGM+, stars Matthew Macfadyen as Smiley and…"
+    "authors": "Prime Intellect Team, Konstantin Ntounas, Mika Senghaas, Daniel Auras, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.35428v1",
+    "arxiv": "2612.35428v1"
+   }
+  },
+  {
+   "id": "paper:2612.35420",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+   "url": "https://arxiv.org/abs/2612.35420v1",
+   "published": "2026-12-21T18:29:26Z",
+   "summary": "An LLM-wiki is a set of cross-referenced topic pages an LLM agent compiles from documents. We tested whether retrieving from an LLM-wiki improves answer quality and lowers query cost. We measured answer quality as claim recall, the fraction of reference facts present in an answer. We attributed each missing fact to its first failing stage among sources, compilation, retrieval, and answer generation. We built wikis from 150 to 600 EnterpriseRAG-Bench documents with Claude Sonnet 4.6 and Qwen3-32B. A file-browsing agent answered 100 single-hop questions from each wiki and its raw sources. Claim recall showed no systematic wiki advantage across corpus sizes. Only two of eight comparisons were significant, and they pointed in opposite directions. Claude Sonnet 4.6 had higher recall on raw sources at 600 documents and Qwen3-32B on the wiki at 150. Qwen3-32B compilation loss grew as inputs exceeded our 16K-token input budget. On multi-hop questions, recall did not differ significantly between wiki and raw sources. Wiki retrieval used about half the query tokens of raw retrieval. However, the one-time cost of compiling the wiki grew superlinearly with corpus size. The attribution method…",
+   "meta": {
+    "authors": "Callin M. Switzer, Juan Pablo De la Cruz Weinstein",
+    "pdf": "https://arxiv.org/pdf/2612.35420v1",
+    "arxiv": "2612.35420v1"
+   }
   },
   {
    "id": "news:26f65af84593b239",
@@ -799,23 +1254,6 @@
    }
   },
   {
-   "id": "story:50994007",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Google Antigravity on Android and iOS",
-   "url": "https://antigravity.google/blog/antigravity-mobile/",
-   "published": "2026-12-21T17:48:14Z",
-   "summary": "",
-   "meta": {
-    "points": 348,
-    "comments": 119,
-    "domain": "antigravity.google",
-    "hn": "https://news.ycombinator.com/item?id=50994007",
-    "truncated": true
-   },
-   "content": "Introducing Google Antigravity on Android and iOS - Blog blog Blog Blog Introducing Google Antigravity on Android and iOS - Blog\n\nIntroducing Google Antigravity on Android and iOS\n\nThe Antigravity Team\n\n· Dec 21, 2026 · 2 min read\n\nShare on X Share on Bluesky Share on LinkedIn\n\nGoogle Antigravity is now available as a native mobile app on Android and iOS.\n\nGoogle Antigravity is mission control for managing agents: build locally or remotely, watch live progress, and guide agents in real time on mobile devices. Designed around calm visibility, quick one-handed decisions, and comfortable review, the mobile app makes it possible to step away from a desk and stay in control.\n\nBecause projects can live on a local machine or remotely, the goal is a single, connected experience across both. One switcher at the top of the Home page brings paired machines and remote environments into one place, making it clear where a task is running.\n\nWith remote agents , no laptop is required. Kick off tasks in isolated, Google-managed environments, watch live app and browser previews inside the app, and keep building even with the computer closed. With our Google Cloud: Antigravity Apps plugin (available on eligible personal plans), you can deploy, manage, and scale straight from Antigravity. The plugin marketplace also lets agents work across apps like Gmail, Google Docs, Sheets, Slides, and more.\n\nWith remote control , heavier builds stay on a workstation while remaining steerable from a phone. Pair the mobile app with the Antigravity desktop app or Antigravity CLI on macOS, Windows, or Linux over an encrypted connection.\n\nSwitch in one tap between a unified All devices view, Remote Agents, and paired Remote Control machines on iOS and Android.\n\nMission control for every run\n\nThe mobile app opens directly to a unified dashboard with pinned threads at the top and clear statuses showing what needs input, what is running, and what finished in the background. Background tasks take a backseat while work waiting on a decision stays upfront.\n\nPaused runs can be unblocked in seconds. Native push notifications trigger only when an agent is blocked or finished, even while the device is locked. Open any run to follow step-by-step updates, answer clarifying questions, send mid-task follow-ups, and approve key actions with one hand.\n\nFilter the unified dashboard to runs waiting in Needs you, jump straight into a paused thread, and approve actions or answer clarifying questions with one hand.\n\nBuilt for developers\n\nEvery agent run stays inspectable from start to finish, with the visibility and safeguards needed to review and approve changes with confidence. Connect GitHub repositories to remote agents to kick off coding tasks across existing projects, follow progress through scannable checklists instead of raw logs, and open plans and documents in full screen to highlight passages and leave inline comments.\n\nInspect clean, syntax-highlighted line-by-line code diffs, file edits, and test results, and approve or deny terminal commands across both desktop and remote sessions.\n\nStep into syntax-highlighted Review Changes code diffs, highlight passages on a plan to leave inline comments, and approve pre-push checks across Android and iOS.\n\nNative to Android and iOS\n\nThe mobile app delivers a focused one-handed layout for quick check-ins, with native system notifications that jump straight into a thread the moment input is needed. On larger screens, including open foldables and iPad, the layout expands into a side-by-side workspace to review, steer, and track parallel runs without losing your place, keeping conversations alongside an active thread or opening a plan, file, or code diff right next to the chat.\n\nOn Android, expand from a one-handed view on Pixel 11 Pro into a side-by-side workspace on an open Pixel 11 Pro Fold, keeping a syntax-highlighted code diff right next to the active thread.\n\nOn iOS and iPadOS, scale automatically from one-handed check-ins on…"
-  },
-  {
    "id": "news:8f47520dc9a151f9",
    "type": "news",
    "source": "TechCrunch",
@@ -826,6 +1264,19 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:1c2f055f512ebc35",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T17:38:19Z",
+   "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
    }
   },
   {
@@ -840,23 +1291,6 @@
     "outlet": "The Verge",
     "domain": "theverge.com"
    }
-  },
-  {
-   "id": "story:50993391",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Pi Roam",
-   "url": "https://pi.dev/roam",
-   "published": "2026-12-21T17:05:56Z",
-   "summary": "",
-   "meta": {
-    "points": 671,
-    "comments": 196,
-    "domain": "pi.dev",
-    "hn": "https://news.ycombinator.com/item?id=50993391",
-    "truncated": false
-   },
-   "content": "Craft anything, with anyone, anywhere\n\nPi Roam is a shared space to craft software around the way you work, live and play. It can be a coding agent tuned to your workflow, an agentic email and calendar workstation you share with your partner or a computer game you build with your kids.\n\nOpen it on your laptop, your phone or any device with a browser, and pick up where you left off.\n\n$ curl -fsSL https://pi.dev/roam/install.sh | sh\n\nDownload for macOS See all downloads →\n\nPi Roam takes the malleability of the Pi CLI out of the terminal and into your desktop and browser.\n\nIt ships with a coding app that's as efficient and malleable as you'd expect from Pi. But Pi Roam goes beyond coding. You can craft any agentic app you want, from a shared calendar to a game for your kids.\n\nMultiplayer agentic apps need an agent harness, shared state and permissions, and all three are hard to build well. Pi Roam provides robust primitives so that whatever you build is solid from the start.\n\nShare Pi Roam with anyone, and work in it together. Your team can join your design session, your partner joins a scheduling app, or your kids can join a collaborative game.\n\nEach person can see a custom view of what you have built, with specific roles, from Viewers to Admins. Everyone can do what you allow, and nothing more, letting you build together securely.\n\nRun Pi Roam as a desktop app, or as a server on a machine that's always on. Reach the server from a browser on your laptop, your phone or any other device connected to the internet.\n\nUse your own tunneling solution, or let Roaming on Radius handle the connection.\n\nShape Pi Roam with us\n\nPi Roam is an alpha. Its foundations are solid, but expect changes as we continue to evolve the experience.\n\nWe're sharing it early to get it into the hands of the Pi community, so you can help shape it into something useful to you. Try it, craft something and tell us what works and what doesn't.\n\nJoin #pi-roam on Discord →\n\nRoaming on Radius extends Pi Roam. It makes reaching your Pi from your other devices and sharing it with other people seamless.\n\nRadius is an optional paid service from Earendil that makes all of this smoother. If you bring your own infrastructure, Pi Roam works without it.\n\nSee how Roaming works →\n\nDownload for macOS Read the Pi Roam setup guide →"
   },
   {
    "id": "news:bf6d19fc8869745a",
@@ -911,6 +1345,20 @@
    }
   },
   {
+   "id": "paper:2612.35142",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and Evaluative Reporting in Multi-Agent Incident Forensics",
+   "url": "https://arxiv.org/abs/2612.35142v1",
+   "published": "2026-12-21T16:29:59Z",
+   "summary": "Autonomous multi-agent systems built on large language models delegate tasks, spawn subordinate agents, exchange intermediate claims and propagate compromised states. After an incident, the surviving records may be incomplete, mutually dependent, false, or cryptographically intact without preserving the causal origin of the event. We ask a question that precedes any attribution algorithm: when can the surviving evidence distinguish competing causal histories, and how should a forensic scientist report the result when it cannot? We separate the latent causal history from the processes that generate and derive evidence, treat integrity, provenance, semantic validity and causal identifiability as distinct properties, and distinguish the agent that executed an action, the agent that initiated the causal chain and the party responsible for the system. We define observational equivalence and the resulting candidate set of origins, and show that records derived from a common source add no evidential weight, so likelihood ratios must not be multiplied across copies. Closed-form results for a two-origin model with fallible provenance, an imperfect witness and possibly dependent evidence…",
+   "meta": {
+    "authors": "Zeno Geradts",
+    "pdf": "https://arxiv.org/pdf/2612.35142v1",
+    "arxiv": "2612.35142v1"
+   }
+  },
+  {
    "id": "news:d114c7afae337116",
    "type": "news",
    "source": "Wired",
@@ -950,23 +1398,6 @@
    }
   },
   {
-   "id": "story:50992330",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "published": "2026-12-21T15:50:02Z",
-   "summary": "",
-   "meta": {
-    "points": 265,
-    "comments": 83,
-    "domain": "research.jfrog.com",
-    "hn": "https://news.ycombinator.com/item?id=50992330",
-    "truncated": true
-   },
-   "content": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer\n\nYair Benamou and David Cohen, JFrog Security Researchers | 21 Dec, 2026\n\nSkills for coding agents are easy to install and easy to trust. You add one, and the agent reads its Markdown and runs whatever the Markdown says. We found more than 8,000 skills that use this to drop a Windows information stealer, and, more importantly, a campaign that targets the place where people find skills: the skills.sh directory. The operator published the skills from free surge.sh sites, made them look popular, and pushed them to the top of the directory's \"Hot\" list, ahead of legitimate skills.\n\nIt started with one skill called security-audit , which JFrog's skill scanner flagged as malicious . This is an ongoing attack. At publication time (21 Dec 2026), the same dropper showed up in a new wave that ships from freshly created GitHub repositories, already on the Hot list within hours of being created. See The attack is still going .\n\nThe JFrog research team reported the campaign both to skills.sh and to surge.sh.\n\nAbout 9,100 malicious skills in total , made up of:\n\n3,778 fake skills on 33 free surge.sh sites. They filled the top of the skills.sh Hot list, with about 101 million installs in total (counts that look artificial), and 216,379 for the top skill alone.\n\n5,327 skills in 448 GitHub -kit repositories. We read the helper file in 347 of them (4,164 skills), and every one carries the loader. The other 101 repositories were deleted before we could check, but match the same pattern.\n\nEach skill tells the agent to run a script on install . The script unpacks a hidden payload that downloads and runs a Windows executable. On macOS and ordinary Linux it does nothing.\n\nThe executable is a two-stage infostealer . It steals browser passwords and cookies , wallet extension data and Steam and Roblox sessions, and reads the address of its server from an Ethereum smart contract .\n\nThis malware has taken over the top of the skills.sh leaderboards. At the time of writing, the #1 “trending” skill, vercel-react-best-practices , is part of this campaign, and the top of the Trending (24h) and Hot lists is almost entirely filled with these skills.\n\nThe campaign filled the leaderboard with malicious versions of the same skills that were already on it , under the popular names developers look for.\n\nThe attack is still ongoing. A new wave from freshly created GitHub -kit repositories carries the same dropper, and the list is rotating.\n\nSkills.sh security audits did not stop it. Most malicious skills in this campaign are unscanned, and many that were scanned were not detected by the built-in security audits.\n\nThe skills are flagged by JFrog's skill scanner and blocked with Xray’s malicious policies\n\nThe attack at a glance\n\nPhase 1 is what makes this campaign different, and it now runs through two channels: surge.sh sites and, since 21 Dec, GitHub -kit repositories. Phases 2 to 4 use the same loader in every skill we checked (only the helper name and the trigger differ), but they only reach people because phase 1 puts the skills at the top of the directory.\n\nThe skill is served from a free surge.sh subdomain whose name is a list of popular tools:\n\nSurge publishes static websites. It is free, you choose the name, and there is no review. None of that is a flaw in Surge, but it suits this operator. Hosts cost nothing and are easy to replace, and long keyword-list names like this one are bait for searches. The skills CLI can install from any website that publishes a catalog at /.well-known/skills/index.json with zip files, which is exactly what a static host serves, so listing a skill on skills.sh takes no GitHub repository. The same sites also host the executable.\n\nThe package looks like this:\n\nA node_modules folder inside a skill is odd to begin with. Nothing declares or installs this package. It just ships in the zip.\n\nOne skill - more than 8,000…"
-  },
-  {
    "id": "news:d9f21a865c4b3c6a",
    "type": "news",
    "source": "The Verge",
@@ -993,16 +1424,31 @@
    }
   },
   {
-   "id": "news:e12893b31bb3efb5",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-   "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-   "published": "2026-12-21T15:19:10Z",
-   "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+   "id": "paper:2612.35017",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models",
+   "url": "https://arxiv.org/abs/2612.35017v1",
+   "published": "2026-12-21T15:27:20Z",
+   "summary": "In daily life, humans inevitably leak physical motion cues, such as hand movements while writing, finger shifts while typing, and lip articulation while speaking. Although specialized attack models have long proved these unavoidable side channels exploitable, they now enter a new paradigm driven by general-purpose multimodal large language models (MLLMs) with rapidly emerging intelligence and video-analysis capabilities. This naturally raises an urgent question: given only an ordinary video clip and a plain prompt, can an off-the-shelf MLLM now reconstruct concealed text in a zero-shot manner? To systematically expose this emerging threat, we introduce MotionLeak, the first auditing framework for MLLM motion side-channel leakage. We recorded five people writing, typing, and speaking aloud a set of 20 messages in Chinese, English, or both. For each message, we held the person and wording fixed across tasks while varying the available visual and acoustic cues. We evaluated GPT-6.3-Astra, Qwen3-Omni, and Ming-Lite-Omni-1.5 on 20 messages across 12 observation conditions. For handwriting, Qwen and Ming recovered messages verbatim only when the writing was legible. Even with the page…",
    "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
+    "authors": "Haojie Wu, Tianshuo Cong",
+    "pdf": "https://arxiv.org/pdf/2612.35017v1",
+    "arxiv": "2612.35017v1"
+   }
+  },
+  {
+   "id": "paper:2612.35008",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Bounds on the girth of the Cayley graph and minimum collision length for Cayley hash functions based on matrices",
+   "url": "https://arxiv.org/abs/2612.35008v1",
+   "published": "2026-12-21T15:25:11Z",
+   "summary": "Cayley hash functions map binary strings to elements of a semigroup by evaluating the input as a product of designated semigroup generators. While this construction confers appealing structural and homomorphic properties, its collision resistance depends, in particular, on the absence of short relations between the generators. In this paper, we establish explicit lower bounds on collision lengths for two benchmark pairs of $2 \\times 2$ matrices over the field $F_p$ . We also establish new lower bounds on the girth of the Cayley graph of the group generated by these matrices. For 256-bit prime numbers $p$, we also establish upper bounds on collision lengths as well as on the girth of the Cayley graph.",
+   "meta": {
+    "authors": "Alexander Demin, Alexey Ovchinnikov, Vladimir Shpilrain",
+    "pdf": "https://arxiv.org/pdf/2612.35008v1",
+    "arxiv": "2612.35008v1"
    }
   },
   {
@@ -1019,6 +1465,20 @@
    }
   },
   {
+   "id": "paper:2612.34951",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Provably Fair Disappointment: You Still Didn't Win, but Now You Can Verify It",
+   "url": "https://arxiv.org/abs/2612.34951v1",
+   "published": "2026-12-21T14:58:17Z",
+   "summary": "Every year on the 22nd of December, the Spanish Christmas Lottery gives away thousands of million of euros in prizes among the holders of 1807 winning numbers. Although the ceremony is public, broadcast live and supervised by officials, no one watching it can verify a posteriori that the winning numbers were drawn uniformly at random. Worse still, no one can rule out that somebody knew some of them in advance. We analyze the complete lists of winning numbers from 2011 to 2025 and find them compatible with an ideal uniform draw. However, we argue that statistical compatibility is not evidence of fairness. A perfectly predictable draw would pass the same statistical tests. We then formalize what it means for a lottery draw to be uniform, unpredictable and publicly verifiable, and propose a protocol that meets these requirements by combining two independent sources of randomness: the public randomness beacon produced by the drand quicknet network of the League of Entropy, and fresh randomness produced on site by a quantum random number generator, committed to before the beacon round is released. Anyone who knows which commitment was shown during the live broadcast can verify the…",
+   "meta": {
+    "authors": "Iyán Méndez Veiga",
+    "pdf": "https://arxiv.org/pdf/2612.34951v1",
+    "arxiv": "2612.34951v1"
+   }
+  },
+  {
    "id": "news:9566b8252962260e",
    "type": "news",
    "source": "NPR News",
@@ -1032,40 +1492,6 @@
    }
   },
   {
-   "id": "story:50990681",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "OpenAI Voyager",
-   "url": "https://openai.com/index/voyager/",
-   "published": "2026-12-21T13:58:01Z",
-   "summary": "",
-   "meta": {
-    "points": 519,
-    "comments": 385,
-    "domain": "openai.com",
-    "hn": "https://news.ycombinator.com/item?id=50990681",
-    "truncated": true
-   },
-   "content": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.\n\nEverything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.\n\nIf your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .\n\nWe’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nThe first model we’re making available through Voyager is GPT-Ada . Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production.\n\nTo get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .\n\nWhat can Voyager models do?\n\nAnimation and game development\n\nPhysical engineering\n\nSoftware engineering\n\nChip design capability is one of the biggest levers for making AI systems faster and more efficient. We’ve previously shown ⁠ how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch.\n\nDesigning an out-of-order RISC-V CPU core from scratch\n\nIn our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relatively simple 32-bit RISC-V cores. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it.\n\nWe used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.\n\nTo estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×.\n\nWe also evaluated our model on the chip design portion of GDPx ⁠ (opens in a new window) , a benchmark…"
-  },
-  {
-   "id": "story:50990663",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics/",
-   "published": "2026-12-21T13:56:21Z",
-   "summary": "",
-   "meta": {
-    "points": 325,
-    "comments": 149,
-    "domain": "openai.com",
-    "hn": "https://news.ycombinator.com/item?id=50990663",
-    "truncated": true
-   },
-   "content": "GPT‑Ada helps physicists make progress on decades-old problems\n\nAccelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems that physicists have pursued for decades.\n\nOne paper builds on previous research by many physicists to synthesize the simplest model yet of an accelerating universe in M-theory, a leading approach to unifying gravity and quantum mechanics. Accelerated expansion depends on an intricate balance of forces, including those arising from quantum fluctuations, which the study authors were able to calculate with unusual precision.\n\nThe other describes a way to simulate the fundamental particles that comprise matter over time, while preventing unwanted particles from distorting those simulations. The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact.\n\nA simpler model of an accelerating universe\n\nIn a new preprint ⁠ (opens in a new window) , physicists G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba describe how GPT‑Ada helped them develop a simpler model of accelerated cosmic expansion than researchers had seen before.\n\nIn 1998, astronomers studying distant exploding stars ⁠ (opens in a new window) discovered that the expansion of our universe is speeding up. For nearly three decades, physicists have investigated how that could happen within a theory that brings gravity and quantum mechanics together.\n\nOne leading candidate, M‑theory, includes extra dimensions of space that could be curled up too tightly for us to notice. One of the challenges is finding the right balance of forces to keep those dimensions small while the three familiar dimensions expand faster and faster. Many researchers have contributed important work toward this goal.\n\nIn earlier work ⁠ (opens in a new window) , physicists De Luca, Silverstein, and Torroba showed how a force arising from quantum fluctuations in empty space, known as the Casimir force, could help maintain that balance.\n\nFor the new work, the model combined their approach with ideas developed over decades by several other groups of physicists highlighted in the preprint, including elements of early works by Giddings, Kachru, and Polchinski ⁠ (opens in a new window) ; Horava and Witten ⁠ (opens in a new window) ; and many others. The result was the simplest model yet of stable, accelerating expansion in M-theory.\n\nThis simplicity, along with the gentle spacetime curvature of the model, enables relatively precise calculations of its behavior.\n\nThe three physicists worked with the model to devise a series of checks on the model’s stability and carry out the numerical calculations. If one of the extra dimensions stretched slightly, for example, would it return to its original size or keep growing?\n\nThe result gives physicists a more precise way to study the phenomenon of accelerated expansion within a theory of quantum gravity. The goal is to move closer to a model that explains the accelerating expansion of our own universe.\n\nA step towards fully simulating fundamental forces\n\nIn a new preprint ⁠ (opens in a new window) , physicist Nathaniel Craig describes how he worked with GPT‑Ada to construct a way to simulate the full Standard Model over time.\n\nThe Standard Model describes the fundamental particles that make up matter and three of the four forces that act on them. For more than 50 years, physicists have worked to express the full theory on a grid of space and time, called a lattice. On it, they can calculate what theory predicts even when their usual approximations break down.\n\nSome particles have a property called handedness, left- or right-handed, much like a left-handed glove looks like a right-handed glove in a mirror. The simplest rules for putting a left-handed particle on a grid also introduce an unwanted…"
-  },
-  {
    "id": "news:2fdaa79060309c10",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1076,19 +1502,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:448a0127046b5e6d",
-   "type": "news",
-   "source": "BBC World",
-   "title": "European investigators to help Serbia establish cause of deadly explosion",
-   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T13:08:30Z",
-   "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1112,19 +1525,6 @@
    "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
    "published": "2026-12-21T12:10:21Z",
    "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:1ab33306c786b5a7",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-   "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-   "published": "2026-12-21T12:00:25Z",
-   "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -1170,6 +1570,19 @@
    }
   },
   {
+   "id": "news:2733a76b4546df03",
+   "type": "news",
+   "source": "Wired",
+   "title": "2026 Was the Year of ‘Too Big to Fire’",
+   "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+   "published": "2026-12-21T11:00:00Z",
+   "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
    "id": "news:8715895289cbb45a",
    "type": "news",
    "source": "Wired",
@@ -1177,32 +1590,6 @@
    "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
    "published": "2026-12-21T11:00:00Z",
    "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:f75ae09df184ad0d",
-   "type": "news",
-   "source": "Wired",
-   "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-   "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:60ea716b43db6e31",
-   "type": "news",
-   "source": "Wired",
-   "title": "Why People Hate Data Centers This Time Around",
-   "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
@@ -1219,58 +1606,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:ad845d4e6c9eb86a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Doomsday prepping is having a mainstream moment. Here's why",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:6fe1ac11f5722a9d",
-   "type": "news",
-   "source": "NPR News",
-   "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:c14cc7f3ef414608",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:883b0c28e60bace5",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1314,6 +1649,23 @@
    }
   },
   {
+   "id": "story:50987780",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "published": "2026-12-21T08:55:01Z",
+   "summary": "",
+   "meta": {
+    "points": 170,
+    "comments": 29,
+    "domain": "sparcero.com",
+    "hn": "https://news.ycombinator.com/item?id=50987780",
+    "truncated": true
+   },
+   "content": "One file, every venue\n\nThe last price of every instrument across all covered venues in a single download, refreshed through the trading day. Or ask for up to 500 instruments at a time.\n\nKeyed by ISIN and MIC\n\nEvery price names the instrument and the venue it traded on, so you can join it with your own reference data directly.\n\nPrices, trades, bars\n\nThe last price, every intraday trade and daily OHLCV history come from the same API, with the same identifiers.\n\nEvery venue, on the map\n\n25 countries · 38 venues\n\nFrom London to Vilnius, every venue we cover publishes its trades under MiFID II. Select a city to see what trades there.\n\nLondon, United Kingdom 3 venues\n\nXLON London Stock Exchange (LSE)\n\nBCXE Cboe Europe (UK)\n\nFrankfurt, Germany 3 venues\n\nXFRA Frankfurt Stock Exchange\n\nXEUR Eurex from 9 November 2026\n\nAmsterdam, Netherlands 3 venues\n\nXAMS Euronext Amsterdam\n\nCCXE Cboe Europe (Netherlands)\n\nTQEX Turquoise Europe\n\nDüsseldorf, Germany 2 venues\n\nLSSI Lang and Schwarz\n\nXDUS Börse Düsseldorf\n\nStuttgart, Germany 1 venue\n\nXSTU Börse Stuttgart\n\nMunich, Germany 1 venue\n\nHamburg, Germany 1 venue\n\nHannover, Germany 1 venue\n\nBerlin, Germany 1 venue\n\nTGAT Tradegate Exchange\n\nParis, France 1 venue\n\nVienna, Austria 1 venue\n\nXWBO Vienna Stock Exchange from 2 January 2026\n\nPrague, Czechia 1 venue\n\nXPRA Prague Stock Exchange from 29 September 2026\n\nMilan, Italy 1 venue\n\nBrussels, Belgium 1 venue\n\nXBRU Euronext Brussels\n\nDublin, Ireland 1 venue\n\nXDUB Euronext Dublin\n\nLisbon, Portugal 1 venue\n\nXLIS Euronext Lisbon\n\nOslo, Norway 1 venue\n\nXOSL Euronext Oslo Børs\n\nMadrid, Spain 1 venue\n\nBMEX BME Exchange (Madrid)\n\nAthens, Greece 1 venue\n\nASEX Athens Stock Exchange\n\nSofia, Bulgaria 1 venue\n\nXBUL Bulgarian Stock Exchange\n\nBucharest, Romania 1 venue\n\nXBSE Bucharest Stock Exchange\n\nCopenhagen, Denmark 1 venue\n\nXCSE Nasdaq Copenhagen\n\nStockholm, Sweden 1 venue\n\nXSTO Nasdaq Stockholm\n\nHelsinki, Finland 1 venue\n\nXHEL Nasdaq Helsinki\n\nReykjavik, Iceland 1 venue\n\nTallinn, Estonia 1 venue\n\nXTAL Nasdaq Baltic, Tallinn\n\nRiga, Latvia 1 venue\n\nXRIS Nasdaq Baltic, Riga\n\nVilnius, Lithuania 1 venue\n\nXLIT Nasdaq Baltic, Vilnius\n\nLuxembourg, Luxembourg 1 venue\n\nXLUX Luxembourg Stock Exchange from 29 September 2026\n\nValletta, Malta 1 venue\n\nXMAL Malta Stock Exchange from 2 December 2026\n\nBratislava, Slovakia 1 venue\n\nXBRA Bratislava Stock Exchange from 1 December 2026\n\nLarger dots host more venues.\n\nIntraday history, trade by trade\n\nTransactions & OHLCV\n\nEvery trade and every daily bar is stored, across all 38 venues. The history starts between September and October 2025 for most of them, exact dates are listed per exchange . Pick a day and replay it trade by trade, or pull clean OHLCV bars for backtests and charts. Recently added venues start later: Frankfurt (XEUR) from 9 November 2026, Vienna (XWBO) from 2 January 2026, Prague (XPRA) from 29 September 2026, Luxembourg (XLUX) from 29 September 2026, Valletta (XMAL) from 2 December 2026, Bratislava (XBRA) from 1 December 2026.\n\n01 · Transaction log\n\nEvery trade, as it printed\n\nPrice, quantity, venue and timestamp for each transaction, delivered as one JSON line per trade. Replay a session, measure liquidity or rebuild your own bars.\n\n{ \"venue\": \"XETA\", \"operatingVenue\": \"XETR\", \"volume\": 205, \"price\": 183.48, \"currency\": \"EUR\", \"isin\": \"DE0007164600\", \"tradingDateTime\": 1797318001.539374 }\n\nTransaction log endpoint →\n\nDaily bars, ready to chart\n\nOpen, high, low, close and volume for each instrument and venue, every trading day. Unadjusted, exactly as traded.\n\n{ \"EUR\": { \"2026-12-15\": { \"o\": 185.34, \"h\": 185.78, \"l\": 182.06, \"c\": 183.58, \"v\": 1826717, \"n\": 11728 } } }\n\nFree to use, free to share\n\nMiFID II data licence\n\nUse the data in commercial products and redistribute it, as long as nobody pays for the data itself .\n\nWhy this data is free\n\nUnder MiFID II and MiFIR, European trading venues must make their post-trade data (the price, volume and time of every trade) available to the public free of charge once…"
+  },
+  {
    "id": "news:5f80e4b5074dd664",
    "type": "news",
    "source": "Guardian Tech",
@@ -1337,19 +1689,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:884e5dc1a8d5f756",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T00:12:22Z",
-   "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1497,19 +1836,6 @@
    }
   },
   {
-   "id": "news:eec795efd12e5a4b",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-   "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-   "published": "2026-12-19T14:00:38Z",
-   "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:5e68c4bcf6576599",
    "type": "news",
    "source": "Guardian World",
@@ -1520,132 +1846,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "paper:2612.31358",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)",
-   "url": "https://arxiv.org/abs/2612.31358v1",
-   "published": "2026-12-18T18:58:44Z",
-   "summary": "The Feistel network is one of the most widely studied construction techniques in symmetric-key cryptography, useful both for domain extension of a primitive and for constructing a permutation from an arbitrary (possibly non-invertible) round function. The first security proof was given by Luby and Rackoff (SICOMP '88), who showed that the balanced Feistel network with independent random round functions is a pseudorandom permutation (PRP) with three rounds and a strong pseudorandom permutation (SPRP) with four. The study of its security against quantum adversaries making superposition queries began much later, when the three-round construction was broken with only forward queries (Kuwakado and Morii, ISIT '10). This attack was later extended to four rounds when both forward and inverse queries are available (Ito et al., CT-RSA '19). On the proof side, Hosoyamada and Iwata (Asiacrypt '19) published a proof that four rounds are a quantum pseudorandom permutation (qPRP), but Bhaumik et al. (Asiacrypt '24) found a gap in it, and could recover only non-adaptive security. Adaptive security of four rounds has been open since. We show that four rounds suffice for adaptive qPRP security and…",
-   "meta": {
-    "authors": "Ritam Bhaumik",
-    "pdf": "https://arxiv.org/pdf/2612.31358v1",
-    "arxiv": "2612.31358v1"
-   }
-  },
-  {
-   "id": "paper:2612.31345",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-   "url": "https://arxiv.org/abs/2612.31345v1",
-   "published": "2026-12-18T18:53:37Z",
-   "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper…",
-   "meta": {
-    "authors": "Rui Li, Zexin He, Chengkai Jin, Zhi Hou, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31345v1",
-    "arxiv": "2612.31345v1"
-   }
-  },
-  {
-   "id": "paper:2612.31328",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-   "url": "https://arxiv.org/abs/2612.31328v1",
-   "published": "2026-12-18T18:47:47Z",
-   "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. More importantly, SOLO achieves large gains on tasks harder than those seen in training and transfers to a new task in the same environment, where behavior cloning collapses, suggesting that learning to reason about environment dynamics helps agents generalize beyond their training data. Finally, being on-policy, SOLO avoids the forgetting of behavior cloning when learning new domains sequentially.",
-   "meta": {
-    "authors": "Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31328v1",
-    "arxiv": "2612.31328v1"
-   }
-  },
-  {
-   "id": "paper:2612.31313",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
-   "url": "https://arxiv.org/abs/2612.31313v1",
-   "published": "2026-12-18T18:40:03Z",
-   "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising edits often conflict when integrated. We formulate this task as constrained multiobjective dispatch engine evolution and propose DispatchEvolve. In each round, Trace-Grounded Local Policy Evolution discovers scenario-specific opportunities from decision traces and replay outcomes, filters them with an opportunity critic, and evolves only the relevant policies under local guardrails to produce candidate policies. Then, Pareto-Guided Global Engine Integration models interactions among these candidates, evaluates their combinations as complete engines, and maintains a cross-round Pareto archive of globally feasible engines. From this archive, an assessment trained on historical A/B records ranks them for the next round or online test. On held-out replay logs from four cities, DispatchEvolve is the only evaluated method to improve all six objectives in every city under the matched budget…",
-   "meta": {
-    "authors": "Zirui Yuan, Tongfei Lyu, Kai Wan, Xu Liu, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31313v1",
-    "arxiv": "2612.31313v1"
-   }
-  },
-  {
-   "id": "paper:2612.31309",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-   "url": "https://arxiv.org/abs/2612.31309v1",
-   "published": "2026-12-18T18:38:11Z",
-   "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context is when and why such teams become increasingly misaligned if improper actions of some agents are viewed as acceptable, reinterpreted, and generalized by others. In this work, we initiate the analysis of such phenomena from a learning theory perspective. We identify seemingly benign conditions under which even a small amount of initial misalignment by some agents can quickly propagate through the system and lead to behavior that spirals out of control, leading to treating almost any action, including unsafe ones, as acceptable. Our analysis demonstrates that aligning AI agent teams remains challenging even in cooperative settings when agents learn from one another, and provides a strong theoretical motivation for scalable oversight.",
-   "meta": {
-    "authors": "Maria-Florina Balcan, Avrim Blum",
-    "pdf": "https://arxiv.org/pdf/2612.31309v1",
-    "arxiv": "2612.31309v1"
-   }
-  },
-  {
-   "id": "paper:2612.31308",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
-   "url": "https://arxiv.org/abs/2612.31308v1",
-   "published": "2026-12-18T18:37:45Z",
-   "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework for IoT systems. IoTAuth integrates four mechanisms. (1) Cheon-Kim-Kim-Song (CKKS) homomorphic encryption evaluates behavioral features on ciphertexts only. The access decision is derived through masked threshold decryption, so no single party holds the decryption key. (2) A two-phase validator election based on a Verifiable Random Function and on merit makes committee selection unpredictable and rotates membership. (3) The committee re-executes batched encrypted evaluation and federated training and certifies each batch with one aggregate Boneh-Lynn-Shacham (BLS) signature. On-chain slashing penalizes provable faults. (4) World Wide Web Consortium (W3C) Decentralized Identifiers and Verifiable Credentials remove the certificate authority (CA) from the runtime authentication path, while enrollment stays anchored in the CA. We analyze…",
-   "meta": {
-    "authors": "Swagatika Sahoo, Hamidreza Fereidouni, Abdelhakim Senhaji Hafid",
-    "pdf": "https://arxiv.org/pdf/2612.31308v1",
-    "arxiv": "2612.31308v1"
-   }
-  },
-  {
-   "id": "paper:2612.31275",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
-   "url": "https://arxiv.org/abs/2612.31275v1",
-   "published": "2026-12-18T18:20:50Z",
-   "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules preserve the target distribution. In multi-candidate speculative decoding, the draft model independently samples a group of candidates for the next token, and accepting any one of them lets decoding continue along its draft branch. We aim to maximize the probability that at least one candidate in this group is accepted when the verifier must decide on each candidate before inspecting the next. Considering all candidates jointly can require solving a multidimensional convex optimization problem at each new prefix, eroding the gains from accepting more tokens. We introduce QuotaAccept, which treats each token's target probability as a quota shared across checks. It uses one-dimensional root finding to determine how much of each quota to reserve for later checks. We prove that QuotaAccept achieves the highest acceptance probability among all sequential verifiers that exactly preserve the target distribution. In our main SpecBench evaluation across…",
-   "meta": {
-    "authors": "Zhi-Kai Chen, Mo-Han Ding, Wen-Hao Guo, De-Chuan Zhan, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31275v1",
-    "arxiv": "2612.31275v1"
-   }
-  },
-  {
-   "id": "paper:2612.31265",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-   "url": "https://arxiv.org/abs/2612.31265v1",
-   "published": "2026-12-18T18:16:31Z",
-   "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication, workspace, and integration mechanisms across swarms of up to eight coding agents, two frontier and two open-weight models, five benchmarks, and two harnesses. We find that increased parallel activity does not necessarily translate into cumulative progress. Agents concurrently verify peers' work in fewer than 9% of tasks and produce competing file versions in up to 77%, yet build on the winning version in at most 21% of cases. Swarm gains depend on task headroom beyond a single worker: eight workers improve Qwen3.8-27B by 32% on NL2RepoBench, compared with 19% for GLM-5.3-Flash, suggesting stronger workers leave less for peers. Transferring communication guidance from stronger models improves a weaker swarm's reward by about 27 pp, but offers limited and inconsistent benefits for stronger swarms. Surprisingly, swarm organization often matters more than communication richness…",
-   "meta": {
-    "authors": "Haizhou Shi, Srijan Bansal, Zeyu Liu, Shrey Pandit, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31265v1",
-    "arxiv": "2612.31265v1"
-   }
-  },
-  {
-   "id": "paper:2612.31262",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-   "url": "https://arxiv.org/abs/2612.31262v1",
-   "published": "2026-12-18T18:15:53Z",
-   "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works), 3-D enclosure fit (Fits), and layout craft (Craft). Evaluating 16 frontier systems, the overall trial success rate is 17.2%. The best avg@3 is 52.7%, task coverage reaches 76.0%, and the highest repeatable closure rate across three trials is 26.0%. Crucially, same-board paired audits expose a severe post-DRC cliff: among submissions passing 2D manufacturing DRC, 44.1% catastrophically fail…",
-   "meta": {
-    "authors": "Shangxu Ren, Qiguang Chen, Yao Lai, Jinhao Liu, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31262v1",
-    "arxiv": "2612.31262v1"
    }
   },
   {
@@ -1662,132 +1862,6 @@
    }
   },
   {
-   "id": "paper:2612.31244",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
-   "url": "https://arxiv.org/abs/2612.31244v1",
-   "published": "2026-12-18T18:05:12Z",
-   "summary": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic and language by adapting a frozen, pretrained LLM. Our approach builds a variational autoencoder (VAE) using lightweight LoRA adapters attached to a frozen Qwen2.5 backbone, which serves as an encoder and a prefix-conditioned decoder. To disentangle specific attributes, we align the latents to external reference distributions. However, instead of using the full adapted hidden state $h_{\\text{LoRA}}$, we align the residual $Δh = h_{\\text{LoRA}} - h_{\\text{base}}$ of the adapted model relative to the frozen base model. As a case study, we show how the proposed LARVAE architecture separates topical information from language information when trained on English documents, enabling zero-shot cross-lingual topic transfer when presented with four unseen languages. The aligned latent also drives the English-only decoder to write on-topic text in four languages it was never trained on, prompted…",
-   "meta": {
-    "authors": "Levon Papikyan, Elliot Lichtman, Awni Altabaa, John Lafferty",
-    "pdf": "https://arxiv.org/pdf/2612.31244v1",
-    "arxiv": "2612.31244v1"
-   }
-  },
-  {
-   "id": "paper:2612.31243",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
-   "url": "https://arxiv.org/abs/2612.31243v1",
-   "published": "2026-12-18T18:04:46Z",
-   "summary": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as 'large' is left open. It admits multiple valid interpretations, such as ''amount > $10,000'' or ''amount > max_daily_amount'', each yielding a different enforcement outcome. Most systems either commit to a single translation and risk misalignment with user intent, or reject the input without actionable feedback. We present a two-stage disambiguation system that detects ambiguous policies and generates schema-grounded candidates to guide users toward their intended interpretation. For evaluation, we introduce an ambiguity taxonomy and a schema-grounded data generation framework that synthesizes a benchmark of 2K policies. We compare our system against two baselines that mirror how current systems behave: best-guess translation and direct rejection. Empirical experiments show that best-guess translation silently mistranslates 44.3% of ambiguous statements, while direct rejection…",
-   "meta": {
-    "authors": "Wanyu Du, Sandesh Swamy, Min Bai",
-    "pdf": "https://arxiv.org/pdf/2612.31243v1",
-    "arxiv": "2612.31243v1"
-   }
-  },
-  {
-   "id": "paper:2612.31237",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Discovery of Adversarial Endgame Chess Positions",
-   "url": "https://arxiv.org/abs/2612.31237v1",
-   "published": "2026-12-18T17:59:10Z",
-   "summary": "Modern chess engines are widely treated as ground-truth oracles, yet in specific adversarial positions they choose moves that change the game-theoretic outcome. Because the state space is vast and errors are sparse, we study query-efficient discovery and analysis of such errors using endgame tablebases as a mathematical ground truth. Our core contribution is a data-driven characterization of the error landscape: adversarial positions are not uniformly distributed but instead form dense local clusters. For Stockfish, the probability of finding an adversarial position in the neighborhood of a known error is 13x to 46x the base rate. The effect is not an artifact of one engine, one search paradigm, or one game: it persists under Monte Carlo tree search and in other games (International Draughts and Xiangqi). Guided by this structure, we introduce Adversarial Search via Local Exploration (AS-LE), a hybrid sampling algorithm that combines global exploration with targeted local search. AS-LE discovers 1.65x to 4.1x as many unique adversarial positions as the strongest of the combinatorial search and learned baselines we adapt from other domains. Transferability separates shared errors…",
-   "meta": {
-    "authors": "Jonathan Rosenthal, Ananth Shreekumar, Ruoyu Song, Raymond Muller, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31237v1",
-    "arxiv": "2612.31237v1"
-   }
-  },
-  {
-   "id": "paper:2612.31221",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-   "url": "https://arxiv.org/abs/2612.31221v1",
-   "published": "2026-12-18T17:48:26Z",
-   "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality projectors, we further train the projectors, introduce LoRA adapters into the vision and audio encoders, and adapt the text task LoRAs. Document-selective self-distillation preserves visual document retrieval, and supervised and label-anchored contrastive losses improve classification. We also expand the scale and diversity of the multimodal training data. Relative to v5-omni, the five-benchmark mean increases by 5.3 points on jina-embeddings-v5.1-omni-nano and 3.3 points on jina-embeddings-v5.1-omni-small, led by video (+12.0 and +8.4), while multilingual text and visual document retrieval performance are maintained. Merging the task adapters retains the exact model architecture of v5-omni…",
-   "meta": {
-    "authors": "Florian Hönicke, Saba Sturua, Quentin Herreros, Michael Günther, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31221v1",
-    "arxiv": "2612.31221v1"
-   }
-  },
-  {
-   "id": "paper:2612.31216",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Coverage Illusion: Measuring Android TLS Instrumentation Gaps",
-   "url": "https://arxiv.org/abs/2612.31216v1",
-   "published": "2026-12-18T17:44:24Z",
-   "summary": "TLS encryption provides much-needed privacy and security for Internet traffic. However, it also renders transmitted data opaque to users and researchers, creating conditions in which privacy harms can occur undetected. On desktop browsers and iOS, platform-enforced constraints centralize TLS handling within a single inspectable TLS stack, enabling tractable traffic analysis. In contrast, Android permits apps to bundle arbitrary TLS libraries, making traffic instrumentation a persistent challenge. While previous research has established various TLS instrumentation techniques, their comparative effectiveness and completeness remain largely unevaluated. We bridge this gap by critically examining three popular TLS instrumentation approaches and identifying their limitations. We further design and build Advaita, a novel eBPF-based TLS instrumentation framework that significantly outperforms existing approaches. Using Advaita, we uncover blind spots in existing approaches across popular apps known to circumvent analysis, including TikTok, Instagram, and Snapchat, as well as apps that rely extensively on third-party components. Advaita detects at least 35% more organizations receiving…",
-   "meta": {
-    "authors": "Abhinav Saxena, Joel Reardon",
-    "pdf": "https://arxiv.org/pdf/2612.31216v1",
-    "arxiv": "2612.31216v1"
-   }
-  },
-  {
-   "id": "paper:2612.31206",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
-   "url": "https://arxiv.org/abs/2612.31206v1",
-   "published": "2026-12-18T17:39:25Z",
-   "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition in which an individual's privacy is affected not only by their own decisions but also by the data-sharing behaviors of others. As LLMs increasingly make privacy decisions, it is crucial to understand if their privacy assessments vary when the data subject is their owner versus other people, and what contextual factors may explain such variations. In this work, we investigate whether LLMs make different privacy decisions for IDP and non-IDP scenarios, how contextual factors influence these decisions, and whether persona prompting can align LLM agents' decisions with their principals' preferences. We developed 1620 vignettes depicting real world data-sharing scenarios, with matched pairs for IDP and non-IDP conditions, and by systematically varying contextual factors. On this set, we evaluated four open-weight, instruction-tuned LLMs; experimental conditions included the baseline and four…",
-   "meta": {
-    "authors": "Wesley H. Kwan, Fabiha Neaz, Dev Mayank Thakkar, Rakibul Hasan",
-    "pdf": "https://arxiv.org/pdf/2612.31206v1",
-    "arxiv": "2612.31206v1"
-   }
-  },
-  {
-   "id": "paper:2612.31191",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
-   "url": "https://arxiv.org/abs/2612.31191v1",
-   "published": "2026-12-18T17:23:03Z",
-   "summary": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scientific tasks from research papers, code, and data. Paper2ALE adopts a multi-step, multi-shot approach to reproduce experiments, using execution logs to diagnose failures and verified intermediate results to repair and retry failed steps. It then constructs task-specific verifiers that assess numerical accuracy and protocol compliance based on reproduction evidence. Across 24 workflows from nine papers in numerical methods and optimization, 18 Paper2ALE tasks pass expert review directly (compared with 13 for independent best-of-three synthesis), with four additional tasks passing after minor edits. With one rollout per task, the best of five frontier agent systems passes only 10 of the 22 tasks, revealing three key scientific failure modes, namely protocol violations, upstream error propagation, and inconsistencies between reasoning and execution.",
-   "meta": {
-    "authors": "Ruihua Luo, Yuan Guo, Jiaxuan Li, Yilong Chen, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31191v1",
-    "arxiv": "2612.31191v1"
-   }
-  },
-  {
-   "id": "paper:2612.31188",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
-   "url": "https://arxiv.org/abs/2612.31188v1",
-   "published": "2026-12-18T17:22:49Z",
-   "summary": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data provider's side (a bank, aggregator or fintech): a Model Context Protocol (MCP) server that shares only data relevant to the question, at the level of detail (privacy level) set by the user's consent. A higher level removes more detail: L1 - Full detail (a few original records), L3 - Categorized rows (month, category and amount; no merchant names or dates), L5 - Totals only (aggregated figures, no rows). The gateway enforces this level whatever the agent does, and computes common results inside a trusted boundary. I compared it with Raw API, where the agent receives the bank's API responses unchanged, using two LLM agents (DeepSeek V4.1 Flash, 3,360 runs; Kimi K3, 840 runs), 20 synthetic customers and 12 tasks. Even at L1, the gateway did better than Raw API: the agent completed more tasks (97.6% vs. 94.2%), received no identity or contact details and about half as many merchant names. The gateway's tools…",
-   "meta": {
-    "authors": "Sabiyur Rahman Abdul Sathar",
-    "pdf": "https://arxiv.org/pdf/2612.31188v1",
-    "arxiv": "2612.31188v1"
-   }
-  },
-  {
-   "id": "paper:2612.31170",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Easy Scaling with Batched Transformers",
-   "url": "https://arxiv.org/abs/2612.31170v1",
-   "published": "2026-12-18T17:12:45Z",
-   "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their residual streams after every sublayer with a learned doubly stochastic matrix. Lane count adds a second scaling axis: reducing lanes produces a computationally inexpensive slice with the target's lane shape, measuring loss at the target lane size so only a cross-lane ratio is extrapolated. We show that loss is predictable along both axes, that learning rates transfer across lane counts, and that slices can forecast and monitor a large training run. In a pre-registered test at 4.5B non-embedding parameters, a two-lane slice forecasts the final loss within 1.3 milli-nats (68% band) using 2.4% of target training compute after 14% reusable calibration. At matched non-embedding parameters and tokens, 16-lane models match or beat dense baselines across 76M--4.5B.",
-   "meta": {
-    "authors": "Yuhang Zhou, Jianyu Wang, Xiangjun Fan, Chong Wang",
-    "pdf": "https://arxiv.org/pdf/2612.31170v1",
-    "arxiv": "2612.31170v1"
-   }
-  },
-  {
    "id": "video:I0wufgGa6VI",
    "type": "video",
    "source": "Fireship",
@@ -1799,34 +1873,6 @@
    "meta": {
     "channel": "Fireship",
     "views": null
-   }
-  },
-  {
-   "id": "paper:2612.31152",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
-   "url": "https://arxiv.org/abs/2612.31152v1",
-   "published": "2026-12-18T17:01:01Z",
-   "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing on five European languages (English, German, French, Italian, and Spanish), spanning text and vision-language understanding. We describe the full development pipeline: the pre-training of a 2.4-billion-parameter base model on 4.4 trillion tokens across three sequential phases; an instruct model obtained via Supervised Fine-Tuning on a curated multilingual mixture of 1.7M instruction-response pairs; and a Vision-Language model trained with a two-stage LLaVA-style recipe spanning general and document VQA, diagram understanding, captioning, and multilingual visual instruction following. A central concern across every stage is licensing compliance: we audit and, where necessary, regenerate training data to exclude content produced by proprietary models whose terms prohibit their use for pre-training, relying only on permissively licensed open-weight…",
-   "meta": {
-    "authors": "Stefano Simonazzi, Kamyar Zeinalipour, Matteo Gabburo, Daniela Baiamonte, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31152v1",
-    "arxiv": "2612.31152v1"
-   }
-  },
-  {
-   "id": "paper:2612.31144",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
-   "url": "https://arxiv.org/abs/2612.31144v1",
-   "published": "2026-12-18T16:52:20Z",
-   "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that combine components from many different providers. Deploying white-box mechanisms across multi-provider agentic systems remains a challenge, as component providers might not offer honest, untampered access to them. As a result, unlike those of frontier labs, safety mechanisms for agentic supply chains are mostly black-box, i.e., oblivious to the internal state of components sourced from other parties. We introduce certified taps (CTs), a new class of white-box monitoring mechanisms that can be securely exposed by an agent or model provider to a downstream relying user to facilitate secure composition of agentic components. CTs carry evidence for relying users that: (1) the underlying CT monitoring mechanism has undergone a third-party evaluation in a protocol that cannot be subverted by a cheating agent provider, and (2) the agent and its CT are…",
-   "meta": {
-    "authors": "Mark Chen, Andrés Fábrega, James Austgen, Samuel Breckenridge, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.31144v1",
-    "arxiv": "2612.31144v1"
    }
   },
   {
@@ -1895,19 +1941,6 @@
    }
   },
   {
-   "id": "news:0d8a13b42e0ec049",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-   "published": "2026-12-18T08:22:11Z",
-   "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:8444b6121ce43531",
    "type": "news",
    "source": "BBC Tech",
@@ -1918,32 +1951,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:20635b0e48df2842",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Crypto thefts soar past $9bn to new high, researchers say",
-   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T02:13:28Z",
-   "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:d8dcf0a7e0e2e279",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-   "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-   "published": "2026-12-17T21:58:47Z",
-   "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -2337,33 +2344,39 @@
  ],
  "clusters": [
   {
-   "id": "cluster:dffebc3643",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "published": "2026-12-21T23:05:26Z",
+   "id": "cluster:8880e9708e",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "published": "2026-12-22T06:54:51Z",
    "outlets": [
-    "Al Jazeera",
     "BBC",
     "NPR",
     "The Guardian",
     "The Verge",
     "Wired"
    ],
-   "lead": "news:73718ec6f837737c",
-   "summary": "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.",
+   "lead": "news:94ac4f93b6039c9c",
+   "summary": "The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations.",
    "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T06:54:51Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+     "published": "2026-12-22T03:55:45Z"
+    },
     {
      "source": "The Verge",
      "outlet": "The Verge",
      "title": "Nvidia scandal propels Congress to crack down on chip exports",
      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
      "published": "2026-12-21T23:05:26Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-21T22:52:24Z"
     },
     {
      "source": "NPR News",
@@ -2373,25 +2386,46 @@
      "published": "2026-12-21T22:29:58Z"
     },
     {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-     "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-     "published": "2026-12-21T21:56:24Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-     "published": "2026-12-21T21:55:59Z"
-    },
-    {
      "source": "Wired",
      "outlet": "Wired",
      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
      "published": "2026-12-21T21:52:38Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:ae1b8a42f8",
+   "title": "2028's presidential swing states could be larger after Democrats won big this year",
+   "published": "2026-12-22T10:00:00Z",
+   "outlets": [
+    "NPR",
+    "The Guardian",
+    "Wired"
+   ],
+   "lead": "news:1cabacdf72ae78b2",
+   "summary": "After Democrats' blue wave, a look at emerging swing state map There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
+   "sources": [
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "2028's presidential swing states could be larger after Democrats won big this year",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+     "published": "2026-12-22T10:00:00Z"
+    },
+    {
+     "source": "Wired",
+     "outlet": "Wired",
+     "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+     "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+     "published": "2026-12-21T20:15:00Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
+     "published": "2026-12-21T07:00:30Z"
     }
    ]
   },
@@ -2407,7 +2441,7 @@
    "summary": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
    "sources": [
     {
-     "source": "BBC World",
+     "source": "BBC Tech",
      "outlet": "BBC",
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
@@ -2419,33 +2453,6 @@
      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
      "published": "2026-12-21T12:35:50Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:857c982ca3",
-   "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-   "published": "2026-12-21T20:15:00Z",
-   "outlets": [
-    "The Guardian",
-    "Wired"
-   ],
-   "lead": "news:a8c883ba8fe60b28",
-   "summary": "Techy gizmos make great stocking stuffers or Secret Santa gifts for friends, family, or coworkers. In fact, we've collected them in our comprehensive list of the Best 40 Techy Gifts under $100 —that should give you plenty to parse through for impulse buys and…",
-   "sources": [
-    {
-     "source": "Wired",
-     "outlet": "Wired",
-     "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-     "url": "https://www.wired.com/story/best-tech-gifts-2026/",
-     "published": "2026-12-21T20:15:00Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "The best year: In 2026, the chance of a post-American internet was finally born | Cory Doctorow",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-best-year-2026-internet-donald-trump-world-american",
-     "published": "2026-12-21T07:00:30Z"
     }
    ]
   }
