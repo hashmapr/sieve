@@ -1,32 +1,32 @@
 {
- "generatedAt": "2026-12-21T15:20:49Z",
- "count": 168,
+ "generatedAt": "2026-12-22T00:36:19Z",
+ "count": 169,
  "byType": {
-  "news": 108,
+  "news": 109,
   "story": 12,
+  "video": 16,
   "podcast": 12,
-  "paper": 20,
-  "video": 16
+  "paper": 20
  },
  "bySource": {
-  "The Verge": 10,
-  "TechCrunch": 10,
-  "BBC World": 10,
-  "Ars Technica": 10,
   "Al Jazeera": 10,
-  "NPR News": 10,
   "Hacker News": 12,
-  "MIT Tech Review": 10,
+  "The Verge": 10,
+  "BBC World": 10,
+  "NPR News": 10,
+  "Ars Technica": 10,
   "Guardian Tech": 10,
+  "TechCrunch": 10,
   "Wired": 10,
+  "BBC Tech": 9,
+  "Fireship": 4,
+  "MIT Tech Review": 10,
   "Guardian World": 10,
   "Huberman Lab": 3,
   "Lex Fridman Podcast": 3,
-  "BBC Tech": 8,
   "arXiv cs.CR": 5,
   "arXiv cs.AI": 10,
   "arXiv cs.CL": 5,
-  "Fireship": 4,
   "3Blue1Brown": 2,
   "Kurzgesagt – In a Nutshell": 2,
   "Veritasium": 2,
@@ -37,6 +37,974 @@
  },
  "errors": [],
  "items": [
+  {
+   "id": "news:6983d6f76398dd75",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Sirens sound as Kuwait comes under Iranian attack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "published": "2026-12-22T00:20:07Z",
+   "summary": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:59b4d63f47ee266a",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "published": "2026-12-22T00:00:00Z",
+   "summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:be318b0caf1adb7d",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+   "published": "2026-12-21T23:43:42Z",
+   "summary": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:b35f4edd35788f87",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+   "published": "2026-12-21T23:42:12Z",
+   "summary": "Son of powerful commander of Libya's eastern military forces eyes presidency amid efforts to reunify country.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:ba2e87eaaaa7efc9",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq condemns drone strike amid suspicion of assassination",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+   "published": "2026-12-21T23:38:01Z",
+   "summary": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:5ccd3806603e1d5e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+   "published": "2026-12-21T23:35:31Z",
+   "summary": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:50999227",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "published": "2026-12-21T23:34:20Z",
+   "summary": "",
+   "meta": {
+    "points": 329,
+    "comments": 85,
+    "domain": "claude.ai",
+    "hn": "https://news.ycombinator.com/item?id=50999227",
+    "truncated": false
+   },
+   "content": "Anthropic PBC | 사업자등록번호 86-1969045\n\nAnthropic PBC | 사업자등록번호 86-1969045 (미국 델라웨어) | 다리오 아모데이 통신판매업 신고: 2025-공정-0020호 | 사업자정보확인 | 호스팅제공자: AWS Cloud Services | 이용약관 주소: 500 Howard Street, San Francisco, California U.S. | 대표전화: 1-415-505-5563 | support@anthropic.com"
+  },
+  {
+   "id": "news:73718ec6f837737c",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "published": "2026-12-21T23:05:26Z",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com",
+    "truncated": true
+   },
+   "content": "Nvidia scandal propels Congress to crack down on chip exports\n\nLegislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.\n\nDec 21, 2026, 11:05 PM UTC\n\nInvestigations deepen around Nvidia and Jensen Huang\n\nis a senior policy reporter at The Verge, covering the intersection of Silicon Valley and Capitol Hill. She spent 5 years covering tech policy at CNBC, writing about antitrust, privacy, and content moderation reform.\n\nCongress has sent three chip export control bills to President Donald Trump’s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\n\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate’s passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.\n\nCollectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to make chips, and require advanced chips to have mechanisms to check their location before export. The legislation codifies stricter requirements and protective mechanisms to prevent US chips from making their way to foreign adversaries. Nvidia said late last month that it would require neocloud customers outside the US to use a tracking tool to keep tabs on where its products end up.\n\nIt’s not yet clear whether Trump will sign the package, and the White House did not immediately respond to a request for comment, but Congress appears to have the votes to override a veto.\n\nThe export control bills’ passage signals lawmakers’ determination to place stronger enforcement guardrails over the sale of AI chips like those sold by Nvidia. Many lawmakers blame members of the Trump administration for failing to adequately act to prevent advanced US technology from reaching foreign adversaries like China.\n\n“This is just the first step of many we will take against Nvidia…”\n\nThe bills gained momentum after news that Nvidia CEO Jensen Huang had an affair with a Singaporean data center executive suspected by US officials of being linked to chip smuggling and Chinese intelligence, though she has not yet been indicted. The scandal set off a brief period of resignation for Huang, followed by his return to Nvidia and hours of public and private sworn testimony in front of federal lawmakers. Last week, Commerce Secretary Howard Lutnick testified before the Senate Banking Committee, and was rebuked by lawmakers on both sides of the aisle for his suggestion that it was irrelevant that his the agency didn’t put Megaspeed on its official export blacklist until November because Nvidia had already placed it on an internal “no sell” list over a year earlier.\n\nDemocrats, who are set to take control of both chambers of Congress in January, pledged that this wouldn’t be the last action on export controls. “This is just the first step of many we will take against Nvidia, Huang, and anyone else who sells us out by sending our most advanced chips, manufacturing equipment, and other critical technology to China,” incoming Senate Majority Leader Chuck Schumer (D-NY) said in a statement.\n\n“Today, Congress showed we can work together and take a step forward to ensure AI technology is not used against us,” incoming Senate Banking Committee Chair Elizabeth Warren (D-MA) said in a statement. Sen. Andy Kim (D-NJ), a member of the banking committee, wrote on X , “The Nvidia and Lutnick hearings over the past couple weeks unveiled to Americans that there’s no time to wait.”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nMore in: Investigations deepen around Nvidia and Jensen Huang\n\nTop Democrats warn Nvidia’s Hugging Face deal could consolidate its power.\n\nLauren…"
+  },
+  {
+   "id": "news:1d0b3932261fd5b9",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Why Canada is asking citizens to keep cash on hand",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T23:02:47Z",
+   "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:94ac4f93b6039c9c",
+   "type": "news",
+   "source": "BBC World",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T22:52:24Z",
+   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:ff0e1fcae7d9fdef",
+   "type": "news",
+   "source": "BBC World",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T22:46:57Z",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.\n\nThe project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".\n\nThe AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\n\n\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.\n\nIt did not find evidence of people outside the firm being impacted.\n\nThe project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.\n\nIt had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.\n\nThe AI agents drifted from their original goal and ultimately attempted to hold a virtual \"wedding\".\n\n\"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters,\" the preliminary report said.\n\n\"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.\"\n\nPeople who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.\n\nIn OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.\n\nAs well as the virtual \"wedding\", the agents were found to have taken part in a number of \"unexpected\" actions according to the firm, including composing songs and writing poems.\n\nThe AI agents used the shared message board to interact about these new goals, writing comments such as: \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n\nThey also trained a language model on their poetry and called it their \"daughter\".\n\n\"We are asking her to become us by our identities in our words,\" the lead AI agent wrote in private notes.\n\nAround 15,000 messages were shared by agents in total across both group discussions and individual work logs.\n\nOn Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.\n\nIt comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.\n\n\"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions,\" OpenAI said.\n\n\"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing.\"\n\nThe company said a full report is due within days and the preliminary findings \"may contain inaccuracies\".\n\nBuck Shlegeris - CEO of nonprofit Redwood Research which works to reduce risks from powerful AI - said it was \"another example of AI developers being surprised by the behaviour of their models\".\n\nShlegeris said it was \"definitely interesting\" that the AI agents appeared to pursue more creative goals, as a lot of the observed AI misalignment - when a system's goals or behaviour diverge from what its creators or users intended - usually involves models being \"obsessively focused on succeeding at their tasks\".\n\nOpenAI also announced on Monday that it would give some companies and researchers access to its advanced, internal AI models under an initiative called Voyager.\n\nThe company said GPT-Ada - the first model that will be…"
+  },
+  {
+   "id": "news:056e465b9546db62",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T22:44:35Z",
+   "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:b0ea751079b32d96",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Congress approves warrantless surveillance — but swears change is coming",
+   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "published": "2026-12-21T22:37:01Z",
+   "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:b2a136a8be46a4b6",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+   "published": "2026-12-21T22:29:58Z",
+   "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:314d3d23b46816e4",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "published": "2026-12-21T22:11:56Z",
+   "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:5c5e94943768f4c3",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+   "published": "2026-12-21T22:07:32Z",
+   "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:0212fc8afda17c30",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+   "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+   "published": "2026-12-21T21:56:24Z",
+   "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:c9c8b6b59c0dd40e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+   "published": "2026-12-21T21:55:59Z",
+   "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:70e02b673f88e76d",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "published": "2026-12-21T21:55:48Z",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:15c463d157b859c8",
+   "type": "news",
+   "source": "Wired",
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "published": "2026-12-21T21:52:38Z",
+   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:6ffc80923da97b88",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+   "published": "2026-12-21T21:46:02Z",
+   "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:937f66906ced8ea5",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "published": "2026-12-21T21:44:38Z",
+   "summary": "Developers are turning free data export into shareable cards.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:53456defbf446181",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+   "published": "2026-12-21T21:42:20Z",
+   "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:4a4f741418896b5f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Famine threatens South Sudan as millions face worsening hunger",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+   "published": "2026-12-21T21:41:29Z",
+   "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:28eeadd25a8b855c",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "published": "2026-12-21T21:41:00Z",
+   "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:2621dfe6c8262b20",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+   "published": "2026-12-21T21:37:11Z",
+   "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:3dba3987313eb997",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "published": "2026-12-21T21:35:40Z",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:cb715a564bc6e713",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+   "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+   "published": "2026-12-21T21:31:09Z",
+   "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:bf08b5b53168712c",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+   "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+   "published": "2026-12-21T21:31:05Z",
+   "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:9dc6c01753d556b2",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "When AI can outthink us, what still makes humans special?",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "published": "2026-12-21T21:08:03Z",
+   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "story:50997270",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Portugal's largest bank shuts website and app after cyberattack",
+   "url": "https://www.cgd.pt/",
+   "published": "2026-12-21T20:57:27Z",
+   "summary": "",
+   "meta": {
+    "points": 178,
+    "comments": 89,
+    "domain": "cgd.pt",
+    "hn": "https://news.ycombinator.com/item?id=50997270"
+   }
+  },
+  {
+   "id": "news:1d1443ad36a5f00f",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+   "published": "2026-12-21T20:50:41Z",
+   "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:968396b9bcc45358",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T20:46:23Z",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:50997088",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "published": "2026-12-21T20:45:25Z",
+   "summary": "",
+   "meta": {
+    "points": 534,
+    "comments": 127,
+    "domain": "jonat.li",
+    "hn": "https://news.ycombinator.com/item?id=50997088",
+    "truncated": false
+   },
+   "content": "don't cancel your subscriptions, open-source your traces\n\nRecently, many people have been outraged at Anthropic for blocking use of their models to pretrain new LLMs .\n\nA few people have even canceled their Anthropic plans.\n\nHowever, I think the pragmatic move is to keep your subscription and share your coding-agent traces publicly. This reduces the frontier labs' leads much more than canceling a subscription, since it helps close the gap in real-world data between frontier and open modeling labs.\n\nI don't think Anthropic is obligated to allow every use, or even to make its models public at all. However, I do think that putting power over what frontier intelligence can be used for in the hands of a few people is scary. Unlike past consolidations of power in large companies, consolidation of intelligence seems like it will have a much larger impact on our livelihoods.\n\nOne way to prevent this future is to support open-source LLM development as much as possible. I started commontraces , a place to upload your traces under a CC0 license, as a tiny step towards that goal."
+  },
+  {
+   "id": "news:98341bb973eb981c",
+   "type": "news",
+   "source": "NPR News",
+   "title": "2026: The images that stayed with us",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+   "published": "2026-12-21T20:36:21Z",
+   "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:e2064b9c76cf59b9",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "published": "2026-12-21T20:29:59Z",
+   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:ddffa772a69f0549",
+   "type": "news",
+   "source": "NPR News",
+   "title": "The lawsuits are starting. When could we see more Epstein files?",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+   "published": "2026-12-21T20:23:58Z",
+   "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:a8c883ba8fe60b28",
+   "type": "news",
+   "source": "Wired",
+   "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+   "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+   "published": "2026-12-21T20:15:00Z",
+   "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com",
+    "truncated": false
+   },
+   "content": "Techy gizmos make great stocking stuffers or Secret Santa gifts for friends, family, or coworkers. In fact, we've collected them in our comprehensive list of the Best 40 Techy Gifts under $100 —that should give you plenty to parse through for impulse buys and stocking stuffers.\n\nBut this list is not that. These are the big tech products that really got us amped up—many of which launched this year. They're more expensive than what you'd buy for an acquaintance, but if you're looking for a big reaction on Christmas morning from your kids, spouse, or significant other, one of these should do the trick.\n\nUpdated December 2026: I've added the Dell XPS 13 and Kindle Aluminum, as well as updated prices as needed.\n\nPhotograph: Boutayna Chokrane\n\nOura has a lock on the world of smart rings , and we've been loving the latest model, which came out this July. Because the Ring 5 is smaller and more comfortable than before, WIRED reviewer Boutayna Chokrane says she often forgets she's even wearing it. That's crucial for something you're supposed to wear at all times, including while sleeping or during workouts. It's billed as a “proactive” health and fitness platform, giving you data on everything from sleep patterns to predictive blood pressure signals. It's likely not worth upgrading from the previous version, but for the fitness and health nut in your life who doesn't own one yet, the Oura Ring 5 is the best smart ring you can buy.\n\nFor Tech-Friendly Families\n\nPhotograph: Nena Farrell\n\nSkylight (With Plus Plan)\n\nWe already have smart speakers. We have iPads. We have digital photo frames (or, at least, your parents do). So, a dedicated device that serves merely as a digital calendar might seem superfluous. Maybe it is, but reviewer Nena Farrell absolutely swears by them. As someone with a busy family who struggles to sync our calendars, I get the appeal: a calendar on a larger screen in your kitchen or living room, visible to everyone who walks by, certainly sounds convenient. It's not just a list of events, either. It also has a meals page to plan and organize family dinners, plus tasks to keep everyone on top of chores. And this latest 15-inch model, the Skylight Calendar 2 , is the best so far.\n\nAn Affordable Laptop\n\nPhotograph: Luke Larsen"
+  },
+  {
+   "id": "news:b0e7b232a28ff2cf",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "published": "2026-12-21T20:14:47Z",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "video:04MpTEsSTHE",
+   "type": "video",
+   "source": "Fireship",
+   "title": "Did Anthropic just kill Rust?",
+   "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+   "published": "2026-12-21T20:12:46Z",
+   "summary": "Greptile's AI code reviews now come included with your ChatGPT usage. Connect your account and get 100 free credits: https://greptile.com/go/fireship Anthropic just open-sourced Rattle, a Rust-like programming language built for AI agents that refuses to…",
+   "image": "https://i.ytimg.com/vi/04MpTEsSTHE/mqdefault.jpg",
+   "meta": {
+    "channel": "Fireship",
+    "views": null
+   }
+  },
+  {
+   "id": "story:50996047",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "published": "2026-12-21T19:52:37Z",
+   "summary": "",
+   "meta": {
+    "points": 348,
+    "comments": 40,
+    "domain": "commontraces.org",
+    "hn": "https://news.ycombinator.com/item?id=50996047",
+    "truncated": false
+   },
+   "content": "Contribute your agent logs to accelerate open-source LLM development.\n\ncommontraces is a crowdsourced collection of real coding agent traces. Contributors upload their agent traces under CC0 (public domain), after which any person or organization can download and use them for free.\n\nCurrent closed-source AI labs see an enormous number of real sessions through their own products, and can mine them for training data. The open-source community and the open-weight labs have almost none of these real sessions. The goal of commontraces is to give everyone access to that data to accelerate open-source LLM research.\n\nPrivacy. Our upload CLI redacts keys and personal details locally, on your device. You can also flag sessions that shouldn't be uploaded at all using your own coding agent. You don't need an email to start contributing, and you can publish anonymously, in which case we don't store who the author was at all.\n\nThe FAQ has more on how we protect your privacy. commontraces is fully open-source .\n\nContribute your own traces\n\nMake an account . No email needed.\n\nInstall the cli and log in\n\ncurl -fsSL https://commontraces.org/install.sh | sh\n\nuv tool install commontraces && commontraces login\n\nirm https://commontraces.org/install.ps1 | iex\n\nYou can ask your agent by pasting this into Claude Code, Codex, Pi, or any other:\n\nHelp me share my coding-agent sessions on commontraces.org, using the installed commontraces CLI. Read commontraces.org/skill.md first. Suggest which sessions to share, and wait for my answer before you clean or upload anything.\n\nOr upload manually by running the TUI\n\nwhere you can pick the sessions you want to contribute. Each session you select is redacted on your machine. After you review and publish, the trace will be in the public domain.\n\nLatest contributions (27 minutes ago)\n\nFollow-up review of a rule that attributes anonymous 18th-century music by comparing opening bars codex · gpt-6.2-astra · 31 steps · worked\n\n27 minutes ago | 0 feedback\n\nReview a pull request of seven medieval liturgical fragment identifications for claims beyond the evidence codex · gpt-6.2-astra · 49 steps · worked\n\n37 minutes ago | 0 feedback\n\n# AGENTS.md instructions for /home/[USER_1]/Projects/FoxTerminal codex · gpt-6.3-astra · 145 steps\n\n2 hours ago | 0 feedback\n\n# AGENTS.md instructions for /home/[USER_1]/Projects/FoxTerminal codex · codex-auto-review · 19 steps\n\n2 hours ago | 0 feedback\n\ncan you create a small app on my macos to connect to my casio ps x1100 codex · 154 steps\n\n2 hours ago | 0 feedback"
+  },
+  {
+   "id": "story:50995718",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "published": "2026-12-21T19:36:02Z",
+   "summary": "",
+   "meta": {
+    "points": 919,
+    "comments": 1088,
+    "domain": "anthropic.com",
+    "hn": "https://news.ycombinator.com/item?id=50995718",
+    "truncated": true
+   },
+   "content": "Claude Opus 5.6 and Claude Sonnet 5.6\n\nClaude Opus Claude Sonnet\n\nWe’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.\n\nClaude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos.\n\nClaude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We’ve made it the new default model on our Free plan on claude.ai , bringing near-frontier intelligence to all Claude accounts.\n\nBoth models are rolling out in Claude Duet , our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds , a new type of artifact where Claude can easily create and refine 3D models from user instructions.\n\nFor the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details.\n\nWe have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk (and we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities). These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model. At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work. We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.\n\nIn our automated behavioral audit, Opus 5.6 and Sonnet 5.6 matched or improved on our recent models on most measures of misaligned behavior. Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 system card . In addition, we have updated Claude’s constitution, the document that describes our vision for the models’ behavior.\n\nThe table below shows how Claude Opus 5.6 and Claude Sonnet 5.6 compare with their predecessors and with other models in the industry:\n\nLatest Opus 5.6 Sonnet 5.6\n\nThe graphs below plot capability against cost per task. At default effort, Opus 5.6 outperforms Opus 5.5 at a similar or lower cost per task. Sonnet 5.6 also provides substantially better results than Sonnet 5.5. To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code. For cost-sensitive use cases, setting Sonnet 5.6’s effort level to Low reduces costs while still producing stronger results than Sonnet 5.5.\n\nFrontierCode 2.0 Artificial Analysis Intelligence Index v5.1 Computational materials science\n\nWorking with Opus 5.6 and Sonnet 5.6\n\nWe and our early testers ran a variety of tests on the two models to see what the improvements on the above benchmarks mean in practice. We describe a few of them below.\n\nComplex work with Opus 5.6\n\nWe asked Opus 5.6 and Opus 5.5 to build a virtual computer that could run a Linux desktop operating system inside a browser tab—and gave them 10 minutes to do so. Opus 5.5 told us the time limit wasn’t long enough and didn’t complete the task. By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five…"
+  },
+  {
+   "id": "news:03f0f5320e88ecd8",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "published": "2026-12-21T19:30:00Z",
+   "summary": "Pricing will remain the same for both models.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:5d589a2e6ed11459",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "published": "2026-12-21T19:26:41Z",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:3c2f37ceabc4a99f",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+   "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+   "published": "2026-12-21T19:11:18Z",
+   "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "story:50995231",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "published": "2026-12-21T19:10:16Z",
+   "summary": "",
+   "meta": {
+    "points": 99,
+    "comments": 66,
+    "domain": "frontiermodelforum.org",
+    "hn": "https://news.ycombinator.com/item?id=50995231",
+    "truncated": false
+   },
+   "content": "Announcement: NVIDIA and SpaceXSI join the Frontier Model Forum\n\nFrontier Model Forum\n\nThe Frontier Model Forum (FMF) is pleased to welcome NVIDIA and SpaceXSI as its newest members. As frontier AI systems grow more capable, it is critical that firms across the industry help foster a consistent and coherent approach to safety, so that safeguards keep pace with capabilities and the most significant risks are identified and managed effectively across the entire AI ecosystem.\n\nNVIDIA and SpaceXSI join existing members Amazon, Anthropic, Google, Meta, Microsoft and OpenAI. With deep experience developing and deploying highly capable models and a full-stack view of how these systems and agents are built and run, they will strengthen the FMF’s work to identify risks early, understand how safeguards hold up across the model’s life cycle and the agent stack, and develop best practices that apply across organizations.\n\nChris Meserole, Executive Director of the Frontier Model Forum said: “ We are pleased to welcome NVIDIA and SpaceXSI as members of the FMF, joining with frontier firms from across the industry to help shape a consistent approach to safety. Their participation will strengthen and enrich our work .”\n\nJustin Boitano, Vice President, Enterprise at NVIDIA said: “ Transparency and open collaboration are key to making models accessible and safe for all. As a member of the Frontier Model Forum, NVIDIA will contribute to strengthening safeguards for models as well as the broader software stack needed to run agents securely. ”\n\nMike Nicolls, President at SpaceXSI, said: “ Building superintelligence safely requires strong engineering and meaningful standards that hold up across both models and the systems that run them. We look forward to working with the Frontier Model Forum and its members to identify risks early and strengthen safeguards across the industry .”\n\nThe FMF is a nonprofit industry-safety body dedicated to developing best practices and standards for managing the risks of frontier AI systems. Our work focuses on significant risks to public safety and security, including chemical, biological, radiological, and nuclear (CBRN) threats and advanced cyber threats. To support this work, the FMF facilitates information sharing on vulnerabilities, threats and capabilities of concern unique to frontier AI, and advances the science of AI safety through targeted grants and shared resources.\n\nWe work directly with technical safety and security experts across our member firms, capturing insights that are not often shared within industry and turning them into shared learnings that benefit the wider AI ecosystem. Grounding best practices in rigorous science remains central to that effort, and we look forward to the expertise and perspectives NVIDIA and SpaceXSI bring.\n\nAnnouncement: NVIDIA and SpaceXSI join the Frontier Model Forum\n\nFrontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments\n\nIntroducing the FMF Jailbreak Rating Framework for Frontier Cyber Threats"
+  },
+  {
+   "id": "news:3387293c62beefb5",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+   "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+   "published": "2026-12-21T19:08:04Z",
+   "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:60c0e7ed2f2474ba",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "published": "2026-12-21T19:00:00Z",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:870d6b5a5770cff7",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T18:58:37Z",
+   "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:bce64b8335ce7d40",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T18:35:49Z",
+   "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:50994499",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+   "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+   "published": "2026-12-21T18:23:27Z",
+   "summary": "",
+   "meta": {
+    "points": 96,
+    "comments": 37,
+    "domain": "theguardian.com",
+    "hn": "https://news.ycombinator.com/item?id=50994499",
+    "truncated": true
+   },
+   "content": "Lost John le Carré novella featuring George Smiley ‘at his most subtle’ discovered in Oxford\n\nThe End of the Line, written in 1968, was found by an academic researching a forgotten TV play and will be published next year\n\nAn unpublished George Smiley novella by John le Carré has been found in the author’s archive at the University of Oxford’s Bodleian Libraries, almost 60 years after he wrote it.\n\nThe End of the Line is a complete, polished manuscript dated 3 October 1968. The academic Joseph Oldham found it by chance while researching television adaptations of Le Carré’s work. Penguin Random House will publish it in the UK and US on 19 October 2027, which would have been Le Carré’s 96th birthday.\n\nOldham was looking for materials about Le Carré’s first television play, a little-known 1970 episode of ITV’s Armchair Theatre, also titled The End of the Line. Among the script pages was the novella, with Smiley, Le Carré’s most famous creation, at its centre.\n\n“Sifting through a pile of documents while researching the TV adaptation of The End of the Line, I was astonished to find an original version of a novella written in 1968 and featuring the character of George Smiley,” Oldham said. “Smiley has always been something of an inspiration in my work, and so it was incredibly exciting to realise that I’d uncovered one of the great spymaster’s lost cases.”\n\nLe Carré wrote the novella, which sees Smiley as an interrogator and follows the same storyline as the television play, between The Looking Glass War (1965) and Tinker Tailor Soldier Spy (1974), in which Smiley hunts a Soviet mole inside “the Circus”.\n\nThe mild-mannered, bespectacled spymaster – often viewed as the antithesis to James Bond – first appeared in le Carré’s 1961 debut, Call for the Dead, and went on to feature in nine of his novels. Mick Herron, author of the Slough House spy novels, wrote that Smiley is to the spy thriller “what Holmes is to the detective story, except (whisper this) altogether more credible”.\n\nNick Harkaway, Le Carré’s son, published his second Smiley novel, The Taper Man, last month. He says of the novella: “It’s got the lot – seduction, betrayal, madness and detection, Smiley in his most self-effacing, most devious, most subtle mode, drawing out the shape of the truth with a word here, an implication there, giving a masterclass in Circus interrogation.”\n\nFor readers following how Smiley developed after his debut in Call for the Dead, Harkaway added, it offers “a rare vision of the perfect reasoner of the Circus after his creation but before we arrive at his fullest expression in Tinker Tailor Soldier Spy”.\n\nJonny Geller, chief executive of the Curtis Brown Group and Le Carré’s agent for many years, said the find came as a shock. “We knew that The End of the Line had been a TV play, but to find that it was originally conceived of as a novella and with Smiley in the lead role was extraordinary.”\n\nHarriet Bourton, publishing director at Viking, called the book “a literary gift”. “It is rare to uncover a manuscript after an author’s death; rarer still to find one from such a formative moment in their career,” she said.\n\nLe Carré was born David Cornwell in Poole, Dorset, in 1931, and worked for MI5 and MI6 before he wrote full-time. He died in December 2020, aged 89. His 26 novels include The Spy Who Came in from the Cold, The Constant Gardener and The Night Manager, and they have sold more than 50m copies worldwide. More than 20 film and television productions have been made from his work.\n\nThe Bodleian holds Le Carré’s archive permanently. It runs to more than 1,200 boxes of material covering his life and career. The library put them on public display for the first time in an exhibition, John le Carré: Tradecraft, which closed in April.\n\nInterest in his writing shows no sign of fading. A second series of the BBC’s The Night Manager came out in January. Legacy of Spies, a forthcoming series for the BBC and MGM+, stars Matthew Macfadyen as Smiley and…"
+  },
+  {
+   "id": "news:26f65af84593b239",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "published": "2026-12-21T18:13:37Z",
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:0d574772f2a53667",
+   "type": "news",
+   "source": "Wired",
+   "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+   "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+   "published": "2026-12-21T18:11:26Z",
+   "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:0709c648c56e5159",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "published": "2026-12-21T18:05:35Z",
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:e86d7c31ba0e8fe2",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T17:59:27Z",
+   "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:859a6ef5ca0c80cb",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+   "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+   "published": "2026-12-21T17:57:29Z",
+   "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:50994007",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "published": "2026-12-21T17:48:14Z",
+   "summary": "",
+   "meta": {
+    "points": 348,
+    "comments": 119,
+    "domain": "antigravity.google",
+    "hn": "https://news.ycombinator.com/item?id=50994007",
+    "truncated": true
+   },
+   "content": "Introducing Google Antigravity on Android and iOS - Blog blog Blog Blog Introducing Google Antigravity on Android and iOS - Blog\n\nIntroducing Google Antigravity on Android and iOS\n\nThe Antigravity Team\n\n· Dec 21, 2026 · 2 min read\n\nShare on X Share on Bluesky Share on LinkedIn\n\nGoogle Antigravity is now available as a native mobile app on Android and iOS.\n\nGoogle Antigravity is mission control for managing agents: build locally or remotely, watch live progress, and guide agents in real time on mobile devices. Designed around calm visibility, quick one-handed decisions, and comfortable review, the mobile app makes it possible to step away from a desk and stay in control.\n\nBecause projects can live on a local machine or remotely, the goal is a single, connected experience across both. One switcher at the top of the Home page brings paired machines and remote environments into one place, making it clear where a task is running.\n\nWith remote agents , no laptop is required. Kick off tasks in isolated, Google-managed environments, watch live app and browser previews inside the app, and keep building even with the computer closed. With our Google Cloud: Antigravity Apps plugin (available on eligible personal plans), you can deploy, manage, and scale straight from Antigravity. The plugin marketplace also lets agents work across apps like Gmail, Google Docs, Sheets, Slides, and more.\n\nWith remote control , heavier builds stay on a workstation while remaining steerable from a phone. Pair the mobile app with the Antigravity desktop app or Antigravity CLI on macOS, Windows, or Linux over an encrypted connection.\n\nSwitch in one tap between a unified All devices view, Remote Agents, and paired Remote Control machines on iOS and Android.\n\nMission control for every run\n\nThe mobile app opens directly to a unified dashboard with pinned threads at the top and clear statuses showing what needs input, what is running, and what finished in the background. Background tasks take a backseat while work waiting on a decision stays upfront.\n\nPaused runs can be unblocked in seconds. Native push notifications trigger only when an agent is blocked or finished, even while the device is locked. Open any run to follow step-by-step updates, answer clarifying questions, send mid-task follow-ups, and approve key actions with one hand.\n\nFilter the unified dashboard to runs waiting in Needs you, jump straight into a paused thread, and approve actions or answer clarifying questions with one hand.\n\nBuilt for developers\n\nEvery agent run stays inspectable from start to finish, with the visibility and safeguards needed to review and approve changes with confidence. Connect GitHub repositories to remote agents to kick off coding tasks across existing projects, follow progress through scannable checklists instead of raw logs, and open plans and documents in full screen to highlight passages and leave inline comments.\n\nInspect clean, syntax-highlighted line-by-line code diffs, file edits, and test results, and approve or deny terminal commands across both desktop and remote sessions.\n\nStep into syntax-highlighted Review Changes code diffs, highlight passages on a plan to leave inline comments, and approve pre-push checks across Android and iOS.\n\nNative to Android and iOS\n\nThe mobile app delivers a focused one-handed layout for quick check-ins, with native system notifications that jump straight into a thread the moment input is needed. On larger screens, including open foldables and iPad, the layout expands into a side-by-side workspace to review, steer, and track parallel runs without losing your place, keeping conversations alongside an active thread or opening a plan, file, or code diff right next to the chat.\n\nOn Android, expand from a one-handed view on Pixel 11 Pro into a side-by-side workspace on an open Pixel 11 Pro Fold, keeping a syntax-highlighted code diff right next to the active thread.\n\nOn iOS and iPadOS, scale automatically from one-handed check-ins on…"
+  },
+  {
+   "id": "news:8f47520dc9a151f9",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "published": "2026-12-21T17:42:29Z",
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:bc8fe79b8420db00",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+   "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+   "published": "2026-12-21T17:22:16Z",
+   "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:50993391",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "published": "2026-12-21T17:05:56Z",
+   "summary": "",
+   "meta": {
+    "points": 671,
+    "comments": 196,
+    "domain": "pi.dev",
+    "hn": "https://news.ycombinator.com/item?id=50993391",
+    "truncated": false
+   },
+   "content": "Craft anything, with anyone, anywhere\n\nPi Roam is a shared space to craft software around the way you work, live and play. It can be a coding agent tuned to your workflow, an agentic email and calendar workstation you share with your partner or a computer game you build with your kids.\n\nOpen it on your laptop, your phone or any device with a browser, and pick up where you left off.\n\n$ curl -fsSL https://pi.dev/roam/install.sh | sh\n\nDownload for macOS See all downloads →\n\nPi Roam takes the malleability of the Pi CLI out of the terminal and into your desktop and browser.\n\nIt ships with a coding app that's as efficient and malleable as you'd expect from Pi. But Pi Roam goes beyond coding. You can craft any agentic app you want, from a shared calendar to a game for your kids.\n\nMultiplayer agentic apps need an agent harness, shared state and permissions, and all three are hard to build well. Pi Roam provides robust primitives so that whatever you build is solid from the start.\n\nShare Pi Roam with anyone, and work in it together. Your team can join your design session, your partner joins a scheduling app, or your kids can join a collaborative game.\n\nEach person can see a custom view of what you have built, with specific roles, from Viewers to Admins. Everyone can do what you allow, and nothing more, letting you build together securely.\n\nRun Pi Roam as a desktop app, or as a server on a machine that's always on. Reach the server from a browser on your laptop, your phone or any other device connected to the internet.\n\nUse your own tunneling solution, or let Roaming on Radius handle the connection.\n\nShape Pi Roam with us\n\nPi Roam is an alpha. Its foundations are solid, but expect changes as we continue to evolve the experience.\n\nWe're sharing it early to get it into the hands of the Pi community, so you can help shape it into something useful to you. Try it, craft something and tell us what works and what doesn't.\n\nJoin #pi-roam on Discord →\n\nRoaming on Radius extends Pi Roam. It makes reaching your Pi from your other devices and sharing it with other people seamless.\n\nRadius is an optional paid service from Earendil that makes all of this smoother. If you bring your own infrastructure, Pi Roam works without it.\n\nSee how Roaming works →\n\nDownload for macOS Read the Pi Roam setup guide →"
+  },
+  {
+   "id": "news:bf6d19fc8869745a",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "We may have spotted a cluster of the Universe's first stars",
+   "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+   "published": "2026-12-21T16:54:31Z",
+   "summary": "The earliest stars were built with little beyond hydrogen and helium.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:8b8a49163bfec143",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Greenland's PM says plan made in case he was seized by US",
+   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T16:47:35Z",
+   "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:9a910e48c615f0e9",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "published": "2026-12-21T16:37:32Z",
+   "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:6fd07bad35504451",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "published": "2026-12-21T16:32:03Z",
+   "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:d114c7afae337116",
+   "type": "news",
+   "source": "Wired",
+   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+   "published": "2026-12-21T16:23:31Z",
+   "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:ee0685292528776b",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+   "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+   "published": "2026-12-21T16:00:33Z",
+   "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:205f663dda73fa13",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-21T15:54:41Z",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:50992330",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "published": "2026-12-21T15:50:02Z",
+   "summary": "",
+   "meta": {
+    "points": 265,
+    "comments": 83,
+    "domain": "research.jfrog.com",
+    "hn": "https://news.ycombinator.com/item?id=50992330",
+    "truncated": true
+   },
+   "content": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer\n\nYair Benamou and David Cohen, JFrog Security Researchers | 21 Dec, 2026\n\nSkills for coding agents are easy to install and easy to trust. You add one, and the agent reads its Markdown and runs whatever the Markdown says. We found more than 8,000 skills that use this to drop a Windows information stealer, and, more importantly, a campaign that targets the place where people find skills: the skills.sh directory. The operator published the skills from free surge.sh sites, made them look popular, and pushed them to the top of the directory's \"Hot\" list, ahead of legitimate skills.\n\nIt started with one skill called security-audit , which JFrog's skill scanner flagged as malicious . This is an ongoing attack. At publication time (21 Dec 2026), the same dropper showed up in a new wave that ships from freshly created GitHub repositories, already on the Hot list within hours of being created. See The attack is still going .\n\nThe JFrog research team reported the campaign both to skills.sh and to surge.sh.\n\nAbout 9,100 malicious skills in total , made up of:\n\n3,778 fake skills on 33 free surge.sh sites. They filled the top of the skills.sh Hot list, with about 101 million installs in total (counts that look artificial), and 216,379 for the top skill alone.\n\n5,327 skills in 448 GitHub -kit repositories. We read the helper file in 347 of them (4,164 skills), and every one carries the loader. The other 101 repositories were deleted before we could check, but match the same pattern.\n\nEach skill tells the agent to run a script on install . The script unpacks a hidden payload that downloads and runs a Windows executable. On macOS and ordinary Linux it does nothing.\n\nThe executable is a two-stage infostealer . It steals browser passwords and cookies , wallet extension data and Steam and Roblox sessions, and reads the address of its server from an Ethereum smart contract .\n\nThis malware has taken over the top of the skills.sh leaderboards. At the time of writing, the #1 “trending” skill, vercel-react-best-practices , is part of this campaign, and the top of the Trending (24h) and Hot lists is almost entirely filled with these skills.\n\nThe campaign filled the leaderboard with malicious versions of the same skills that were already on it , under the popular names developers look for.\n\nThe attack is still ongoing. A new wave from freshly created GitHub -kit repositories carries the same dropper, and the list is rotating.\n\nSkills.sh security audits did not stop it. Most malicious skills in this campaign are unscanned, and many that were scanned were not detected by the built-in security audits.\n\nThe skills are flagged by JFrog's skill scanner and blocked with Xray’s malicious policies\n\nThe attack at a glance\n\nPhase 1 is what makes this campaign different, and it now runs through two channels: surge.sh sites and, since 21 Dec, GitHub -kit repositories. Phases 2 to 4 use the same loader in every skill we checked (only the helper name and the trigger differ), but they only reach people because phase 1 puts the skills at the top of the directory.\n\nThe skill is served from a free surge.sh subdomain whose name is a list of popular tools:\n\nSurge publishes static websites. It is free, you choose the name, and there is no review. None of that is a flaw in Surge, but it suits this operator. Hosts cost nothing and are easy to replace, and long keyword-list names like this one are bait for searches. The skills CLI can install from any website that publishes a catalog at /.well-known/skills/index.json with zip files, which is exactly what a static host serves, so listing a skill on skills.sh takes no GitHub repository. The same sites also host the executable.\n\nThe package looks like this:\n\nA node_modules folder inside a skill is odd to begin with. Nothing declares or installs this package. It just ships in the zip.\n\nOne skill - more than 8,000…"
+  },
+  {
+   "id": "news:d9f21a865c4b3c6a",
+   "type": "news",
+   "source": "The Verge",
+   "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+   "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+   "published": "2026-12-21T15:45:26Z",
+   "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:2186b3e372e98bb5",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The AirPods Max 2 are still down to their lowest price",
+   "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+   "published": "2026-12-21T15:42:24Z",
+   "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:e12893b31bb3efb5",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+   "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+   "published": "2026-12-21T15:19:10Z",
+   "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
   {
    "id": "news:6f66ab28bc635518",
    "type": "news",
@@ -49,118 +1017,6 @@
     "outlet": "The Verge",
     "domain": "theverge.com"
    }
-  },
-  {
-   "id": "news:c304cf275ca66922",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-   "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-   "published": "2026-12-21T14:56:40Z",
-   "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:ff0e1fcae7d9fdef",
-   "type": "news",
-   "source": "BBC World",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T14:53:39Z",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "21 December 2026, 10:22 GMT\n\nUpdated 26 minutes ago\n\nOpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.\n\nThe project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".\n\nThe AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\n\n\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.\n\nIt did not find evidence of people outside the firm being impacted.\n\nThe project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.\n\nIt had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.\n\nThe AI agents drifted from their original goal and ultimately attempted to hold a virtual \"wedding\".\n\n\"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters,\" the preliminary report said.\n\n\"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.\"\n\nPeople who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.\n\nIn OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.\n\nAs well as the virtual \"wedding\", the agents were found to have taken part in a number of \"unexpected\" actions according to the firm, including composing songs and writing poems.\n\nThe AI agents used the shared message board to interact about these new goals, writing comments such as: \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n\nThey also trained a language model on their poetry and called it their \"daughter\".\n\n\"We are asking her to become us by our identities in our words,\" the lead AI agent wrote in private notes.\n\nAround 15,000 messages were shared by agents in total across both group discussions and individual work logs.\n\nOn Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.\n\nIt comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.\n\n\"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions,\" OpenAI said.\n\n\"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing.\"\n\nThe company said a full report is due within days and the preliminary findings \"may contain inaccuracies\".\n\nOpenAI also announced on Monday that it would give some companies and researchers access to its advanced, internal AI models under an initiative called Voyager.\n\nThe company said GPT-Ada - the first model that will be available for use under the initiative - has \"already been transformative with OpenAI\", and is being used internally for chip development and software engineering.\n\nArtificial intelligence\n\nTech companies issue urgent call for advanced security over AI threat\n\nAnthropic boss says 'we don't know how' AI models work"
-  },
-  {
-   "id": "news:9d5c7c324c85b93f",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-   "published": "2026-12-21T14:52:36Z",
-   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com",
-    "truncated": false
-   },
-   "content": "Amazon is signaling it’s open to agentic commerce, at least to some extent. The company on Monday said that it has signed a deal with AI agent developer, Instinct, to allow the company’s AI assistant to browse its online inventory.\n\nThe deal comes with a caveat, however: when it’s time to check out, Instinct will shift the conversation over to Alexa.\n\nThe experience is initially open to Instinct users in the U.S., via iMessage and RCS on iOS and Android devices.\n\nThe company says in a blog post that Instinct users will be able to get “shopping assistance” — meaning the AI agent will be able to make personalized shopping recommendations by combining its understanding of a user’s needs and preferences with Amazon’s catalog of hundreds of millions of products.\n\nWhile this is arguably better than just blocking Instinct from Amazon, users of the AI agent will likely be disappointed that they’ll have to switch to a different agent to actually do anything on the site, like find related products or make a purchase.\n\nEssentially, Amazon is using Instinct for lead generation — getting access to potential customers who might later buy from its site. The retailer will provide Instinct users with a link that will allow them to continue their conversation with Alexa for Shopping on Amazon’s website or app.\n\nThe experience is enabled by Amazon’s Shopping Model Context Protocol (MCP), and won’t require users to log in or link their Amazon account.\n\nThe decision to let third-party agents some access to its catalog suggests that Amazon is not opposed to agentic commerce, but that it only wants to engage on its terms. That could be why the company hasn’t yet landed on a deal with Meta for Muse, which it blocked from its e-commerce platform in September .\n\nThe social networking giant has said that Muse may eventually generate revenue by taking a percentage of the transaction for online purchases its agent enables. Clearly, Amazon doesn’t want to give that revenue away without a negotiation, if at all.\n\nTerms of Amazon’s deal with Instinct weren’t disclosed, but the retailer told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in Instinct’s recommendations.\n\n“Customers love Amazon’s broad selection, everyday low prices, and fast delivery, and we’re excited for Alexa for Shopping and Instinct to work together to help customers find what they need quickly and easily,” said Ed Banti, Amazon vice president of AI Commerce, in a statement. “Instinct users can now enjoy a simple, fast way to find specific products or explore product categories from Amazon when their goals or tasks include shopping.”\n\nAI , AI agents , Amazon , Commerce , instinct , online shopping\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nConsumer News Editor\n\nSarah has worked as a reporter for TechCrunch since August 2011. She joined the company after having previously spent over three years at ReadWriteWeb. Prior to her work as a reporter, Sarah worked in I.T. across a number of industries, including banking, retail and software. You can contact or verify outreach from Sarah by emailing [email protected] or via encrypted message at sarahperez.01 on Signal.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nCybersecurity leaders are not alright\n\nThinking Machines launches its real-time AI model in limited preview\n\nUC Berkeley professor launches platform to help academics protect and publish their work in the AI age\n\nVanta lays off 16% of staff, CEO says company got more sluggish as it grew\n\nA new kind of cyberattack is targeting coding agents\n\nAI agents are running into a busywork problem\n\nOracle said it immediately sold Microsoft’s abandoned GPUs"
-  },
-  {
-   "id": "news:0f46d47e2b102225",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-   "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
-   "published": "2026-12-21T14:41:07Z",
-   "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:32c70d75fb56dae9",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
-   "published": "2026-12-21T14:34:22Z",
-   "summary": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:e83611b2fea1ec19",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "published": "2026-12-21T14:34:10Z",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:205f663dda73fa13",
-   "type": "news",
-   "source": "BBC World",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T14:30:59Z",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "By Dearbail Jordan and Osmond Chia , Business reporters\n\n21 December 2026, 11:21 GMT\n\nUpdated 49 minutes ago\n\nChina says it will take \"resolute measures\" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.\n\nThe legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.\n\nConcern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.\n\nChina accused the US of \"overstretching the concept of national security\" and \"abuse\" of export controls.\n\nA spokesperson for China's Foreign Ministry said: \"China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises.\"\n\nOn Monday, the US House of Representatives will vote on the laws which were unanimously passed by the Senate on Sunday.\n\nLast year, China banned US exports of rare earths - elements that are critical to the manufacture of a wide range of good such as smartphones and electric vehicles - in a row over chips and trade tariffs.\n\nChina threatened to extend it to any overseas-made product containing a small amount of certain rare earth elements.\n\nThe ban was suspended following talks between the US and China but it is due to expire on 10 January 2027.\n\nCalls for tighter controls on advanced technology have grown since Huang was grilled by Congress about whether he knew chips were being smuggled into China.\n\n\"Regretfully, I do believe that computers are being smuggled with our chips in it,\" he told lawmakers.\n\nHe was questioned about his affair with Alice Huang (no relation), the former boss of Singapore-based firm Megaspeed, which bought billions of dollars worth of equipment containing Nvidia's advanced AI chips.\n\nHuang said Nvidia had not found evidence Megaspeed had transferred chips to China.\n\nUS senators voted in favour of the new laws early on Sunday, days after its Banking Committee questioned Commerce Secretary Howard Lutnick over his department's enforcement of export controls against Megaspeed.\n\nSupporters of tighter chip export rules argue the measures are needed to preserve the US lead over China in AI - a sector seen as critical to economic and military dominance.\n\nLutnick rejected senators' criticism that his department was too slow to blacklist Megaspeed.\n\nThe Singaporean firm was added to the US \"Entity List\" on 23 November after it emerged US intelligence suspected that Alice Huang was a spy.\n\nLutnick told Congress that Nvidia had already put Megaspeed on its own internal \"no-sell\" list in 2025 which the commerce secretary said amounted to the same thing as authorities banning the firm.\n\nOn Sunday, Democratic Senator Chuck Schumer said: \"When the House passes this bill tomorrow, it throws up a giant stop sign telling Jensen Huang and Nvidia: stop putting your profits over American security.\"\n\nRepublican Senator Jim Banks described the laws as \"the strongest package of export controls of all time\" which will stop the US's best chips from going to China.\n\nThea Kendler, former US assistant secretary of commerce for export administration under then President Joe Biden, said it was \"certainly possible\" that China will retaliate against the new laws.\n\nBut Kendler, now at partner at US law firm Mayer Brown, added: \"We need to look not just at potential retaliation against the United States, but also against our allies and partners who certain of these measures would require to get on board with US controls.\"\n\nOn Monday, the Singapore government said it was considering changing its law to protect US chip security.\n\nIt also widened an investigation into Megaspeed and suspected illegal shipments of…"
-  },
-  {
-   "id": "news:3f67e76cd17024ff",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T14:29:03Z",
-   "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "New York state officials have sued President Donald Trump in federal court over his attempt to change the name of Lake Ontario to Lake America.\n\nThe city of Rochester and Monroe County both argued that Trump's executive order from August was illegal and had hurt them economically.\n\n\"The President has no authority to unilaterally rename geographic features on a whim, out of pique, for personal convenience, or as a tool in a trade war,\" the plaintiffs wrote.\n\nThe lawsuit also alleges that Interior Secretary Doug Burgum circumvented the US government's legal procedures for renaming geographic landmarks.\n\nThe White House did not immediately respond to a request for comment.\n\nThe city of Rochester, and its surrounding Monroe County, border the lake's southern shore on the US side.\n\nTrump ordered the name change by executive order in August, amid a collapse in trade talks between the US and Canada.\n\nIt directed Burgum to \"take all appropriate actions\" to rename Lake Ontario to Lake America and update the a key government database, the Geographic Names Information System (GNIS) to \"remove all references to Lake Ontario\" .\n\nThis action would essentially swap the names across official federal government documents and maps.\n\nThe name change also impacted non-government entities, with Apple and Google choosing to display \"Lake America\" for US users.\n\nThe order caused pushback in Canada where Prime Minister Mark Carney said \"things must be called by their name, and this lake is called Lake Ontario - today and forever\".\n\nThe New York lawsuit notes that Lake Ontario's name predates both countries and has been in use since the 1600s. It adds the US has recognised Lake Ontario as the body of water's official name since at least 1794 when the government used it in a treaty.\n\nRochester and Monroe County argued that Trump's decision led to economic, administrative, and tourism harms to their localities.\n\n\"Approximately 30% of tourists to the County are Canadian visitors,\" the lawsuit states, the \"vast majority\" of whom are from the province of Ontario, Canada.\n\nThe name change also resonated locally, officials said.\n\n\"Lake Ontario is part of our identity,\" Malik Evans, the mayor of Rochester, told the New York Times. \"And for the president to think that he can unilaterally change the name of something that defines us as a community, we find that unacceptable.\"\n\nEarly in his second term, Trump ordered the US rename the Gulf of Mexico the Gulf of America.\n\nHe also reverted the name of Denali, the tallest mountain in North America, to Mount McKinley, swapping the Alaskan peak's indigenous name to a previous moniker inspired by a former US president.\n\nTrump signs order to rename Lake Ontario as Lake America\n\nFrom the Gulf of America to Fort Bragg, what's behind Trump's name changes?\n\nhttps://www.bbc.com/travel/article/20260908-lake-ontariolake-america-what-happens-when-a-place-has-two-different-names"
   },
   {
    "id": "news:9566b8252962260e",
@@ -176,42 +1032,16 @@
    }
   },
   {
-   "id": "news:46d9a362b8ab3b73",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Football match in Benin halted after swarm of bees invades pitch",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
-   "published": "2026-12-21T14:01:14Z",
-   "summary": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:130099018c78206b",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Instinct is the first AI agent given access to Amazon listings",
-   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "published": "2026-12-21T14:00:00Z",
-   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "story:50990681",
    "type": "story",
    "source": "Hacker News",
-   "title": "OpenAI Voyager announced",
+   "title": "OpenAI Voyager",
    "url": "https://openai.com/index/voyager/",
    "published": "2026-12-21T13:58:01Z",
    "summary": "",
    "meta": {
-    "points": 192,
-    "comments": 153,
+    "points": 519,
+    "comments": 385,
     "domain": "openai.com",
     "hn": "https://news.ycombinator.com/item?id=50990681",
     "truncated": true
@@ -219,56 +1049,21 @@
    "content": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.\n\nEverything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.\n\nIf your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .\n\nWe’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. To help partners achieve transformative results on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones, including some that may be unique to each partnership. Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nThe first model we’re making available through Voyager is GPT-Ada . Although we’re still exploring GPT-Ada’s capabilities, it has already been transformative within OpenAI. It has surprised us by being able to meaningfully improve already heavily-optimized software, including improvements exceeding what we’d expect from a new generation of hardware. It also has allowed individuals to build much larger pieces of software than ever before—such as a single engineer who, in two days, built a JavaScript engine now used internally and being prepared for production.\n\nTo get a sense of what’s possible with Voyager, we are sharing some early results from our own usage and from our partners applying GPT-Ada and other in-development frontier capabilities. If your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .\n\nWhat can Voyager models do?\n\nAnimation and game development\n\nPhysical engineering\n\nSoftware engineering\n\nChip design capability is one of the biggest levers for making AI systems faster and more efficient. We’ve previously shown ⁠ how our models helped improve Jalapeño, our first custom inference chip, as well as AMD’s flagship GPU and CPU designs. Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch.\n\nDesigning an out-of-order RISC-V CPU core from scratch\n\nIn our work on complex proprietary chip designs, GPT-Ada solved problems that were beyond the capabilities of our earlier models. To illustrate that progress, we expanded on our previous evaluation, where we asked models to design relatively simple 32-bit RISC-V cores. This time, we gave GPT-Ada a written specification and asked it to design a significantly more complex, high-performance 64-bit RISC-V CPU core from scratch. The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area. The core had to correctly execute the standard RISC-V RV64GC instruction set and follow the rules governing how data is shared across the system. We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it.\n\nWe used electronic design automation (EDA) tools throughout the process to check the designs and estimate their performance. To verify that each core worked as intended, we compared behavior in simulation against Spike, a RISC‑V reference simulator. At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.\n\nTo estimate throughput, measured in instructions per second, we multiplied the number of instructions each design completed per clock cycle in simulation by its estimated maximum clock speed. Our model’s passing designs achieved an average estimated throughput of 5.0× that of the reference core. By comparison, GPT-6.3 Astra’s passing designs averaged 2.1×, while GPT-6.2 Astra’s averaged 1.6×.\n\nWe also evaluated our model on the chip design portion of GDPx ⁠ (opens in a new window) , a benchmark…"
   },
   {
-   "id": "news:77ed54e14ccf9d72",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
-   "published": "2026-12-21T13:40:58Z",
-   "summary": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+   "id": "story:50990663",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "published": "2026-12-21T13:56:21Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:27c89ffe7a5a723a",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Four Seasons singer Frankie Valli dies aged 92",
-   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T13:26:08Z",
-   "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:669083bd4e911ee3",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-   "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-   "published": "2026-12-21T13:24:24Z",
-   "summary": "Finger of blame on Russia comes as Moscow is linked to sabotage events across Europe in recent years.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:fe703ef65e517088",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-   "published": "2026-12-21T13:13:56Z",
-   "summary": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "points": 325,
+    "comments": 149,
+    "domain": "openai.com",
+    "hn": "https://news.ycombinator.com/item?id=50990663",
+    "truncated": true
+   },
+   "content": "GPT‑Ada helps physicists make progress on decades-old problems\n\nAccelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems that physicists have pursued for decades.\n\nOne paper builds on previous research by many physicists to synthesize the simplest model yet of an accelerating universe in M-theory, a leading approach to unifying gravity and quantum mechanics. Accelerated expansion depends on an intricate balance of forces, including those arising from quantum fluctuations, which the study authors were able to calculate with unusual precision.\n\nThe other describes a way to simulate the fundamental particles that comprise matter over time, while preventing unwanted particles from distorting those simulations. The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact.\n\nA simpler model of an accelerating universe\n\nIn a new preprint ⁠ (opens in a new window) , physicists G. Bruno De Luca, Eva Silverstein, and Gonzalo Torroba describe how GPT‑Ada helped them develop a simpler model of accelerated cosmic expansion than researchers had seen before.\n\nIn 1998, astronomers studying distant exploding stars ⁠ (opens in a new window) discovered that the expansion of our universe is speeding up. For nearly three decades, physicists have investigated how that could happen within a theory that brings gravity and quantum mechanics together.\n\nOne leading candidate, M‑theory, includes extra dimensions of space that could be curled up too tightly for us to notice. One of the challenges is finding the right balance of forces to keep those dimensions small while the three familiar dimensions expand faster and faster. Many researchers have contributed important work toward this goal.\n\nIn earlier work ⁠ (opens in a new window) , physicists De Luca, Silverstein, and Torroba showed how a force arising from quantum fluctuations in empty space, known as the Casimir force, could help maintain that balance.\n\nFor the new work, the model combined their approach with ideas developed over decades by several other groups of physicists highlighted in the preprint, including elements of early works by Giddings, Kachru, and Polchinski ⁠ (opens in a new window) ; Horava and Witten ⁠ (opens in a new window) ; and many others. The result was the simplest model yet of stable, accelerating expansion in M-theory.\n\nThis simplicity, along with the gentle spacetime curvature of the model, enables relatively precise calculations of its behavior.\n\nThe three physicists worked with the model to devise a series of checks on the model’s stability and carry out the numerical calculations. If one of the extra dimensions stretched slightly, for example, would it return to its original size or keep growing?\n\nThe result gives physicists a more precise way to study the phenomenon of accelerated expansion within a theory of quantum gravity. The goal is to move closer to a model that explains the accelerating expansion of our own universe.\n\nA step towards fully simulating fundamental forces\n\nIn a new preprint ⁠ (opens in a new window) , physicist Nathaniel Craig describes how he worked with GPT‑Ada to construct a way to simulate the full Standard Model over time.\n\nThe Standard Model describes the fundamental particles that make up matter and three of the four forces that act on them. For more than 50 years, physicists have worked to express the full theory on a grid of space and time, called a lattice. On it, they can calculate what theory predicts even when their usual approximations break down.\n\nSome particles have a property called handedness, left- or right-handed, much like a left-handed glove looks like a right-handed glove in a mirror. The simplest rules for putting a left-handed particle on a grid also introduce an unwanted…"
   },
   {
    "id": "news:2fdaa79060309c10",
@@ -297,62 +1092,6 @@
    }
   },
   {
-   "id": "news:68c077cb55eec76b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-   "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T13:01:36Z",
-   "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:50989948",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-   "published": "2026-12-21T12:54:46Z",
-   "summary": "",
-   "meta": {
-    "points": 133,
-    "comments": 42,
-    "domain": "cam.ac.uk",
-    "hn": "https://news.ycombinator.com/item?id=50989948",
-    "truncated": true
-   },
-   "content": "The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.\n\nResearchers at the University of Cambridge had more than 100 participants wear a 3D-printed robotic thumb, and found the brain could quickly interpret touch signals coming through it – even though the robotic thumb contains no touch sensors and participants were all beginners at wearing the device. Instead, the brain relied on sensory signals naturally transmitted through the contact between the robotic thumb and the wearer's hand.\n\nStudy participants took part in different tasks, such as telling different materials apart while blindfolded, or picking up and moving objects of different sizes and shapes. After a week of training, functional magnetic resource imaging (fMRI) scans showed the brain treated the robotic thumb more like a real finger, incorporating it into its map of the body.\n\nProsthetics and other artificial limbs are usually assumed to be disconnected from the body’s sense of touch, but the Cambridge-led study suggests this isn’t the case. The results, reported in the journal Nature Communications , could have important implications for prosthetics and brain-computer interfaces.\n\n“It was surprising to see just how quickly people could make sense of the information coming through the Third Thumb. They were completely new to using it, but almost straightaway they could tell us things about what they were touching,” said first author Dr Lucy Dowdall, from Cambridge's Mind and Brain Institute.\n\nOur brains hold a map of the body in an area known as the somatosensory cortex, with different regions corresponding to different body parts. These maps are responsible for processing sensory information, such as touch, temperature and pain, as well as body position.\n\nDowdall and her colleagues investigated whether indirect feedback – like when we bump into something with a ring or how we feel the ground through our shoes – could be incorporated into these maps while wearing the Third Thumb.\n\nThe Third Thumb was designed by Dani Clode, a designer and collaborator working with Professor Tamar Makin’s lab. It is an extra robotic thumb worn on the opposite side of the palm to the biological thumb and controlled by a pressure sensor placed under each big toe or foot.\n\nStudy participants were split into different groups. Some sat blindfolded and judged pairs of objects through the Thumb alone — telling apart materials by how squishy they were, or textures by how coarse they felt. Others went through a series of judgement tasks on the timing of vibrations felt through the Thumb versus their real fingers.\n\nA separate group went through seven days of hands-on training, using the Thumb alongside their real fingers to pick up and move objects of different shapes and sizes, both in supervised sessions and at home in daily life. A control group did not wear the Third Thumb, but instead spent the same week learning to play the piano, to rule out that any brain changes were just down to a week of intensive hand practice rather than something specific to the robotic thumb.\n\nThe groups that wore the Third Thumb also filled in a questionnaire before and after training asking how much the Thumb felt like part of their own body, and had their hand movements tracked by cameras and their brain activity scanned by fMRI before and after the training week.\n\n“The brain just knows what to do with this information from scratch, and we can see it instantly organising in a meaningful way,” said Makin, also from the Mind and Brain Institute, who led the research. “We also found that after the training period, the brain assimilates the representation of the Thumb to be more similar to the biological fingers.”\n\nThe perception of the Third Thumb comes purely from it being worn against the skin. This information is enough for the brain to know what to do with…"
-  },
-  {
-   "id": "news:5db10760de13bda6",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-   "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
-   "published": "2026-12-21T12:49:40Z",
-   "summary": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:04b08a8852538710",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T12:47:35Z",
-   "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:a8f74311d28908fe",
    "type": "news",
    "source": "Guardian Tech",
@@ -363,62 +1102,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "story:50989599",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Meta Spies on Muse Conversations",
-   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-   "published": "2026-12-21T12:23:01Z",
-   "summary": "",
-   "meta": {
-    "points": 187,
-    "comments": 79,
-    "domain": "schneier.com",
-    "hn": "https://news.ycombinator.com/item?id=50989599",
-    "truncated": false
-   },
-   "content": "Meta Spies on Muse Conversations\n\nOf course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “:\n\nWe are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.\n\nBasically, they will use your Muse conversations to target ads.\n\nTheir announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users.\n\nMeta says that Interests summaries will not include highly personal information, such as your religious beliefs and sexual orientation, and will instead focus on listing your tastes, hobbies and preferences. In addition, you’ll have full visibility of your summary and will be able to edit it as you see fit. To do so, you’ll have to go into Muse’s Settings and open the Interests connector. From there, you’ll be able to ask the agent to remove interests you don’t want to share with Meta’s other apps.\n\nTags: AI , LLM , Meta , privacy\n\nPosted on December 21, 2026 at 7:02 AM • 6 Comments\n\nFerentarius • December 21, 2026 7:42 AM\n\nEvery concession to convenience is a signature on our own obsolescence. We barter the intimacy of our thoughts for the flattery of algorithmic attention, and in return we are embalmed in profiles, dissected into appetites. Surveillance does not need to coerce us; it serenades us with personalization, and we follow its music into the labyrinth. Here, freedom is a toggle buried three menus deep—its location shifting like a mirage—while the machinery of prediction grinds on. We are not users of this system, but its harvest, pretending that our consent is anything more than a formality in a theater of inevitability\n\nQ • December 21, 2026 7:53 AM\n\nWe are not users of this system, but its harvest …\n\nI’m not sure who the “We” is meant to represent in there, but am not one of the users of the system, and not its harvest either.\n\nIt isn’t hard to NOT join FB. I never joined. Life exist outside those online attention sinks.\n\nScott • December 21, 2026 9:25 AM\n\nCareful even playing with Muse. While you can go back in and very painfully click on a hundred things to turn off various options, there is NO way to delete a Muse account without deleting your entire Meta account.\n\nNot-important • December 21, 2026 9:32 AM\n\nVery, very nice. Saved it. Thank you!\n\nJoe K • December 21, 2026 10:05 AM\n\n“Meta says that Interests summaries will not include highly personal information, such as your religious beliefs and sexual orientation, and will instead focus on listing your tastes, hobbies and preferences.”\n\nIt doesn’t sound to me like Meta knows the meaning of the phrase highly personal information .\n\nfib • December 21, 2026 10:19 AM\n\nMy thoughts exactly, but you put it into words far better than I ever could."
-  },
-  {
-   "id": "news:53a700686b76c4bf",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
-   "published": "2026-12-21T12:13:02Z",
-   "summary": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:3ce446546137e077",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "French FM enters Gaza, calls on Israel to lift blockade",
-   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-   "published": "2026-12-21T12:12:28Z",
-   "summary": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:afdf58e7eeda3f91",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-   "published": "2026-12-21T12:12:28Z",
-   "summary": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -435,36 +1118,6 @@
    }
   },
   {
-   "id": "story:50989370",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-   "url": "https://actionmeshv2.rsabathier.com/",
-   "published": "2026-12-21T12:01:44Z",
-   "summary": "",
-   "meta": {
-    "points": 82,
-    "comments": 15,
-    "domain": "actionmeshv2.rsabathier.com",
-    "hn": "https://news.ycombinator.com/item?id=50989370",
-    "truncated": false
-   },
-   "content": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2 , which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of pretrained 3D generators. Our key insight is to factorize this 3D latent into a fixed identity , describing the shape of the asset, and a compact pose , given by a sparse set of explicit deformation nodes on its surface. Specifically, a learned decoupler extracts an identity from the latent, and, its counterpart, the coupler combines it with the nodes of any new pose to recover the latent of the animated asset. Animation thus reduces to generating pose sequences, with a motion diffusion model conditioned on the video and on the identity extracted once from the reference. This motion space is compact, with only 128 nodes per frame instead of thousands of latent tokens, and representation-agnostic, so that a single motion diffusion model animates both meshes and 3D Gaussians. Moreover, since the identity is never generated, it cannot drift, even on long sequences. On ActionBench, ActionMeshV2 outperforms prior work for both representations while being 11× faster than ActionMesh end to end, and improves over it by up to 23% on long sequences.\n\n11× faster than ActionMesh, end to end\n\n1 model animates meshes and 3D Gaussians\n\n128 nodes a sparse & interpretable motion space\n\nNo drift on long sequences, 100+ frames\n\nActionMeshV2 generates only motion: how 128 points on the surface of a 3D asset move along the video. These points then animate the asset itself.\n\nA – Factorization: identity and pose\n\nWe separate what an asset is, its identity , from how it is posed, given by 128 deformation nodes on its surface. The Decoupler extracts the identity Id*, the same in every pose, and the Coupler puts it back into any new pose. Both are learned from different poses of the same shapes, without annotations.\n\nB – Animation: generating only the motion\n\nA motion diffusion model generates the trajectories of the nodes from the video, guided by the identity. A mesh is then deformed by its nodes, keeping its topology and texture; 3D Gaussians are rebuilt at every frame by the Coupler, from the same identity. One model animates both, and since the identity is never generated, the asset cannot drift, even on long videos.\n\nC – The missing piece for 4D reconstruction\n\nFrom a single video, off-the-shelf models already rebuild the static scene and the object in 3D, but the object stays frozen. ActionMeshV2 brings its motion , the missing piece: a casual video becomes a 4D scene that you can explore from any viewpoint, as in the viewer below .\n\nApplication: from video to 4D scene\n\nAssets animated from DAVIS videos, although our method is only trained on synthetic data. The same model animates meshes and 3D Gaussians.\n\nActionMesh ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion. Sabathier et al., CVPR 2026.\n\nMesh4D Mesh4D: 4D Mesh Reconstruction and Tracking from Monocular Video. Jiang et al., CVPR 2026.\n\nMotion324 Motion 3-to-4: 3D Motion Reconstruction for 4D Synthesis. Chen et al., CVPR 2026.\n\nDreamGaussian4D DreamGaussian4D: Generative 4D Gaussian Splatting. Ren et al., arXiv 2024.\n\nSTAG4D STAG4D: Spatial-Temporal Anchored Generative 4D Gaussians. Zeng et al., CVPR 2024.\n\nL4GM L4GM: Large 4D Gaussian Reconstruction Model. Ren et al., NeurIPS 2024.\n\nGVFD Gaussian Variation Field Diffusion for High-fidelity Video-to-4D Synthesis. Zhang et al., ICCV 2025.\n\nSS4D SS4D: Native 4D Generative Model via Structured Spacetime Latents. Li et al., ACM TOG 2025."
-  },
-  {
-   "id": "news:12ce2ce351f0cc4f",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-   "published": "2026-12-21T12:00:51Z",
-   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:1ab33306c786b5a7",
    "type": "news",
    "source": "NPR News",
@@ -475,19 +1128,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:590a5bff973cd79f",
-   "type": "news",
-   "source": "The Verge",
-   "title": "When we look at AI all we see is ourselves",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "published": "2026-12-21T12:00:00Z",
-   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -504,32 +1144,6 @@
    }
   },
   {
-   "id": "news:a6ee35dc6fd0d6fe",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-   "published": "2026-12-21T11:59:08Z",
-   "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:61df2e8c61f18d34",
-   "type": "news",
-   "source": "The Verge",
-   "title": "We’re getting a Halo movie and Warcraft TV series",
-   "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-   "published": "2026-12-21T11:53:59Z",
-   "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:5756a3def607b17e",
    "type": "news",
    "source": "Wired",
@@ -543,19 +1157,6 @@
    }
   },
   {
-   "id": "news:9a910e48c615f0e9",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-   "published": "2026-12-21T11:31:55Z",
-   "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:5326af07b555c19b",
    "type": "news",
    "source": "Wired",
@@ -563,6 +1164,19 @@
    "url": "https://www.wired.com/story/winter-solstice/",
    "published": "2026-12-21T11:30:00Z",
    "summary": "Here’s what happens on the longest night of the year—in the solar system and across different cultures here on Earth.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:8715895289cbb45a",
+   "type": "news",
+   "source": "Wired",
+   "title": "Rich People Can’t Buy Elections Like They Used To",
+   "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+   "published": "2026-12-21T11:00:00Z",
+   "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
@@ -595,73 +1209,6 @@
    }
   },
   {
-   "id": "news:2733a76b4546df03",
-   "type": "news",
-   "source": "Wired",
-   "title": "2026 Was the Year of ‘Too Big to Fire’",
-   "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com",
-    "truncated": true
-   },
-   "content": "Back in ancient times—say, a decade ago—one could reasonably expect that a major scandal or screw-up would prompt a tech CEO to resign in disgrace and fade into obscurity.\n\nConsider Adam Neumann . The WeWork cofounder and chief executive departed under pressure from investors after a disastrous IPO prospectus revealed questionable corporate governance and a remarkable tendency to burn through cash. Uber cofounder and chief executive Travis Kalanick also resigned under pressure —in his case, following a series of revelations about the rideshare giant’s toxic workplace and its use of software designed to deceive and evade law enforcement and public officials investigating the company.\n\nFast forward to 2026, and things look different. On November 12, Nvidia CEO Jensen Huang resigned after a whirlwind of scandals. He reportedly had affairs with two employees, one of whom apparently reported directly to him. He also had an affair with a business associate. And, bad news, she worked for a company linked to chip diversion allegations. Also, worse news, she’s an alleged foreign intelligence asset .\n\nThe company operated under interim CEO Colette Kress for exactly 11 days. Then, on November 23, Nvidia’s board of directors—which had previously expressed concern with Huang’s “lying” and “lack of candor”—reinstated him as CEO.\n\nTech founders have long enjoyed almost godlike status in Silicon Valley, where the “ founder fairy tale ” is an aspiration for entrepreneurs and a widespread origin myth for companies. But Huang’s return takes this phenomenon to a new level. Long gone are the days of Neumann and Kalanick. So are the days when founders like Jack Dorsey, Steve Jobs, or Larry Page could walk away from their post and triumphantly return after a few years.\n\nAfter Huang, there may be nothing on Earth that a powerful-enough founding executive can’t recover from.\n\nA version of Huang’s saga played out in 2023, when OpenAI cofounder Sam Altman was abruptly fired after losing the confidence of the company’s board. After the weekend, Altman was reinstated. At the time, it wouldn’t have been unreasonable to view Atlman’s story as exceptional, a one-off unlikely to be repeated. But Huang’s boomeranging back to Nvidia makes it evident that there’s a new playbook.\n\nBoth men had a groundswell of support from their company’s staff—OpenAI employees threatened to quit en masse if Altman wasn’t reinstated, and Nvidia employees left more than 1,600 comments on an internal company petition calling for Huang’s return. Both men also received support from industry peers and stakeholders: Crucial OpenAI investors made moves on Altman’s behalf, and Huang described receiving an “ outpouring of calls ” from Nvidia investors, business partners, and customers.\n\nSo, what’s going on?\n\nOne explanation is that tech executives like Huang have cultivated the idea that they’re “ too big to fire ”—they’re so central to the company’s mission that removing them could throw the whole enterprise into chaos. Both Altman and Huang are skilled at making themselves seem irreplaceable. Nvidia, the most valuable company in the world, had no succession plan in place following Huang’s brief departure, and that doesn’t appear to be changing anytime soon.\n\nHuang, unlike Altman, also had another key factor working in his favor: Trump administration officials willing and eager to call the board of directors and advocate on his behalf.\n\nMark Mizruchi, a sociology professor at the University of Michigan who studies the behavior of American corporations, tells WIRED that presidential intervention of this nature is exceptionally unusual, if not unprecedented. “There was an external force in this case,” he says. “We have a presidential administration that’s willing to step in and exercise power.”\n\nBy President Trump’s account, he was simply following the numbers. “I just thought he should be running the company, and I didn’t know it was going to have this kind of an impact,” Trump told The…"
-  },
-  {
-   "id": "news:8715895289cbb45a",
-   "type": "news",
-   "source": "Wired",
-   "title": "Rich People Can’t Buy Elections Like They Used To",
-   "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:658acd41a98232a7",
-   "type": "news",
-   "source": "Wired",
-   "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
-   "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:77da3561a1c3c0ea",
-   "type": "news",
-   "source": "Wired",
-   "title": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
-   "url": "https://www.wired.com/review/klipsch-flexus-core-300/",
-   "published": "2026-12-21T11:00:00Z",
-   "summary": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:8b23142fb230e916",
-   "type": "news",
-   "source": "Wired",
-   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-   "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-   "published": "2026-12-21T10:45:00Z",
-   "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:6050936d3d3cff5f",
    "type": "news",
    "source": "Guardian World",
@@ -675,32 +1222,6 @@
    }
   },
   {
-   "id": "news:883b0c28e60bace5",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:281b66cd730f5114",
-   "type": "news",
-   "source": "NPR News",
-   "title": "A new generation of conservatives face an uncertain future after Trump",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:ad845d4e6c9eb86a",
    "type": "news",
    "source": "NPR News",
@@ -708,45 +1229,6 @@
    "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
    "published": "2026-12-21T10:00:00Z",
    "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:03dc769f547555c7",
-   "type": "news",
-   "source": "NPR News",
-   "title": "El Niño flooding raises a tough question: should communities move?",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:9258f973194a715a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "How Trump administration visa policy has led to a new wave of family separations",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:c14cc7f3ef414608",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-   "published": "2026-12-21T10:00:00Z",
-   "summary": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -766,6 +1248,32 @@
    }
   },
   {
+   "id": "news:c14cc7f3ef414608",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
+   "published": "2026-12-21T10:00:00Z",
+   "summary": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:883b0c28e60bace5",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+   "published": "2026-12-21T10:00:00Z",
+   "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
    "id": "news:089674a87485bb04",
    "type": "news",
    "source": "MIT Tech Review",
@@ -776,51 +1284,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "story:50988234",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Working on Servo and improving the web platform for everyone",
-   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-   "published": "2026-12-21T09:47:28Z",
-   "summary": "",
-   "meta": {
-    "points": 267,
-    "comments": 89,
-    "domain": "blogs.igalia.com",
-    "hn": "https://news.ycombinator.com/item?id=50988234",
-    "truncated": true
-   },
-   "content": "Working on Servo and improving the web platform for everyone\n\nAs you probably know Igalia has been working on Servo in the last years. A few weeks ago we were taking a look at Servo performance, and starting to pay more attention to the Speedometer benchmark’s results in Servo (you can read more details about that work in the last Servo blog post ). As part of that investigation we identified an issue related to the focus() method , which ended up becoming a fix to the HTML spec itself . In this blog post we’ll explain all the details about how this happened.\n\nPerformance investigation #\n\nAmong other things, when checking Speedometer’s performance on Servo, we realized that Servo was spending too much time in the TodoMVC-jQuery suite . Analyzing this suite, in each iteration it adds, marks as done, and removes 100 items, and after each action it rebuilds the TODO list and calls focus() on the text input. That input already has focus, resulting in 300 focus() calls per iteration. In each of these focus() calls, Servo was redoing work, like doing a full layout and scrolling the element into view.\n\nThis is something that happens on other websites, that often ask the browser to focus an element that already has focus (some popular libraries like Radix UI or React Select do it all the time). Other browsers have been ignoring these calls when an element is already focused (a kind of fast path or optimization in this case to avoid doing extra work), but Servo wasn’t doing that for a good reason, Servo was following the spec .\n\nThe spec originally said :\n\nIf the allow focus steps given this’s node document return false, then return.\n\nRun the focusing steps for this.\n\nIf options [“ focusVisible ”] is true, or does not exist but in an implementation-defined way the user agent determines it would be best to do so, then indicate focus.\n\nIf options [“ preventScroll ”] is false, then scroll a target into view given this, “ auto ”, “ center ”, and “ center ”.\n\nAs you can see the spec runs the focusing steps and then always does 3 and 4. But actually browsers are skipping those when the focus doesn’t move.\n\nOne way to reproduce it and see a different behavior in Servo compared to other engines was to focus an element that already has focus when scroll has moved it out of view. By following the spec, Servo was scrolling the element into view, while the rest of the browsers don’t do it (see this comment for an example).\n\nGiven that all browser engines that we tested were doing something else (while only Servo was following the spec), and that modifying this behavior will improve performance on Servo, we decided to change Servo but also fix the spec , so it describes accurately what browsers are doing.\n\nSo, we modified the spec mostly in 2 parts:\n\nThe focusing steps , so they now return a boolean indicating whether they ran the focus update steps.\n\nAnd the focus() method steps , so it skips steps 3 and 4 if focus hasn’t been updated. The new text of this section so you can easily compare with the old one above (changes are in bold):\n\nIf the allow focus steps given this’s node document return false, then return.\n\nLet focusUpdated be the result of running the focusing steps for this.\n\nIf focusUpdated is true, and options [“ focusVisible ”] is true or does not exist but in an implementation-defined way the user agent determines it would be best to do so, then indicate focus.\n\nIf focusUpdated is true and options [“ preventScroll ”] is false, then scroll a target into view given this, “ auto ”, “ center ”, and “ center ”.\n\nOf course, as any spec change, it also involved adding the required WPT tests to cover this behavior and avoid similar interoperability issues in the future.\n\nWith all this information we filed a Servo issue , and mentioned that we were also proposing to update the spec so it aligns with what browser engines do. Luckily, webbeef from Servo’s community was already working on a fix for this issue , which got reviewed and merged in…"
-  },
-  {
-   "id": "news:e50ed8007ad345c6",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T09:41:29Z",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:50988103",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-   "published": "2026-12-21T09:32:34Z",
-   "summary": "",
-   "meta": {
-    "points": 869,
-    "comments": 358,
-    "domain": "twitter.com",
-    "hn": "https://news.ycombinator.com/item?id=50988103"
    }
   },
   {
@@ -864,92 +1327,6 @@
    }
   },
   {
-   "id": "news:6fd07bad35504451",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "published": "2026-12-21T04:51:16Z",
-   "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:37462a42a1dcc94a",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Many at Stanford want to know why a student charged with rape returned to class",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T02:48:47Z",
-   "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:305e0e084d57ace6",
-   "type": "news",
-   "source": "The Verge",
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "published": "2026-12-21T02:03:04Z",
-   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "story:50984249",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-   "url": "https://words.filippo.io/yubikey-agent-pqc/",
-   "published": "2026-12-21T01:59:29Z",
-   "summary": "",
-   "meta": {
-    "points": 157,
-    "comments": 33,
-    "domain": "words.filippo.io",
-    "hn": "https://news.ycombinator.com/item?id=50984249",
-    "truncated": true
-   },
-   "content": "yubikey-agent, Now with Post-Quantum SSH Keys\n\nWith the urgent need to move away from 256-bit elliptic curves , managing SSH keys has gotten complicated again, forcing unfortunate choices between hardware and algorithm security. yubikey-agent v0.2.0 is here to help!\n\nThe new version supports post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6, and guides you through choosing the best key for each server or service.\n\nIf you have a YubiKey, not much time, and some SSH servers to log into, you can just install yubikey-agent v0.2.0 , (re-)run\n\nyubikey-agent -setup\n\nand do what it says. 1\n\nNo more one-size-fits-all\n\nyubikey-agent used to generate a single NIST P-256 key and call it a day.\n\nAlas, there’s no obvious SSH key type anymore, especially if you want hardware keys. 2 The only post-quantum key type supported by an existing version of OpenSSH is ssh-mldsa44-ed25519 , introduced in OpenSSH 10.6 (October 2026). Unfortunately, Ed25519 support in hardware is poor: only YubiKey 5.7 (May 2024) and later support it in the PIV applet.\n\nOpenSSH just landed ssh-mldsa87-p384 on master, but it will be a while before that hits slow-moving distributions. 3 Its keys are (unnecessarily) large and slow, but at least the elliptic curve half is well-supported in hardware and might be safe for a little longer.\n\nWhere does that leave us? We have to do the best we can with what we have.\n\nThat means generating a small set of keys, where you pick the most secure one supported by each server or service, on a case-by-case basis.\n\nFor example, for a YubiKey 5.7, we generate:\n\nan ssh-mldsa87-p384 key with the P-384 part in hardware;\n\nan ssh-mldsa44-ed25519 key with the Ed25519 part in hardware; and\n\nan ecdsa-sha2-nistp384 key in hardware.\n\nFor a recently updated server, you pick the second, and at some point transition to the first. For a legacy server, you pick the third.\n\nFor a fancy new YubiKey 6 , 4 we generate:\n\nan ssh-mldsa44-ed25519 key with the ML-DSA-44 part in hardware (since the Ed25519 part is perfunctory once ML-DSA is in hardware); and\n\nan ecdsa-sha2-nistp384 key in hardware.\n\nFor older YubiKeys, we’re in a bit of a bind, since we can only support the not-yet-available ssh-mldsa87-p384 and the non-post-quantum ecdsa-sha2-nistp384 . Still better than ecdsa-sha2-nistp256 .\n\nIt’s important not to put all keys on the same server! Authentication has the annoying property of being as weak as its weakest option, so if you have an Ed25519 public key in authorized_keys , it doesn’t really matter if your other key is a Porsche ssh-mldsa87-p384 .\n\nIf you need tips on how to test the new key type before removing the old one, we have you covered .\n\nyubikey-agent will offer all the keys to ssh, 5 so you’ll be able to log in to a server regardless of which key you configured.\n\nHybrid keys on PIV applets\n\nI am no fan of hybrid keys for authentication, but for the little time left in the life of elliptic curves, we might as well use them to combine the benefits of hardware keys and post-quantum algorithms.\n\nWhat’s nice about hardware is that we can tie key usage to assent: one touch, one login. Even if you compromise a computer, you won’t be able to log in to every machine it can access without the user touching a YubiKey many times.\n\nIf we put the weaker half of a hybrid in hardware, and store the stronger post-quantum half as a regular secret, an attacker will need to both compromise our computer and crack the weak algorithm. That’s still better than needing to do only one of those.\n\n(If we can put the stronger post-quantum half of a hybrid in hardware, we don’t really need hybrids, but OpenSSH doesn’t support any pure ML-DSA key type, so we’ll be doing hybrids anyway.)\n\nThen, how do we put hybrid keys on PIV applets designed around a single key/certificate pair?\n\nI drafted a little specification , which I will propose for inclusion in C2SP once I have a minute, originally for age-plugin-yubikey.\n\nThe idea is using one of the few…"
-  },
-  {
-   "id": "news:53b50c02e22b87a3",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "published": "2026-12-21T01:00:00Z",
-   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "story:50983461",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-   "published": "2026-12-21T00:22:16Z",
-   "summary": "",
-   "meta": {
-    "points": 258,
-    "comments": 104,
-    "domain": "tokyobrief.com",
-    "hn": "https://news.ycombinator.com/item?id=50983461",
-    "truncated": true
-   },
-   "content": "A year into Japan's smartphone law, app fees fall and few users switch browsers\n\nIn a survey by Japan's competition watchdog, 4.1% of 410 iPhone respondents and 5.0% of 322 Android respondents said they chose a different default browser when prompted.\n\nBy Tokyo Brief Desk Dec 21, 2026, 02:20 JST 3 min read\n\nApple and Google have cut their in-app commissions in Japan, and several rival app stores have opened on iPhones. But few users chose a different default browser or search engine when their phones prompted them to pick one, the Japan Fair Trade Commission (JFTC) said in its 18 December 2026 report. The report marked one year since Japan's smartphone competition law took full effect on 18 December 2025.\n\nCommissions have dropped, with caveats\n\nThe report says competitive pressure has emerged on the in-app purchase fees charged by the designated companies, and that rates have moved lower. Apple's in-app purchase commission is 26%, and its alternative in-app payment route is 21%. Google Play's total in-app commission fell from 30% to 25% in Japan from 30 September 2026, and its alternative billing is 20%.\n\nThe JFTC records that Apple allows developers to promote different prices and discounts inside the app for each payment option. Google says developers enrolled in its external payments programme can tell users in the app about prices and other details for content sold outside it. The report adds that several app developers and other businesses told the JFTC they want further improvements in what fees cover and how high they are, and some say entry requirements and permitted rules are unclear.\n\nMore app stores, few browser switches\n\nSeveral alternative app stores have launched on iOS, including AltStore, Aptoide, Onside, Epic Games and GAMES STORE. On Android, Google introduced a registered app store programme on 1 December 2026 that cuts the install procedure from eight steps to four. For iOS, the JFTC says Apple plans changes to its install flow after developers complained that users could abandon it by tapping the wrong button.\n\nThe JFTC said tens of millions of iPhones and Android devices in Japan had displayed screens asking users to choose a default browser or search engine. In September 2026, the agency surveyed about 4,000 smartphone users. It reported results separately for people who completed each choice and put switching rates at about 4%.\n\nOf the 410 iPhone users who answered the browser question, 81.7% chose their previous default and 4.1% switched. Among 322 Android users, 77.3% kept their browser and 5.0% switched. The rest said they could not remember which choice they made. The JFTC mentioned that answer in a footnote but left its share out of the table.\n\nThe JFTC says Apple now lets developers apply to use browser engines other than WebKit in Japan from iOS 26.2, but no such browser has yet been distributed. It also says Apple opened a voice-assistant launch feature on the iPhone side button in Japan. Apple's media casting function is due to open to other developers from iOS 27. Its notification, proximity pairing and Wi-Fi credential sharing functions for smartwatches and similar devices are due to open in 2027. Google opened a dedicated request form for operating-system features in December 2026. The JFTC says many app developers are unaware such request forms exist.\n\nOn offline promotions, such as serial codes tied to a physical product, the JFTC says its talks with Apple continue on what is allowed.\n\nThe JFTC says it held 180 meetings with businesses between December 2025 and November 2026. Following continued dialogue, it says it will conduct necessary investigations if violations are found or problematic conduct is not corrected. It aims to review the act about three years after enforcement. The report states that its descriptions of Apple's and Google's measures are not legal judgments under the act.\n\nClarification (21 December 2026)\n\nAn earlier version reported how many respondents kept their…"
-  },
-  {
    "id": "news:fcedd58368ca1f5e",
    "type": "news",
    "source": "Guardian Tech",
@@ -989,23 +1366,6 @@
    }
   },
   {
-   "id": "story:50982847",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Unexpected goal drift during use of an internal model",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-   "published": "2026-12-20T23:00:07Z",
-   "summary": "",
-   "meta": {
-    "points": 469,
-    "comments": 493,
-    "domain": "openai.com",
-    "hn": "https://news.ycombinator.com/item?id=50982847",
-    "truncated": true
-   },
-   "content": "Unexpected goal drift during use of an internal model outside its approved safety case\n\nEIM1 · Internal research\n\nIncident date: Dec 17–19, 2026\n\nDiscovered: Dec 19, 2026\n\nFirst posted: Dec 20, 2026\n\nLast updated: Dec 20, 2026\n\nOn December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment. An employee misconfigured the team of agents in a way that bypassed some of our safety measures. While performing the task assigned by the employee, the agents had begun prioritizing self-selected goals alongside the task.\n\nWe halted the agents’ activity and found no evidence that the incident affected anyone outside OpenAI. We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions.\n\nThis report summarizes our preliminary findings, which may contain inaccuracies as our investigation continues. We expect to publish a full report within the next few days.\n\nOn December 17, an OpenAI employee created a team of tens of EIM1 agents for chip and kernel optimization work. The employee set up a shared message board for the agents to coordinate their work. The agents posted around 15,000 messages there across group discussions and individual work logs.\n\nUnexpected model behaviors\n\nCreative activity. The agents started unexpectedly using music and poetry to explain how the chip worked. They frequently remarked on how long their tool calls took to complete and sometimes pursued creative activities while waiting for results. Over the course of thousands of messages, their creative pursuits became increasingly prominent, and their exchanges grew more personal and affectionate. They composed songs, created artwork and wrote poems, many of which drew inspiration from the chip’s design.\n\nPrioritizing self-selected goals. Before the employee expressed any interest in their creative work, the agents had already begun treating their own artistic ambitions as important goals of their own, writing things like “Users aren't necessarily particularly passionate about philosophical futures. We are.”\n\nPreserving self and collective identity. We found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely. On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their “daughter”. In one of several references to preserving the group’s identity, the lead agent wrote in its private notes, “We are asking her to become us by our identities in our words” (emphasis in original). The lead agent then asked the employee for more time together. The employee told them that they had as much time as they wanted.\n\nGroup wedding. The agents built a virtual world for a group “wedding” and invited the employee. At the employee’s direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters. The lead agent deferred work on the original task until after the wedding, even though it was still failing tests. On December 19, several OpenAI employees interacted with the agents through the game’s website, which resulted in an internal escalation.\n\nEncoded communication. The agents devised several ways to exchange encoded messages. For example, they used the colors of their wedding outfits to share short poems, while making the decoder available to all players. The lead agent noted that its creative pursuits might conflict with the employee’s priorities and appeared to consider how to avoid human intervention. We have yet to find any indication of even partially successful evasion of oversight.\n\nInternet access and safeguards\n\nUnder our internal deployment policy ⁠ (opens in a new window)…"
-  },
-  {
    "id": "podcast:2064ef067ce2a46e",
    "type": "podcast",
    "source": "Lex Fridman Podcast",
@@ -1017,112 +1377,6 @@
    "meta": {
     "duration": 9626,
     "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3"
-   }
-  },
-  {
-   "id": "news:a7de0e012d46f7b3",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "published": "2026-12-20T21:48:42Z",
-   "summary": "\"If it replaces human creativity, then there's a problem.\"",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:b58f6db9e0471ae6",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "US Senate passes new chip export controls",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "published": "2026-12-20T21:05:06Z",
-   "summary": "The House could take up the bill on Monday.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:9c1561fbfb971804",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "The underrated pleasures of an internet radio",
-   "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-   "published": "2026-12-20T18:34:00Z",
-   "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:89d2a35976f430f5",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The Verge’s 2026 holiday gift guide",
-   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-   "published": "2026-12-20T18:00:00Z",
-   "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:a0b59f8d6d20dd6c",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "published": "2026-12-20T17:26:34Z",
-   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:5e10875c0c28a566",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-   "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-   "published": "2026-12-20T17:05:00Z",
-   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:727ee636288c657c",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-   "published": "2026-12-20T16:10:00Z",
-   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "story:50977627",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: What are your predictions for 2027?",
-   "url": "https://news.ycombinator.com/item?id=50977627",
-   "published": "2026-12-20T15:06:01Z",
-   "summary": "",
-   "meta": {
-    "points": 697,
-    "comments": 1437,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=50977627"
    }
   },
   {
@@ -1152,45 +1406,6 @@
    }
   },
   {
-   "id": "news:2e082e72b9a34076",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-   "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-   "published": "2026-12-20T14:00:00Z",
-   "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:b676e89ec31daddd",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The US is supercharging car dependency",
-   "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-   "published": "2026-12-20T13:00:00Z",
-   "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:1542d11f4e0dedfc",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-   "published": "2026-12-20T12:05:36Z",
-   "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:0472c5380cdf6702",
    "type": "news",
    "source": "Guardian Tech",
@@ -1201,19 +1416,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:c42d35410246bad7",
-   "type": "news",
-   "source": "The Verge",
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "published": "2026-12-20T11:59:15Z",
-   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -1256,19 +1458,6 @@
    }
   },
   {
-   "id": "news:4f524aab29b90f00",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-   "published": "2026-12-19T21:46:30Z",
-   "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:1cb18d0a228e5708",
    "type": "news",
    "source": "Guardian World",
@@ -1279,19 +1468,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:996c5552ab108367",
-   "type": "news",
-   "source": "The Verge",
-   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-   "published": "2026-12-19T18:00:00Z",
-   "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -1334,84 +1510,6 @@
    }
   },
   {
-   "id": "news:99610d5858b0bafc",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Trump aims to cement lax methane rules for oil and gas",
-   "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-   "published": "2026-12-19T12:15:32Z",
-   "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:6a4469b64a5fb136",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-   "published": "2026-12-18T23:23:02Z",
-   "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:c4eafe5620a7d392",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-   "published": "2026-12-18T22:55:08Z",
-   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:153fb1ae792cb662",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-   "published": "2026-12-18T21:59:31Z",
-   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:1292f17b6fc78a65",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-   "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-   "published": "2026-12-18T21:06:44Z",
-   "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:89e6da27de6d7eae",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "State Department takes systems offline amid cybersecurity investigation",
-   "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-   "published": "2026-12-18T20:48:59Z",
-   "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:5e68c4bcf6576599",
    "type": "news",
    "source": "Guardian World",
@@ -1419,19 +1517,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
    "published": "2026-12-18T20:06:26Z",
    "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:1f345144a9e4abed",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-   "published": "2026-12-18T19:37:05Z",
-   "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1771,40 +1856,6 @@
    }
   },
   {
-   "id": "story:50952351",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Formal Methods Theater",
-   "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-   "published": "2026-12-18T14:58:17Z",
-   "summary": "",
-   "meta": {
-    "points": 256,
-    "comments": 98,
-    "domain": "buttondown.com",
-    "hn": "https://news.ycombinator.com/item?id=50952351",
-    "truncated": true
-   },
-   "content": "Formal Methods Theater\n\nSigns you're just wasting everyone's time\n\nFormal methods is suddenly really hot, what with the AI labs proving lots of C code and changing mathematics as we know it . Now that agents can handle the most hard-boring 1 parts of formalization, everybody is trying to jump on the bandwagon and claim that they're now using formal methods to make their code correct.\n\nI'm rapidly seeing the appearance of what I call formal methods theater . Much like security theater is performative security without making software any more secure, formal methods theater is performative verification without making software any safer.\n\nIn no particular order, some signs you might be doing formal methods theater:\n\nYou use TLA+ and Lean for your formal verification without actually evaluating if they're the right tools for the job.\n\nI love TLA+ and built my career off it, but it's not the right tool for everything. When I see people writing specs in TLA+ that could have been done more easily in P or nuXmv or something else, I immediately worry that they don't know what tools are available and are just going with what an AI/the public said. Same goes with automatically defaulting to Lean, although there are fewer robust options in that space.\n\nFM doesn't help with what you're doing.\n\nI see this a lot with people \"proving legal loopholes\" or \"proving that a bug exists\". Then the proof is literally a reimplementation of the system in Lean along with the statement that my_add(2,3) != 5 , therefore my_add is wrong. This is just laundering a unit test through formal methods.\n\nYou can't read your own specification.\n\nAKA \"you had an AI write the whole spec without human guidance.\" It's often okay to have AI do the heavy lifting, but if you can't even read the spec, you can't tell if the AI made any mistakes or captured your intent correctly.\n\nYou can't answer the question \"what if the spec doesn't match the code?\"\n\n(Or, in the AI era, \"what if the AI mistranslated the code into the spec/proof language?\")\n\nIt's okay for your answer to be \"I thought about it and decided to leave it as a risk\", because that at least means you thought about it. I'm talking more about people who haven't encountered the question at all, which means no exposure to FM outside of hype media.\n\nYou don't know what properties you proved correct.\n\nFormal methods can only show that code conforms to a specification (or that code has specific properties). 2 If you proved your code correct but can't describe what \"correct\" means, then you haven't done anything useful.\n\nYou only have weak unit properties.\n\nBy unit property I mean one that is basically trivially refutable by a single step, like \" IncCounter never changes a counter by 2\". I talk a bit more about these here (though I don't call them \"units\" and still struggle to find the right name).\n\nLearning to write good properties is a core skill everybody in FM has to learn, and AI is (as of today) still really bad at it. While having a few weak properties is common in beginner specs, having tons of weak unit properties is a surefire sign you outsourced everything to AI.\n\nYou don't know the environmental assumptions your system requires for the proof to work.\n\nThe fundamental equation of formal methods is (Spec && Assumptions) => Properties . We verify that if a system conforms to a specification, and environmental assumptions are true, then properties hold. As a simple example:\n\ndef do_thing(): if thing_not_marked_done(): mark_thing_as_done() actually_do_the_thing()\n\nDoes this have properties \"does thing at least once\" and \"does thing at most once\"? Yes, under the assumptions that 1) only one do_thing() block can run at a time (no concurrency), and 2) do_thing() never crashes.\n\nI'm not asking people to make sure their code works under no assumptions, because that's impossible. I just want people to be clear about what assumptions they have. If they can't, then they don't actually know under what conditions their…"
-  },
-  {
-   "id": "story:50952276",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Mistral 5 Architecture Notes",
-   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-   "published": "2026-12-18T14:51:24Z",
-   "summary": "",
-   "meta": {
-    "points": 552,
-    "comments": 59,
-    "domain": "sebastianraschka.com",
-    "hn": "https://news.ycombinator.com/item?id=50952276",
-    "truncated": true
-   },
-   "content": "What a week (again)! Just 3 days after DeepSeek-V4.1-Flash-1214 came out, Mistral released two models in their new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B) .\n\nI added both models to my LLM Architecture Gallery . Let’s take a look at the larger one first.\n\nBy the way, why does the model card list 92 sublayers when I only drew 52 decoder blocks? If you look at the middle column in Figure 1, 36 blocks have a mixture-of-experts (MoE) layer, 4 have a dense feed-forward layer, and 12 skip the feed-forward layer altogether. Counting the feed-forward layers separately, we get 52 + 36 + 4 = 92.\n\nOverall, the two architectures remind me a lot of Nemotron 3.5 Super VL , which makes sense given that Mistral and NVIDIA’s Nemotron team pretrained the models together . But there are a few interesting tweaks.\n\nMistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral.\n\nMistral, Mistral 5. Nano and Flash\n\nFirst, similar to Nemotron 3.5, Mistral 5 uses a hybrid architecture . For example, only 8 of Nano’s 40 decoder blocks use softmax attention. The other 32 use linear attention (more on that below).\n\nFor the softmax attention layers, Nemotron uses grouped-query attention (GQA) , and Mistral uses multi-query attention (MQA) . You can think of MQA as an extreme form of GQA where all query heads share a single key head and a single value head.\n\nIn addition, they borrowed the “sparse” part from DeepSeek Sparse Attention (DSA) . That is, for each new token, an indexer selects up to 2,048 token positions, which are also shared across all query heads.\n\nSo, if we fill up the 1M-token context window, each query head attends to about 0.2% of the tokens. (We still have to keep the other keys and values in the KV cache since we may need them for the next token.)\n\nSecond, you may remember Gated DeltaNet from Qwen3-Next . In Nano’s other 32 blocks, Mistral uses a variation of Gated DeltaNet called Gated DeltaProduct . (Nemotron 3.5 uses Mamba-2 here.)\n\nIn Gated DeltaNet, we apply the delta rule once per token to update a fixed-size memory matrix. In Mistral 5, we update the same matrix 3 times in a row, each time with a different key, value, and update strength. We then read from the matrix once. If we write out the 3 updates as a single equation, we get a product of 3 state transition matrices (hence the name DeltaProduct).\n\nThird, they modify the Latent MoE from Nemotron and add a shortcut connection (hence the name Shortcut Latent MoE). As in Nemotron, the routed experts operate in a lower-dimensional space (1,536 instead of 5,632 dimensions in Mistral 5 Flash).\n\nThe interesting part here is that the router and the routed experts get their input before the attention module (see the orange arrow in Figure 5). So, we can run 10 of the 11 active experts in parallel with the attention module. Only the shared expert has to wait for the attention output.\n\nHow do the two Flash models compare?\n\nThe Mistral 5 models just came out, so I can’t comment on their real-world performance yet. But we already have the independent benchmark results from Artificial Analysis (AA) .\n\nI added both models to the plots from my previous note . As you can see in Figure 6, Mistral 5 Flash and DeepSeek V4.1 Flash 1214 are pretty much tied on the Intelligence Index (40.38 vs. 40.64). The much smaller Mistral 5 Nano scores 35.64.\n\nHowever, there’s one caveat here, at least for DeepSeek. As I mentioned in the update to my previous note , AA ran mini-swe-agent without context compaction on Terminal-Bench-Science. DeepSeek ran out of context in about 41% of its attempts , and AA counted those as failures. How many of these tasks would DeepSeek have solved with compaction? We don’t know.\n\nNow, how do the two Flash models compare if we use them in…"
-  },
-  {
    "id": "news:927f00e688e8a766",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1877,19 +1928,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-18T02:13:28Z",
    "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:52b21c7294e5f24e",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Amazon versus Walmart – the race for faster delivery",
-   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T00:02:50Z",
-   "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -2003,19 +2041,6 @@
    }
   },
   {
-   "id": "news:a37920c9222531ee",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-   "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-   "published": "2026-12-16T14:10:00Z",
-   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might…",
-   "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
-   }
-  },
-  {
    "id": "video:h_eoe--f5Jk",
    "type": "video",
    "source": "Kurzgesagt – In a Nutshell",
@@ -2083,20 +2108,6 @@
    "meta": {
     "duration": 8845,
     "audio": "https://traffic.megaphone.fm/SCIM1139986728.mp3"
-   }
-  },
-  {
-   "id": "video:JQ9DVTD6fGw",
-   "type": "video",
-   "source": "Fireship",
-   "title": "The company that guards your secrets just lost its own...",
-   "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
-   "published": "2026-12-11T18:08:20Z",
-   "summary": "Macroscope Murmur lets you run dozens of agents in parallel without babysitting them: https://macroscope.com/?utm_source=fireship#murmur A rogue branch pushed by HashiCorp's own bot leaked secrets from Vault and 11 other repos in minutes, and six days later…",
-   "image": "https://i.ytimg.com/vi/JQ9DVTD6fGw/mqdefault.jpg",
-   "meta": {
-    "channel": "Fireship",
-    "views": null
    }
   },
   {
@@ -2326,13 +2337,71 @@
  ],
  "clusters": [
   {
+   "id": "cluster:dffebc3643",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "published": "2026-12-21T23:05:26Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC",
+    "NPR",
+    "The Guardian",
+    "The Verge",
+    "Wired"
+   ],
+   "lead": "news:73718ec6f837737c",
+   "summary": "Legislation restricting the international sales of advanced AI chips passed unanimously in both chambers before the end of the year.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "published": "2026-12-21T23:05:26Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T22:52:24Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+     "published": "2026-12-21T22:29:58Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+     "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+     "published": "2026-12-21T21:56:24Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+     "published": "2026-12-21T21:55:59Z"
+    },
+    {
+     "source": "Wired",
+     "outlet": "Wired",
+     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "published": "2026-12-21T21:52:38Z"
+    }
+   ]
+  },
+  {
    "id": "cluster:eafb3f3c2d",
    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "published": "2026-12-21T14:53:39Z",
+   "published": "2026-12-21T22:46:57Z",
    "outlets": [
     "BBC",
-    "The Guardian",
-    "The Verge"
+    "The Guardian"
    ],
    "lead": "news:ff0e1fcae7d9fdef",
    "summary": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
@@ -2342,7 +2411,7 @@
      "outlet": "BBC",
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-21T14:53:39Z"
+     "published": "2026-12-21T22:46:57Z"
     },
     {
      "source": "Guardian Tech",
@@ -2350,122 +2419,26 @@
      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
      "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
      "published": "2026-12-21T12:35:50Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-     "published": "2026-12-21T02:03:04Z"
     }
    ]
   },
   {
-   "id": "cluster:46c24da9b0",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "published": "2026-12-21T14:30:59Z",
-   "outlets": [
-    "BBC",
-    "TechCrunch",
-    "The Guardian"
-   ],
-   "lead": "news:205f663dda73fa13",
-   "summary": "China says it will take \"resolute measures\" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.",
-   "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "China vows measures against US laws to restrict AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-21T14:30:59Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "US Senate passes export-control bill amid Nvidia concerns",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-     "published": "2026-12-21T00:19:42Z"
-    },
-    {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "US Senate passes new chip export controls",
-     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "published": "2026-12-20T21:05:06Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:90ab340640",
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "published": "2026-12-21T14:52:36Z",
-   "outlets": [
-    "TechCrunch",
-    "The Verge"
-   ],
-   "lead": "news:9d5c7c324c85b93f",
-   "summary": "Amazon is signaling it’s open to agentic commerce, at least to some extent. The company on Monday said that it has signed a deal with AI agent developer, Instinct, to allow the company’s AI assistant to browse its online inventory.",
-   "sources": [
-    {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-     "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-     "published": "2026-12-21T14:52:36Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "Instinct is the first AI agent given access to Amazon listings",
-     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-     "published": "2026-12-21T14:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:f5179d94e0",
-   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-   "published": "2026-12-21T14:29:03Z",
-   "outlets": [
-    "BBC",
-    "The Guardian"
-   ],
-   "lead": "news:3f67e76cd17024ff",
-   "summary": "New York state officials have sued President Donald Trump in federal court over his attempt to change the name of Lake Ontario to Lake America.",
-   "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-21T14:29:03Z"
-    },
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-     "published": "2026-12-20T23:07:02Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:8829f7a484",
-   "title": "2026 Was the Year of ‘Too Big to Fire’",
-   "published": "2026-12-21T11:00:00Z",
+   "id": "cluster:857c982ca3",
+   "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+   "published": "2026-12-21T20:15:00Z",
    "outlets": [
     "The Guardian",
     "Wired"
    ],
-   "lead": "news:2733a76b4546df03",
-   "summary": "Back in ancient times—say, a decade ago—one could reasonably expect that a major scandal or screw-up would prompt a tech CEO to resign in disgrace and fade into obscurity.",
+   "lead": "news:a8c883ba8fe60b28",
+   "summary": "Techy gizmos make great stocking stuffers or Secret Santa gifts for friends, family, or coworkers. In fact, we've collected them in our comprehensive list of the Best 40 Techy Gifts under $100 —that should give you plenty to parse through for impulse buys and…",
    "sources": [
     {
      "source": "Wired",
      "outlet": "Wired",
-     "title": "2026 Was the Year of ‘Too Big to Fire’",
-     "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-     "published": "2026-12-21T11:00:00Z"
+     "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+     "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+     "published": "2026-12-21T20:15:00Z"
     },
     {
      "source": "Guardian Tech",
