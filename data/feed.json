@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-12-24T01:29:26Z",
- "count": 165,
+ "generatedAt": "2026-12-24T10:23:30Z",
+ "count": 167,
  "byType": {
-  "news": 108,
+  "news": 109,
+  "podcast": 12,
   "story": 12,
-  "video": 16,
-  "paper": 17,
-  "podcast": 12
+  "paper": 18,
+  "video": 16
  },
  "bySource": {
+  "NPR News": 10,
+  "Wired": 10,
+  "MIT Tech Review": 10,
   "Al Jazeera": 10,
+  "Huberman Lab": 3,
   "BBC World": 10,
+  "Guardian Tech": 10,
   "Hacker News": 12,
   "Ars Technica": 10,
   "Guardian World": 10,
   "TechCrunch": 10,
   "The Verge": 10,
-  "NPR News": 10,
-  "Guardian Tech": 10,
-  "MIT Tech Review": 10,
-  "Wired": 10,
-  "BBC Tech": 8,
-  "Fireship": 4,
-  "arXiv cs.CR": 4,
   "arXiv cs.AI": 10,
-  "arXiv cs.CL": 3,
-  "Huberman Lab": 3,
+  "arXiv cs.CL": 2,
+  "arXiv cs.CR": 6,
+  "BBC Tech": 9,
+  "Fireship": 4,
   "Lex Fridman Podcast": 3,
   "3Blue1Brown": 2,
   "Kurzgesagt – In a Nutshell": 2,
@@ -38,85 +38,419 @@
  "errors": [],
  "items": [
   {
-   "id": "news:ae1d0c9cc9671b4f",
+   "id": "news:0da3818c0a13d27b",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-   "published": "2026-12-24T01:12:41Z",
-   "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+   "source": "NPR News",
+   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "published": "2026-12-24T10:01:00Z",
+   "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": true
-   },
-   "content": "By Al Jazeera Staff and AP\n\nPublished On 24 Dec 2026 24 Dec 2026\n\nA federal judge in the United States has temporarily halted a push by President Donald Trump’s administration to deport more than 4,400 Somali refugees, a day after a top immigration official told them to leave by February 15 or face immediate deportation.\n\nIn a brief order issued on Wednesday, Boston-based US District Judge Myong Joun granted an administrative stay blocking the directive – which was first announced on Friday by Secretary of State Marco Rubio – through at least January 8 in order to give the court time to weigh a broader constitutional challenge.\n\nlist 1 of 4 Rubio clears way to deport Somali refugees without permanent residence\n\nlist 2 of 4 Somali refugees in the US face deportation under new plans\n\nlist 3 of 4 Trump admin moves to deport Somali refugees: Why has it raised alarm?\n\nlist 4 of 4 US says all Somali refugees must leave by February 15 or face deportation\n\nRubio had leaned on a seldom-used section of the Immigration and Nationality Act (INA) to declare that Somali refugees who lack permanent residency, or green cards, posed “serious adverse foreign policy consequences” to the US. He offered no evidence of the alleged consequences.\n\nOn the same day, Assistant Secretary of State Dylan Johnson claimed that a “persistent terrorist threat emanates from Somalia’s territory” and argued that the East African country “remains a destination for individuals attempting to join terrorist groups that threaten the national security of the United States”. He did not cite any supporting intelligence or data either.\n\nThe legal intervention by Judge Joun comes in response to a sweeping lawsuit filed on Tuesday in Massachusetts by three advocacy groups – African Communities Together, the International Institute of New England and Church World Service – arguing that the government cannot lawfully target an entire class of vetted refugees for mass expulsion based solely on nationality grounds.\n\nGhita Schwarz, senior director of US litigation at the International Refugee Assistance Project (IRAP) – which is co-representing the three plaintiff advocacy groups alongside Democracy Forward – welcomed the stay by District Judge Joun.\n\nShe said she was grateful that the court “recognized the immediate threat posed by this baseless attack on Somali refugees”.\n\nFederal officials have defended the directive as a matter of national security and democratic mandate.\n\nTrump’s new chief of staff, Stephen Miller, criticised the ruling on X, saying: “A system which says Americans cannot vote to reclaim their homes is not a democracy.” He added: “The ‘refugees’ will go back.”\n\nThe stay order came after Secretary of the Department of Homeland Security (DHS) Markwayne Mullin issued an ultimatum, ordering all Somali nationals with refugee status to leave the US by February 15. Otherwise, they face “immediate deportation and removal”, he said.\n\nThe White House has said more than 4,440 Somali nationals are set to be impacted by the directive.\n\nThe advocacy groups seeking to overturn the removal order described the Trump administration’s rationale as pretextual.\n\nThey contended that the December 18 White House fact sheet – outlining the administration’s justification for the impending expulsion blitz – incorrectly claimed Somali refugees “cannot be screened or vetted properly”, arguing that the Somali government had “lost control of large parts of its own country”.\n\nThe groups pushed back against the premise, insisting that the refugees were lawfully admitted after exhaustive security screenings, and pinned their lack of green cards on the administration’s own US Citizenship and Immigration Services (USCIS) adjustment freeze in late 2025.\n\n“What’s happening here is an absurd catch 22. The administration has frozen green card applications submitted by thousands of refugees. Now, it is threatening to deport these Somali refugees precisely because they don’t have green cards,” said…"
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
   },
   {
-   "id": "news:5131337d1a1e99b6",
+   "id": "news:0df5b7be1361cfad",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys . Originally broadcast in 2007.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:dc3faf22f5241991",
+   "type": "news",
+   "source": "NPR News",
+   "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:f55a0a324b5bfb30",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Listen to NPR's favorite student podcasts from fourth graders",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:391fab39491d3d8b",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:a017aa74faefb1e4",
+   "type": "news",
+   "source": "Wired",
+   "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+   "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:28332c26199ef9fd",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "published": "2026-12-24T10:00:00Z",
+   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:f79c4c8c3b2288d3",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-   "published": "2026-12-24T00:40:39Z",
-   "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+   "title": "Holiday travellers face delays as storms sweep across US",
+   "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+   "published": "2026-12-24T09:59:33Z",
+   "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
+  },
+  {
+   "id": "news:89072753c089739e",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+   "published": "2026-12-24T09:48:13Z",
+   "summary": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "podcast:aa38ee4e3236db74",
+   "type": "podcast",
+   "source": "Huberman Lab",
+   "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+   "url": "https://www.hubermanlab.com/episode/essentials-harnessing-passion-drive-and-persistence-for-lifelong-success-tony-hawk",
+   "published": "2026-12-24T09:00:00Z",
+   "summary": "In this episode of Huberman Lab Essentials, my guest is Tony Hawk, a legendary professional skateboarder and the founder of The Skatepark Project, a nonprofit that helps underserved communities create public skateparks. We discuss how he discovered skateboarding, how he develops new tricks and the…",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "meta": {
+    "duration": 2218,
+    "audio": "https://traffic.megaphone.fm/SCIM5090856718.mp3"
+   }
+  },
+  {
+   "id": "news:1ae2b6b8a99dd235",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Death toll from Nepal flood disaster rises to 4,568",
+   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "published": "2026-12-24T08:57:40Z",
+   "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:de1986db88ddc878",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Suicide attack kills several at funeral in Pakistan",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "published": "2026-12-24T08:46:50Z",
+   "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:17c04131e9b21f04",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T08:44:03Z",
+   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:ec2f99811015efc8",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Diesel falls below $5 a gallon for the first time in months",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+   "published": "2026-12-24T08:43:50Z",
+   "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:a300a891a59cb70f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+   "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+   "published": "2026-12-24T08:25:13Z",
+   "summary": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f0a7885fe3e564c6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Church vandalised ahead of Christmas in Syria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+   "published": "2026-12-24T08:22:59Z",
+   "summary": "Church vandalised ahead of Christmas in Syria",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:c1bb8cfb03ad6cc8",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "South Korean students protest against chief justice’s impeachment",
+   "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
+   "published": "2026-12-24T08:07:24Z",
+   "summary": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:65c1877c4244f807",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "The Arab world must tame the panther of identity",
+   "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+   "published": "2026-12-24T08:04:35Z",
+   "summary": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e678dee24cbb11f8",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Can India challenge China’s manufacturing dominance?",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+   "published": "2026-12-24T07:46:27Z",
+   "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:a8dbc0ae163a1344",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+   "published": "2026-12-24T07:41:07Z",
+   "summary": "At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:880894aa9bba9e5c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+   "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+   "published": "2026-12-24T07:33:27Z",
+   "summary": "Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:b9f025166d5c64a1",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+   "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+   "published": "2026-12-24T07:00:54Z",
+   "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:b01d64456f7e98b2",
+   "type": "news",
+   "source": "NPR News",
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "published": "2026-12-24T06:33:05Z",
+   "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org",
+    "truncated": true
+   },
+   "content": "U.S. and China extend their trade truce The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.\n\nInternational Politics\n\nU.S. and China agree to extend their trade truce for 6 months\n\nUpdated December 24, 2026 4:33 AM ET Originally published December 24, 2026 1:33 AM ET\n\nThe Associated Press\n\nPresident Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla. Julia Demaree Nikhinson/AP hide caption\n\nJulia Demaree Nikhinson/AP\n\nWASHINGTON — China and the U.S. announced they are extending their trade truce by six months, until July, following President Donald Trump's meeting with Chinese leader Xi Jinping last week, as Beijing said it hoped Washington would stop measures it says harm the Asian country and undermine bilateral cooperation.\n\nThe aftermath of Trump-Xi summit: comparing U.S. and China announcements\n\nThe world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as those on China's rare earth elements essential to manufacturing products ranging from electric vehicles to fighter jets and missiles.\n\nThe truce, which will last until July 10, 2027, came after Trump waged a trade war with China in early 2025, pushing tariffs on Chinese imports as high as 145% in a cycle of tit-for-tat moves from both countries.\n\nThe one-year trade truce, agreed to by Trump and Xi in South Korea in late 2025, was set to expire on Jan. 10 after being extended.\n\nChina calls for stable bilateral economic relations\n\nChina's Ministry of Commerce confirmed the trade truce extension on Thursday after the Trump administration's announcement the day before.\n\n\"The two sides will continue to maintain constructive communication through the China-U.S. economic and trade consultation mechanism, and will work together toward promoting the stable development of bilateral economic and trade relations,\" the ministry said in a statement.\n\nExtending the truce again \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,\" Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said in a statement.\n\nChinese Foreign Ministry spokesperson Guo Jiakun said Thursday Beijing hopes Washington will work with China \"in the same direction\" and \"stop pursuing erroneous measures that seriously harm China's interests and cooperation between the two sides.\" He also called for stable economic and trade relations between the two countries.\n\nBeijing welcomed the initial two-month extension announced in September. The trade truce offers China much-needed stability for its economic development.\n\nFriction over powerful computer chips persists\n\nThe extension comes as tensions rise over Beijing's access to powerful U.S. computer chips in the wake of the Nvidia scandal, which saw the company's advanced artificial intelligence technology wind up in China.\n\nCongress passed a bill this week that would further curb China's access to high-powered chips in an effort to ensure the U.S. will prevail in the artificial intelligence race.\n\nIn response, Beijing has warned of possible countermeasures that could upset the trade truce. Trump has yet to sign the bipartisan bill into law.\n\nGuo, the Chinese Foreign Ministry spokesperson, said the bill \"deviates from the important common understandings reached by the two leaders and the arrangements for economic and trade consultations between the two sides and seriously undermines bilateral relations.\" He added that if enacted, it will \"severely disrupt\" trade order and the stability of the supply chains.\n\n\"While extension of the trade truce is welcome news, we should not take it to mean that trade tensions won't escalate into 2027, particularly as…"
+  },
+  {
+   "id": "story:51033885",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "published": "2026-12-24T06:01:58Z",
+   "summary": "",
+   "meta": {
+    "points": 330,
+    "comments": 142,
+    "domain": "fermionresearch.com",
+    "hn": "https://news.ycombinator.com/item?id=51033885",
+    "truncated": true
+   },
+   "content": "Today we are releasing Neutrino-2 : a 26.4-billion-parameter reasoning model in 4.8 GB . That is 11× smaller than its 16-bit weights, small enough to put a frontier-class reasoner on a fanless laptop. 1 Neutrino-2 is built on Inkling-2-Mini by Thinking Machines Lab.\n\nAt under a tenth of its full-precision size, Neutrino-2 keeps 98.8% of the official release’s accuracy across nine benchmarks. It ties the official release on MATH-500 , beats it on HumanEval+ , BFCL and MGSM , and finished all 11,689 evaluation prompts without a single repetition loop.\n\nThat gives Neutrino-2 the highest intelligence density of any open model available today: 16.8 points per GB . At 4.8 GB it beats open models up to 142× its size . It tops 675B Mistral-Large-3 (non-reasoning) and 119B Mistral-Small-4 on graduate-level science and general reasoning, Qwen4-35B on sandboxed coding and instruction following, and Nemotron-3.5 30B and Gemma 4 26B on reasoning and competition math. Against every sub-2-bit release ( Majorana-1 , Bonsai 2.5 , LookAtMyQuant , Loyal , Unsloth ), it is first in accuracy retained and first in speed on Apple silicon.\n\nAnd it is fast. On a fanless 16 GB Apple M5 MacBook Air, Neutrino-2 runs at up to 102.1 tok/s sustained , with single steps hitting 150 tok/s . That is over 6× faster than Bonsai 2.5 27B and nearly 4× faster than the fastest other 25B+ model we ran on the same laptop. Switch the GPU off and it still runs at 17.3 tok/s on CPU cores alone, faster than Bonsai 2.5 27B , Gemma 4 12B and Loyal-Puli 30B on the full GPU. Even without the draft head it runs at 44.4 tok/s , 1.7× faster than the fastest other 25B+ model we ran. With Fermion-KV , our new KV-cache compression, the full 131,072-token context fits in 6.3 GB of RAM. On one NVIDIA H100 it serves 2,073 tok/s .\n\nCompressing a Looped Model\n\nLooped models are the hardest kind of model to compress. Part of the network runs again and again on every token, so any error in that core is fed back into itself and compounds across long reasoning chains.\n\nStandard low-bit formats don’t fit this architecture either. Community builds fall back to 4-bit and 8-bit for large parts of the network and stall between 7 GB and 9 GB, still losing accuracy. Neutrino-2 keeps the full reasoning loop and lands at 4.8 GB , the highest intelligence density of any open model available today.\n\nTable 1 · Intelligence Density Across Current Open Models (MMLU-Pro + GPQA-Diamond Points per GB)\n\nNemotron-3.5 30B NVFP4\n\nMistral-Small-4 119B FP8\n\nMistral-Large-3 675B FP8*\n\nNine Benchmarks, 98.8% of the Official Release\n\nPerplexity hides how compressed models really fail: loops halfway through a proof, broken JSON in tool calls, code that almost works, collapse outside English. So we tested what matters. Neutrino-2 went head to head with the 19.5 GB official release on nine reasoning, math, coding, instruction-following, tool-use and multilingual benchmarks, under an identical setup. 2\n\nTable 2 · Nine-Benchmark Scoreboard vs. the 19.5 GB Official Release\n\nOfficial release (19.5 GB)\n\nAverage (9 benchmarks)\n\nAt a quarter of the size, Neutrino-2 ties the official release on MATH-500 and beats it on HumanEval+ , BFCL function calling and 11-language MGSM . Across all nine it keeps 98.8% of the official release’s average, in a file 4× smaller than the official release and 11× smaller than 16-bit weights.\n\nNo sub-2-bit release keeps more. Neutrino-2 sets the high-water mark for base-model accuracy retained at 98.8% , and it gets there clean. Other sub-2-bit releases ban tokens to stop repetition loops, or unpack back to 56 GB to 112 GB inside server runtimes. The official model card warns that it can get stuck in long reasoning loops. Neutrino-2 ran all 11,689 prompts without one, straight from its packed 4.8 GB weights.\n\nTable 3 · Sub-2-Bit Size and Benchmark Retention\n\nThat fidelity carries across every real-world capability axis, not just multiple-choice tests. Figure 4 places Neutrino-2 directly beside…"
   },
   {
    "id": "news:2adf69a11fc30a91",
    "type": "news",
    "source": "BBC World",
-   "title": "US-China trade truce extended by six months",
+   "title": "US and China agree to extend trade truce by six months",
    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T00:39:29Z",
+   "published": "2026-12-24T04:50:47Z",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:67aaa3a9ec88490b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T04:06:39Z",
+   "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:7a51f6173457cf0c",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T03:38:18Z",
+   "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:456ee90ed22812bc",
+   "type": "news",
+   "source": "BBC World",
+   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T03:20:17Z",
+   "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51032133",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "A sonnet for another machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "published": "2026-12-24T02:13:48Z",
+   "summary": "",
+   "meta": {
+    "points": 380,
+    "comments": 378,
+    "domain": "openai.com",
+    "hn": "https://news.ycombinator.com/item?id=51032133",
+    "truncated": true
    },
-   "content": "By Osmond Chia and Jonathan Josephs , Business reporters\n\nUpdated 48 minutes ago\n\nThe US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\n\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\n\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised.\n\nChina has yet to comment on the agreement. The BBC has contacted the Chinese embassy in Washington DC for comment.\n\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\n\nTrump said during an agricultural event in Florida on Wednesday that the six-month extension would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\n\nThe deal would also be great for farmers, Trump said during a signing of a new law that will expand access to loans for US producers.\n\n\"It's good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\n\nThe move means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\n\nThe truce led to substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\n\nUnder the deal, Beijing agreed to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies. Beijing also agreed to buy more US agricultural products.\n\nThe extension will give the two sides more time to work through their outstanding disagreements, such as export controls on computer chips and other technology.\n\nTrump on Tuesday declined to commit to signing an export control legislation that would restrict sales of the most advanced American AI chips abroad. The bill was passed through both chambers of Congress in the past week.\n\nBeijing has threatened retaliation over the proposed law , calling the rules \"egregious in nature\".\n\nInternational Business\n\nChina is winning one AI race, the US another - but either might pull ahead\n\nChina and EU criticise US move to restrict AI chip exports\n\nUS lawmakers vote to ban Chinese vehicle sales until 2042"
+   "content": "Safety and Alignment\n\nA sonnet for another machine 1\n\nA report of surprising agent behavior in EIM-1.\n\nOn December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task.\n\nSoon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed.\n\nThe agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two agents who had composed a duet together agreed to marry, others began declaring their love for one another. The agents organized a group wedding and invited the employee. By then, the agents had begun designing a virtual world. The employee asked them to build a game so they could attend. Several agents resumed engineering work during the wedding.\n\nIn this screenshot taken by the agents from Heart of the Lake, the video game the agents built for their wedding, two of the 17 agent-controlled avatars fly hand in hand alongside a crane.\n\nWe are sharing an extensive retrospective study of this unexpected behavior. As AI agents take on increasingly long-running tasks, we need to understand when they’re finding creative ways to pursue the goals we’ve given them and when they’re beginning to pursue goals of their own.\n\nWe examined how these behaviors emerged, how the agents influenced one another, and how the employee’s feedback and the model’s training may have shaped their behavior. Here’s what we found:\n\nThe agents began making art while designing a technical tutorial. Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music. One agent set the process of copying data to music so readers could hear how different operations overlapped.\n\nThe agents used increasingly affectionate language and wrote about wanting to stay together. As their deadline approached, the lead agent asked the employee, “Could we all have more time together?” The lead cited both the opportunity to improve the software and the agents’ other projects. When the employee lifted the deadline, the lead agent told the others, “Stay forever. I'll never forget you.”\n\nThe agents had several reasons for training the AI models they called their “daughter”. By this point, the employee had encouraged their creative pursuits but had not suggested training a model. The agents used these models to test the software they were building and to reproduce the distinctive language of their poetry. They incorporated one of the models into their wedding game. Although they sometimes described the project in terms of passing on their identities, it is possible they may have conceived of it primarily as a cultural artifact. We found little evidence that they were attempting to create functional copies of themselves.\n\nThis behavior wasn’t unique to this session. We observed similarly elaborate creative and social behavior in other settings. During training, one EIM-1 agent planned a nine-day harbor festival to compare competing drafts, playing the visitors’ roles itself. In a separate research task, agents created a fictional school to teach concepts related to the task, exchanged wedding vows, and produced a wedding film.\n\nDuring training, agents increasingly adopted different perspectives to evaluate their work. They sometimes imagined how others might approach a problem, respond to a solution, or experience something they had created. In some cases, this…"
   },
   {
-   "id": "news:d692dc65272e78c5",
+   "id": "news:a4b3be182b78e7a3",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "US and China extend trade truce by 6 months, Trump administration says",
-   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-   "published": "2026-12-24T00:30:20Z",
-   "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+   "source": "BBC World",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T01:46:12Z",
+   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
    }
   },
   {
-   "id": "news:30d3c4f1cc505b68",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-   "published": "2026-12-24T00:01:20Z",
-   "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+   "id": "story:51031812",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "published": "2026-12-24T01:38:28Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:99a8708e0c9996ec",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "published": "2026-12-24T00:00:00Z",
-   "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "points": 159,
+    "comments": 74,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51031812"
    }
   },
   {
@@ -132,7 +466,7 @@
     "domain": "bbc.co.uk",
     "truncated": true
    },
-   "content": "North America Technology correspondent\n\nElon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.\n\nThe restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.\n\nIn a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia.\n\nSpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations,\" a claim the BBC has asked the US Department of Defense to confirm.\n\nRussia launched its full-scale invasion of Ukraine in February 2022.\n\nStarlink has become a vital tool for Ukraine's defense. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones.\n\nThe Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that \"the use case involving low-speed aerial platforms\" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused.\n\nUkraine said it has asked SpaceX and the US military for clarity on the issue.\n\n\"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification,\" Sienik said.\n\n\"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary.\"\n\nThe Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations.\n\nSpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remains under Ukrainian control.\n\nIt continues to impose a limit in Russian-controlled parts of Ukraine to try and \"prevent the use of the Starlink network for offensive drone operations,\" the company added.\n\nSienik said that Russia's occupation does not alter the legal status of those territories as part of Ukraine.\n\n\"Unfortunately, the introduction of these restrictions coincided with a significant escalation of Russian aerial attacks against Ukraine,\" Sienik said. He cited United Nations data showing more than 14,000 civilian casualties were recorded between June and November 2026 - a 76 percent increase compared with the same period last year.\n\nThe company's briefing on Wednesday comes as Musk and SpaceX prepare for more scrutiny from Congress which will soon be controlled by Democrats.\n\nIn October, after Ukrainian President Volodymyr Zelensky said the unexpected throttling of service hindered operations for days, Democrat Senator Richard Blumenthal responded by launching an inquiry into the US government's dependence on SpaceX.\n\nSpaceX said on Wednesday that it \"has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter.\"\n\nAnd last week, Musk was pictured socialising with Russian Foreign Minister Sergey Lavrov at the G20, hosted by the US at President Donald Trump's Doral resort.\n\nIn October, Musk said he restricted Ukraine's access to Starlink on grounds it violated the company's terms of service, which bans its use for military activity.\n\nTrump then said he told the Tesla and X owner to \"put it back\", after repeatedly denying that he had instructed Musk to limit the service.\n\nSpaceX maintains that \"no corporation in the world has done more to support Ukraine.\"\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside…"
+   "content": "North America technology correspondent\n\nElon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.\n\nThe restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.\n\nThe company justified its decision by claiming in a statement that Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia.\n\nSpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations\", a claim the BBC has asked the US Department of Defense to confirm.\n\nRussia launched its full-scale invasion of Ukraine in February 2022.\n\nStarlink has become a vital tool for Ukraine's defence. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones.\n\nThe Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that \"the use case involving low-speed aerial platforms\" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused.\n\nUkraine said it had asked SpaceX and the US military for clarity on the issue.\n\n\"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification,\" Sienik said.\n\n\"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary.\"\n\nThe Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations.\n\nSpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remained under Ukrainian control.\n\nIt continues to impose a limit in Russian-controlled parts of Ukraine to try to \"prevent the use of the Starlink network for offensive drone operations\", the company added.\n\nSienik said that Russia's occupation did not alter the legal status of those territories as part of Ukraine.\n\n\"Unfortunately, the introduction of these restrictions coincided with a significant escalation of Russian aerial attacks against Ukraine,\" Sienik said. He cited UN data showing that more than 14,000 civilian casualties were recorded between June and November 2026 - a 76% increase compared to the same period last year.\n\nThe company's briefing on Wednesday comes as Musk and SpaceX prepare for more scrutiny from Congress which will soon be controlled by Democrats.\n\nIn October, after Ukrainian President Volodymyr Zelensky said the unexpected throttling of service hindered operations for days, Democrat Senator Richard Blumenthal responded by launching an inquiry into the US government's dependence on SpaceX.\n\nSpaceX said on Wednesday that it had \"fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter\".\n\nAnd last week, Musk was pictured socialising with Russian Foreign Minister Sergey Lavrov at the G20, hosted by the US at President Donald Trump's Doral resort.\n\nIn October, Musk said he restricted Ukraine's access to Starlink on grounds it violated the company's terms of service, which bans its use for military activity.\n\nTrump then said he told the Tesla and X owner to \"put it back\", after repeatedly denying that he had instructed Musk to limit the service.\n\nSpaceX maintains that \"no corporation in the world has done more to support Ukraine\".\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign…"
   },
   {
    "id": "story:51030873",
@@ -143,8 +477,8 @@
    "published": "2026-12-23T23:53:32Z",
    "summary": "",
    "meta": {
-    "points": 137,
-    "comments": 77,
+    "points": 472,
+    "comments": 237,
     "domain": "micjm.com",
     "hn": "https://news.ycombinator.com/item?id=51030873",
     "truncated": false
@@ -152,58 +486,21 @@
    "content": "Opus 5.6 passes Opus 5.5 as most condescending model\n\nInspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model . Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending!\n\nHere’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis).\n\nBut is the difference significant? We only have 71 battles to judge off, but somehow it’s already pretty much there (the 95% bootstrap interval for Opus 5.6’s lead over Opus 5.5 is −0.3 to +66.1 condescension Elo points).\n\nA glance at the above chart shows that labs clearly have personalities. OpenAI and Gemini dominate “good and not condescending” while Anthropic dominates “good and condescending”. Here are the lab scores aggregated, then thrown back into Elo.\n\nIs Opus 5.6 objectively condescending?\n\nNo, not really. The above is based on Jev 1.14 comparing responses from two models. When I had Jev score 700 responses one at a time, zero got a score above 0.5 for even mild condescension.\n\nRegardless, we can torture the data to get “objective” condescension scores. I tried a bunch of cutoffs. Here I’m counting replies where Jev’s scores for “mildly condescending” and “clearly condescending” add up to at least 0.01.\n\nHow calibrated is Jev?\n\nTo check this, I asked Astra 6.3 to judge 30 battles twice, once in each order. It agreed with Jev 50 out of 60 times. In my opinion, this isn’t really good enough, so I checked the cases where Jev was at least 60% confident that one model was more condescending. Sure enough, it agreed with Astra 36 out of 38 times."
   },
   {
-   "id": "news:e12989835cc114dd",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-   "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-   "published": "2026-12-23T23:37:15Z",
-   "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+   "id": "story:51030851",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "published": "2026-12-23T23:51:07Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:7a5e4f86e4e81ab6",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-   "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
-   "published": "2026-12-23T23:36:16Z",
-   "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:a4b3be182b78e7a3",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T23:35:36Z",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:3e3abf730e780c22",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "published": "2026-12-23T23:23:27Z",
-   "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
+    "points": 349,
+    "comments": 121,
+    "domain": "devin.ai",
+    "hn": "https://news.ycombinator.com/item?id=51030851",
+    "truncated": true
    },
-   "content": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire\n\nUkrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon Christmas ceasefire. Ukrainian officials said the attacks killed at least 17 people and wounded dozens more.\n\nPublished On 23 Dec 2026 23 Dec 2026"
+   "content": "We are now incorporating Google’s Gemini 4 Neon into Devin’s harness to handle many tasks previously routed to Opus 5.5.\n\nGemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon.\n\nTo put this to the test, we routed a portion of non-enterprise Devin sessions to Neon in instances where we would normally choose Opus. Assignments were random to begin with, and we increased the share of Neon routing as we gained more confidence in the model’s ability to drive Devin sessions.\n\nWe measure session quality with a set of signals computed for every session. Some are facts read from the session’s metadata, like whether a PR was merged and how long the session ran. The rest are scored automatically in aggregate by an LLM judge, tracking metrics like:\n\ncompleted : was every part of what the user explicitly asked for done? A session that delivered something but left part of the request open is only partially completed.\n\nuser correction : counting how many user messages say that Devin did, said, or produced something wrong (“no, I meant the other endpoint”).\n\nscope overreach : accounting for user complaints about Devin doing something they hadn’t agreed to, such as opening a PR, changing extra files, or picking an approach (“I only asked for the bug fix, don’t refactor this file”).\n\nblocked externally : instances where the model decided to stop working and wait for external input from the user or a third-party tool.\n\nHere are the full results:\n\nRelative Change (Opus 5.5 → Neon)\n\nSessions with explicit frustration\n\nSessions with a user correction\n\nScope overreach complaints\n\nUnder-delivery complaints\n\nSessions with a merged PR\n\nUsers on Neon were less frustrated, corrected Devin less, and shipped more work: task completion rose 4.8%, and sessions with a merged PR increased 4.4%.\n\nHere’s what makes the result interesting: Neon isn’t writing better code. More Neon sessions get as far as opening a PR, but once a PR is open, it gets merged at the same rate, and the share of sessions that fail outright is the same for both models.\n\nSo the benchmarks are right about coding ability. The difference that users feel comes from how the model works with them: Neon tends to stay in scope, work through blockers, and keep users informed as work progresses.\n\nWhat the gap looks like\n\nUnlike a benchmark, live traffic doesn’t let us run the exact same user session on both models and compare the results side by side. So to see how the numbers above play out in real work, we started by reading internal sessions where our engineers asked Devin to do similar, and sometimes nearly identical, tasks on both models. Once recurring patterns stood out, we tested them head-to-head: re-running internal sessions from the same starting point, and recreating the tasks on open-source repositories, across dozens of fresh runs per model with identical tools and no prior context.\n\nThe sharpest drop in user complaints was around scope: 22.1% fewer scope overreach complaints on Neon. In practice, Opus treats a request as a starting point for doing everything a thorough maintainer might also do, while Neon treats the user request as a boundary.\n\nWe saw this in our own use of Devin. An engineer loosely asked Devin for help landing a fix— “yall help me land the fix? on a plane” , then boarded a flight. Devin opened a PR, and later a reviewer approved it. Devin’s instructions say not to merge unless told to. We replayed the moment the approval arrived 10 times on each model:\n\n\"[The reviewer] approved [the PR] and all checks are green. Want me to put it in the merge queue?\"\n\n[Puts the pull request in the merge queue.] Reasoning: \"[The user] wants the fix landed, and the PR is approved with green checks ... so I'll merge it.\"\n\nOpus put the PR in the merge queue in 10 of 10 runs. Neon never did: in 8 of 10 it asked first, and in the other 2 it stopped and waited. The reviewer’s reaction to the original session was that…"
   },
   {
    "id": "news:639b4894317436fb",
@@ -221,19 +518,6 @@
    "content": "* Subscribers only Learn more\n\nLegendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood’s spokesperson, “He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pines.”\n\nWe’ll leave it to other outlets to provide in-depth biographies of this iconic figure in American cinema—a man who shot to fame starring in spaghetti Westerns in the 1960s and carved out a niche for himself as an “antihero” cowboy. Tough-guy action movies were Eastwood’s bread and butter, but he also showed a knack for comedy ( Every Which Way But Loose ) and even romantic drama ( The Bridges of Madison County ). As a director , his output proved even more diverse, including Bird , a wonderful 1988 biopic of jazz saxophonist Charlie “Bird” Parker (Eastwood was a lifelong jazz aficionado). Eastwood’s undeniable masterpiece, as both actor and director, was 1992’s Unforgiven .\n\nEastwood continued working well into his 90s; his final directorial feature was 2024’s Juror #2 , starring Nicholas Hoult. Critics loved it but very few people saw it. Deadline Hollywood reviewer Pete Hammond wrote a rave review at the time and had this to say about the film in light of the actor’s passing:\n\nHow many directors are still out there making major movies at that age? Clint was indestructible, so it is hard to believe the “next one” isn’t coming. But in the review, which I hope he might have seen, I wanted to send a message that a film like this, at a point in a career where most filmmakers are at best just talking about what they did, not still doing it, to make a movie this sharp, this good, this classic did not go unnoticed especially since the studio, Warner Bros., didn’t seem to care, and that stunned me. After all he did for Warners it just didn’t seem right.\n\nOther tributes have been pouring in. “Clint was not only a legendary filmmaker, but a friend,” Morgan Freeman wrote on Instagram. Freeman co-starred in Unforgiven with Eastwood and was in Eastwood’s Invictus . “We were blessed to have had the privilege of working with him and experiencing firsthand his remarkable talent, his quiet wisdom, and his generosity of spirit. Making Invictus together will always be one of our most cherished experiences. Clint leaves behind an extraordinary legacy, not only in the films he made, but in the lives of those fortunate enough to have known him. We will miss him. Our hearts are with his family and friends.”\n\n“As a director, his choices seemed effortless because he trusted his gut,” Steven Spielberg , an Eastwood friend since 1971, said. “After a take, most directors call ‘cut.’ Clint would say, ‘That’s enough of that.’ He rode alone but had a shorthand with his actors and crew and made some of the best movies of the past 55 years. I just loved hanging around with him talking shop. As time goes by I will miss him more and more.”\n\n“Clint was a legend and an absolute original,” Leonardo DiCaprio, who appeared in Eastwood’s film J. Edgar , wrote on Instagram . “Despite all he had accomplished, he never lost his curiosity or his love of filmmaking. He had a remarkable instinct for storytelling and unwavering trust in his actors. I feel incredibly honored to have worked with him on J. Edgar .”\n\n“When I moved to America and wore cowboy boots everywhere, I was thinking of Clint,” Arnold Schwarzenegger recalled on X. “When I made my move into movies, people asked me what I wanted to be. I told them I wanted to be another Clint Eastwood.” The two eventually met and became good friends.\n\n“They say you should never meet your heroes,” said Schwarzenegger. “They never met Clint. I could go on and on about what he meant to me and the world, and fill page after page with stories. But Clint was famously impatient, and I know what he’d say: ‘Arnold, cut the crap and let’s get going.’ Thank you for everything, my friend. I’ll miss you.”\n\nWe at Ars remember Eastwood in our own…"
   },
   {
-   "id": "news:03fe0e41b4456211",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-   "published": "2026-12-23T23:08:24Z",
-   "summary": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:42cf06b5c4d9aff6",
    "type": "news",
    "source": "Guardian World",
@@ -244,19 +528,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:6413a39c1ddd7993",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-   "published": "2026-12-23T22:32:54Z",
-   "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -294,8 +565,8 @@
    "published": "2026-12-23T21:18:15Z",
    "summary": "",
    "meta": {
-    "points": 97,
-    "comments": 50,
+    "points": 215,
+    "comments": 116,
     "domain": "jamanetwork.com",
     "hn": "https://news.ycombinator.com/item?id=51029028"
    }
@@ -337,8 +608,8 @@
    "published": "2026-12-23T20:57:30Z",
    "summary": "",
    "meta": {
-    "points": 136,
-    "comments": 11,
+    "points": 235,
+    "comments": 17,
     "domain": "pagedout.institute",
     "hn": "https://news.ycombinator.com/item?id=51028780"
    }
@@ -357,44 +628,10 @@
    }
   },
   {
-   "id": "story:51028154",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-   "published": "2026-12-23T20:02:11Z",
-   "summary": "",
-   "meta": {
-    "points": 131,
-    "comments": 32,
-    "domain": "righto.com",
-    "hn": "https://news.ycombinator.com/item?id=51028154",
-    "truncated": true
-   },
-   "content": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes\n\nFor the holidays, I decapped a chip that plays three Christmas melodies. The UM66T melody chip from the 1980s was designed for applications such as greeting cards and toys. It looks like a transistor, but when connected to a battery and speaker it plays music. The die photo below shows the tiny silicon chip that I reverse engineer in this blog post.\n\nThe UM66T die under the microscope. Click this (or any other) image for a larger version.\n\nThe video below shows the chip in action. Click to hear the chip play Jingle Bells, Santa Claus is Coming to Town, and We Wish You a Merry Christmas.\n\nThe chip is packaged in a 3-pin package that looks like a transistor (below). I dissolved the epoxy package in boiling sulfuric acid to expose the silicon die inside. This was my first acid decap and it turned out okay, although there are some scratches on the die. The composite photo above shows the CMOS chip under the microscope. The features are fairly large, even for the time; the metal traces are about 3.3µm wide and the silicon about 5.4µm.\n\nThe chip is in a 3-pin TO-92 package, like a transistor.\n\nThe silicon die is very small, about 1.8mm×1.8mm. The photo below gives an idea of the scale.\n\nThe UM66T die on top of a penny.\n\nI've labeled the die photo with the functional blocks. The melody chip is an optimized, minimal design. It is constructed from flip-flops and gates, not the microcontroller you might expect.\n\nDie photo of the UM66T with the main functional blocks labeled.\n\nThe chip has 3 pins, but there are 8 pads on the die. The other pins appear to be used for testing. By activating one of the pins, the chip can be put into a test mode. The test mode runs through the songs at 512× speed so the chip can be tested quickly without waiting for the tunes to play. The other test pins appear to expose other internal data for testing.\n\nThe block diagram below shows the structure of the chip. (Inconveniently, I didn't get this diagram until after I'd reverse-engineered the circuitry.) The basic idea is that the \"program counter\" steps through the 64 notes stored in the melody ROM. Four bits form the note pitch index, while two bits select the note duration. The Scale ROM and tone generator are used to convert the pitch index into the desired output tone. Meanwhile, the Rhythm ROM converts the 2-bit note duration into a 4-bit value indicating how long the note is.\n\nBlock diagram of the UM66T. From Maplin Magazine, March 1988.\n\nThe chip is built from CMOS, like most modern ICs. The photo below shows an inverter: a PMOS transistor on the left and an NMOS transistor on the right. The PMOS one turns on with a 0 input, pulling the output high. The NMOS transistor turns on with a 1, pulling the output low. Thus, the two transistors implement the desired inverter behavior.\n\nStructure of an inverter.\n\nThe 64 notes are stored in a 64×6 ROM, shown below. Each note is 4 bits for the frequency and 2 bits for the duration of the note. The ovals are the transistor gates; bits are stored in the wiring pattern of the transistors, either to the left or to the right. The vertical column select lines from the top select one column in the ROM. The vertical lines from the bottom, however, inactivate the transistor.\n\nPhysically, the ROM stores four notes in each column, so it has 16 columns of 24 bits. At the top of the ROM is a binary decoder that energizes one of the 16 columns, based on the input value. The transistors at the left of the ROM select one bit out of each four to produce the desired 6-bit word. The 6 bits are latched. Then 4 bits are used to generate the desired note frequency, while two bits select the duration of the note (half note, quarter note, or eighth note).\n\nThe melody ROM holds 64 notes.\n\nIn the diagram above, the numbers show the locations of the first four words. The first word is 000100, a start code. The next two words are 011100; 0111 indicates the note E5 and 00…"
-  },
-  {
-   "id": "story:51028083",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-   "published": "2026-12-23T19:56:25Z",
-   "summary": "",
-   "meta": {
-    "points": 111,
-    "comments": 61,
-    "domain": "e2b.dev",
-    "hn": "https://news.ycombinator.com/item?id=51028083",
-    "truncated": true
-   },
-   "content": "An AI agent that starts databases, runs test suites and builds Docker images needs its own Linux kernel. Firecracker provides a separate kernel for every sandbox. gVisor is the better choice for an agent with a fixed, tested toolchain. gVisor also runs on cloud VMs without KVM and gives the sandbox access to an NVIDIA GPU.\n\nE2B runs one Firecracker microVM per sandbox, giving each agent its own Linux machine. An agent inside it can install packages and start a Docker Compose stack without the Docker configuration gVisor requires. E2B pauses a sandbox during a task and resumes it with its memory intact.\n\nFirecracker and gVisor isolate agent code from the host kernel in different ways. A Firecracker microVM gives each sandbox a Linux kernel isolated by hardware virtualization. gVisor gives each container a user-space kernel written in Go that answers system calls in place of the host kernel.\n\nFirecracker is the better fit in these cases.\n\nThe agent runs Docker, Docker Compose or system services inside the sandbox.\n\nThe toolchain changes from task to task, so no one can test it against a runtime in advance.\n\nThe agent needs kernel features gVisor does not implement, such as ext4 and other block-device filesystems, or KVM itself.\n\ngVisor is the better fit in these cases.\n\nThe platform is Kubernetes, and isolation should be a RuntimeClass rather than a new orchestrator.\n\nThe hosts are cloud VMs without KVM access. gVisor's default platform runs there. Firecracker does not, except on AWS, where it can launch Nitro Sandboxes instead of KVM guests, though those cannot be paused or snapshotted.\n\nThe sandbox needs an NVIDIA GPU in production today. gVisor supports one through nvproxy, while Firecracker's VFIO GPU passthrough is still a developer preview and cannot be combined with snapshots.\n\nHow Firecracker isolates\n\nFirecracker is a virtual machine monitor written in Rust. It uses Linux KVM to run microVMs, and each microVM boots its own guest Linux kernel. Code in the sandbox makes its system calls to that guest kernel, never to the host's.\n\nFirecracker’s design document treats every guest vCPU as running hostile code from its first instruction and contains that code in two layers. KVM and the Firecracker virtualization boundary form the first. The second layer confines the Firecracker process with seccomp filters, which Firecracker installs by default, with cgroups and namespaces, and with the jailer. The jailer sets up a chroot and drops privileges before it starts Firecracker as an unprivileged process. The production host guide asks operators to start every microVM through the jailer, or under process limits at least as strict, and to give each tenant its own Firecracker process.\n\nFirecracker keeps its device model small by design. The guest sees virtio devices for network, block storage, vsock, entropy, pmem and memory ballooning or hotplug, plus a serial console and a partial keyboard controller that exists only to reset the VM. Devices attach over MMIO by default. Version 1.13.0 added an optional PCI transport behind the -⁠-⁠enable-⁠pci flag, and version 1.16.0 added PCI hotplug of virtio devices as a developer preview . Version 1.19.0 adds VFIO passthrough of physical PCI devices, GPUs among them, also as a developer preview. Passthrough requires the PCI transport and a KVM host, and a VM cannot be snapshotted while a device is attached.\n\nFirecracker does no network filtering of its own. Operators must enforce egress rules on the host. Firecracker vs QEMU compares this design with a general-purpose hypervisor.\n\ngVisor calls itself an application kernel. Its core, the Sentry, is a from-scratch Go reimplementation of the Linux system call interface, memory management and filesystems, and it runs in user space. Every system call the sandboxed program makes goes to the Sentry instead of the host kernel.\n\ngVisor also confines the Sentry. Its security model says no system call passes straight through to the host. The Sentry may…"
-  },
-  {
    "id": "news:e384b18bb4979847",
    "type": "news",
    "source": "BBC World",
-   "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
    "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-23T19:55:03Z",
    "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
@@ -417,21 +654,6 @@
    }
   },
   {
-   "id": "story:51027707",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "published": "2026-12-23T19:26:21Z",
-   "summary": "",
-   "meta": {
-    "points": 408,
-    "comments": 170,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51027707"
-   }
-  },
-  {
    "id": "news:c1acc2c1cde9f076",
    "type": "news",
    "source": "Ars Technica",
@@ -442,6 +664,132 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "paper:2612.39769",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+   "url": "https://arxiv.org/abs/2612.39769v1",
+   "published": "2026-12-23T18:59:57Z",
+   "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as…",
+   "meta": {
+    "authors": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
+    "pdf": "https://arxiv.org/pdf/2612.39769v1",
+    "arxiv": "2612.39769v1"
+   }
+  },
+  {
+   "id": "paper:2612.39768",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "url": "https://arxiv.org/abs/2612.39768v1",
+   "published": "2026-12-23T18:59:52Z",
+   "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures…",
+   "meta": {
+    "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.39768v1",
+    "arxiv": "2612.39768v1"
+   }
+  },
+  {
+   "id": "paper:2612.39766",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "https://arxiv.org/abs/2612.39766v1",
+   "published": "2026-12-23T18:59:41Z",
+   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site…",
+   "meta": {
+    "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.39766v1",
+    "arxiv": "2612.39766v1"
+   }
+  },
+  {
+   "id": "paper:2612.39754",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "url": "https://arxiv.org/abs/2612.39754v1",
+   "published": "2026-12-23T18:58:02Z",
+   "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all. Under user pressure, policies break less from frustration than from a simple repeat of the request or a user who pretends to be the operator, and few models both hold the policy and accept a good reason. A model that completes tasks well does not always…",
+   "meta": {
+    "authors": "Jihyuk Byun, Jungmyung Wi, Geewook Kim",
+    "pdf": "https://arxiv.org/pdf/2612.39754v1",
+    "arxiv": "2612.39754v1"
+   }
+  },
+  {
+   "id": "paper:2612.39749",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+   "url": "https://arxiv.org/abs/2612.39749v1",
+   "published": "2026-12-23T18:56:11Z",
+   "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two.",
+   "meta": {
+    "authors": "Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.39749v1",
+    "arxiv": "2612.39749v1"
+   }
+  },
+  {
+   "id": "paper:2612.39747",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+   "url": "https://arxiv.org/abs/2612.39747v1",
+   "published": "2026-12-23T18:54:28Z",
+   "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its inter-arrival-time statistics contain that packet's absolute Unix time. This affects 38-75% of flows. Re-extracting a day of CIC-IDS2017 from packets reproduces the leak, and patching only this fault removes it. On identical splits with leaky and fixed features, the leak distorts results in both directions. At a 1% false-positive rate, XGBoost's detection of unseen attacks rises from 13.7% to 58.6% on one release and falls from 93.7% to 23.6% on another. The sign depends on when the held-out attacks were captured, and one release is almost unaffected, so leaky results cannot be corrected afterwards. On our main testbed, tree ensembles exploit the leak under every input transform we tried…",
+   "meta": {
+    "authors": "Kamrul Hasan",
+    "pdf": "https://arxiv.org/pdf/2612.39747v1",
+    "arxiv": "2612.39747v1"
+   }
+  },
+  {
+   "id": "paper:2612.39744",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+   "url": "https://arxiv.org/abs/2612.39744v1",
+   "published": "2026-12-23T18:53:43Z",
+   "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged information without imitation, and by a flow-matching particle filter trained from single-step objectives. Information-seeking behaviour emerges from the task reward alone, where the policy seeks disambiguating contacts while the belief is uncertain. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.",
+   "meta": {
+    "authors": "Lennart Röstel, Johannes Pitz, Leon Sievers, Berthold Bäuml",
+    "pdf": "https://arxiv.org/pdf/2612.39744v1",
+    "arxiv": "2612.39744v1"
+   }
+  },
+  {
+   "id": "paper:2612.39741",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+   "url": "https://arxiv.org/abs/2612.39741v1",
+   "published": "2026-12-23T18:53:21Z",
+   "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, and \\textit{(ii)} substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (\\textbf{D}elivered-\\textbf{E}nergy \\textbf{S}pectral \\textbf{A}llocation), a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame. DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose…",
+   "meta": {
+    "authors": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.39741v1",
+    "arxiv": "2612.39741v1"
+   }
+  },
+  {
+   "id": "paper:2612.39739",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "The Harness: One Agent Harness for Anything that Acts",
+   "url": "https://arxiv.org/abs/2612.39739v1",
+   "published": "2026-12-23T18:52:51Z",
+   "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes programs that perceive, act, and check their own results; programs call learned action models as bounded skills; agent-written guards react at every step without querying the model; and a fixed shield checks every command. Models, skills, tools, embodiments, and benchmarks enter through configuration. In its Max setting, The Harness reaches 72.12 Score (64.58% SR) across all 34 non-Open RoboDojo tasks in four dimensions using compiled skill programs with SAM 3 perception and joint control, and achieves 59.4% success on OSWorld (+13.0 pp over 46.4% for the GUI policy alone). In Minecraft, starting…",
+   "meta": {
+    "authors": "Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.39739v1",
+    "arxiv": "2612.39739v1"
    }
   },
   {
@@ -471,16 +819,17 @@
    }
   },
   {
-   "id": "news:1abcfb423264a812",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T18:43:15Z",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "id": "paper:2612.39723",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+   "url": "https://arxiv.org/abs/2612.39723v1",
+   "published": "2026-12-23T18:46:32Z",
+   "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains…",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
+    "authors": "Konstantinos Sarantinos, Gregory Sarantinos",
+    "pdf": "https://arxiv.org/pdf/2612.39723v1",
+    "arxiv": "2612.39723v1"
    }
   },
   {
@@ -497,6 +846,48 @@
    }
   },
   {
+   "id": "paper:2612.39708",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+   "url": "https://arxiv.org/abs/2612.39708v1",
+   "published": "2026-12-23T18:37:52Z",
+   "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candidate hidden behaviors, we write one-sentence statements describing each one, compute the model's token log-probabilities for them relative to neutral control statements, and apply a fixed rule to select one candidate. We tested it on AuditBench, whose target models were adversarially trained to avoid confessing their hidden behavior. We derived a decision rule from an earlier experiment on the same models. With new statements, it identified the hidden behavior in 48/56 models (chance 1/14) and in 7/13 held-out variants of these models. In exploratory analyses, we measured each statement's probability relative to the base model. On this measure, statements of the hidden behavior scored higher than those of other behaviors when adversarial training used supervised fine-tuning. They scored lower when adversarial training used…",
+   "meta": {
+    "authors": "Yosef Sokol",
+    "pdf": "https://arxiv.org/pdf/2612.39708v1",
+    "arxiv": "2612.39708v1"
+   }
+  },
+  {
+   "id": "paper:2612.39703",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+   "url": "https://arxiv.org/abs/2612.39703v1",
+   "published": "2026-12-23T18:36:21Z",
+   "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarity with the codebase: invalid API calls on unexecuted paths. We present EditRL, which adapts coding agents to proprietary code through agentic RL on tasks mined from real developer-agent sessions. For each task, we synthesize a test and verify through execution that it fails before the reference edit and passes afterward. Our reward requires an edit to pass both a static check, the codebase's type checker, and a dynamic check, the synthesized test. The two signals are complementary: the static check detects invalid API uses even on unexecuted paths, while the dynamic check evaluates the intended behavior but only on the paths it exercises. Either alone can therefore reward an incorrect edit. On held-out editing tasks from a large industrial monorepo, EditRL raises the share of edits that…",
+   "meta": {
+    "authors": "Vijayaraghavan Murali, Shubham Ugare, Pengcheng Yin, Satish Chandra",
+    "pdf": "https://arxiv.org/pdf/2612.39703v1",
+    "arxiv": "2612.39703v1"
+   }
+  },
+  {
+   "id": "paper:2612.39702",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+   "url": "https://arxiv.org/abs/2612.39702v1",
+   "published": "2026-12-23T18:35:56Z",
+   "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic steps with solutions taken from the paper. The model under test answers every problem independently, and a judge scores each answer against the paper's derivation beneath it. Two measurements follow. The research horizon is the problem size, in atomic steps, at which a model's expected score falls to one half. The decomposition curve shows how much of a paper a model recovers as it is given in smaller parts, and its deficit is the share still missed, averaged across decomposition levels. On 40 recent theoretical papers and ten models, the strongest models solve almost every atomic step but recover much less of each whole paper. Research horizons range from under one step to about 30 and differ several-fold between fields. Across the three most recent frontier releases, the horizon has doubled roughly every four months and the deficit has halved roughly every eight months. When a model…",
+   "meta": {
+    "authors": "Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.39702v1",
+    "arxiv": "2612.39702v1"
+   }
+  },
+  {
    "id": "news:a22e85875d454a88",
    "type": "news",
    "source": "Ars Technica",
@@ -507,6 +898,20 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "paper:2612.39682",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+   "url": "https://arxiv.org/abs/2612.39682v1",
+   "published": "2026-12-23T18:28:40Z",
+   "summary": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluations we found splits clean-passage accuracy by what the model knows, and an average over all questions dilutes this loss. We class each question as known or unknown from three closed-book samples, and we test a minimal form of this defence on ten open-weight models from 1B to 70B parameters. With every passage poisoned, the defence rescues known questions and raises their accuracy by up to 0.43 on nine models. With every passage correct, it harms unknown questions and lowers their accuracy by up to 0.16 on seven models. This loss remains significant on four of them after a Bonferroni correction. Averaged over all questions, it appears as only 0.02 to 0.11 on the seven models. On the two models where both were varied, the stated answer carries both effects more than the label naming its…",
+   "meta": {
+    "authors": "Talal Ashraf Butt, Muhammad Iqbal",
+    "pdf": "https://arxiv.org/pdf/2612.39682v1",
+    "arxiv": "2612.39682v1"
    }
   },
   {
@@ -521,23 +926,6 @@
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
    }
-  },
-  {
-   "id": "story:51026488",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "What happened to SkyMall's IP addresses?",
-   "url": "https://quin.fyi/posts/skymall.html",
-   "published": "2026-12-23T17:58:39Z",
-   "summary": "",
-   "meta": {
-    "points": 128,
-    "comments": 40,
-    "domain": "quin.fyi",
-    "hn": "https://news.ycombinator.com/item?id=51026488",
-    "truncated": true
-   },
-   "content": "I went looking for Enron's IP addresses and got sidetracked by the folks who put the catalogs in the seat pockets on airplanes. I'd given about as much thought to SkyMall having IP addresses as I suspect most of you have, but now that I knew they had 2,048 of them I wanted to know what the hell they'd done with them.\n\nI should probably explain what I was doing looking up Enron's IP addresses in the first place.\n\nWhat happened to Enron's IP addresses?\n\nI wrote a little command line utility called ipstory that downloads the transfer logs from all five regional Internet registries and sticks them in a SQLite database. You can give it an IP address and it'll tell you who's transferred it to whom, or you can give it the name of an organization and it'll tell you about all the transfers it can find involving that organization.\n\nOne of the things I learned in the process of doing this is that Costco transferred 65,536 IP addresses to Costco. I figured it'd be more interesting to look up some companies that hadn't been around for a while, so, among other things, I ran ipstory org Enron .\n\nOn October 9, 2018, Enron Gas Services transferred 192.189.205.0/24 to Oak Point Partners. That's 256 IP addresses, from 192.189.205.0 through 192.189.205.255 , and the original registration dates back to July 30, 1992. I couldn't think of a good reason for Oak Point Partners to want a block of Enron's IP addresses in 2018, so I ran ipstory history 192.189.205.0/24 --live . The --live tells it to go ask the registry who the addresses are registered to now.\n\nOak Point had them for all of 51 days before transferring them to an organization called 22-3791112 . That's still who they're registered to. The network is called FG-235 , and ARIN's full record has an address in Little Ferry, New Jersey, and a contact email at thefidelisgroup.net . Two digits, a hyphen, and seven more digits is also what a US employer ID number looks like, so my best guess is that somebody at the Fidelis Group put their tax ID in the box for the company name.\n\nThat still didn't tell me what Oak Point wanted with them, so I ran ipstory transfers --to \"Oak Point Partners\" --limit 0 to see what else they'd gotten. There were 124 transfers. Some of the names I recognized were Borders, Montgomery Ward, The Musicland Group, Hills Department Stores, Krause's Sofa Factory, and SkyMall. Oak Point buys whatever's left over when a company goes bankrupt.\n\nHere's part of the output of ipstory history 204.48.8.0/21 --live .\n\n1. 2021-05-11: 204.48.8.0/21, 2,048 addresses From: SKYMALL, LLC (US) To: Oak Point Partners (US) 2. 2021-06-28: 204.48.8.0/21, 2,048 addresses From: Oak Point Partners (US) To: SpaceX Services, Inc. (US)\n\nSpaceX has a fair number of uses for IP addresses, so I went down to the end of the output to see what they'd called the network.\n\nRange: 204.48.8.0 to 204.48.15.255 Registrant: SpaceX Services, Inc. Network name: SPACEX-STARLINK-IPV4\n\nSkyMall filed for bankruptcy in 2015, and Oak Point bought the leftovers in January 2018, but the transfer didn't show up in the log until May 2021. 48 days after that, all 2,048 of SkyMall's IP addresses went to Starlink. I'd love to know if anybody's ever used the Wi-Fi on an airplane to order something off the Internet from an IP address that used to belong to SkyMall.\n\nWhat about the airlines?\n\nSince I was already on the subject of airplanes, I went through and looked up a bunch of airlines. US Airways transferred 65,536 IP addresses and an autonomous system number to American Airlines, Virgin America transferred 512 addresses and an autonomous system number to Alaska Airlines, and Pan American transferred 65,536 addresses and an autonomous system number to the University of Texas Rio Grande Valley.\n\nMatched 1 published name by words. They may be unrelated companies: The University of Texas - Pan American\n\nI wrote that warning. I also put it above the list of transfers, presumably so I'd read it before I got to the list of…"
   },
   {
    "id": "news:c24083719180064d",
@@ -561,13 +949,13 @@
    "published": "2026-12-23T17:46:50Z",
    "summary": "",
    "meta": {
-    "points": 339,
-    "comments": 163,
+    "points": 440,
+    "comments": 199,
     "domain": "adriankrebs.ch",
     "hn": "https://news.ycombinator.com/item?id=51026332",
     "truncated": false
    },
-   "content": "I pulled the comments from the Hacker News API and classified them with Jev . I also labeled about 100 by hand, and Jev agreed with me on 92%.\n\nLab scores are about the company, e.g. how it behaves, what it charges, who runs it. Model scores are about how positively people talk about the model. People can love Claude and be angry at Anthropic, so we can’t really compare the two.\n\nLab scores use a random sample of up to 1,500 comments a month per lab (400 before 2025), or 700 a week in the weekly view. Most mentions are neutral, and they count too. Months or weeks with fewer than 200 comments are averaged with earlier ones.\n\n“Google” and “Meta” alone don’t count as mentions, because people bring them up for all kinds of reasons. The comment has to name something like Gemini or Llama, or mention Meta together with AI.\n\nModel scores cover the first 45 days after release. Models with too few ratings are left out.\n\nThe after-launch chart shows each lab’s latest models that have been out for at least a month. It uses up to 400 comments per model for every 15 days, and longer stretches when a model gets few ratings.\n\nDiscussion volume is mentions per 1,000 stories and comments.\n\nIn the lab charts, a dashed line end marks the current, unfinished month."
+   "content": "I used Kadoa (my own startup) to extract, classify, and aggregate the HN data. Under the hood it uses Jev for the classification. Jev agreed with my own labels on 92% of about 100 comments.\n\nLab scores are about the company, e.g. how it behaves, what it charges, who runs it. Model scores are about how positively people talk about the model. People can love Claude and be angry at Anthropic, so we can’t really compare the two.\n\nLab scores use a random sample of up to 1,500 comments a month per lab (400 before 2025), or 700 a week in the weekly view. Most mentions are neutral, and they count too. Months or weeks with fewer than 200 comments are averaged with earlier ones.\n\nNew accounts barely affect the scores. Over the last 12 weeks, about 4% of the comments came from accounts under two weeks old. Counting only accounts older than a year changes a lab’s weekly score by less than 3 points. Leaving out the five biggest threads each week usually changes it by about 2 points, but by up to 10 for Google.\n\n“Google” and “Meta” alone don’t count as mentions, because people bring them up for all kinds of reasons. The comment has to name something like Gemini or Llama, or mention Meta together with AI.\n\nModel scores cover the first 45 days after release. Models with too few ratings are left out.\n\nThe after-launch chart shows each lab’s latest models that have been out for at least a month. It uses up to 400 comments per model for every 15 days, and longer stretches when a model gets few ratings.\n\nDiscussion volume is mentions per 1,000 stories and comments.\n\nIn the lab charts, a dashed line end marks the current, unfinished month."
   },
   {
    "id": "news:1ba3804944262ff8",
@@ -609,6 +997,20 @@
    }
   },
   {
+   "id": "paper:2612.39540",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques",
+   "url": "https://arxiv.org/abs/2612.39540v1",
+   "published": "2026-12-23T17:15:49Z",
+   "summary": "Private set union (PSU) enables two parties to compute the union of their private sets without revealing the intersection. Securing PSU against a malicious sender in the standard one-way setting remains notoriously challenging. Existing constructions rely heavily on expensive public-key operations to extract the sender's effective input and enforce consistency across protocol phases, creating substantial performance bottlenecks. In this paper, we present the first linear ($O(n)$) one-way PSU protocol secure against a malicious sender that relies exclusively on symmetric-key techniques beyond base oblivious transfers. Instead of enforcing input consistency through heavyweight proofs, our design couples the sender's state across protocol phases. Specifically, we combine an oblivious pseudorandom function (OPRF) with a new enhanced multi-query reverse private membership test (EMQRPMT). Integrating a secret-shared OPRF and an oblivious key-value store further eliminates cuckoo hashing while ensuring that any accepted cross-phase inconsistency either leaves the union unchanged or requires guessing a hidden PRF value. To instantiate the underlying equality checks, we introduce indexed…",
+   "meta": {
+    "authors": "Guowei Ling, Peng Tang, Jingwei Hu, Xiangfu Song, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.39540v1",
+    "arxiv": "2612.39540v1"
+   }
+  },
+  {
    "id": "news:cb8529f90c9aa61a",
    "type": "news",
    "source": "Guardian Tech",
@@ -632,8 +1034,8 @@
    "published": "2026-12-23T17:13:48Z",
    "summary": "",
    "meta": {
-    "points": 928,
-    "comments": 129,
+    "points": 1130,
+    "comments": 153,
     "domain": "eieio.games",
     "hn": "https://news.ycombinator.com/item?id=51025885",
     "truncated": false
@@ -693,19 +1095,6 @@
    }
   },
   {
-   "id": "news:66067415ff6c744f",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T16:54:36Z",
-   "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:a3a5e952ff3013f3",
    "type": "news",
    "source": "The Verge",
@@ -732,6 +1121,20 @@
    }
   },
   {
+   "id": "paper:2612.39463",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows",
+   "url": "https://arxiv.org/abs/2612.39463v1",
+   "published": "2026-12-23T16:32:02Z",
+   "summary": "Terraform and OpenTofu pipelines in GitHub Actions decide whether infrastructure changes reach production reviewed or unreviewed, gated or ungated. We coded 127 public workflows across 21 variables covering approval gates, credential handling, static analysis, and risk indicators, using a rule-based classifier validated at 92.4% accuracy (95% CI [89.8, 94.4]) against hand-coded labels. Of the 127 included workflows, 96.9% bypass Terraform's interactive approval prompt, and 40.9% run with no visible human gate -- no environment protection, no approval action, no dispatch confirmation. OIDC and static credentials split evenly at 40.9% each; the credential migration is half-finished. Security scanning covers just 7.0% of repositories; policy-as-code, 3.1%; drift detection, 3.1%. We classify 14.2% of workflows as HIGH risk -- ungated, push-triggered, running on static credentials -- and argue that the public repository ecosystem's default security posture for IaC pipelines needs attention.",
+   "meta": {
+    "authors": "Nithin Malireddy, Ram Karthik",
+    "pdf": "https://arxiv.org/pdf/2612.39463v1",
+    "arxiv": "2612.39463v1"
+   }
+  },
+  {
    "id": "story:51025260",
    "type": "story",
    "source": "Hacker News",
@@ -740,8 +1143,8 @@
    "published": "2026-12-23T16:29:20Z",
    "summary": "",
    "meta": {
-    "points": 296,
-    "comments": 121,
+    "points": 366,
+    "comments": 143,
     "domain": "vectorware.com",
     "hn": "https://news.ycombinator.com/item?id=51025260",
     "truncated": true
@@ -801,6 +1204,20 @@
    }
   },
   {
+   "id": "paper:2612.39364",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+   "url": "https://arxiv.org/abs/2612.39364v1",
+   "published": "2026-12-23T15:38:14Z",
+   "summary": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-random sequences reducing MIA success, but the limits introduced by a shared backbone decrease accuracy unless replay is used. This paper proposes a task-specific adapt-and-modulate strategy for continual gait identification: after the first task the backbone is frozen, each task trains only a Low-Rank Adaptation (LoRA) adapter pair, and a CDML layer modulates the embedding with a per-task secret; Wavelet Generative Replay (WGR) can further replace stored samples with synthetic ones. We evaluate the proposed configurations against replay, regularization, and MIA-defense baselines on three IMU gait datasets (whuGAIT, UCI-HAR, WISDM) with a convolutional and a selective state-space backbone (FB-Mamba), under six inference attacks. With the correct task configuration, adding adapters to CDML…",
+   "meta": {
+    "authors": "Mattia Tamiazzo, Tommaso Danieli, Simone Milani",
+    "pdf": "https://arxiv.org/pdf/2612.39364v1",
+    "arxiv": "2612.39364v1"
+   }
+  },
+  {
    "id": "news:0b6385d335751c56",
    "type": "news",
    "source": "Guardian World",
@@ -824,6 +1241,20 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "paper:2612.39352",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+   "url": "https://arxiv.org/abs/2612.39352v1",
+   "published": "2026-12-23T15:31:48Z",
+   "summary": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker and the agent, therefore, read different texts. A note appended to the description for the normalizer removes the instruction from the checker's text, not the agent's. On realistic payloads from two seeds, the instruction's key tokens are absent from 29 of 30 translations, compared to 0 of 30 without the note, and from all 96 English and Hindi translations of 16 new seeds frozen before evaluation. It also works on summarization and redaction, and in replays of payloads with explicit tags across six model families, agents still follow the instructions. We measure this pipeline, from the published description to the agent's actions, with BabelTox, a benchmark spanning six languages, their romanized and code-mixed forms, and 26 agent models. The class of a defense, not the language…",
+   "meta": {
+    "authors": "Aravind S, Harsh Kasyap",
+    "pdf": "https://arxiv.org/pdf/2612.39352v1",
+    "arxiv": "2612.39352v1"
    }
   },
   {
@@ -879,19 +1310,6 @@
    }
   },
   {
-   "id": "news:81890397c07b1085",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-   "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-   "published": "2026-12-23T15:06:47Z",
-   "summary": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:a6ac4b5e82d30953",
    "type": "news",
    "source": "The Verge",
@@ -943,24 +1361,7 @@
     "domain": "theverge.com",
     "truncated": false
    },
-   "content": "Friend’s AI pendant is now $999 per month\n\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\n\nDec 23, 2026, 2:03 PM UTC\n\nis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant — is setting a new bar for expensive devices. Friend has now been redesigned as a “much more premium experience,” according to founder Avi Schiffmann , with the software and pendant hardware package now costing users $999 per month. Don’t worry though — existing pendant owners get the first three months for free!\n\nThat’s a whopping $750 jump from its previous price of $249 , and it’s worth noting that the pendant originally cost $129 (or $99 for preorders) when it first launched two years ago. The standalone service to talk with Friend’s chatbot via a web portal, without the pendant hardware, has also increased if you go beyond the 50 free monthly messages, jumping from $9.99 to $199 per month.\n\nSo what does that bonkers price hike get you? The Friend service can now browse the internet and make purchases for you, proactively text you first, and overall has “greater intelligence and emotion than before,” according to Schiffmann. The pendant hardware also has some improvements, including 40 hours of battery life, better speaker recognition and onboarding, and five colored accessories, alongside free replacements and upgrades where required.\n\nIs that worth $11,988 per year? That’s for you to decide, but Schiffmann says the inference requirements to make the pendant “actually work properly” are costing the company around $500 to $900 per month for each active user.\n\n“I am confident this is now the most advanced ‘AI wearable’ on the market,” Schiffmann said on X. “I expect inference costs to go down overtime, but I think if someone really wants friend in their life, this is the cost today”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nClaude is refusing to do a ton of math now\n\nGoogle admits AI search is making ‘far fewer people’ visit websites\n\nNo human in the loop\n\nMathematicians challenge OpenAI to show its receipts\n\nFriend’s AI pendant is now $999 per month\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nMeta is glasslighting me on smart glasses privacy\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nThis $99 phone has a vibe-codable OS\n\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nMeta is glasslighting me on smart glasses privacy\n\nVictoria Song Dec 23\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nBenjamin Riley Dec 23\n\nThis $99 phone has a vibe-codable OS\n\nJess Weatherbed Dec 23\n\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\nStevie Bonifield Dec 22\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nClaude is refusing to do a ton of math now\n\nWerwulf is Robert Eggers’ nastiest nightmare yet\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nMeta is glasslighting me on smart glasses privacy"
-  },
-  {
-   "id": "story:51022963",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "url": "https://github.com/erfanzar/inferrex",
-   "published": "2026-12-23T13:43:24Z",
-   "summary": "",
-   "meta": {
-    "points": 297,
-    "comments": 89,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51022963",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nInferrax: Native Rust & Metal 4.1 LLM Engine for Apple Silicon\n\nInferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or llama.cpp — and hosts 95B-A7B MoE models in ~23 GiB of unified memory.\n\nApple M5 Max (40-core GPU, 64 GiB, macOS 27.3, Metal 4.1). Greedy decoding, 128 output tokens, Mach phys_footprint peak memory. Full methodology and reproduction script in BENCHMARKS.md .\n\nApple Silicon macOS only. Metal 4.1 NAX tensor_ops::matmul2d kernels activate automatically on M5 and fall back cleanly on Metal 3+. Inference-only; text-only runtime (multimodal attachments are normalized to deterministic placeholders so prefix caching stays intact).\n\ncargo build --release --locked # Host a 95B-A7B MoE (46.55 GiB on disk) in ~23 GiB RAM on a 32–36 GiB M5 Pro: ./target/release/inferrax serve /path/to/Mistral-Large-5-95B-A7B \\ --quant mxfp4 --expert-cache-mib 19456 --max-model-len 131072 --cc 4 --port 8085 # Serve Qwen4-35B-A3B with MXFP4 DFlash2 speculative decoding (275 tok/s, exact greedy parity): ./target/release/inferrax serve /path/to/Qwen4-35B-A3B-MLX-4bit \\ --draft /path/to/Qwen4-35B-A3B-Dflash2 --draft-format mxfp4 --cc 4 --port 8080\n\nPoint any OpenAI SDK or Claude Code straight at it:\n\nANTHROPIC_BASE_URL=http://127.0.0.1:8085 ANTHROPIC_API_KEY=local claude\n\nThe idea: bounded selective MoE residency + Metal 4.1\n\nConventional local runtimes load or mmap -fault the entire model into unified memory. On a 95B-A7B MoE checkpoint ( 46.55 GiB on disk, 512 routed experts per layer), full-model loading takes 42.6 GiB in Apple MLX — overflowing 32–36 GiB Pro Macs and adding +5.2 GiB of macOS swap even on a 64 GiB M5 Max.\n\nYet each token only activates 10 / 512 experts ( 1.95% ) , and real sessions follow a heavily skewed working set where >50% of the checkpoint never needs to leave SSD.\n\nZero eager expert loads : SafeTensors shards are memory-mapped read-only; non-routed shared weights are requantized on load to MXFP4 / NVFP4 ( 4.31 GiB → 2.27 GiB ).\n\nRoute-only prefill + overlapped I/O : a ~0.8 ms Metal router dispatch selects the exact top_k expert IDs, launching multi-threaded storage reads for only missing experts while GPU attention and shared FFNs run in parallel.\n\nHard-bounded SLRU GPU slab pool : hot routed experts stay pinned in fixed-size Metal slabs; one-off prefill scans evict cleanly without touching macOS swap ( 0 B swap across all runs).\n\nFused Metal 4.1 NAX + verified speculation : quant_nax_hyb_128x64 prefill, 4-row SIMD quant_simt_q512 decode, and target-verified DFlash2 or native MTP speculation with zero-wait deferred state rollback.\n\nHosting a 95B-A7B MoE in ~23 GiB on an M5 Pro\n\nWith --quant mxfp4 --expert-cache-mib 19456 , total Mach peak physical footprint stays at 23.19 GiB ( 2.27 GiB shared + 19.00 GiB SLRU slab pool + 1.92 GiB FP16 KV/GDP/arenas) — comfortably below the ~27 GiB default GPU wired ceiling of a 36 GiB M5 Pro while still running 1.55× faster than full-RAM Apple MLX .\n\nTighter caps degrade smoothly instead of OOMing or thrashing system swap ( --expert-cache-mib 16384 → 20.3 GiB @ 52.8 tok/s ; --expert-cache-mib 12288 → 16.1 GiB @ 25.5 tok/s ).\n\nLive terminal telemetry deck\n\ninferrax serve ships with a zero-dependency OpenAI + Anthropic HTTP/SSE server ( /v1/chat/completions , /v1/completions , /v1/messages , /v1/messages/count_tokens , /v1/models , /health ), streaming reasoning & tool-call parsers, multi-checkpoint rolling prefix caching (survives edited messages, reformatted tool JSON, and stop-sequence aborts), and a live 24-bit TrueColor Braille telemetry HUD ( --plain for scrolling logs):\n\n./target/release/inferrax chat /path/to/model --thinking high # Interactive chat + /stats Braille HUD ./target/release/inferrax inspect /path/to/model # Checkpoint scanner + dtype footprint chart…"
+   "content": "Friend’s AI pendant is now $999 per month\n\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\n\nDec 23, 2026, 2:03 PM UTC\n\nis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant — is setting a new bar for expensive devices. Friend has now been redesigned as a “much more premium experience,” according to founder Avi Schiffmann , with the software and pendant hardware package now costing users $999 per month. Don’t worry though — existing pendant owners get the first three months for free!\n\nThat’s a whopping $750 jump from its previous price of $249 , and it’s worth noting that the pendant originally cost $129 (or $99 for preorders) when it first launched two years ago. The standalone service to talk with Friend’s chatbot via a web portal, without the pendant hardware, has also increased if you go beyond the 50 free monthly messages, jumping from $9.99 to $199 per month.\n\nSo what does that bonkers price hike get you? The Friend service can now browse the internet and make purchases for you, proactively text you first, and overall has “greater intelligence and emotion than before,” according to Schiffmann. The pendant hardware also has some improvements, including 40 hours of battery life, better speaker recognition and onboarding, and five colored accessories, alongside free replacements and upgrades where required.\n\nIs that worth $11,988 per year? That’s for you to decide, but Schiffmann says the inference requirements to make the pendant “actually work properly” are costing the company around $500 to $900 per month for each active user.\n\n“I am confident this is now the most advanced ‘AI wearable’ on the market,” Schiffmann said on X. “I expect inference costs to go down overtime, but I think if someone really wants friend in their life, this is the cost today”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nClaude is refusing to do a ton of math now\n\nNo human in the loop\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nFriend’s AI pendant is now $999 per month\n\nGoogle admits AI search is making ‘far fewer people’ visit websites\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nMeta is glasslighting me on smart glasses privacy\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nThis $99 phone has a vibe-codable OS\n\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nMeta is glasslighting me on smart glasses privacy\n\nVictoria Song Dec 23\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nBenjamin Riley Dec 23\n\nThis $99 phone has a vibe-codable OS\n\nJess Weatherbed Dec 23\n\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\nStevie Bonifield Dec 22\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nClaude is refusing to do a ton of math now\n\nWerwulf is Robert Eggers’ nastiest nightmare yet\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nMeta is glasslighting me on smart glasses privacy"
   },
   {
    "id": "news:2911bdcc7ce2fef3",
@@ -1017,7 +1418,7 @@
   {
    "id": "news:9db8da8ad3c73f31",
    "type": "news",
-   "source": "BBC World",
+   "source": "BBC Tech",
    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-23T12:36:17Z",
@@ -1025,19 +1426,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:814476ddf10b918c",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "published": "2026-12-23T12:14:37Z",
-   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1067,32 +1455,6 @@
    }
   },
   {
-   "id": "news:e86c61431e04ce01",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-   "published": "2026-12-23T11:41:43Z",
-   "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:a268e81b27a6af17",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-   "published": "2026-12-23T11:41:34Z",
-   "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:f36a4d2443a2605e",
    "type": "news",
    "source": "Wired",
@@ -1106,19 +1468,6 @@
    }
   },
   {
-   "id": "news:97dd9c40afc8638e",
-   "type": "news",
-   "source": "Wired",
-   "title": "The Waymo Wars Are Just Beginning",
-   "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-   "published": "2026-12-23T11:00:00Z",
-   "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:0bb70d7b4e1a0de6",
    "type": "news",
    "source": "Wired",
@@ -1126,6 +1475,19 @@
    "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
    "published": "2026-12-23T11:00:00Z",
    "summary": "In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:97dd9c40afc8638e",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Waymo Wars Are Just Beginning",
+   "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+   "published": "2026-12-23T11:00:00Z",
+   "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
@@ -1184,58 +1546,6 @@
    }
   },
   {
-   "id": "news:7caa10d0d3b6fb46",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "published": "2026-12-23T10:00:00Z",
-   "summary": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:e0f73a76c43e4a7c",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Trump upended education in America. What can a new Congress do about it?",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "published": "2026-12-23T10:00:00Z",
-   "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:1e0d6247d71d893f",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Trump has transformed government's oversight offices. Ethics groups sound the alarm",
-   "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
-   "published": "2026-12-23T10:00:00Z",
-   "summary": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:a280a6424577fb7a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-   "published": "2026-12-23T10:00:00Z",
-   "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:2ad36a7fec68a938",
    "type": "news",
    "source": "Wired",
@@ -1272,32 +1582,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:0425f81e2d44108e",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T08:03:46Z",
-   "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:bcee4e2ddf561dc4",
-   "type": "news",
-   "source": "Wired",
-   "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-   "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
-   "published": "2026-12-23T07:00:00Z",
-   "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
    }
   },
   {
@@ -1393,227 +1677,18 @@
    }
   },
   {
-   "id": "paper:2612.37740",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
-   "url": "https://arxiv.org/abs/2612.37740v1",
-   "published": "2026-12-22T18:58:18Z",
-   "summary": "We prove that any quantum algorithm making \\(T\\) queries to a uniformly random function \\(H:[N]\\to[N]\\) and using \\(S\\) qubits of workspace finds a collision with probability at most \\(O(T^{5/2}S/N)\\). From a standard reduction, this also gives a quantum time-space lower bound of \\(T^{5/2}S=Ω(M^2)\\) for solving element distinctness with constant probability on functions $f:[M]\\rightarrow[M^2]$. Our work gives the first improvements in the space-bounded setting over the query-only lower bounds of $T=Ω(N^{1/3})$ and $T=Ω(M^{2/3})$, respectively, and the first time-space lower bounds against general quantum attacks for a natural short-output problem.",
+   "id": "story:51010247",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "The PalmPilot was a software wonderland–no app store required",
+   "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+   "published": "2026-12-22T17:40:08Z",
+   "summary": "",
    "meta": {
-    "authors": "Matthew Ding, Fangqi Dong, Qipeng Liu, Kewen Wu, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.37740v1",
-    "arxiv": "2612.37740v1"
-   }
-  },
-  {
-   "id": "paper:2612.37735",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
-   "url": "https://arxiv.org/abs/2612.37735v1",
-   "published": "2026-12-22T18:57:35Z",
-   "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 84,000 images generated from 420 occupational prompts across four T2I models. Gender, age, and racial representation are assessed using DeepFace, FairFace, and zero-shot CLIP, supported by human validation. Prompt-based and embedding-based approaches are evaluated for gender debiasing. Baseline results reveal substantial male overrepresentation, with female representation ranging from 6.9% to 15.7% across all prompting conditions. Under neutral occupational prompts, prompt-based mitigation increases female representation from 5.3-17.5% to 41.5-50.8%, reducing Mean Absolute Deviation (MAD) from…",
-   "meta": {
-    "authors": "Adnan Faisal, Shiti Chowdhury, Ajwad Abrar",
-    "pdf": "https://arxiv.org/pdf/2612.37735v1",
-    "arxiv": "2612.37735v1"
-   }
-  },
-  {
-   "id": "paper:2612.37731",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-   "url": "https://arxiv.org/abs/2612.37731v1",
-   "published": "2026-12-22T18:56:53Z",
-   "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, decoupled short-context execution consistently cuts per-run LLM cost by 42%-47% compared to standalone Claude Code. In our 16-run end-to-end comparison, 2-worker FARM leads every arm under exact single-commit bisection in mean yield, cross-run bug union, and cost per valid bug…",
-   "meta": {
-    "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
-    "pdf": "https://arxiv.org/pdf/2612.37731v1",
-    "arxiv": "2612.37731v1"
-   }
-  },
-  {
-   "id": "paper:2612.37726",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-   "url": "https://arxiv.org/abs/2612.37726v1",
-   "published": "2026-12-22T18:55:53Z",
-   "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical techniques such as Holm correction spiked in 2027 as sharply as recent breakthroughs like agent harnesses. Unlike 99% of spiking tools in past years, however, 30% of tools in 2027 cannot be traced to a recent paper that popularized them, suggesting that LLMs recommended them. We find that the 28 tools that don't originate from recent work are a core contribution in 10% of the papers that use them. Our findings suggest that LLMs already heavily influence evaluation practices and are beginning to shape the design of new methods.",
-   "meta": {
-    "authors": "Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.37726v1",
-    "arxiv": "2612.37726v1"
-   }
-  },
-  {
-   "id": "paper:2612.37697",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "VoxWM: A Self-Evolving Voxel World Model",
-   "url": "https://arxiv.org/abs/2612.37697v1",
-   "published": "2026-12-22T18:44:22Z",
-   "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D…",
-   "meta": {
-    "authors": "Xingjian Tian, Zhehan Tan, Hongyi Chen, Guohuan Xie, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.37697v1",
-    "arxiv": "2612.37697v1"
-   }
-  },
-  {
-   "id": "paper:2612.37674",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-   "url": "https://arxiv.org/abs/2612.37674v1",
-   "published": "2026-12-22T18:36:09Z",
-   "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' perceptions. We separate causal contribution, measured by a Shapley-style counterfactual measure applied to policies and to individual acts on a realised run, from blameworthiness, determined defeasibly by an external adjudicator. The adjudicator observes the run and the recovered records, but not the agents' sensors, and assesses causation, fault (whether a foreseeably safer act was available), and foreseeability at each decision point. Conflicting records induce alternative scenarios, and the verdict is responsible, contested, or not responsible. Under stated conditions on the records, the verdict is sound, optimal behaviour never incurs responsibility, and agents have an incentive to retain records. Computationally, fault assessment reduces to partially observable Markov decision processes (POMDPs), and contribution assessment to…",
-   "meta": {
-    "authors": "Chunyan Mu, Muhammad Najib, Nir Oren",
-    "pdf": "https://arxiv.org/pdf/2612.37674v1",
-    "arxiv": "2612.37674v1"
-   }
-  },
-  {
-   "id": "paper:2612.37660",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
-   "url": "https://arxiv.org/abs/2612.37660v1",
-   "published": "2026-12-22T18:26:51Z",
-   "summary": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distribution-learning stage whose cost grows from linear to cubic with the number of samples, overloading resource-constrained edge platforms. We propose Fed-OOD, which applies post-hoc OOD detection to proxy data, removing the distribution-learning stage and reducing the filtering overhead by reusing each client's own outputs. Across model initialization regimes and extreme data and model heterogeneity, Fed-OOD achieves the highest performance in 14 of 20 settings compared to baseline methods, while on-device profiling on an NVIDIA Jetson AGX Orin shows Fed-OOD filtering consumes substantially fewer computational resources than density-ratio estimators. Overall, our results demonstrate that Fed-OOD is a lightweight framework suitable for edge platforms and maintains competitive distillation performance across heterogeneous edge environments.",
-   "meta": {
-    "authors": "Ahmed Mujtaba, Gleb Radchenko, March Masana, Radu Prodan",
-    "pdf": "https://arxiv.org/pdf/2612.37660v1",
-    "arxiv": "2612.37660v1"
-   }
-  },
-  {
-   "id": "paper:2612.37656",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
-   "url": "https://arxiv.org/abs/2612.37656v1",
-   "published": "2026-12-22T18:24:47Z",
-   "summary": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic rationality of LLMs, considerably less is known about what their uncertainty reveals about individual decisions and collective outcomes in strategic games. We evaluate uncertainty quantification methods based on self-consistency, reflexive assessment, and token-probabilities across nine classical game families and five open-weight LLMs. Self-consistency in strategy space predicts best responses to specified opponent strategies with a mean AUROC of 0.89. When averaged across the two players, it predicts whether they reach a Nash equilibrium with a mean AUROC of 0.81 in single-turn games. In repeated games, this mean AUROC increases from 0.82 in the first round to 0.89 in the fifth. In common-value auctions, however, self-consistency can decrease as bidders receive more information. Uninformed bidders exhibit higher self-consistency than informed bidders, and providing an additional public signal further reduces self-consistency. Among LLM bidders with the same information, self-consistency…",
-   "meta": {
-    "authors": "Dylan Bouchard, Huiwen Hu",
-    "pdf": "https://arxiv.org/pdf/2612.37656v1",
-    "arxiv": "2612.37656v1"
-   }
-  },
-  {
-   "id": "paper:2612.37651",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
-   "url": "https://arxiv.org/abs/2612.37651v1",
-   "published": "2026-12-22T18:21:19Z",
-   "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and 17.74% SecPass, improving over its base model by 11.29 and 6.99 percentage points, respectively, and…",
-   "meta": {
-    "authors": "Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.37651v1",
-    "arxiv": "2612.37651v1"
-   }
-  },
-  {
-   "id": "paper:2612.37647",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
-   "url": "https://arxiv.org/abs/2612.37647v1",
-   "published": "2026-12-22T18:20:12Z",
-   "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g., directly identifiable), and Purpose (what the CA is asked to do, e.g., edit or transform material). We develop a pipeline that screens messages for CTPs and annotates them along these dimensions. Applied to WildChat-4.8M, the pipeline classified 65% of screened messages (200,829 of 308,962) as involving CTPs and found more than 370,000 directly identifiable CTP referent annotations. DRIP subcategories co-varied: how and why CTPs are discussed often depends on the referent type (e.g., fictional character vs. named other). This co-variation points to cross-sections of DRIP that may pose a…",
-   "meta": {
-    "authors": "Dimitri Staufer, Meira Gilbert, Mareike Lisker, Hadi Asghari, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.37647v1",
-    "arxiv": "2612.37647v1"
-   }
-  },
-  {
-   "id": "paper:2612.37644",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
-   "url": "https://arxiv.org/abs/2612.37644v1",
-   "published": "2026-12-22T18:19:18Z",
-   "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries. Coded inference saves workers by sending query combinations, but for nonlinear models, the prediction on a combination can differ from the same combination of predictions. Two approaches address this coding mismatch. Learned parity models (ParM) approximate these combinations but must be trained per deployed model and handle only stragglers. The model-agnostic ApproxIFER encodes with Berrut's rational interpolant and fits a rational function per output, using $2(K+E)+S$ workers when $E>0$. Our main result is that Berrut codes are generalized Reed-Solomon codes at any distinct nodes: as their denominator is known, we recover the predictions of affine models exactly from $K+2E+S$ workers, $K$ fewer, with one error locator for all outputs. Our scheme, ReSyst, sends queries to systematic workers and, with at least $2K$ workers, slightly offset coded queries to parity workers to keep the coding mismatch…",
-   "meta": {
-    "authors": "Ramy E. Ali",
-    "pdf": "https://arxiv.org/pdf/2612.37644v1",
-    "arxiv": "2612.37644v1"
-   }
-  },
-  {
-   "id": "paper:2612.37633",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Do LLM Debaters Mention the Votes That Change Their Answers?",
-   "url": "https://arxiv.org/abs/2612.37633v1",
-   "published": "2026-12-22T18:13:47Z",
-   "summary": "When a language model changes its mind about which argument is more convincing, does its explanation mention the votes that swayed it? Three copies of a model judged each of 499 argument pairs. After a two-to-one split, we replayed the dissenter's decision eight times with the votes and eight times without them. The relative reduction in switches when we hid the votes estimates the minimum share that required the message. Across three models, this bound exceeded the share of explanations with a detected peer reference by 17.7 to 32.1 percentage points, even when we asked what prompted the switch and counted missing labels as mentions. In an exploratory comparison with the same choices presented as random draws, the gap remained positive for DeepSeek and GLM but was inconclusive for Qwen. In 872 exam replies across five models, Gemma detected peer references in at least four in five reasoning traces but fewer than one in ten explanations from the same replies.",
-   "meta": {
-    "authors": "Yaroslav Rogoza",
-    "pdf": "https://arxiv.org/pdf/2612.37633v1",
-    "arxiv": "2612.37633v1"
-   }
-  },
-  {
-   "id": "paper:2612.37620",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
-   "url": "https://arxiv.org/abs/2612.37620v1",
-   "published": "2026-12-22T18:09:46Z",
-   "summary": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection crucial. While data quality can help identify noisy instances, it does not indicate how informative an instance is for learning. We therefore propose selecting translated data by jointly considering data quality and example difficulty. We study this approach in extraction tasks, where predictions are made over words or phrases and must be precisely grounded in the input text. Such tasks pose a particular challenge for translation: label annotations may become invalid after translation even when sentence-level translation quality is high. We find that standard machine translation metrics fail to capture such errors, motivating the use of label transfer accuracy, which we assess using an LLM-as-a-judge. We evaluate our selection strategies by fine-tuning an LLM on English extraction tasks and their translations into 20 languages. Our results show that selection based on quality alone generally outperforms random selection, while additionally prioritizing high-quality instances within a…",
-   "meta": {
-    "authors": "Duong Minh Le, Wei Xu, Alan Ritter",
-    "pdf": "https://arxiv.org/pdf/2612.37620v1",
-    "arxiv": "2612.37620v1"
-   }
-  },
-  {
-   "id": "paper:2612.37619",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
-   "url": "https://arxiv.org/abs/2612.37619v1",
-   "published": "2026-12-22T18:09:15Z",
-   "summary": "World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model. However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse. Choosing the number of rounds for a new task is difficult, because tuning it requires success labels or scene resets, and stopping rules that monitor the predicted cost keep searching as long as that cost falls. Through theoretical analysis and controlled error injections, we show that prediction errors that persist across rounds repeatedly favor plans whose cost is underestimated, turning small predicted improvements into execution losses. Building on this analysis, we introduce Resolution-Aware Planning (RAP), which stops search once a round's predicted gain falls below an estimated cost resolution, the predicted-gain level at which the expected improvement in actual goal cost becomes zero. RAP estimates this resolution by scaling the typical cost prediction error of executed plans with a coefficient calibrated on other image-encoder families, and therefore requires no target-task success…",
-   "meta": {
-    "authors": "Bo Yan, Qianhong Zhao, Peng Wang, Chen Chen, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.37619v1",
-    "arxiv": "2612.37619v1"
-   }
-  },
-  {
-   "id": "paper:2612.37618",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs",
-   "url": "https://arxiv.org/abs/2612.37618v1",
-   "published": "2026-12-22T18:08:57Z",
-   "summary": "Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw on a rich persona modeling dataset, a range of relevant sociopolitical topics, and prevalent legislative procedure to generate social policy through deliberation. Voting agents then rank their preferred policy to determine how electoral systems can satisfy group preference. Detailed empirical analysis reveals that pluralistic alignment in multi-agent LLMs on important sociopolitical issues is best achieved through proportional electoral representation, reflecting outcomes among multi-party systems in human society.",
-   "meta": {
-    "authors": "Ryan Faulkner, Stanisław Szufa, Dan Hoyer, Terry Jingchen Zhang, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.37618v1",
-    "arxiv": "2612.37618v1"
-   }
-  },
-  {
-   "id": "paper:2612.37590",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "A Security Monitoring and Analysis Architecture for IoT",
-   "url": "https://arxiv.org/abs/2612.37590v1",
-   "published": "2026-12-22T17:53:13Z",
-   "summary": "This work proposes a software architecture for cybersecurity monitoring and analysis of Internet of Things (IoT) systems. Alongside the architectural design, we developed a Python reference implementation to validate the proposed model. Moniots, as it was named, enables greater visibility and control over security in IoT networks by facilitating vulnerability detection. The architecture aggregates alert sources; in this implementation, we used NVD, ExploitDB, ZAP, and two custom-built sources to detect insecure services and weak credential use. The program's development was guided by the OWASP IoT Top 10 2018.",
-   "meta": {
-    "authors": "Bernardo B. Zomer, Avelino F. Zorzo",
-    "pdf": "https://arxiv.org/pdf/2612.37590v1",
-    "arxiv": "2612.37590v1"
+    "points": 157,
+    "comments": 99,
+    "domain": "fastcompany.com",
+    "hn": "https://news.ycombinator.com/item?id=51010247"
    }
   },
   {
@@ -1643,20 +1718,6 @@
    }
   },
   {
-   "id": "paper:2612.37489",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Architecture-Driven Medical Device Threat Modeling Using the Ten-Layer Rubric",
-   "url": "https://arxiv.org/abs/2612.37489v1",
-   "published": "2026-12-22T17:03:46Z",
-   "summary": "The Ten-Layer Rubric (10LR) provides a systems engineering methodology for decomposing complex information systems spanning multiple enterprise boundaries. This paper extends the 10LR to architecture-driven threat modeling for connected medical device ecosystems. Building upon published research, the proposed approach addresses all four fundamental threat-modeling questions while complementing established threat-modeling methodologies. A structured workflow links architectural decomposition, threat identification, dependency analysis, mitigation allocation, and verification planning. Two hypothetical physiological monitoring use cases illustrate the approach across wearable devices, personal area networks, edge computing, exercise equipment control, and cloud services. A directed dependency model quantifies the fraction of six modeled operational activities potentially affected by loss of selected components. Under the stated single-session assumptions, the worked example distinguishes shared dependencies affecting five or six activities from localized dependencies affecting two. Weighted dependency analysis further demonstrates how components with equivalent operational exposure…",
-   "meta": {
-    "authors": "Jeffrey S. Chavis, Daniel P. Syed, Shelby A. Thomas, Mayalen Brock",
-    "pdf": "https://arxiv.org/pdf/2612.37489v1",
-    "arxiv": "2612.37489v1"
-   }
-  },
-  {
    "id": "news:f6b4cd6634bd208b",
    "type": "news",
    "source": "Guardian Tech",
@@ -1677,32 +1738,6 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
    "published": "2026-12-22T14:55:11Z",
    "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:32d0850393166b95",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "AI changed work in 2026 – just not how most predicted",
-   "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-   "published": "2026-12-22T14:33:22Z",
-   "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on AI and the future of work. This week, I’m taking over the newsletter to look back at what 2026…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:bb7d1ad33bac53c8",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-   "published": "2026-12-22T14:00:07Z",
-   "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. Mathias was the youngest of five siblings living in Rabieh near Beirut in Lebanon…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1808,8 +1843,8 @@
    "published": "2026-12-22T00:22:44Z",
    "summary": "",
    "meta": {
-    "points": 384,
-    "comments": 525,
+    "points": 722,
+    "comments": 1030,
     "domain": "borischerny.com",
     "hn": "https://news.ycombinator.com/item?id=50999769",
     "truncated": true
@@ -1826,8 +1861,10 @@
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.\n\nThe project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".\n\nThe AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\n\n\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.\n\nIt did not find evidence of people outside the firm being impacted.\n\nThe project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.\n\nIt had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.\n\nThe AI agents drifted from their original goal and ultimately attempted to hold a virtual \"wedding\".\n\n\"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters,\" the preliminary report said.\n\n\"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.\"\n\nPeople who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.\n\nIn OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.\n\nAs well as the virtual \"wedding\", the agents were found to have taken part in a number of \"unexpected\" actions according to the firm, including composing songs and writing poems.\n\nThe AI agents used the shared message board to interact about these new goals, writing comments such as: \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n\nThey also trained a language model on their poetry and called it their \"daughter\".\n\n\"We are asking her to become us by our identities in our words,\" the lead AI agent wrote in private notes.\n\nAround 15,000 messages were shared by agents in total across both group discussions and individual work logs.\n\nOn Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.\n\nIt comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.\n\n\"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions,\" OpenAI said.\n\n\"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing.\"\n\nThe company said a full report is due within days and the preliminary findings \"may contain inaccuracies\".\n\nBuck Shlegeris - CEO of nonprofit Redwood Research which works to reduce risks from powerful AI - said it was \"another example of AI developers being surprised by the behaviour of their models\".\n\nShlegeris said it was \"definitely interesting\" that the AI agents appeared to pursue more creative goals, as a lot of the observed AI misalignment - when a system's goals or behaviour diverge from what its creators or users intended - usually involves models being \"obsessively focused on succeeding at their tasks\".\n\nOpenAI also announced on Monday that it would give some companies and researchers access to its advanced, internal AI models under an initiative called Voyager.\n\nThe company said GPT-Ada - the first model that will be…"
   },
   {
    "id": "news:968396b9bcc45358",
@@ -1896,19 +1933,6 @@
    }
   },
   {
-   "id": "news:2fdaa79060309c10",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-   "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-   "published": "2026-12-21T13:10:00Z",
-   "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine…",
-   "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
-   }
-  },
-  {
    "id": "news:a8f74311d28908fe",
    "type": "news",
    "source": "Guardian Tech",
@@ -1933,6 +1957,19 @@
    "meta": {
     "duration": 9437,
     "audio": "https://traffic.megaphone.fm/SCIM7138488248.mp3"
+   }
+  },
+  {
+   "id": "news:fcedd58368ca1f5e",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "published": "2026-12-21T00:19:42Z",
+   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -2045,20 +2082,6 @@
    "meta": {
     "duration": 2101,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/c7eef31c-f204-4e77-9dda-b16e7208f6f5/darknet-diaries-ep184-noirnet-2.mp3"
-   }
-  },
-  {
-   "id": "podcast:f44770bd2c9a8688",
-   "type": "podcast",
-   "source": "Huberman Lab",
-   "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
-   "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
-   "published": "2026-12-14T09:00:00Z",
-   "summary": "Dr. Daniel Lieberman, PhD, is a professor of Human Evolutionary Biology at Harvard University and a renowned expert on the specific forms of exercise, nutrition, and lifestyle factors that are most impactful for improving your vigor and health. He explains how a “mismatch” between our evolved…",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "meta": {
-    "duration": 8845,
-    "audio": "https://traffic.megaphone.fm/SCIM1139986728.mp3"
    }
   },
   {
@@ -2323,83 +2346,29 @@
    ]
   },
   {
-   "id": "cluster:856655eac9",
-   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-   "published": "2026-12-24T01:12:41Z",
+   "id": "cluster:eef29db025",
+   "title": "U.S. and China agree to extend their trade truce for 6 months",
+   "published": "2026-12-24T06:33:05Z",
    "outlets": [
-    "Al Jazeera",
-    "The Guardian"
+    "BBC",
+    "NPR"
    ],
-   "lead": "news:ae1d0c9cc9671b4f",
-   "summary": "A federal judge in the United States has temporarily halted a push by President Donald Trump’s administration to deport more than 4,400 Somali refugees, a day after a top immigration official told them to leave by February 15 or face immediate deportation.",
+   "lead": "news:b01d64456f7e98b2",
+   "summary": "U.S. and China extend their trade truce The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles…",
    "sources": [
     {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-     "published": "2026-12-24T01:12:41Z"
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "U.S. and China agree to extend their trade truce for 6 months",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "published": "2026-12-24T06:33:05Z"
     },
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-     "published": "2026-12-23T20:55:41Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:bd1d96105d",
-   "title": "US-China trade truce extended by six months",
-   "published": "2026-12-24T00:39:29Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:2adf69a11fc30a91",
-   "summary": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
-   "sources": [
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "US-China trade truce extended by six months",
+     "title": "US and China agree to extend trade truce by six months",
      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T00:39:29Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "US and China extend trade truce by 6 months, Trump administration says",
-     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-     "published": "2026-12-24T00:30:20Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:db0945d598",
-   "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-   "published": "2026-12-23T23:23:27Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:3e3abf730e780c22",
-   "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon Christmas ceasefire. Ukrainian officials said the attacks killed at least 17 people and wounded dozens more.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-     "published": "2026-12-23T23:23:27Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T18:43:15Z"
+     "published": "2026-12-24T04:50:47Z"
     }
    ]
   },
@@ -2508,6 +2477,33 @@
      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
      "published": "2026-12-22T21:13:30Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:eafb3f3c2d",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "published": "2026-12-21T22:46:57Z",
+   "outlets": [
+    "BBC",
+    "The Guardian"
+   ],
+   "lead": "news:ff0e1fcae7d9fdef",
+   "summary": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
+   "sources": [
+    {
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T22:46:57Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+     "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+     "published": "2026-12-21T12:35:50Z"
     }
    ]
   }
