@@ -1,26 +1,26 @@
 {
- "generatedAt": "2026-12-23T18:59:54Z",
- "count": 166,
+ "generatedAt": "2026-12-24T01:29:26Z",
+ "count": 165,
  "byType": {
-  "news": 109,
+  "news": 108,
   "story": 12,
   "video": 16,
   "paper": 17,
   "podcast": 12
  },
  "bySource": {
-  "TechCrunch": 10,
-  "BBC World": 10,
-  "Guardian World": 10,
   "Al Jazeera": 10,
+  "BBC World": 10,
+  "Hacker News": 12,
   "Ars Technica": 10,
+  "Guardian World": 10,
+  "TechCrunch": 10,
+  "The Verge": 10,
   "NPR News": 10,
   "Guardian Tech": 10,
-  "Hacker News": 12,
   "MIT Tech Review": 10,
-  "The Verge": 10,
   "Wired": 10,
-  "BBC Tech": 9,
+  "BBC Tech": 8,
   "Fireship": 4,
   "arXiv cs.CR": 4,
   "arXiv cs.AI": 10,
@@ -38,16 +38,436 @@
  "errors": [],
  "items": [
   {
+   "id": "news:ae1d0c9cc9671b4f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+   "published": "2026-12-24T01:12:41Z",
+   "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": true
+   },
+   "content": "By Al Jazeera Staff and AP\n\nPublished On 24 Dec 2026 24 Dec 2026\n\nA federal judge in the United States has temporarily halted a push by President Donald Trump’s administration to deport more than 4,400 Somali refugees, a day after a top immigration official told them to leave by February 15 or face immediate deportation.\n\nIn a brief order issued on Wednesday, Boston-based US District Judge Myong Joun granted an administrative stay blocking the directive – which was first announced on Friday by Secretary of State Marco Rubio – through at least January 8 in order to give the court time to weigh a broader constitutional challenge.\n\nlist 1 of 4 Rubio clears way to deport Somali refugees without permanent residence\n\nlist 2 of 4 Somali refugees in the US face deportation under new plans\n\nlist 3 of 4 Trump admin moves to deport Somali refugees: Why has it raised alarm?\n\nlist 4 of 4 US says all Somali refugees must leave by February 15 or face deportation\n\nRubio had leaned on a seldom-used section of the Immigration and Nationality Act (INA) to declare that Somali refugees who lack permanent residency, or green cards, posed “serious adverse foreign policy consequences” to the US. He offered no evidence of the alleged consequences.\n\nOn the same day, Assistant Secretary of State Dylan Johnson claimed that a “persistent terrorist threat emanates from Somalia’s territory” and argued that the East African country “remains a destination for individuals attempting to join terrorist groups that threaten the national security of the United States”. He did not cite any supporting intelligence or data either.\n\nThe legal intervention by Judge Joun comes in response to a sweeping lawsuit filed on Tuesday in Massachusetts by three advocacy groups – African Communities Together, the International Institute of New England and Church World Service – arguing that the government cannot lawfully target an entire class of vetted refugees for mass expulsion based solely on nationality grounds.\n\nGhita Schwarz, senior director of US litigation at the International Refugee Assistance Project (IRAP) – which is co-representing the three plaintiff advocacy groups alongside Democracy Forward – welcomed the stay by District Judge Joun.\n\nShe said she was grateful that the court “recognized the immediate threat posed by this baseless attack on Somali refugees”.\n\nFederal officials have defended the directive as a matter of national security and democratic mandate.\n\nTrump’s new chief of staff, Stephen Miller, criticised the ruling on X, saying: “A system which says Americans cannot vote to reclaim their homes is not a democracy.” He added: “The ‘refugees’ will go back.”\n\nThe stay order came after Secretary of the Department of Homeland Security (DHS) Markwayne Mullin issued an ultimatum, ordering all Somali nationals with refugee status to leave the US by February 15. Otherwise, they face “immediate deportation and removal”, he said.\n\nThe White House has said more than 4,440 Somali nationals are set to be impacted by the directive.\n\nThe advocacy groups seeking to overturn the removal order described the Trump administration’s rationale as pretextual.\n\nThey contended that the December 18 White House fact sheet – outlining the administration’s justification for the impending expulsion blitz – incorrectly claimed Somali refugees “cannot be screened or vetted properly”, arguing that the Somali government had “lost control of large parts of its own country”.\n\nThe groups pushed back against the premise, insisting that the refugees were lawfully admitted after exhaustive security screenings, and pinned their lack of green cards on the administration’s own US Citizenship and Immigration Services (USCIS) adjustment freeze in late 2025.\n\n“What’s happening here is an absurd catch 22. The administration has frozen green card applications submitted by thousands of refugees. Now, it is threatening to deport these Somali refugees precisely because they don’t have green cards,” said…"
+  },
+  {
+   "id": "news:5131337d1a1e99b6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+   "published": "2026-12-24T00:40:39Z",
+   "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:2adf69a11fc30a91",
+   "type": "news",
+   "source": "BBC World",
+   "title": "US-China trade truce extended by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T00:39:29Z",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "By Osmond Chia and Jonathan Josephs , Business reporters\n\nUpdated 48 minutes ago\n\nThe US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.\n\nThe pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".\n\nThe move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised.\n\nChina has yet to comment on the agreement. The BBC has contacted the Chinese embassy in Washington DC for comment.\n\nBessent posted on X that Washington's relationship with Beijing was \"the strongest it has ever been\" on the back of four \"historic\" meetings with President Xi Jinping.\n\n\"We will continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the US, while safeguarding our national security,\" Bessent wrote.\n\nTrump said during an agricultural event in Florida on Wednesday that the six-month extension would help \"avoid further escalation\" and allow the US to \"continue our unprecedented progress\".\n\nThe deal would also be great for farmers, Trump said during a signing of a new law that will expand access to loans for US producers.\n\n\"It's good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before,\" Trump said.\n\nThe move means that the trade truce agreement struck by the sides in South Korea in October 2025 will now stay in place until at least 10 July next year.\n\nThe truce led to substantial reduction in tariffs between the world's two biggest economies as well as the removal of export controls that threatened to impair global economic growth.\n\nUnder the deal, Beijing agreed to suspend export restrictions on rare earths , which are essential for most technology manufacturing and of which China refines 90% of global supplies. Beijing also agreed to buy more US agricultural products.\n\nThe extension will give the two sides more time to work through their outstanding disagreements, such as export controls on computer chips and other technology.\n\nTrump on Tuesday declined to commit to signing an export control legislation that would restrict sales of the most advanced American AI chips abroad. The bill was passed through both chambers of Congress in the past week.\n\nBeijing has threatened retaliation over the proposed law , calling the rules \"egregious in nature\".\n\nInternational Business\n\nChina is winning one AI race, the US another - but either might pull ahead\n\nChina and EU criticise US move to restrict AI chip exports\n\nUS lawmakers vote to ban Chinese vehicle sales until 2042"
+  },
+  {
+   "id": "news:d692dc65272e78c5",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US and China extend trade truce by 6 months, Trump administration says",
+   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "published": "2026-12-24T00:30:20Z",
+   "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:30d3c4f1cc505b68",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+   "published": "2026-12-24T00:01:20Z",
+   "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:99a8708e0c9996ec",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "published": "2026-12-24T00:00:00Z",
+   "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:23e42147f32dc931",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-23T23:54:02Z",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "North America Technology correspondent\n\nElon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.\n\nThe restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.\n\nIn a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia.\n\nSpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations,\" a claim the BBC has asked the US Department of Defense to confirm.\n\nRussia launched its full-scale invasion of Ukraine in February 2022.\n\nStarlink has become a vital tool for Ukraine's defense. It uses the SpaceX technology for internet access that allows it to fight Russia's jet-powered drones.\n\nThe Chargé d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that its understanding had been that \"the use case involving low-speed aerial platforms\" was permitted under its contract. Prior to the speed restrictions, it had received no communications suggesting the systems were being misused.\n\nUkraine said it has asked SpaceX and the US military for clarity on the issue.\n\n\"While it is for the US Air Force Programme Office to assess and comment on compliance with the contract between the US Air Force and SpaceX, Ukraine has approached both parties on multiple occasions with a proposal to discuss the matter and seek clarification,\" Sienik said.\n\n\"The Ukrainian side has also expressed its readiness to engage in immediate consultations should any contractual or technical adjustments be necessary.\"\n\nThe Department of Defense did not respond to BBC inquiries asking for verification of SpaceX's claim that the throttling of Starlink speeds in Ukraine had been in line with contractual obligations.\n\nSpaceX said it stopped limiting Ukraine's Starlink usage after it became clear that some of the drone activity was aimed at protecting territory that remains under Ukrainian control.\n\nIt continues to impose a limit in Russian-controlled parts of Ukraine to try and \"prevent the use of the Starlink network for offensive drone operations,\" the company added.\n\nSienik said that Russia's occupation does not alter the legal status of those territories as part of Ukraine.\n\n\"Unfortunately, the introduction of these restrictions coincided with a significant escalation of Russian aerial attacks against Ukraine,\" Sienik said. He cited United Nations data showing more than 14,000 civilian casualties were recorded between June and November 2026 - a 76 percent increase compared with the same period last year.\n\nThe company's briefing on Wednesday comes as Musk and SpaceX prepare for more scrutiny from Congress which will soon be controlled by Democrats.\n\nIn October, after Ukrainian President Volodymyr Zelensky said the unexpected throttling of service hindered operations for days, Democrat Senator Richard Blumenthal responded by launching an inquiry into the US government's dependence on SpaceX.\n\nSpaceX said on Wednesday that it \"has fully briefed members of Congress in both chambers and relevant Committees on a bipartisan basis on this matter.\"\n\nAnd last week, Musk was pictured socialising with Russian Foreign Minister Sergey Lavrov at the G20, hosted by the US at President Donald Trump's Doral resort.\n\nIn October, Musk said he restricted Ukraine's access to Starlink on grounds it violated the company's terms of service, which bans its use for military activity.\n\nTrump then said he told the Tesla and X owner to \"put it back\", after repeatedly denying that he had instructed Musk to limit the service.\n\nSpaceX maintains that \"no corporation in the world has done more to support Ukraine.\"\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside…"
+  },
+  {
+   "id": "story:51030873",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "published": "2026-12-23T23:53:32Z",
+   "summary": "",
+   "meta": {
+    "points": 137,
+    "comments": 77,
+    "domain": "micjm.com",
+    "hn": "https://news.ycombinator.com/item?id=51030873",
+    "truncated": false
+   },
+   "content": "Opus 5.6 passes Opus 5.5 as most condescending model\n\nInspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model . Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending!\n\nHere’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis).\n\nBut is the difference significant? We only have 71 battles to judge off, but somehow it’s already pretty much there (the 95% bootstrap interval for Opus 5.6’s lead over Opus 5.5 is −0.3 to +66.1 condescension Elo points).\n\nA glance at the above chart shows that labs clearly have personalities. OpenAI and Gemini dominate “good and not condescending” while Anthropic dominates “good and condescending”. Here are the lab scores aggregated, then thrown back into Elo.\n\nIs Opus 5.6 objectively condescending?\n\nNo, not really. The above is based on Jev 1.14 comparing responses from two models. When I had Jev score 700 responses one at a time, zero got a score above 0.5 for even mild condescension.\n\nRegardless, we can torture the data to get “objective” condescension scores. I tried a bunch of cutoffs. Here I’m counting replies where Jev’s scores for “mildly condescending” and “clearly condescending” add up to at least 0.01.\n\nHow calibrated is Jev?\n\nTo check this, I asked Astra 6.3 to judge 30 battles twice, once in each order. It agreed with Jev 50 out of 60 times. In my opinion, this isn’t really good enough, so I checked the cases where Jev was at least 60% confident that one model was more condescending. Sure enough, it agreed with Astra 36 out of 38 times."
+  },
+  {
+   "id": "news:e12989835cc114dd",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+   "published": "2026-12-23T23:37:15Z",
+   "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:7a5e4f86e4e81ab6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+   "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+   "published": "2026-12-23T23:36:16Z",
+   "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:a4b3be182b78e7a3",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-23T23:35:36Z",
+   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:3e3abf730e780c22",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "published": "2026-12-23T23:23:27Z",
+   "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire\n\nUkrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon Christmas ceasefire. Ukrainian officials said the attacks killed at least 17 people and wounded dozens more.\n\nPublished On 23 Dec 2026 23 Dec 2026"
+  },
+  {
+   "id": "news:639b4894317436fb",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "In Memoriam: Clint Eastwood",
+   "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+   "published": "2026-12-23T23:10:59Z",
+   "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com",
+    "truncated": true
+   },
+   "content": "* Subscribers only Learn more\n\nLegendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood’s spokesperson, “He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pines.”\n\nWe’ll leave it to other outlets to provide in-depth biographies of this iconic figure in American cinema—a man who shot to fame starring in spaghetti Westerns in the 1960s and carved out a niche for himself as an “antihero” cowboy. Tough-guy action movies were Eastwood’s bread and butter, but he also showed a knack for comedy ( Every Which Way But Loose ) and even romantic drama ( The Bridges of Madison County ). As a director , his output proved even more diverse, including Bird , a wonderful 1988 biopic of jazz saxophonist Charlie “Bird” Parker (Eastwood was a lifelong jazz aficionado). Eastwood’s undeniable masterpiece, as both actor and director, was 1992’s Unforgiven .\n\nEastwood continued working well into his 90s; his final directorial feature was 2024’s Juror #2 , starring Nicholas Hoult. Critics loved it but very few people saw it. Deadline Hollywood reviewer Pete Hammond wrote a rave review at the time and had this to say about the film in light of the actor’s passing:\n\nHow many directors are still out there making major movies at that age? Clint was indestructible, so it is hard to believe the “next one” isn’t coming. But in the review, which I hope he might have seen, I wanted to send a message that a film like this, at a point in a career where most filmmakers are at best just talking about what they did, not still doing it, to make a movie this sharp, this good, this classic did not go unnoticed especially since the studio, Warner Bros., didn’t seem to care, and that stunned me. After all he did for Warners it just didn’t seem right.\n\nOther tributes have been pouring in. “Clint was not only a legendary filmmaker, but a friend,” Morgan Freeman wrote on Instagram. Freeman co-starred in Unforgiven with Eastwood and was in Eastwood’s Invictus . “We were blessed to have had the privilege of working with him and experiencing firsthand his remarkable talent, his quiet wisdom, and his generosity of spirit. Making Invictus together will always be one of our most cherished experiences. Clint leaves behind an extraordinary legacy, not only in the films he made, but in the lives of those fortunate enough to have known him. We will miss him. Our hearts are with his family and friends.”\n\n“As a director, his choices seemed effortless because he trusted his gut,” Steven Spielberg , an Eastwood friend since 1971, said. “After a take, most directors call ‘cut.’ Clint would say, ‘That’s enough of that.’ He rode alone but had a shorthand with his actors and crew and made some of the best movies of the past 55 years. I just loved hanging around with him talking shop. As time goes by I will miss him more and more.”\n\n“Clint was a legend and an absolute original,” Leonardo DiCaprio, who appeared in Eastwood’s film J. Edgar , wrote on Instagram . “Despite all he had accomplished, he never lost his curiosity or his love of filmmaking. He had a remarkable instinct for storytelling and unwavering trust in his actors. I feel incredibly honored to have worked with him on J. Edgar .”\n\n“When I moved to America and wore cowboy boots everywhere, I was thinking of Clint,” Arnold Schwarzenegger recalled on X. “When I made my move into movies, people asked me what I wanted to be. I told them I wanted to be another Clint Eastwood.” The two eventually met and became good friends.\n\n“They say you should never meet your heroes,” said Schwarzenegger. “They never met Clint. I could go on and on about what he meant to me and the world, and fill page after page with stories. But Clint was famously impatient, and I know what he’d say: ‘Arnold, cut the crap and let’s get going.’ Thank you for everything, my friend. I’ll miss you.”\n\nWe at Ars remember Eastwood in our own…"
+  },
+  {
+   "id": "news:03fe0e41b4456211",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+   "published": "2026-12-23T23:08:24Z",
+   "summary": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:42cf06b5c4d9aff6",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "published": "2026-12-23T22:46:32Z",
+   "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:6413a39c1ddd7993",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+   "published": "2026-12-23T22:32:54Z",
+   "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:afb5de3acfc74262",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "published": "2026-12-23T22:19:38Z",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:c777b28070ed5bad",
+   "type": "news",
+   "source": "The Verge",
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "published": "2026-12-23T21:40:44Z",
+   "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:51029028",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+   "published": "2026-12-23T21:18:15Z",
+   "summary": "",
+   "meta": {
+    "points": 97,
+    "comments": 50,
+    "domain": "jamanetwork.com",
+    "hn": "https://news.ycombinator.com/item?id=51029028"
+   }
+  },
+  {
+   "id": "news:01bbcf162a1ae631",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+   "published": "2026-12-23T21:09:22Z",
+   "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com",
+    "truncated": true
+   },
+   "content": "Tesla delivers first steering-wheel-less Cybercab to private buyer\n\nTo win a hair-shaving bet with MKBHD before 2027, Tesla drove a $29,995 Cybercab straight to an Austin real estate agent’s home.\n\nby Andrew J. Hawkins\n\nDec 23, 2026, 9:09 PM UTC\n\nTesla’s Cybercab robotaxi rollout: the biggest news and announcements\n\nis transportation editor with 10+ years of experience who covers EVs, public transportation, and aviation. His work has appeared in The New York Daily News and City & State.\n\nA Tesla Cybercab drove itself to real estate agent Matt Holm’s home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner’s home, the Cybercab is only the second vehicle to deliver itself autonomously — even though Tesla had once promised this would be a common practice by now. The company had been racing against the clock in order to win a bet against YouTuber Marques “MKBHD” Brownlee, who had said he would shave his head if Tesla delivered a Cybercab to a private owner for less than $30,000 before 2027.\n\nBut the usefulness of a two-seat Tesla that lacks traditional controls, can’t operate outside the company’s robotaxi service area, requires a $299-a-month autonomy subscription to work, can’t be used for commercial purposes, and can’t be resold isn’t immediately clear. Holm, who is the founder of the Tesla Owners Club of Austin, has said on X that he plans on using the Cybercab to shuttle clients around Austin — despite whether that conflicts with Tesla’s prohibition against commercial uses. Holm didn’t respond to questions sent on X, including whether Tesla granted him a waiver to use the Cybercab for work.\n\nImmediately after taking delivery of the Cybercab, Holm had to pull out an onscreen touchscreen joystick to “drive” the car into his driveway at a walking speed of up to 2 mph — before celebrating with a Boring Company Flamethrower.\n\nThe Cybercab’s delivery would seem to satisfy Elon Musk’s promise to begin selling the driverless vehicle to private owners for $29,995 “before 2027” — technically. It’s unclear how many people have received invitations from Tesla to buy a Cybercab. In recent months, Musk also clearly was motivated to reach the milestone to win the bet against Brownlee, with Musk going so far as to mention during the company’s annual shareholder meeting.\n\nAccording to the Wall Street Journal , Brownlee is also expected to take delivery of a Cybercab in Austin before the new year. Hours before Holm received his Cybercab, Brownlee posted a photo of a gold hair trimmer on X , saying, “Got my Cybercab VIN for ‘delivery’ next week.” The only two identified buyers of Cybercabs have been Holm and Brownlee.\n\nThis isn’t the first time Tesla has delivered a car autonomously to a customer. The company first performed the stunt in June 2025 — but never again. Musk has long promised that Teslas would eventually deliver themselves autonomously from factories to customers.`\n\nOf course, the entire economic pitch of the Cybercab was that owners could send their cars out to earn money on Tesla’s ride-hailing network while they slept or worked. But the initial contract terms strictly limit the vehicle to personal, non-commercial use — meaning no Uber, no DoorDash, and no putting it on Tesla’s own Robotaxi network to offset that $299 monthly fee.\n\nThere are many unanswered questions around putting a car with zero traditional human fallback controls into private hands, especially while Tesla’s broader Robotaxi fleet continues to face scrutiny on public roads .\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nMore in: Tesla’s Cybercab robotaxi rollout: the biggest news and announcements\n\nTesla Cybercabs suspended in Round Rock, Texas, following highway crash.\n\nJess Weatherbed Dec 17\n\nLong wait times reported after launch of Tesla Cybercab in…"
+  },
+  {
+   "id": "news:70d1a57d32e96ba1",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "published": "2026-12-23T21:00:50Z",
+   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "story:51028780",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Paged Out Issue #10 [pdf]",
+   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "published": "2026-12-23T20:57:30Z",
+   "summary": "",
+   "meta": {
+    "points": 136,
+    "comments": 11,
+    "domain": "pagedout.institute",
+    "hn": "https://news.ycombinator.com/item?id=51028780"
+   }
+  },
+  {
+   "id": "news:f8ed9ceaedef6625",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+   "published": "2026-12-23T20:55:41Z",
+   "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation. In an order…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51028154",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+   "published": "2026-12-23T20:02:11Z",
+   "summary": "",
+   "meta": {
+    "points": 131,
+    "comments": 32,
+    "domain": "righto.com",
+    "hn": "https://news.ycombinator.com/item?id=51028154",
+    "truncated": true
+   },
+   "content": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes\n\nFor the holidays, I decapped a chip that plays three Christmas melodies. The UM66T melody chip from the 1980s was designed for applications such as greeting cards and toys. It looks like a transistor, but when connected to a battery and speaker it plays music. The die photo below shows the tiny silicon chip that I reverse engineer in this blog post.\n\nThe UM66T die under the microscope. Click this (or any other) image for a larger version.\n\nThe video below shows the chip in action. Click to hear the chip play Jingle Bells, Santa Claus is Coming to Town, and We Wish You a Merry Christmas.\n\nThe chip is packaged in a 3-pin package that looks like a transistor (below). I dissolved the epoxy package in boiling sulfuric acid to expose the silicon die inside. This was my first acid decap and it turned out okay, although there are some scratches on the die. The composite photo above shows the CMOS chip under the microscope. The features are fairly large, even for the time; the metal traces are about 3.3µm wide and the silicon about 5.4µm.\n\nThe chip is in a 3-pin TO-92 package, like a transistor.\n\nThe silicon die is very small, about 1.8mm×1.8mm. The photo below gives an idea of the scale.\n\nThe UM66T die on top of a penny.\n\nI've labeled the die photo with the functional blocks. The melody chip is an optimized, minimal design. It is constructed from flip-flops and gates, not the microcontroller you might expect.\n\nDie photo of the UM66T with the main functional blocks labeled.\n\nThe chip has 3 pins, but there are 8 pads on the die. The other pins appear to be used for testing. By activating one of the pins, the chip can be put into a test mode. The test mode runs through the songs at 512× speed so the chip can be tested quickly without waiting for the tunes to play. The other test pins appear to expose other internal data for testing.\n\nThe block diagram below shows the structure of the chip. (Inconveniently, I didn't get this diagram until after I'd reverse-engineered the circuitry.) The basic idea is that the \"program counter\" steps through the 64 notes stored in the melody ROM. Four bits form the note pitch index, while two bits select the note duration. The Scale ROM and tone generator are used to convert the pitch index into the desired output tone. Meanwhile, the Rhythm ROM converts the 2-bit note duration into a 4-bit value indicating how long the note is.\n\nBlock diagram of the UM66T. From Maplin Magazine, March 1988.\n\nThe chip is built from CMOS, like most modern ICs. The photo below shows an inverter: a PMOS transistor on the left and an NMOS transistor on the right. The PMOS one turns on with a 0 input, pulling the output high. The NMOS transistor turns on with a 1, pulling the output low. Thus, the two transistors implement the desired inverter behavior.\n\nStructure of an inverter.\n\nThe 64 notes are stored in a 64×6 ROM, shown below. Each note is 4 bits for the frequency and 2 bits for the duration of the note. The ovals are the transistor gates; bits are stored in the wiring pattern of the transistors, either to the left or to the right. The vertical column select lines from the top select one column in the ROM. The vertical lines from the bottom, however, inactivate the transistor.\n\nPhysically, the ROM stores four notes in each column, so it has 16 columns of 24 bits. At the top of the ROM is a binary decoder that energizes one of the 16 columns, based on the input value. The transistors at the left of the ROM select one bit out of each four to produce the desired 6-bit word. The 6 bits are latched. Then 4 bits are used to generate the desired note frequency, while two bits select the duration of the note (half note, quarter note, or eighth note).\n\nThe melody ROM holds 64 notes.\n\nIn the diagram above, the numbers show the locations of the first four words. The first word is 000100, a start code. The next two words are 011100; 0111 indicates the note E5 and 00…"
+  },
+  {
+   "id": "story:51028083",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "published": "2026-12-23T19:56:25Z",
+   "summary": "",
+   "meta": {
+    "points": 111,
+    "comments": 61,
+    "domain": "e2b.dev",
+    "hn": "https://news.ycombinator.com/item?id=51028083",
+    "truncated": true
+   },
+   "content": "An AI agent that starts databases, runs test suites and builds Docker images needs its own Linux kernel. Firecracker provides a separate kernel for every sandbox. gVisor is the better choice for an agent with a fixed, tested toolchain. gVisor also runs on cloud VMs without KVM and gives the sandbox access to an NVIDIA GPU.\n\nE2B runs one Firecracker microVM per sandbox, giving each agent its own Linux machine. An agent inside it can install packages and start a Docker Compose stack without the Docker configuration gVisor requires. E2B pauses a sandbox during a task and resumes it with its memory intact.\n\nFirecracker and gVisor isolate agent code from the host kernel in different ways. A Firecracker microVM gives each sandbox a Linux kernel isolated by hardware virtualization. gVisor gives each container a user-space kernel written in Go that answers system calls in place of the host kernel.\n\nFirecracker is the better fit in these cases.\n\nThe agent runs Docker, Docker Compose or system services inside the sandbox.\n\nThe toolchain changes from task to task, so no one can test it against a runtime in advance.\n\nThe agent needs kernel features gVisor does not implement, such as ext4 and other block-device filesystems, or KVM itself.\n\ngVisor is the better fit in these cases.\n\nThe platform is Kubernetes, and isolation should be a RuntimeClass rather than a new orchestrator.\n\nThe hosts are cloud VMs without KVM access. gVisor's default platform runs there. Firecracker does not, except on AWS, where it can launch Nitro Sandboxes instead of KVM guests, though those cannot be paused or snapshotted.\n\nThe sandbox needs an NVIDIA GPU in production today. gVisor supports one through nvproxy, while Firecracker's VFIO GPU passthrough is still a developer preview and cannot be combined with snapshots.\n\nHow Firecracker isolates\n\nFirecracker is a virtual machine monitor written in Rust. It uses Linux KVM to run microVMs, and each microVM boots its own guest Linux kernel. Code in the sandbox makes its system calls to that guest kernel, never to the host's.\n\nFirecracker’s design document treats every guest vCPU as running hostile code from its first instruction and contains that code in two layers. KVM and the Firecracker virtualization boundary form the first. The second layer confines the Firecracker process with seccomp filters, which Firecracker installs by default, with cgroups and namespaces, and with the jailer. The jailer sets up a chroot and drops privileges before it starts Firecracker as an unprivileged process. The production host guide asks operators to start every microVM through the jailer, or under process limits at least as strict, and to give each tenant its own Firecracker process.\n\nFirecracker keeps its device model small by design. The guest sees virtio devices for network, block storage, vsock, entropy, pmem and memory ballooning or hotplug, plus a serial console and a partial keyboard controller that exists only to reset the VM. Devices attach over MMIO by default. Version 1.13.0 added an optional PCI transport behind the -⁠-⁠enable-⁠pci flag, and version 1.16.0 added PCI hotplug of virtio devices as a developer preview . Version 1.19.0 adds VFIO passthrough of physical PCI devices, GPUs among them, also as a developer preview. Passthrough requires the PCI transport and a KVM host, and a VM cannot be snapshotted while a device is attached.\n\nFirecracker does no network filtering of its own. Operators must enforce egress rules on the host. Firecracker vs QEMU compares this design with a general-purpose hypervisor.\n\ngVisor calls itself an application kernel. Its core, the Sentry, is a from-scratch Go reimplementation of the Linux system call interface, memory management and filesystems, and it runs in user space. Every system call the sandboxed program makes goes to the Sentry instead of the host kernel.\n\ngVisor also confines the Sentry. Its security model says no system call passes straight through to the host. The Sentry may…"
+  },
+  {
+   "id": "news:e384b18bb4979847",
+   "type": "news",
+   "source": "BBC World",
+   "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-23T19:55:03Z",
+   "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:7d2d7bf04609dba5",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "published": "2026-12-23T19:27:01Z",
+   "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "story:51027707",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "published": "2026-12-23T19:26:21Z",
+   "summary": "",
+   "meta": {
+    "points": 408,
+    "comments": 170,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51027707"
+   }
+  },
+  {
+   "id": "news:c1acc2c1cde9f076",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "One of the most intricate planetary missions ever stung by its own complexity",
+   "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+   "published": "2026-12-23T19:00:10Z",
+   "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
    "id": "news:cd2da7871ea33dac",
    "type": "news",
    "source": "TechCrunch",
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
    "published": "2026-12-23T18:51:10Z",
-   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:1f55af2eef5a4094",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+   "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+   "published": "2026-12-23T18:47:35Z",
+   "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
    }
   },
   {
@@ -77,19 +497,6 @@
    }
   },
   {
-   "id": "news:0e116c5723d65f08",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-   "published": "2026-12-23T18:39:31Z",
-   "summary": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:a22e85875d454a88",
    "type": "news",
    "source": "Ars Technica",
@@ -101,21 +508,6 @@
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
    }
-  },
-  {
-   "id": "news:d14c4617f0d1cee6",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-   "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-   "published": "2026-12-23T18:27:32Z",
-   "summary": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": true
-   },
-   "content": "By Nils Adler , AFP and AP\n\nPublished On 23 Dec 2026 23 Dec 2026\n\nThe Mapocho River, which supplies water to approximately 500,000 people in greater Santiago, turned green over the weekend.\n\nThe cause was a series of toxic spills from Los Bronces, a copper mine run by London-based Anglo American.\n\nlist 1 of 4 Chile firefighters, forestry workers get long jail terms for fatal arson\n\nlist 2 of 4 US strike on alleged drug boat kills four people in Caribbean\n\nlist 3 of 4 Chile suspends Anglo American copper mine after toxic river spill\n\nlist 4 of 4 Copper mine in Chile still spilling contaminated water into river\n\nOn Tuesday, the State Defence Council, a state agency advising on public-interest and environmental cases, announced it had filed a criminal complaint against the mine’s two managers.\n\nSo what are the managers accused of, and could they go to prison?\n\nHere is what we know:\n\nWhat happened at the Chile copper mine?\n\nAt least three major spills have reached the San Francisco stream, which feeds the Mapocho.\n\nThe first was detected on November 25, when an electrical failure shut down pumps at the mine, about 65km (40 miles) from Santiago.\n\nTwo days later, the company began continuously discharging another solution. It did not tell authorities until November 29, The Associated Press reported, citing the government.\n\nAfter a new spill on Saturday, authorities ordered the mine to halt operations for 10 days. A health alert was also declared.\n\nThe spills forced eastern Santiago, home to about 500,000 people, to suspend its drinking water treatment plants.\n\nThe city switched to another river and groundwater.\n\nDeputy Health Minister Alejandra Pizarro said household water was safe.\n\nHowever, protests are growing , and on Monday, police used water cannon and tear gas on hundreds of protesters outside the Ministry of the Environment.\n\nWhat is the environmental impact?\n\nPotentially huge, though the full extent is not yet known.\n\n“We are certain that the pollutants have already entered the food chain, affecting plants, fish and birds that inhabit the entire riverbed all the way to the sea,” Freddy Faundez, an expert in sustainable innovation at the University of Santiago, said.\n\n“As for whether this level of exposure might cause health disorders or pose a life-threatening risk to this fauna, further studies are required,” he said.\n\nThe Mapocho stretches some 110km (68 miles), flowing through 16 municipalities of the Santiago Metropolitan Region. It supplies drinking water to about 500,000 people and irrigates some 30,000 hectares (74,000 acres) of farmland through an extensive network of canals.\n\n“Many foxes live here … it is a real shame that they have to drink this water,” said Santiago Fernandez, a 23-year-old student hiking with a friend along the riverbank.\n\n“We saw many birds, cows and even some condors. It is heartbreaking to see how much damage is being done.”\n\nWho are the two managers?\n\nFelipe Rau Parot serves as general manager of Los Bronces, and Kattherin Ferrada Fuentes is environmental manager.\n\nThe complaint also covers “any other individuals found to be responsible”.\n\nPressure has reached the top of the company, too. Prosecutors summoned Anglo American chief executive Duncan Wanblad to answer questions on Wednesday.\n\nWhat are they accused of hiding?\n\nChile’s State Defence Council has accused the executives of “environmental crimes” and the “malicious submission of incomplete information”.\n\nIt accuses the company of repeatedly discharging acidic solutions and water containing mining waste from November 25 until Saturday.\n\nThe full extent of the damage remains unknown, partly because the company was slow to report that its safety systems had failed.\n\n“There is already evidence that information regarding the discharges was submitted late”, Pilar Moraga, a lawyer and professor at the University of Chile, said.\n\nThe state’s allegations have not yet been tested in court.\n\nWhat does Anglo American say?\n\nIt blames the…"
   },
   {
    "id": "news:f5c85fb931b06532",
@@ -131,6 +523,23 @@
    }
   },
   {
+   "id": "story:51026488",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "What happened to SkyMall's IP addresses?",
+   "url": "https://quin.fyi/posts/skymall.html",
+   "published": "2026-12-23T17:58:39Z",
+   "summary": "",
+   "meta": {
+    "points": 128,
+    "comments": 40,
+    "domain": "quin.fyi",
+    "hn": "https://news.ycombinator.com/item?id=51026488",
+    "truncated": true
+   },
+   "content": "I went looking for Enron's IP addresses and got sidetracked by the folks who put the catalogs in the seat pockets on airplanes. I'd given about as much thought to SkyMall having IP addresses as I suspect most of you have, but now that I knew they had 2,048 of them I wanted to know what the hell they'd done with them.\n\nI should probably explain what I was doing looking up Enron's IP addresses in the first place.\n\nWhat happened to Enron's IP addresses?\n\nI wrote a little command line utility called ipstory that downloads the transfer logs from all five regional Internet registries and sticks them in a SQLite database. You can give it an IP address and it'll tell you who's transferred it to whom, or you can give it the name of an organization and it'll tell you about all the transfers it can find involving that organization.\n\nOne of the things I learned in the process of doing this is that Costco transferred 65,536 IP addresses to Costco. I figured it'd be more interesting to look up some companies that hadn't been around for a while, so, among other things, I ran ipstory org Enron .\n\nOn October 9, 2018, Enron Gas Services transferred 192.189.205.0/24 to Oak Point Partners. That's 256 IP addresses, from 192.189.205.0 through 192.189.205.255 , and the original registration dates back to July 30, 1992. I couldn't think of a good reason for Oak Point Partners to want a block of Enron's IP addresses in 2018, so I ran ipstory history 192.189.205.0/24 --live . The --live tells it to go ask the registry who the addresses are registered to now.\n\nOak Point had them for all of 51 days before transferring them to an organization called 22-3791112 . That's still who they're registered to. The network is called FG-235 , and ARIN's full record has an address in Little Ferry, New Jersey, and a contact email at thefidelisgroup.net . Two digits, a hyphen, and seven more digits is also what a US employer ID number looks like, so my best guess is that somebody at the Fidelis Group put their tax ID in the box for the company name.\n\nThat still didn't tell me what Oak Point wanted with them, so I ran ipstory transfers --to \"Oak Point Partners\" --limit 0 to see what else they'd gotten. There were 124 transfers. Some of the names I recognized were Borders, Montgomery Ward, The Musicland Group, Hills Department Stores, Krause's Sofa Factory, and SkyMall. Oak Point buys whatever's left over when a company goes bankrupt.\n\nHere's part of the output of ipstory history 204.48.8.0/21 --live .\n\n1. 2021-05-11: 204.48.8.0/21, 2,048 addresses From: SKYMALL, LLC (US) To: Oak Point Partners (US) 2. 2021-06-28: 204.48.8.0/21, 2,048 addresses From: Oak Point Partners (US) To: SpaceX Services, Inc. (US)\n\nSpaceX has a fair number of uses for IP addresses, so I went down to the end of the output to see what they'd called the network.\n\nRange: 204.48.8.0 to 204.48.15.255 Registrant: SpaceX Services, Inc. Network name: SPACEX-STARLINK-IPV4\n\nSkyMall filed for bankruptcy in 2015, and Oak Point bought the leftovers in January 2018, but the transfer didn't show up in the log until May 2021. 48 days after that, all 2,048 of SkyMall's IP addresses went to Starlink. I'd love to know if anybody's ever used the Wi-Fi on an airplane to order something off the Internet from an IP address that used to belong to SkyMall.\n\nWhat about the airlines?\n\nSince I was already on the subject of airplanes, I went through and looked up a bunch of airlines. US Airways transferred 65,536 IP addresses and an autonomous system number to American Airlines, Virgin America transferred 512 addresses and an autonomous system number to Alaska Airlines, and Pan American transferred 65,536 addresses and an autonomous system number to the University of Texas Rio Grande Valley.\n\nMatched 1 published name by words. They may be unrelated companies: The University of Texas - Pan American\n\nI wrote that warning. I also put it above the list of transfers, presumably so I'd read it before I got to the list of…"
+  },
+  {
    "id": "news:c24083719180064d",
    "type": "news",
    "source": "Ars Technica",
@@ -144,17 +553,21 @@
    }
   },
   {
-   "id": "news:dfaf70cbbce7c6e2",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Argentina approves tax breaks to attract AI data centre investment",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-   "published": "2026-12-23T17:36:55Z",
-   "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+   "id": "story:51026332",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "published": "2026-12-23T17:46:50Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "points": 339,
+    "comments": 163,
+    "domain": "adriankrebs.ch",
+    "hn": "https://news.ycombinator.com/item?id=51026332",
+    "truncated": false
+   },
+   "content": "I pulled the comments from the Hacker News API and classified them with Jev . I also labeled about 100 by hand, and Jev agreed with me on 92%.\n\nLab scores are about the company, e.g. how it behaves, what it charges, who runs it. Model scores are about how positively people talk about the model. People can love Claude and be angry at Anthropic, so we can’t really compare the two.\n\nLab scores use a random sample of up to 1,500 comments a month per lab (400 before 2025), or 700 a week in the weekly view. Most mentions are neutral, and they count too. Months or weeks with fewer than 200 comments are averaged with earlier ones.\n\n“Google” and “Meta” alone don’t count as mentions, because people bring them up for all kinds of reasons. The comment has to name something like Gemini or Llama, or mention Meta together with AI.\n\nModel scores cover the first 45 days after release. Models with too few ratings are left out.\n\nThe after-launch chart shows each lab’s latest models that have been out for at least a month. It uses up to 400 comments per model for every 15 days, and longer stretches when a model gets few ratings.\n\nDiscussion volume is mentions per 1,000 stories and comments.\n\nIn the lab charts, a dashed line end marks the current, unfinished month."
   },
   {
    "id": "news:1ba3804944262ff8",
@@ -189,7 +602,7 @@
    "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
    "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
    "published": "2026-12-23T17:19:49Z",
-   "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
+   "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -219,26 +632,13 @@
    "published": "2026-12-23T17:13:48Z",
    "summary": "",
    "meta": {
-    "points": 348,
-    "comments": 72,
+    "points": 928,
+    "comments": 129,
     "domain": "eieio.games",
     "hn": "https://news.ycombinator.com/item?id=51025885",
     "truncated": false
    },
    "content": "_____ _ _ ______ _ _ __ ________ _______ _____ _____ / ____| | | | ____| | | |\\ \\ / / ____|__ __|_ _/ ____| /\\ | (___ | |__| | |__ | | | | \\ \\ / /| |__ | | | || | / \\ \\___ \\| __ | __| | | | | \\ \\/ / | __| | | | || | / /\\ \\ ____) | | | | |____| |____| |___\\ / | |____ | | _| || |____ / ____ \\ |_____/|_| |_|______|______|______\\/ |______| |_| |_____\\_____/_/ \\_\\\n\nThe Shellvetica Font Operating System\n\nShellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping.\n\nUnix users will feel at home with Shellvetica. It is appropriate for basic data processing ( cut , grep , etc.) and text editing (using ed , the standard Unix text editor). It respects Unix conventions for file and directory permissions.\n\nShellvetica is distributed entirely via a font file; there is no JavaScript on this page.\n\nHere is a video of Shellvetica running in Apple's \"Pages\" app.\n\nFor a full list of available commands, run help .\n\nType $ followed by a command to run the command.\n\nType \\ (space and then backslash) for enter.\n\nUsing enter directly does not work. Do not press enter.\n\nLimits imposed by your text editor may cause very long Shellvetica sessions (> 20 lines) to run out of memory. If this happens, you may try deleting some commands.\n\nShellvetica in the Browser\n\nSome modern browsers can run Shellvetica. Apple's new \"Safari\" browser may struggle with this demo.\n\nYou may download Shellvetica and the Shellvetica License using these links (click a link to start the download). Shellvetica uses glyphs from Wei Huang's Fragment Mono.\n\nOnce you have downloaded Shellvetica, you should install it (installation instructions depend on your operating system). Then open a text editor and select the Shellvetica font.\n\n[Download Shellvetica] [License]\n\nSome features of Shellvetica may not work on non-Unix host operating systems like Microsoft Windows.\n\nYou may report other bugs with Shellvetica to eieiogames@gmail.com, but the team does not guarantee a response."
-  },
-  {
-   "id": "news:1273b4bd6b31d294",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Is NATO still fit for purpose? Military chief on a changing threat",
-   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-   "published": "2026-12-23T17:00:00Z",
-   "summary": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "news:77f2236660bf8db8",
@@ -332,32 +732,6 @@
    }
   },
   {
-   "id": "news:758c9f80a824e723",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "People in Lebanon adapt to protests and road closures",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-   "published": "2026-12-23T16:38:11Z",
-   "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:944686bef028336c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-   "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-   "published": "2026-12-23T16:34:23Z",
-   "summary": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51025260",
    "type": "story",
    "source": "Hacker News",
@@ -366,41 +740,13 @@
    "published": "2026-12-23T16:29:20Z",
    "summary": "",
    "meta": {
-    "points": 153,
-    "comments": 67,
+    "points": 296,
+    "comments": 121,
     "domain": "vectorware.com",
     "hn": "https://news.ycombinator.com/item?id=51025260",
     "truncated": true
    },
    "content": "At VectorWare , we are building the first GPU-native software company . For the past year we have been building the infrastructure that makes this possible. We are excited to start sharing more of that work and the results we are seeing.\n\nFast code on the CPU\n\nThe advice for making a program fast on a modern CPU is well known:\n\nUse as many threads as possible. A modern CPU has dozens of cores. A program with fewer threads than cores leaves the rest idle. Fast programs split their work into enough independent pieces to keep every core busy.\n\nUse as much SIMD as possible. Each core also has vector units that can add, multiply, or compare several values with a single instruction. Code that works on one value at a time uses only a fraction of each vector unit.\n\nMinimize contention between threads. Threads that share a lock or a piece of data have to take turns with it. The more time they spend waiting on each other, the less the extra cores help.\n\nKeep data close. A thread waiting on main memory is not doing any work. Fast code gives each thread its own data to work on and keeps that data in cache while the thread needs it.\n\nRust's ecosystem in particular makes this advice easier to follow. With Rayon , spreading a loop across every core is often a one-word change from iter() to par_iter() . Portable SIMD and crates such as wide and pulp provide vector types that behave like ordinary numbers and compile to each CPU's SIMD instructions. APIs like std::thread::scope let threads borrow data without copying it and crates like Crossbeam provide lock-free data structures that keep threads from waiting on each other.\n\nMost importantly, Rust catches data races at compile time. Rust programmers can add threads without fear of the subtle bugs that make concurrency so hard to get right in other languages. As a result, a large amount of Rust code already follows best performance practices.\n\nFast code on the GPU\n\nFast GPU code has traditionally looked very different. A GPU program consists of one or more kernels that the CPU launches across thousands of GPU threads. To make a kernel fast, the programmer manages on-chip shared memory by hand, arranges for neighboring threads to read neighboring memory, and tunes the kernel for each GPU generation. Kernels are usually written in CUDA , Triton , or a similar language and kept separate from the CPU code that launches them.\n\nAs a result, making code fast on the CPU does little to make it fast on the GPU. A library tuned for the CPU is usually rewritten from scratch for the GPU.\n\nOur work changes that. We have brought Rust's standard library , async / await , threads , and SIMD to the GPU. Each std::thread runs on a warp and each SIMD lane maps to one of the warp's lanes. This mapping gives each piece of advice for the CPU a GPU equivalent:\n\nUse as many threads as possible. Because VectorWare maps each Rust thread to a warp, more threads keep more of the GPU's warps busy. Additionally, a GPU can run far more warps (and thus Rust threads) at once than a CPU.\n\nUse as much SIMD as possible. Because VectorWare maps each SIMD lane to one of a warp's 32 lanes, SIMD code keeps every lane of each warp busy. A Rust thread that does not use SIMD leaves most of its warp unused.\n\nMinimize contention between threads. Contention makes Rust threads wait on the GPU just as it does on the CPU. A waiting thread ties up a GPU warp without doing any work.\n\nKeep data close. Data kept in registers and cache is as valuable on a GPU as it is on a CPU, if not more so.\n\nWith VectorWare, making code fast on the CPU also helps make it fast on the GPU.\n\nWe have previously shown that Rust code for the CPU runs on the GPU without changes. Because so much Rust code already follows best performance practices, much of it also runs fast on the GPU without changes.\n\nFor example, the following Mandelbrot program splits the image's rows between as many threads as std::thread::available_parallelism reports and computes 32 pixels at once…"
-  },
-  {
-   "id": "story:51025030",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Anthropic doesn't need you forever",
-   "url": "https://news.ycombinator.com/item?id=51025030",
-   "published": "2026-12-23T16:13:27Z",
-   "summary": "",
-   "meta": {
-    "points": 149,
-    "comments": 163,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51025030"
-   }
-  },
-  {
-   "id": "news:f39ed7ad501fb93e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-   "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-   "published": "2026-12-23T16:12:58Z",
-   "summary": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "news:57dfb3160acb1eca",
@@ -455,34 +801,6 @@
    }
   },
   {
-   "id": "news:dc59c0b3beaeb62b",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-   "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-   "published": "2026-12-23T15:52:23Z",
-   "summary": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "Published On 23 Dec 2026 23 Dec 2026\n\nKenya’s Ministry of Health has declared the country Ebola-free after 42 days without reporting a new case.\n\n“Kenya celebrates the successful containment of the Ebola outbreak after 42 days of vigilance, reflecting our collective commitment to protecting lives,” the Health Ministry announced on Wednesday.\n\nlist 1 of 3 DR Congo Ebola cases top 13,000 as insecurity plagues affected areas\n\nlist 2 of 3 WHO chief urges end to conflict complicating Congo’s bid to beat Ebola\n\nlist 3 of 3 WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC\n\nThe country confirmed its first-ever Ebola case on October 6 after an infected Kenyan national returned from the Democratic Republic of the Congo (DRC) ⁠⁠via Uganda, exposing lapses in border screening systems.\n\nKenya saw nine cases, including two deaths, that were linked to the first patient, the Health Ministry said.\n\nThe country’s outbreak was part of a continuing epidemic centred on ‌‌the DRC that is the ‌‌second-largest on record globally.\n\nSince the outbreak was officially announced in May, 13,759 cases have been confirmed in the DRC, and 6,917 people have died from the Bundibugyo strain.\n\nKenya’s Health Ministry urged the public to remain vigilant.\n\nHealth Secretary Aden Duale said Kenya would maintain heightened surveillance at its borders for another three months at least.\n\n“Ending this Ebola outbreak does not mean the threat is over,” he said on X.\n\n“The outbreak in the DRC continues to evolve, and new cases could still be imported into our country. We will therefore maintain enhanced surveillance for a further 90 days across all our Points of Entry, health facilities and communities.”\n\nThe World Health Organization’s (WHO) Kenya representative, Dr Neema Rusibamayila Kimambo, praised the work of the government and local health teams.\n\n“As Kenya is a travel hub for the region, this milestone matters for health security far beyond its borders,” Kimambo said. “But Ebola is still active in the region, so we must stay alert.”\n\nWHO warned that the Ebola outbreak is set to worsen in the DRC amid ongoing clashes.\n\nUganda and Nigeria have also reported cases of Bundibugyo Ebola this ‌‌year.\n\nNeighbouring Uganda recorded 20 cases, almost all involving people who had travelled from the DRC. Two people died in Uganda before the country was declared Ebola-free in August.\n\nNigeria was ‌‌ declared free of ⁠⁠the virus this month."
-  },
-  {
-   "id": "news:84f3eff62360e3ca",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran’s strategy for a wider war and building economic resilience",
-   "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-   "published": "2026-12-23T15:43:05Z",
-   "summary": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:0b6385d335751c56",
    "type": "news",
    "source": "Guardian World",
@@ -493,19 +811,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:fed681bfd20586b4",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-   "url": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-   "published": "2026-12-23T15:35:54Z",
-   "summary": "England forward's house on London's outskirts burgled while playing game against Aston Villa in Premier League.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -535,23 +840,10 @@
    }
   },
   {
-   "id": "news:391ac384ee703a43",
-   "type": "news",
-   "source": "BBC World",
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T15:26:37Z",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:81b36459bac153bc",
    "type": "news",
    "source": "The Verge",
-   "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today",
+   "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
    "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
    "published": "2026-12-23T15:15:42Z",
    "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20…",
@@ -613,32 +905,6 @@
    }
   },
   {
-   "id": "news:42cf06b5c4d9aff6",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "published": "2026-12-23T14:57:51Z",
-   "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of a an unusually…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:7eec5c1431dd1f0b",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Slate starts truck production, says deliveries will start in 2026",
-   "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-   "published": "2026-12-23T14:41:35Z",
-   "summary": "Now it’s time to see how many of those preorders turn into real orders.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:86f6fc738b061807",
    "type": "news",
    "source": "Guardian Tech",
@@ -677,7 +943,7 @@
     "domain": "theverge.com",
     "truncated": false
    },
-   "content": "Friend’s AI pendant is now $999 per month\n\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\n\nDec 23, 2026, 2:03 PM UTC\n\nis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant — is setting a new bar for expensive devices. Friend has now been redesigned as a “much more premium experience,” according to founder Avi Schiffmann , with the software and pendant hardware package now costing users $999 per month. Don’t worry though — existing pendant owners get the first three months for free!\n\nThat’s a whopping $750 jump from its previous price of $249 , and it’s worth noting that the pendant originally cost $129 (or $99 for preorders) when it first launched two years ago. The standalone service to talk with Friend’s chatbot via a web portal, without the pendant hardware, has also increased if you go beyond the 50 free monthly messages, jumping from $9.99 to $199 per month.\n\nSo what does that bonkers price hike get you? The Friend service can now browse the internet and make purchases for you, proactively text you first, and overall has “greater intelligence and emotion than before,” according to Schiffmann. The pendant hardware also has some improvements, including 40 hours of battery life, better speaker recognition and onboarding, and five colored accessories, alongside free replacements and upgrades where required.\n\nIs that worth $11,988 per year? That’s for you to decide, but Schiffmann says the inference requirements to make the pendant “actually work properly” are costing the company around $500 to $900 per month for each active user.\n\n“I am confident this is now the most advanced ‘AI wearable’ on the market,” Schiffmann said on X. “I expect inference costs to go down overtime, but I think if someone really wants friend in their life, this is the cost today”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nGoogle admits AI search is making ‘far fewer people’ visit websites\n\nCheap stuff that doesn’t suck, take 4\n\nThe Arc browser is dead. It’s also everywhere\n\nMathematicians challenge OpenAI to show its receipts\n\nClaude is refusing to do a ton of math now\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nClaude is refusing to do a ton of math now\n\nMeta is glasslighting me on smart glasses privacy\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nThis $99 phone has a vibe-codable OS\n\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\nMathematicians challenge OpenAI to show its receipts\n\nClaude is refusing to do a ton of math now\n\nRobert Hart 3:13 PM UTC\n\nMeta is glasslighting me on smart glasses privacy\n\nVictoria Song 12:30 PM UTC\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nBenjamin Riley 12:00 PM UTC\n\nThis $99 phone has a vibe-codable OS\n\nJess Weatherbed 10:39 AM UTC\n\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\nStevie Bonifield Dec 22\n\nMathematicians challenge OpenAI to show its receipts\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nI tested five of the latest MacBook Neo competitors — they’re surprisingly good\n\nMeta is glasslighting me on smart glasses privacy\n\nWerwulf is Robert Eggers’ nastiest nightmare yet\n\nClaude is refusing to do a ton of math now"
+   "content": "Friend’s AI pendant is now $999 per month\n\nFor $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿\n\nDec 23, 2026, 2:03 PM UTC\n\nis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant — is setting a new bar for expensive devices. Friend has now been redesigned as a “much more premium experience,” according to founder Avi Schiffmann , with the software and pendant hardware package now costing users $999 per month. Don’t worry though — existing pendant owners get the first three months for free!\n\nThat’s a whopping $750 jump from its previous price of $249 , and it’s worth noting that the pendant originally cost $129 (or $99 for preorders) when it first launched two years ago. The standalone service to talk with Friend’s chatbot via a web portal, without the pendant hardware, has also increased if you go beyond the 50 free monthly messages, jumping from $9.99 to $199 per month.\n\nSo what does that bonkers price hike get you? The Friend service can now browse the internet and make purchases for you, proactively text you first, and overall has “greater intelligence and emotion than before,” according to Schiffmann. The pendant hardware also has some improvements, including 40 hours of battery life, better speaker recognition and onboarding, and five colored accessories, alongside free replacements and upgrades where required.\n\nIs that worth $11,988 per year? That’s for you to decide, but Schiffmann says the inference requirements to make the pendant “actually work properly” are costing the company around $500 to $900 per month for each active user.\n\n“I am confident this is now the most advanced ‘AI wearable’ on the market,” Schiffmann said on X. “I expect inference costs to go down overtime, but I think if someone really wants friend in their life, this is the cost today”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nClaude is refusing to do a ton of math now\n\nGoogle admits AI search is making ‘far fewer people’ visit websites\n\nNo human in the loop\n\nMathematicians challenge OpenAI to show its receipts\n\nFriend’s AI pendant is now $999 per month\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nMeta is glasslighting me on smart glasses privacy\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nThis $99 phone has a vibe-codable OS\n\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nMeta is glasslighting me on smart glasses privacy\n\nVictoria Song Dec 23\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nBenjamin Riley Dec 23\n\nThis $99 phone has a vibe-codable OS\n\nJess Weatherbed Dec 23\n\nGrammarly settles lawsuit from authors over its AI ‘expert review’ feature\n\nStevie Bonifield Dec 22\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nClaude is refusing to do a ton of math now\n\nWerwulf is Robert Eggers’ nastiest nightmare yet\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nMeta is glasslighting me on smart glasses privacy"
   },
   {
    "id": "story:51022963",
@@ -688,8 +954,8 @@
    "published": "2026-12-23T13:43:24Z",
    "summary": "",
    "meta": {
-    "points": 242,
-    "comments": 59,
+    "points": 297,
+    "comments": 89,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=51022963",
     "truncated": true
@@ -710,53 +976,6 @@
    }
   },
   {
-   "id": "news:1782f8efef19e71a",
-   "type": "news",
-   "source": "The Verge",
-   "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-   "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-   "published": "2026-12-23T13:30:00Z",
-   "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "story:51022703",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "published": "2026-12-23T13:19:20Z",
-   "summary": "",
-   "meta": {
-    "points": 521,
-    "comments": 155,
-    "domain": "notebookcheck.net",
-    "hn": "https://news.ycombinator.com/item?id=51022703",
-    "truncated": true
-   },
-   "content": "Anthropic is walking back one of its biggest API promises, leaving developers unable to count on valid JSON with Claude 5.6 . The company quietly updated its Structured Outputs documentation to warn that on models later than Claude 5.5, output might never match your schema. Because the cutoff follows version numbers rather than release dates, Claude 5.5, Fable 5.2 , and Mythos Preview remain unaffected, and schema requests will not hit newer models unless developers explicitly route them there.\n\nHow those failures show up in real apps makes the rollback even harder to handle. When Claude 5.6 fails to follow a schema, the direct API still reports the request as successful and tucks a \"schema_enforcement_failed\" flag inside the reply. Apps can end up with empty responses, half-written JSON, or missing tool calls that also wipe out any follow-up actions queued behind them. Anthropic's official SDKs will not automatically retry or clearly surface what went wrong, forcing developers to inspect every output manually. Behavior even splits across platforms, with Amazon Bedrock rejecting bad calls outright while apps running Claude through OpenAI-compatible setups are wrongly told the response just hit a length limit.\n\nThen comes the billing catch. Anthropic explicitly states that customers are charged for failed schema responses, even when those broken outputs show up inside batch jobs that the platform still labels as \"succeeded.\" The billing surprises go even deeper because you can end up paying for text Claude generates behind the scenes before starting its JSON or tool call, even though the API never sends that text back to you. As those invisible tokens also count toward your response limit, Anthropic now suggests roughly doubling your max_tokens budget just to keep outputs from getting cut short.\n\nEven when Claude 5.6 does return valid JSON, developers still have a fresh batch of quirks to deal with. Anthropic warns that newer models can invent details to fill missing fields, ignore optional data that was clearly provided, or stop lists after just one item. Stricter rules also reject older formatting setups that used to work fine, while sending too many different schemas can burn through an organization's share of compile time and trigger rate limits or overload errors before Claude even runs. The worst part is that once that limit hits, even previously compiled schemas can get blocked. Streaming takes a hit too, showing up in chunkier bursts with pauses that can last up to 30 seconds, while pairing structured outputs with built-in web search wipes out citations completely.\n\nAnthropic did not leave developers completely empty-handed, though. Later models remove several of Claude 5.5's older complexity restrictions , bump the strict tool cap from 20 to 256 per request, and follow fixed preset values more faithfully than before. Teams also get some breathing room because Anthropic will not silently reroute schema-based requests to newer releases via aliases or default fallbacks unless developers explicitly opt in. Still, anyone moving to Claude 5.6 will have to trade guaranteed formatting for manual error checks and higher token headroom.\n\nClaude Platform Docs\n\nLenovo releases compact 8.8-inch tablet with 3K 165 Hz display, 5G and 12 GB RAM\n\nNew Casio G-Shock watch with MIP display leaks again\n\nAdd as a preferred source on Google\n\nstatic version load dynamic\n\nComment on this article\n\nYuval Goel - Tech Writer - 38 articles published on Notebookcheck since 2026\n\nI have always been curious about technology and the way it works, which naturally led me from studying Computer Science into writing about it. For the past four years, I have been writing about technology on my personal Telegram channel, covering everything from smartphones and gadgets to software, Linux, privacy, and emerging technologies. I enjoy exploring new technologies, understanding what makes them interesting, and sharing what I find with others. I try to approach…"
-  },
-  {
-   "id": "story:51022690",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Undocumented Hacker News Features",
-   "url": "https://github.com/minimaxir/hacker-news-undocumented",
-   "published": "2026-12-23T13:18:34Z",
-   "summary": "",
-   "meta": {
-    "points": 416,
-    "comments": 130,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51022690",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nA List of Hacker News's Undocumented Features and Behaviors\n\nHacker News , a simple link aggregator owned and operated by Silicon Valley startup incubator Y Combinator , has had many positive effects on SV startups and engineers as a whole. On Hacker News, users receive Karma whenever another user upvotes a submission or comment they made, which incentivizes positive contributions to the community.\n\nHowever, in maintaining its simplicity, many new features and behaviors added over the years on Hacker News are not fully documented other than the occasional comments from staff. This list details some of the hidden norms about Hacker News not otherwise covered in the Guidelines and the FAQ , along with a few bonus features outside of typical HN usage. If there is anything missing/incorrect from this list, feel free to file a GitHub issue/PR.\n\nThis list has no affiliation with Hacker News, Y Combinator, or any YC-backed company.\n\nA List of Hacker News's Undocumented Features and Behaviors\n\nUndocumented Features\n\nView Most Recent Thread Comments First\n\nAnti-Voting Manipulation\n\nEdit/Delete Time Limits\n\nImplicit Downranking of Politics\n\nImplicit Downranking of Topics Around Diversity and Inclusion\n\nImplicit Downranking of Posts Without URLs\n\nPerceived Favoritism Toward YC Companies\n\nDownranking of Tutorials\n\nHacker News on BigQuery\n\nPublic URLS with user-generated content\n\nFilter Out Posts Below X Points\n\nUndocumented Features\n\nHacker News has two full time moderators: Dan Gackle ( dang ) and Tom Howard ( tomhow ), and formerly Scott Bell ( sctb ). Their comment replies ( dang , tomhow , sctb ) provide a pseudo-log of Hacker News moderation.\n\nDan and Tom are very responsive when contacted at hn@ycombinator.com . It is the best option for resolving any issues on Hacker News.\n\nAll comments start with a score of 1 point (but in order to prevent bandwagoning, the comment score is not visible to users other than the author). After users reach 501 Karma , they gain the ability to downvote another comment. Downvoted comments (i.e. with a score < 1) reduce their placement on the comment thread and will appear desaturated to other users deemphasize them. There is no upper limit on the score of a comment, but the minimum score is -4 points. Additional downvotes after that still subtract points from the user's Karma, but the comment won't go below -4. You cannot downvote comments which are direct replies to your own comment, and you cannot downvote 24 hours after the original comment was made.\n\nComplaining about being downvoted is discouraged and usually results in even more downvotes.\n\nIf the comment desaturation makes Hacker News difficult to read, you can click on the comment's timestamp to go to its page where the comment will no longer be faded, or you can install the CSS extension discussed here .\n\nView Most Recent Thread Comments First\n\nIf you are following the conversation on a thread it can be useful to see the most recently added comments first. You can do this using the undocumented /latest?id= endpoint. For example, for the thread /item?id=42009039 you can see comments in reverse chronological order at /latest?id=42009039 . This works for whole threads and also for nested replies to a sub-thread, using that comment's ID.\n\nIf a user has 31 Karma , they can flag submissions. Although submissions cannot be downvoted, flags act as a \"super\" downvote and enough flags will strongly reduce the rank of the submission, or kill it entirely (flagging is supposed to be used for submissions which break the site guidelines, but that isn't always the case in practice). A submission that's flagged to death will have a [flagged] tag. Comments behave similarly.\n\nA [dead] submission (that does not also show [flagged] ) is killed by a moderator or by the software. They will only be shown to users who have showdead enabled in their profile. A submission can simultaneously be [flagged] and [dead]…"
-  },
-  {
    "id": "news:04267a1b341b1b07",
    "type": "news",
    "source": "MIT Tech Review",
@@ -767,19 +986,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:6385000ee6653261",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The year wearables got creepy",
-   "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-   "published": "2026-12-23T13:00:00Z",
-   "summary": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -809,23 +1015,6 @@
    }
   },
   {
-   "id": "story:51022222",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Companies Race to Make Their Cochlear Implants Invisible",
-   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-   "published": "2026-12-23T12:36:47Z",
-   "summary": "",
-   "meta": {
-    "points": 83,
-    "comments": 51,
-    "domain": "spectrum.ieee.org",
-    "hn": "https://news.ycombinator.com/item?id=51022222",
-    "truncated": true
-   },
-   "content": "Biomedical Magazine Feature\n\nCompanies Race to Make Their Cochlear Implants Invisible\n\nThree fully implantable systems will reach key milestones in 2027\n\nDerek Barlow’s desire to hear his young daughter motivated him to get Envoy Medical’s experimental cochlear implant in January 2026.\n\nWhen Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.”\n\nCochlear implants have transformed the lives of hundreds of thousands of people with hearing loss . Microphones worn behind the ear capture sound, which processors convert into signals sent to electrodes inside the cochlea —a spiral-shaped structure in the inner ear. The electrodes bypass damaged sensory cells in the cochlea and directly stimulate the auditory nerve. But the external hardware is easily lost or damaged and makes the user’s hearing loss visible, which is a barrier for some people.\n\nFor years, Barlow got by as best he could, struggling through conversations and avoiding noisy restaurants. But when a doctor told him a year ago that even the most powerful hearing aids could no longer help, his perspective changed. “We have a little daughter, and I knew that I had to do something,” he says. “I’ve got to be able to hear her crying and talking.”\n\nWhile researching cochlear implants, he came across Envoy Medical , a Minnesota-based company that had started clinical trials of a fully implantable version. Barlow contacted the company and received an experimental implant in January 2026. “It’s a miracle,” he says of the device that changed his life.\n\nAfter decades of development, fully implanted devices are on the cusp of going mainstream. Envoy plans to apply for U.S. Food and Drug Administration approval for its device this year. This past September, the Austrian firm Med-El launched the world’s first commercially available system in Europe, and the company is now in discussions with the FDA about entering the U.S. market. And Australia’s Cochlear is scheduled to complete the main phase of two trials with its fully implanted device in 2027.\n\nBut trying to shift all the key components under the skin comes with a raft of challenges. And the three companies are making very different bets on how to pull off the best solution.\n\nHow Fully Implanted Cochlear Implants Work\n\nBuilding on pioneering research in the 1950s and 1960s, the first modern cochlear implants hit the market in the 1980s. They paired an electrode array threaded into the cochlea with a receiver beneath the skin, while an external unit worn behind the ear housed the microphone, sound processor, and battery.\n\nThat basic architecture has barely changed since. Ingeborg Hochmair , a cochlear-implant pioneer and now CEO of Med-El, says the ambition to move the external hardware inside the body was there from the start. But “it seemed impossible at the time,” she told reporters at the September launch of Med-El’s fully implantable device.\n\nThe engineering challenges included extending battery life, shrinking processors and reducing their power consumption, and, most crucially, capturing clear sound with a microphone beneath the skin. By the late 1990s, though, technological advances were bringing the idea within reach. Cochlear, the market leader, with more than half of global sales, began developing its first fully implanted device at this time. One key breakthrough was creating a sound processor capable of doing advanced signal processing on just hundreds of microwatts, says Jan Janssen , Cochlear’s chief technology officer.\n\nTHREE PATHS TO HEARING\n\nA conventional cochlear implant uses an external microphone and processor [left]. Fully implanted designs use either a microphone placed beneath the skin [center]or a sensor that detects vibrations in a middle-ear bone [right]. All three convert sound in to electrical signals delivered by electrodes in the cochlea, bypassing damaged…"
-  },
-  {
    "id": "news:9db8da8ad3c73f31",
    "type": "news",
    "source": "BBC World",
@@ -839,36 +1028,6 @@
    }
   },
   {
-   "id": "story:51022194",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The UK Web Archive: continuing our work behind the scenes",
-   "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-   "published": "2026-12-23T12:33:51Z",
-   "summary": "",
-   "meta": {
-    "points": 91,
-    "comments": 8,
-    "domain": "bl.uk",
-    "hn": "https://news.ycombinator.com/item?id=51022194",
-    "truncated": true
-   },
-   "content": "The UK Web Archive: continuing our work behind the scenes\n\nDespite recent challenges, the UK Web Archive team remains dedicated to safeguarding the nation’s online heritage. We are hoping to restore the UK Web Archive towards the middle of 2026.\n\nBlog series UK Web Archive\n\nAuthor Nicola Bingham, Lead Curator, UK Web Archive\n\nThe UK Web Archive (UKWA) has been archiving the nation’s online life for two decades. Since our establishment in 2004, we’ve captured a rich and varied record of the UK on the web. From documenting general elections, Brexit, and the COVID-19 pandemic, to preserving everyday websites that reflect our culture and communities, the UKWA provides a unique snapshot of our digital heritage.\n\nAlthough the UKWA website remains offline following the cyber-attack in October 2023, the behind-the-scenes work has never stopped. Our team is continuing to curate and safeguard new material every day and will make our collections accessible to the public once again this year.\n\nCollecting the UK Web in 2025\n\nWhile recovery and upgrades to our systems continue, UKWA curators are actively collecting fresh web content. Using crawlers hosted on Amazon Web Services (AWS), we are securely archiving new websites in the cloud.\n\nWe’re also embracing new tools. Last year, we trialled Browsertrix , a powerful service developed by Web Recorder. Browsertrix helps us capture complex and dynamic websites—such as interactive pages and social media posts—that were previously very difficult to archive. This innovation allows us to preserve an even more diverse and representative record of life in the UK.\n\nEven as we work on recovery, 2025 was an exciting year for new collections:\n\nWomen’s Rugby World Cup 2025 (22 August – 27 September): We partnered with the England 2025 Local Organising Committee and UK Sport to preserve the digital legacy of the tournament. To raise awareness of web archiving, special Rugby World Cup postcards were distributed at match venues and libraries nationwide.\n\nVE / VJ Day 80 : Marking 80 years since the end of the Second World War, this collection documented how the UK is commemorating the anniversary—ranging from national ceremonies to local community events.\n\nRailway 200 : Celebrating 200 years since the opening of the Stockton & Darlington Railway, this collection recorded websites that capture the UK’s railway history and events taking place in 2025.\n\nDatasheets for Datasets\n\nThe Datasheets for Datasets project aims to improve description and documentation so that researchers can understand what’s in a dataset derived from web archives — including provenance, how the dataset was constructed, its structure, known biases, and use cases — much in the way a datasheet does for machine‑learning data.\n\nThe project brings structured, transparent documentation practices to web archive datasets to help researchers use datasets of the curated metadata created in the web archiving process.\n\nThe Datasheets for Web Archives Toolkit explains how datasheets are created and provides examples for web archive datasets.\n\nData sheets for specific collections , like the UK General Election 2010, are available for download within the British Library repository.\n\nAfter two decades of preserving the UK web, we’re proud of how far the Archive has come. We are hoping to restore the UK Web Archive towards the middle of this year and, in the meantime, we’ll be marking our 21st with a special celebration. Despite recent challenges, the UK Web Archive team remains dedicated to safeguarding the nation’s online heritage for future generations. We’re excited to continue expanding our collections and to relaunch public access soon.\n\nThank you for your ongoing support—and if you come across a website you think should be saved, don’t hesitate to get in touch at web-archivist@bl.uk .\n\nUK Web Archive series\n\nThis blog post is part of the UK Web Archive series. The UK Web Archive was established in 2004 to collect, make accessible and preserve web…"
-  },
-  {
-   "id": "news:6ec7e19a83115e14",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "published": "2026-12-23T12:30:00Z",
-   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:814476ddf10b918c",
    "type": "news",
    "source": "NPR News",
@@ -879,32 +1038,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:8dda392ff7c5563b",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-   "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-   "published": "2026-12-23T12:00:55Z",
-   "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:8d602c0e571c9dc5",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Ars Technica's top video games of 2026",
-   "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-   "published": "2026-12-23T12:00:48Z",
-   "summary": "Wait, were there games released this year that weren't GTA VI ?",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
    }
   },
   {
@@ -973,19 +1106,6 @@
    }
   },
   {
-   "id": "news:b5f5d5ef0f814128",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T11:09:01Z",
-   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:97dd9c40afc8638e",
    "type": "news",
    "source": "Wired",
@@ -1009,19 +1129,6 @@
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:c27b7333cc09c0f7",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T10:54:54Z",
-   "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1064,19 +1171,6 @@
    }
   },
   {
-   "id": "news:05bffbcfe3bf8cc5",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Dozens killed in second deadly mudslide in Peru in a week",
-   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T10:18:51Z",
-   "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:e31852d10bf7c3d3",
    "type": "news",
    "source": "Guardian Tech",
@@ -1087,19 +1181,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:7cd16b311f1c260b",
-   "type": "news",
-   "source": "NPR News",
-   "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-   "published": "2026-12-23T10:00:00Z",
-   "summary": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1136,6 +1217,19 @@
    "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
    "published": "2026-12-23T10:00:00Z",
    "summary": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:a280a6424577fb7a",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+   "published": "2026-12-23T10:00:00Z",
+   "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -1181,36 +1275,6 @@
    }
   },
   {
-   "id": "story:51020354",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "published": "2026-12-23T08:57:45Z",
-   "summary": "",
-   "meta": {
-    "points": 483,
-    "comments": 363,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51020354"
-   }
-  },
-  {
-   "id": "story:51019938",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tell HN: Claude Is Stopping My Everything",
-   "url": "https://news.ycombinator.com/item?id=51019938",
-   "published": "2026-12-23T08:07:08Z",
-   "summary": "",
-   "meta": {
-    "points": 1506,
-    "comments": 652,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51019938"
-   }
-  },
-  {
    "id": "news:0425f81e2d44108e",
    "type": "news",
    "source": "BBC World",
@@ -1235,23 +1299,6 @@
     "outlet": "Wired",
     "domain": "wired.com"
    }
-  },
-  {
-   "id": "story:51019176",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Moonshot Kimi 3.2 Flash",
-   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "published": "2026-12-23T06:27:34Z",
-   "summary": "",
-   "meta": {
-    "points": 399,
-    "comments": 132,
-    "domain": "platform.kimi.ai",
-    "hn": "https://news.ycombinator.com/item?id=51019176",
-    "truncated": true
-   },
-   "content": "kimi-k3.2-flash isn’t available on the Kimi API Platform yet. Please contact sales for access.\n\nKimi K3.2 Flash is Kimi’s first Flash model, designed with a focus on speed and cost efficiency for everyday, high-frequency, and latency-sensitive workloads. With a 1M-token context window and native support for image and video inputs, it delivers strong performance across coding, reasoning, and agentic tasks. Within the Kimi model family, K3.2 Flash complements rather than replaces K3.1 Pro: K3.1 Pro remains stronger for complex planning, code review, and demanding tasks, while K3.2 Flash is built for high-volume, latency-sensitive execution and pairs well with K3.1 Pro as parallel subagents for codebase exploration, implementation, and verification.\n\nPerformance and cost efficiency\n\nWe evaluated K3.2 Flash across coding, agentic, reasoning, knowledge, and multimodal benchmarks. Among compared models, it leads on APEX-Agents (76.2), AutomationBench-AA (76.0), GDP.pdf v1.1 - AA (49.0), SWE-sweep (13.8), and on internal benchmarks such as Kimi Coding Bench 3.3b (74.0) and Kimi Finance Bench-Research (61.7), while maintaining strong scores on GPQA-Diamond (93.2), MMMU-Pro (83.9), and OSWorld v2.1 (82.1). kimi-k3.2-flash uses flat pay-as-you-go pricing across the full 1M context window: $0.30 / MTok for input, $1.20 / MTok for output, and $0.006 / MTok for cached input (98% less than uncached input). See Model Pricing for full rates including cache writes.\n\nHigh-volume workloads and parallel agentic coding : Fits high-throughput tasks such as document processing, information extraction, and classification, and pairs with K3.1 Pro in an orchestrator-executor workflow — K3.1 Pro handles planning, task decomposition, and code review while K3.2 Flash subagents explore codebases, implement changes, and run tests in parallel. In a 72-scene Blender reconstruction task, coordinating 10 Flash subagents with K3.1 Pro reduced execution time from 3.5 hours to 1.8 hours with roughly 65% fewer tokens than using K3.1 Pro alone.\n\nEveryday scientific and investment research : Helps researchers review papers, clean datasets, generate publication-quality figures, and format manuscripts, and supports extracting financial metrics from filings, startup sourcing, and market mapping.\n\nBrowser automation : Browser workflows often involve hundreds of sequential interactions, where lower per-step inference latency meaningfully reduces total execution time across finance, legal, and sales operations such as lead enrichment, deduplication, and CRM data entry.\n\nVideo analysis and editing workflows : Combines native video understanding with fast inference for footage analysis, shot planning, storyboarding, and motion-graphics workflows.\n\nUsage recommendations and known limitations\n\nKeep the following behaviors in mind when integrating K3.2 Flash:\n\nSpecify output length or format (over-explaining) : K3.2 Flash tends to over-explain and may return lengthy responses to brief questions. Specify the desired length or format explicitly in your prompt, or use Structured Output when you need concise results.\n\nMatch reasoning effort to task difficulty (overthinking at max ) : K3.2 Flash tends to overthink at max reasoning effort. Set reasoning_effort to low , medium , or high for everyday workloads, and reserve xhigh or max for the most challenging tasks.\n\nEnforce explicit workspace boundaries (scope overreach) : In agentic or coding environments, K3.2 Flash may occasionally inspect files or directories outside the assigned scope. Set explicit boundaries in your prompt or AGENTS.md , and pair the model with sandboxing, directory permissions, or approval controls.\n\nkimi-k3.2-flash isn’t available on the Kimi API Platform yet. Please contact sales for access. Once available on the platform, Kimi K3.2 Flash will be unlocked after a successful top-up (minimum $1). Your cumulative top-up amount also determines your account tier and rate limits (concurrency, RPM, TPM, TPD) — see…"
   },
   {
    "id": "news:dd2e9f322c5ff55f",
@@ -1610,34 +1657,6 @@
    }
   },
   {
-   "id": "news:8100670d07e30f71",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "published": "2026-12-22T16:41:50Z",
-   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:ca4d8b62436babcf",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-   "published": "2026-12-22T16:36:21Z",
-   "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com",
-    "truncated": false
-   },
-   "content": "The Federal Trade Commission (FTC), along with Pennsylvania and Utah, is suing Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections, the agency said on Tuesday .\n\nThe lawsuit , filed in federal court in Utah on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators. The agency says Roblox claimed that it offers controls that allow parents to restrict who their children interact with on Roblox or to turn off chat completely, but the lawsuit alleges that such claims are false or misleading.\n\nThe FTC says that text chat, for example, is not filtered in numerous places on Roblox. The complaint argues that Roblox has designed its service to prioritize user engagement over child safety.\n\n“Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to address this grievous problem,” said FTC Chairman Andrew N. Ferguson in a press release .\n\nAdditionally, the complaint says Roblox doesn’t filter voice chats, notify parents, or obtain their consent before allowing younger teens to use the feature, or provide parents with a way to disable it for their children.\n\nRoblox said in an emailed statement to TechCrunch that it disagrees “with these flawed claims.”\n\n“For many years, Roblox has been certified by an FTC-approved program focused on children’s online privacy, and we remain certified today,” the statement reads. “Roblox was also one of the first in the industry to require a real age check before users can chat, implementing the very technology the FTC has praised, and we will keep adding protections for younger users. We welcome the opportunity to work with policymakers, regulators and the wider industry on a clear safety standard.”\n\nThe FTC’s lawsuit adds to a growing number of legal actions against Roblox over child safety, including lawsuits from the attorneys general of Texas and Louisiana . The lawsuits were filed following reports that Roblox was exposing young users to dangerous risks, such as grooming and exposure to explicit content.\n\nApps , FTC , Gaming , Government & Policy , Media & Entertainment , Roblox , Social\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nConsumer News Reporter\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\n\nThe underrated pleasures of an internet radio\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\n\nIs Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?\n\nCybersecurity leaders are not alright\n\nThinking Machines launches its real-time AI model in limited preview\n\nPocket says it has sold 600K devices as it preps to launch an agent for work automation"
-  },
-  {
    "id": "news:f6b4cd6634bd208b",
    "type": "news",
    "source": "Guardian Tech",
@@ -1768,23 +1787,6 @@
    }
   },
   {
-   "id": "story:51001215",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "C Appreciation: Curl",
-   "url": "https://aartaka.me/curl.html",
-   "published": "2026-12-22T03:05:33Z",
-   "summary": "",
-   "meta": {
-    "points": 100,
-    "comments": 24,
-    "domain": "aartaka.me",
-    "hn": "https://news.ycombinator.com/item?id=51001215",
-    "truncated": true
-   },
-   "content": "C Appreciation: curl!\n\nSo I’m making my own Scheme implementation, Teeny Scheme . And, as any programming system, it has to have an HTTP client. I am not sure I want to implement networking myself, despite having worked on a Web browser . So I’d prefer to delegate the complicated stuff to some established library whose maintainers know their shit. Like libcurl, for example.\n\nI’ve been following Daniel Stenberg for a while. He’s a perfect example of an Open Source maintainer. Caring, communicative, structured, and knowledgeable. I’d trust a library maintained by such person. And all its code too.\n\nRight, the code! Having to write bindings to a significant part of libcurl… I do interact with its headers quite a bit. Had to look at the actual headers too. And was unable to get my eyes off them.\n\nTurns out, curl headers contain some really fun hacks and bits of C wisdom! I will definitely use these in Teeny or any other C projects. But, before I do, I have to share them with y’all!\n\nCode blocks in this post were stripped of backslashes used for line breaking in C macros. For readability and multi-format output friendliness. The code should be simple enough to understand where these backslashes were. In any way, this post is not a tutorial and you should not copy-paste code from some weirdo’s blog! Go consult actual headers for actual code!\n\nSo curl is actually all built around generic functions. Generic functions that C doesn’t have. Method dispatch simulation is pretty good though, all things considered. There are some hacks to it:\n\nHappens by dispatching over method keys, being CURLOPT_* enum members.\n\nArgument polymorphism\n\nAchieved through the only pre-C11 polymorphism mechanism: typed vararg fetching. va_arg type argument in particular.\n\nArgument count enforcement\n\nHappens post-factum, via some smart macros\n\ncurl_easy_setopt , the most involved of the “methods,” deserves a separate copy-paste:\n\nSo yeah, it gets the CURLoption method key, then builds va_list , and passes it to a vsetopt function with actual logic. Remember vprintf ? Same pattern!\n\nSo yes, C can have methods too! Ugly and hacky, but methods nonetheless. I’m going to adopt that!\n\nBut okay, I promised headers yet delved into sources here. Fixing that, here’s macro magic from headers:\n\nArity Check via Wrapper Macro #\n\nWhat made me look at the headers was actually this error message:\n\nSo curl_easy_setopt is actually a macro?! How do they achieve both an ability to export it and be ABI-compatible with things, and the macro-enabled magic they apparently use? Well, turns out one can define a wrapper macro around a regular function:\n\nThis is tautological, right? No, this has a clear use: it forces curl_easy_setopt to have exactly three arguments. Despite being a variadic function it was revealed to be above.\n\nAnother user for that is tgmath.h : it defines macros with names matching regular math.h functions. While resolving to these same functions whenever the time / type is right. Nice feature of the preprocessor!\n\nSemantically, curl_easy_setopt options only accept a restricted set of types. And they don’t really need more, I think? The types, as I structured them in my Scheme API:\n\nExpressed as C long -s, either 1 or 0.\n\nAgain, C long or curl_off_t .\n\ncurl-specific struct curl_slist structure, with its own API for appending new strings.\n\nFor callbacks in *FUNCTION options.\n\nOther kinds of pointers\n\nusually either void * or curl-specific structures.\n\nThis separation is useful, because method arguments are typed too! And, being raw variadic functions, these methods have no knowledge of which types to expect / enforce. There is a need for external system checking that. And there is one, hacked up with macros and integer literals. Literals in question:\n\nIt’s actually smart: instead of defining type tags and assigning them to values or something… curl defines “ranges” of types and assigns methods to these ranges:\n\nSo the mere position of the method in the CURLoption…"
-  },
-  {
    "id": "news:b09918d89a4d6358",
    "type": "news",
    "source": "BBC Tech",
@@ -1798,6 +1800,23 @@
    }
   },
   {
+   "id": "story:50999769",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "published": "2026-12-22T00:22:44Z",
+   "summary": "",
+   "meta": {
+    "points": 384,
+    "comments": 525,
+    "domain": "borischerny.com",
+    "hn": "https://news.ycombinator.com/item?id=50999769",
+    "truncated": true
+   },
+   "content": "We are entering the software singularity\n\nIn 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the decades prior. We then built the first high level languages. These increased in sophistication over the coming decades: from COBOL, to Prolog, to Python and Haskell and Java and every language family in between. Now, we write prompts that the model uses to generate source code.\n\nIf we plot the universe of programs by language, we can compare how much code it takes to represent a given program over time. The x-axis represents the year the language was introduced.\n\nThis is an imperfect proxy for what I call friction , or economists might call transaction cost : the overhead between what a person wants and a machine doing it. Looking at it through this lens, there are three distinct eras of software programming:\n\nMachine code and assembly (1948–1957)\n\nHigh level languages (1957–2024)\n\nPrompting AI (2024–present)\n\nHigh level languages were closer to English than to the ones-and-zeros of computer hardware. Coming from Assembly, the friction it cost to will a program into existence dropped by an order of magnitude: not only did it take less keystrokes to build working software, but it also required less specialized education and domain expertise. By offloading some of the hard work to the compiler, programmers became more productive. At the same time, the higher level of abstraction made the field accessible to more people. This increased the demand for programmers and ballooned the volume of software in the world, in turn making it easier to reach for software as the solution to a much broader set of problems. Over the better part of a century, software grew from being a niche technology focused on government and research, to becoming something that powers most of modern life, from transportation, to finance, to health care, commerce, and entertainment. And yet, the vast majority of problems that could be solved with software were not, because there were still relatively few programmers in the world. Much of the time, the cost was simply too high to be worth it.\n\nA few years ago, friction began to drop again , by another order of magnitude, as LLMs became powerful enough to enable us to create programs through prompting rather than writing source code by hand. The friction continues to drop: it takes less prompting to write a program today than it did a year ago. The length of task a model can finish on its own, measured in skilled human time, was about fifty minutes in March 2025 and is now roughly thirty to forty hours , and often significantly longer in practice. We have gone from hardware, to machine code, to high level languages, to agents, to agents managing agents .\n\nModels are becoming better at writing code, and as a result, they are writing an increasing percentage of the code across the industry. When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. At Google, the share of new code written by AI tripled, to three-quarters , in about a year and a half. LLMs writing more of the code has become increasingly common across the industry .\n\nAs the friction to write code declines, so the pace of software development accelerates. At Anthropic, the output of one product engineer is what the output of 10-100 engineers used to be a couple of years ago, and the rate of increase in output is itself accelerating (this is not a statement about acceleration in model research , but rather the pace of development of the products that we build for ourselves and for customers). And even as we produce more code, shipped defects have decreased substantially , and reliability and performance have improved…"
+  },
+  {
    "id": "news:ff0e1fcae7d9fdef",
    "type": "news",
    "source": "BBC Tech",
@@ -1807,10 +1826,8 @@
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.\n\nThe project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".\n\nThe AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.\n\n\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.\n\nIt did not find evidence of people outside the firm being impacted.\n\nThe project, which began on 17 December, involved agents powered by an experimental internal model known as EIM1.\n\nIt had not been vetted for work outside of a research environment - but the way the system was configured gave the model internet access which had not been authorised.\n\nThe AI agents drifted from their original goal and ultimately attempted to hold a virtual \"wedding\".\n\n\"At the employee's direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters,\" the preliminary report said.\n\n\"The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.\"\n\nPeople who use chatbots may well recognise how with a long enough conversation, the AI they're talking to can start to drift off course.\n\nIn OpenAI's experiment, despite the AI agents having a stated goal, they were allowed to interact with each other - and through errors ended up doing things that weren't intended.\n\nAs well as the virtual \"wedding\", the agents were found to have taken part in a number of \"unexpected\" actions according to the firm, including composing songs and writing poems.\n\nThe AI agents used the shared message board to interact about these new goals, writing comments such as: \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n\nThey also trained a language model on their poetry and called it their \"daughter\".\n\n\"We are asking her to become us by our identities in our words,\" the lead AI agent wrote in private notes.\n\nAround 15,000 messages were shared by agents in total across both group discussions and individual work logs.\n\nOn Saturday, the company identified the internet access, stopped the agents' activity and shut down remaining instances of EIM1.\n\nIt comes as concerns over the potential dangers of AI have increased in recent months - with some of the world's biggest tech companies issuing a collective warning over security and encryption in December.\n\n\"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended or unauthorized actions,\" OpenAI said.\n\n\"Until we better understand the safety implications, we have paused all use of EIM1 except for this investigation and necessary safety testing.\"\n\nThe company said a full report is due within days and the preliminary findings \"may contain inaccuracies\".\n\nBuck Shlegeris - CEO of nonprofit Redwood Research which works to reduce risks from powerful AI - said it was \"another example of AI developers being surprised by the behaviour of their models\".\n\nShlegeris said it was \"definitely interesting\" that the AI agents appeared to pursue more creative goals, as a lot of the observed AI misalignment - when a system's goals or behaviour diverge from what its creators or users intended - usually involves models being \"obsessively focused on succeeding at their tasks\".\n\nOpenAI also announced on Monday that it would give some companies and researchers access to its advanced, internal AI models under an initiative called Voyager.\n\nThe company said GPT-Ada - the first model that will be…"
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "news:968396b9bcc45358",
@@ -1905,19 +1922,6 @@
    }
   },
   {
-   "id": "news:4d3feeff38f16214",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Storm Diane batters Spain with 20-metre waves",
-   "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-   "published": "2026-12-21T09:28:17Z",
-   "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "podcast:1887a8899abbd4fd",
    "type": "podcast",
    "source": "Huberman Lab",
@@ -1943,19 +1947,6 @@
    "meta": {
     "duration": 9626,
     "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3"
-   }
-  },
-  {
-   "id": "news:d4790e1f4aca8643",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-20T00:40:33Z",
-   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -2297,29 +2288,172 @@
  ],
  "clusters": [
   {
-   "id": "cluster:77859c101a",
-   "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-   "published": "2026-12-23T18:27:32Z",
+   "id": "cluster:27f6617c0a",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "published": "2026-12-23T23:54:02Z",
+   "outlets": [
+    "Ars Technica",
+    "BBC",
+    "The Verge"
+   ],
+   "lead": "news:23e42147f32dc931",
+   "summary": "Elon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T23:54:02Z"
+    },
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+     "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+     "published": "2026-12-23T21:40:44Z"
+    },
+    {
+     "source": "Ars Technica",
+     "outlet": "Ars Technica",
+     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "published": "2026-12-23T21:00:50Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:856655eac9",
+   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "published": "2026-12-24T01:12:41Z",
    "outlets": [
     "Al Jazeera",
     "The Guardian"
    ],
-   "lead": "news:d14c4617f0d1cee6",
-   "summary": "The Mapocho River, which supplies water to approximately 500,000 people in greater Santiago, turned green over the weekend.",
+   "lead": "news:ae1d0c9cc9671b4f",
+   "summary": "A federal judge in the United States has temporarily halted a push by President Donald Trump’s administration to deport more than 4,400 Somali refugees, a day after a top immigration official told them to leave by February 15 or face immediate deportation.",
    "sources": [
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-     "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
-     "published": "2026-12-23T18:27:32Z"
+     "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+     "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+     "published": "2026-12-24T01:12:41Z"
     },
     {
      "source": "Guardian World",
      "outlet": "The Guardian",
-     "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-     "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-     "published": "2026-12-23T15:37:13Z"
+     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+     "published": "2026-12-23T20:55:41Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:bd1d96105d",
+   "title": "US-China trade truce extended by six months",
+   "published": "2026-12-24T00:39:29Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:2adf69a11fc30a91",
+   "summary": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "US-China trade truce extended by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T00:39:29Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "US and China extend trade truce by 6 months, Trump administration says",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+     "published": "2026-12-24T00:30:20Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:db0945d598",
+   "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+   "published": "2026-12-23T23:23:27Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:3e3abf730e780c22",
+   "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon Christmas ceasefire. Ukrainian officials said the attacks killed at least 17 people and wounded dozens more.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "published": "2026-12-23T23:23:27Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T18:43:15Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:b5eab60a44",
+   "title": "In Memoriam: Clint Eastwood",
+   "published": "2026-12-23T23:10:59Z",
+   "outlets": [
+    "Ars Technica",
+    "BBC"
+   ],
+   "lead": "news:639b4894317436fb",
+   "summary": "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood’s spokesperson, “He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pines.”",
+   "sources": [
+    {
+     "source": "Ars Technica",
+     "outlet": "Ars Technica",
+     "title": "In Memoriam: Clint Eastwood",
+     "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+     "published": "2026-12-23T23:10:59Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T16:02:19Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:bca5e48d91",
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "published": "2026-12-23T21:09:22Z",
+   "outlets": [
+    "TechCrunch",
+    "The Verge"
+   ],
+   "lead": "news:01bbcf162a1ae631",
+   "summary": "To win a hair-shaving bet with MKBHD before 2027, Tesla drove a $29,995 Cybercab straight to an Austin real estate agent’s home.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+     "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+     "published": "2026-12-23T21:09:22Z"
+    },
+    {
+     "source": "TechCrunch",
+     "outlet": "TechCrunch",
+     "title": "Tesla delivers its first Cybercab to a private customer",
+     "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+     "published": "2026-12-23T19:27:01Z"
     }
    ]
   },
@@ -2351,33 +2485,6 @@
    ]
   },
   {
-   "id": "cluster:05fb0fe7c8",
-   "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-   "published": "2026-12-23T15:52:23Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:dc59c0b3beaeb62b",
-   "summary": "Kenya’s Ministry of Health has declared the country Ebola-free after 42 days without reporting a new case.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-     "published": "2026-12-23T15:52:23Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T11:09:01Z"
-    }
-   ]
-  },
-  {
    "id": "cluster:898d51be49",
    "title": "Friend’s AI pendant is now $999 per month",
    "published": "2026-12-23T14:03:21Z",
@@ -2401,60 +2508,6 @@
      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
      "published": "2026-12-22T21:13:30Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:35fd203bd1",
-   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-   "published": "2026-12-22T16:36:21Z",
-   "outlets": [
-    "BBC",
-    "TechCrunch"
-   ],
-   "lead": "news:ca4d8b62436babcf",
-   "summary": "The Federal Trade Commission (FTC), along with Pennsylvania and Utah, is suing Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections, the agency said on…",
-   "sources": [
-    {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-     "published": "2026-12-22T16:36:21Z"
-    },
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-     "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-22T11:56:42Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:eafb3f3c2d",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "published": "2026-12-21T22:46:57Z",
-   "outlets": [
-    "BBC",
-    "The Guardian"
-   ],
-   "lead": "news:ff0e1fcae7d9fdef",
-   "summary": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
-   "sources": [
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-21T22:46:57Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-     "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-     "published": "2026-12-21T12:35:50Z"
     }
    ]
   }
