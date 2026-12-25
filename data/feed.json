@@ -1,30 +1,30 @@
 {
- "generatedAt": "2026-12-25T01:20:25Z",
+ "generatedAt": "2026-12-25T10:31:45Z",
  "count": 167,
  "byType": {
   "news": 109,
   "story": 12,
-  "podcast": 12,
   "paper": 18,
+  "podcast": 12,
   "video": 16
  },
  "bySource": {
+  "NPR News": 10,
+  "Wired": 10,
+  "MIT Tech Review": 10,
+  "BBC World": 10,
   "Al Jazeera": 10,
   "Guardian Tech": 10,
-  "BBC World": 10,
-  "TechCrunch": 10,
   "Hacker News": 12,
-  "NPR News": 10,
+  "TechCrunch": 10,
+  "arXiv cs.AI": 10,
+  "arXiv cs.CL": 2,
+  "arXiv cs.CR": 6,
   "Ars Technica": 10,
   "The Verge": 10,
   "Guardian World": 10,
   "BBC Tech": 9,
-  "Wired": 10,
-  "MIT Tech Review": 10,
   "Huberman Lab": 3,
-  "arXiv cs.AI": 10,
-  "arXiv cs.CL": 2,
-  "arXiv cs.CR": 6,
   "Fireship": 4,
   "Lex Fridman Podcast": 3,
   "3Blue1Brown": 2,
@@ -38,19 +38,300 @@
  "errors": [],
  "items": [
   {
-   "id": "news:00497afb0db7fd3c",
+   "id": "news:2a2c0ff08a104b7e",
+   "type": "news",
+   "source": "NPR News",
+   "title": "How 'love thy neighbor' became a political rallying cry",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+   "published": "2026-12-25T10:00:00Z",
+   "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:0879cee55fb6d14a",
+   "type": "news",
+   "source": "Wired",
+   "title": "This Is What a Quantum Guitar Sounds Like",
+   "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+   "published": "2026-12-25T10:00:00Z",
+   "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:2c42585982cc88c7",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "Tiny trackers are unlocking the lives of insects",
+   "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+   "published": "2026-12-25T10:00:00Z",
+   "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:523aaf6037958263",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T09:57:25Z",
+   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "25 December 2026, 03:16 GMT\n\nUpdated 34 minutes ago\n\nA 48-hour truce between Ukraine and Russia was largely holding on Christmas Day, ahead of its expiry on Friday night.\n\nPope Leo XIV prayed for the \"peace of Christmas\" all over the world as he led a Christmas Eve Mass in the Vatican.\n\n\"May this peace of Christmas grow and spread throughout the world today,\" the pontiff said, without mentioning any current conflict.\n\nIn Ukraine, President Volodymyr Zelensky said there had been no major aerial Russian strikes on Thursday - but there were \"dead and injured\" from smaller drone attacks, shelling and gunfire.\n\nHis Russian counterpart Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".\n\nThree short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.\n\nRussia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.\n\nIn his sermon at St Peter's Basilica, the Pope spoke about \"the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions\".\n\nThe US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran.\n\nOn Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message.\n\nThe current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday.\n\nZelensky on Thursday thanked the US for the truce agreement \"that makes a period of silence possible over Christmas and the New Year holidays\".\n\nHe described the situation on the front line as largely \"calm\", but also said there were Russian \"drone strikes, shelling and the use of small arms\".\n\nUkraine's military on Thursday evening reported 99 Russian attacks in the past 24 hours.\n\nOn Friday morning a senior official in Ukraine's southern Zaporizhzhia region, Ivan Fedorov, said four people had been injured in Russian attacks.\n\nHe reported 516 Russian strikes on 47 regional settlements in the past 24 hours.\n\nHours later, Russia's defence ministry accused Ukraine of violating the ceasefire 3,210 times over the previous 24 hours, while claiming Russian troops had \"strictly observed\" it.\n\nOn Thursday, Putin told Russia's state-run media: \"There are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory.\"\n\n\"We shall see what happens next,\" he added.\n\nUkraine's allies in Europe - including the UK, France, Germany, Italy and Poland - have called for a \"full and continuous ceasefire, on land, in the sky and at sea\" between the Christmases.\n\nIn a joint statement on Thursday, they said they hoped the individual breaks in fighting \"bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine\".\n\nThe statement added that this moment \"represents a unique opportunity to move towards a more permanent peace\".\n\nThe Kremlin said it had not discussed extending the current ceasefire.\n\nUkrainians greeted the start of the first ceasefire with a mixture of relief and scepticism.\n\nVictoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to \"have some rest\" and celebrate \"peacefully\".\n\n\"We wish it would last longer than just two days,\" she said, adding that she hoped it would not be violated.\n\nOlha, another Kyiv resident, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.\n\n\"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either.\"\n\nUkraine said at least 16 people were killed in Russian missile and drone attacks in the…"
+  },
+  {
+   "id": "news:a4ceacad3730a124",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "A Christmas message from the International Space Station",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-   "published": "2026-12-25T00:36:09Z",
-   "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+   "title": "Israeli army probe finds it killed its own soldier in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+   "published": "2026-12-25T09:54:06Z",
+   "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
    "meta": {
     "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:8a85acbb2299df20",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+   "published": "2026-12-25T09:47:36Z",
+   "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:92ec020c2bb283bf",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "The language of Jesus, on the lips of Syria’s children",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+   "published": "2026-12-25T09:28:42Z",
+   "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:eca8890f37729c19",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Syrians celebrate Christmas amid instability",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+   "published": "2026-12-25T09:00:52Z",
+   "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:7fa19527aa4486cb",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+   "published": "2026-12-25T08:54:51Z",
+   "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e3ffb0b6a8bf0e42",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+   "published": "2026-12-25T08:49:21Z",
+   "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:fcdd0930bd9c9492",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "A Christmas of grief for Venezuela families six months after earthquake",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+   "published": "2026-12-25T08:46:24Z",
+   "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:b1f317e408193444",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+   "published": "2026-12-25T08:15:01Z",
+   "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f9d4e8fb443f5e2c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Christmas is becoming a luxury for too many Africans",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+   "published": "2026-12-25T08:06:18Z",
+   "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f441bff6c9e01319",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+   "published": "2026-12-25T07:47:58Z",
+   "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9a37798205146c0b",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+   "published": "2026-12-25T07:26:31Z",
+   "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f3f703be8340c859",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+   "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+   "published": "2026-12-25T06:00:45Z",
+   "summary": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51046440",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "published": "2026-12-25T05:34:38Z",
+   "summary": "",
+   "meta": {
+    "points": 635,
+    "comments": 202,
+    "domain": "twitter.com",
+    "hn": "https://news.ycombinator.com/item?id=51046440"
+   }
+  },
+  {
+   "id": "news:a112740a550d3f76",
+   "type": "news",
+   "source": "NPR News",
+   "title": "California encourages Colorado River states to follow its lead",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+   "published": "2026-12-25T05:01:00Z",
+   "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:0581f5f534d5e19b",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+   "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+   "published": "2026-12-25T05:00:45Z",
+   "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51045612",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "What's New in Ruby 4.1",
+   "url": "https://nithinbekal.com/posts/ruby-4-1/",
+   "published": "2026-12-25T02:58:54Z",
+   "summary": "",
+   "meta": {
+    "points": 169,
+    "comments": 62,
+    "domain": "nithinbekal.com",
+    "hn": "https://news.ycombinator.com/item?id=51045612",
+    "truncated": true
    },
-   "content": "A Christmas message from the International Space Station\n\nCrew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions and sent holiday greetings to Earth in a video released by NASA on Wednesday.\n\nPublished On 25 Dec 2026 25 Dec 2026"
+   "content": "What's new in Ruby 4.1\n\nAs is the tradition, the next version of Ruby, 4.1.0, will be released today, on Christmas Day. This brings a few more stdlib methods and performance wins.\n\n(This is only a list of things I found most interesting about this release. If you’re looking for a more complete list, take a look at the release announcement .)\n\nZJIT was added to Ruby last year and has made rapid progress. In Ruby 4.0, YJIT was still the recommended JIT compiler, but now things are a bit more hazy. ZJIT is now production ready. It has surpassed YJIT on many benchmarks, and is only slightly behind on others. YJIT has continued to improve and is noticeably faster during warmup. Pick whichever one performs better for your workloads.\n\nIs ZJIT as Fast as YJIT Yet?\n\nLast year, Ractors seemed a long way away from being viable in production. Although I wouldn’t run a production app on ractors yet, they are significantly closer to working for Rails apps than I would have expected. Today, you can scaffold a brand new Rails app and see it rendered via ractors, although don’t expect a more complex app to work.\n\nRactors also handle their own garbage collection now, which will help even more with performance.\n\nBringing Rails into the Ractor-age\n\nBoot time is 3.8x faster!\n\nGems that are used for error display (error_highlight, syntax_suggest, did_you_mean) are now loaded lazily. According to hsbt, who wrote the patch , this dropped boot time for a Ruby script on an Apple M1 Pro from 114ms to 30ms - an improvement of 3.8x!\n\nTrailing commas in method params\n\nThis is something I’ve wanted for a long time. In the following example, the comma after third would have caused an error in previous Rubies, even though it was allowed when passing arguments to method calls. This change will keep diffs cleaner when adding new parameters to methods with lots of params.\n\ndef foo ( first , second , third , ) # ... end\n\nA couple of years ago, I wrote about why we shouldn’t use NotImplementedError when defining abstract methods . We now have a clear path forward for designing abstract methods - raise AbstractMethodError if the method should be implemented by a subclass. ( Issue )\n\nEnumerator::Lazy#tap_each\n\nA new method called tap_each has been introduced to debug lazy enumerators.\n\n( 1 .. ). lazy . tap_each { | n | puts \"n = #{ n } \" } . select ( & :odd? ) . first ( 2 ) # n = 1 # n = 2 # n = 3 #=> [1, 3]\n\nString#tr with a hash\n\nThis method replaces each character in a string with a corresponding replacement. Now you can pass a hash with single character keys with their replacements in the value.\n\n# Before \"hello\" . tr ( \"el\" , \"ip\" ) # After \"hello\" . tr ( \"e\" => \"i\" , \"l\" => \"p\" )\n\nA counterpart to ancestors , this method returns all the modules and classes that include or inherit from the current module or class.\n\nmodule A ; end module B include A end class C include B end class D < C ; end A . descendants #=> [B, C, D] B . descendants #=> [C, D] C . descendants #=> [D]\n\nautoload_relative has been added so that you can autoload a constant from a file relative to the current file. This is a nice counterpart to require_relative .\n\n# Before autoload :Foo , File . expand_path ( \"foo\" , __dir__ ) # After autoload_relative :Foo , \"foo\"\n\nSymbol#to_s is frozen\n\nWhen converting a symbol to a string, the result is frozen by default.\n\n# Before :foo . to_s . frozen? # false # After :foo . to_s . frozen? # true\n\nFetches multiple env values, and fails if one of them is missing.\n\nENV . fetch_values ( \"USER\" ) #=> [\"nithin\"] ENV . fetch_values ( \"USER\" , \"FOO\" ) #=> 💥 in 'fetch_values': key not found: \"FOO\" (KeyError)\n\nMatchData#integer_at\n\nThis new method avoids an intermediate string allocation by directly returning the integer.\n\nregexp = /(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2})/ match = '2026-12-25' . match ( regexp ) # => #<MatchData \"2026-12-25\" year:\"2026\" month:\"12\" day:\"25\"> match [ 0 ] # => \"2026-12-25\" match . integer_at ( 0 ) # => 2026\n\ndef foo(&nil) will…"
+  },
+  {
+   "id": "story:51045551",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Zerotier Data Security Incident",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "published": "2026-12-25T02:49:27Z",
+   "summary": "",
+   "meta": {
+    "points": 121,
+    "comments": 51,
+    "domain": "status.zerotier.com",
+    "hn": "https://news.ycombinator.com/item?id=51045551"
+   }
+  },
+  {
+   "id": "news:febdabda67457962",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T01:21:15Z",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "news:a6231a97974caba9",
@@ -66,78 +347,13 @@
    }
   },
   {
-   "id": "news:0bacf846a7b5dc7f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-   "published": "2026-12-25T00:21:25Z",
-   "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:5187db84666dbb5d",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-   "published": "2026-12-25T00:00:00Z",
-   "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:a80564e6f739b0a3",
+   "id": "news:b4f94f99cd634acb",
    "type": "news",
    "source": "BBC World",
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T23:45:25Z",
-   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:a23bbc384b17f775",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-   "published": "2026-12-24T23:37:00Z",
-   "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:215cb38150293377",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Libya’s eastern commander hands military command to son in succession move",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-   "published": "2026-12-24T23:28:18Z",
-   "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:febdabda67457962",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T23:14:29Z",
-   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T00:22:28Z",
+   "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -157,19 +373,6 @@
    }
   },
   {
-   "id": "news:5269d9d766978b75",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "What’s behind the $1 trillion US holiday shopping spree?",
-   "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-   "published": "2026-12-24T22:08:21Z",
-   "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51043148",
    "type": "story",
    "source": "Hacker News",
@@ -178,26 +381,13 @@
    "published": "2026-12-24T21:42:31Z",
    "summary": "",
    "meta": {
-    "points": 116,
-    "comments": 26,
+    "points": 316,
+    "comments": 87,
     "domain": "calif.io",
     "hn": "https://news.ycombinator.com/item?id=51043148",
     "truncated": true
    },
    "content": "AirDrop Me If You Can\n\nA full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.\n\nA few days ago, Apple fixed CVE-2026-114015 which allows an attacker to man-in-the-middle TLS connections and intercept network traffic. Kudos to the researchers at Substrate, OpenAI, Anthropic, and Katherine Joan Leaver. For this bug, most people are thinking about how it can be used to read plaintext data. At Calif, we tend to think differently. We researched other attack paths and concluded that it can also be abused for 0-click attacks via AirDrop, even if the security setting is set to “Contacts Only” . Since we are a bunch of overachievers and have bugs to spare, we also developed it into a full 0-click chain for iOS 27.3. You can watch the Calif-style video demo below.\n\nHere is a brief description of the video. You see our test phone, an iPhone 18 Pro on iOS 27.3 with AirDrop set to Contacts Only. A laptop sends it a Christmas card. The laptop does not have any key that belongs to the owner of the phone. Nobody touches the phone after the settings screen. The card is a PDF, and as you can imagine, it is not a harmless one.\n\nWhat the recording shows is a complete 0-click chain, five links long:\n\nThe TLS bug lets the laptop pass as the phone's owner.\n\nBecause of that, AirDrop accepts the PDF and opens it.\n\nThe PDF exploits the viewer that opened it.\n\nA second stage gets out of the sandbox of the viewer.\n\nA kernel exploit then takes over the phone.\n\nThe snow that starts falling over the home screen is drawn by our code. The last three links are our own exploits for iOS 27.3 and we won't describe them here. They are in the video because a PDF that merely opens looks like a nuisance, and it isn't one. Any exploit that needs its victim to open a document gets that for free from the first two links, thus turning a 1-click attack into a 0-click attack.\n\nIn this blog, we will share our investigation into the attack and explain how the chain works. We will release technical details of the other bugs in the future.\n\nOh yeah, we also provide indicators of compromise (IoCs) for this attack for unified logs and sysdiagnose. See the detection section for details. Costin and Mateusz: you are welcome.\n\nTechnical bug details\n\nWe diffed the iPhone 18 Pro firmware of 27.3 (24C69) against 27.3.1 (24C101) with ipsw. Most of that was waiting for the two downloads. Only a few dozen libraries in the shared cache changed, most of them WebKit and its relatives. One of the others is libboringssl:\n\nlibboringssl.dylib 583.62.1 -> 583.62.2\n\nlibboringssl.dylib is BoringSSL plus a thick layer of Apple’s glue code that connects Google's BoringSSL library to Network.framework on one side and to Security.framework on the other. Apple publishes Security and the old coreTLS .\n\nOnly one function in the glue code changed: boringssl_helper_copy_certificates_from_CRYPTO_BUFFERs . Figure 1 shows the pseudo-code for the diff (the reconstruction is ours and the variable names are guesses).\n\nA CRYPTO_BUFFER is how BoringSSL holds a certificate when it doesn't want to parse it, a reference-counted blob of bytes. This function walks the list of blobs the peer sent and turns each one into a SecCertificateRef . That is the type that the rest of the system works with.\n\nfor ( size_t i = 0 ; i < sk_CRYPTO_BUFFER_num ( buffers ); i ++ ) { CRYPTO_BUFFER * buffer = sk_CRYPTO_BUFFER_value ( buffers , i ); SecCertificateRef cert = SecCertificateCreateWithBytes ( kCFAllocatorDefault , CRYPTO_BUFFER_data ( buffer ), CRYPTO_BUFFER_len ( buffer )); if ( cert == NULL ) { + if ( i == 0 ) { + os_log_error ( log , \"Failed to extract certificate #%zu\" , ( size_t ) 0 ); + CFRelease ( certificates ); + return NULL ; + } os_log_error ( log , \"Failed to extract certificate #%zu\" , i ); continue ; } CFArrayAppendValue ( certificates , cert ); CFRelease ( cert ); }\n\nFigure 1: Pseudo-code of the patch\n\nIn the diagram, X is the malformed certificate, V is the valid…"
-  },
-  {
-   "id": "news:6b450d8ff0431c2c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-   "published": "2026-12-24T21:29:16Z",
-   "summary": "The top ten contributors to UN peacekeeping missions are all countries from the Global South.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "news:df4961c2ed4d018b",
@@ -222,10 +412,8 @@
    "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "Diplomatic correspondent , Reporting from Sumy, north-eastern Ukraine\n\nIt's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.\n\nIn a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.\n\nTheir Russian opponents are moving around in the so-called \"kill zone\" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.\n\nAny move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire.\n\nMajor Roman Farat, the 25-year-old battalion commander, says he won't hesitate to act if he feels the Russians are preparing to attack.\n\nBut for now, all is quiet in his snowbound sector of the front line.\n\n\"It's silent,\" he tells me. \"At the moment, the enemy is not carrying out any activity on our positions. We haven't observed any significant movement either.\"\n\nThe first of three short US-brokered truces until 7 January - the date of Orthodox Christmas - took effect at 23:00 on Wednesday (21:00 GMT). So far it has largely held, although both sides have accused each other of violations.\n\nUkrainian and several European leaders have called for the ceasefires to be extended into a \"full and continuous\" truce between the Christmases.\n\nShortly before this one started, Russia launched more than 80 missiles and 200 drones, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.\n\nNear Sumy, too, the forest was echoing to the sound of bombardment in recent days as Russian troops, some using snowmobiles, attempted to infiltrate through Ukrainian lines.\n\nThis is no moment to relax.\n\n\"We remain on constant combat alert here,\" Maj Farat says. \"We carry out continuous surveillance and report any enemy build-up.\"\n\nAs he speaks, surveillance drones fly along tree lines and open fields, checking for movement.\n\nThe feed from one briefly zooms into a muddy pit where Russian soldiers are thought to be hiding.\n\nIn the absence of a ceasefire, anyone rash enough to show himself for more than a few minutes runs the risk of being killed from above.\n\nMaj Farat smiles at the mention of US President Donald Trump's bold prediction on Truth Social that \"today marks an important step toward PEACE.\"\n\n\"I am more than convinced that the fighting will continue,\" he says. \"We have no reason to trust the enemy.\"\n\nFor troops fighting in this brutal, precarious environment, the pause brings relief, Maj Farat says; a chance to evacuate the wounded, recover dead bodies, send ammunition forward and, crucially, rotate soldiers in and out of the kill zone.\n\nIn another screen in the bunker, the camera moves along a rutted forest track: an unmanned vehicle, tasked with delivering supplies.\n\n\"It's a useful period,\" Maj Farat says. \"For both sides.\"\n\nEarlier in the day, Russia and Ukraine swapped soldiers' bodies at a Belarusian border crossing. Kyiv's prisoner-of-war agency said 251 presumed Ukrainian soldiers were returned to Ukraine, while Belarusian state media reported Russia receiving 22 bodies.\n\nAway from the front line, in Sumy's city centre, there are glimmers of a Christmas spirit.\n\nAlthough chilly rain, rather than Russian bombs, is keeping people off the street, we find a repurposed ground drone decked out with Christmas lights dispensing pots of kutia – a syrupy, ceremonial grain pudding – to anyone willing to sing a carol.\n\nThe city's main Christmas tree is decorated but not illuminated. Nearby, a small forest of flags and pictures, surrounded by piles of dirty, melting snow, commemorates some of the city's many fallen soldiers.\n\nWe drive down main streets draped in netting, which offers a measure of protection against Russian drones…"
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "news:8a2fc0ae9cb34ed6",
@@ -241,62 +429,6 @@
    }
   },
   {
-   "id": "story:51042528",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Roc is sans-io",
-   "url": "https://arjunbajaj.com/roc-is-sans-io/",
-   "published": "2026-12-24T20:40:16Z",
-   "summary": "",
-   "meta": {
-    "points": 81,
-    "comments": 14,
-    "domain": "arjunbajaj.com",
-    "hn": "https://news.ycombinator.com/item?id=51042528",
-    "truncated": true
-   },
-   "content": "Roc is a new programming language that just hit v0.1 . As its landing page would tell you, it is a fast, friendly, functional language. Roc was created by Richard Feldman. He is also the host of the fantastic podcast Software Unscripted , likely where I first heard about Roc many years ago.\n\nI have been following Roc from afar for a few years, but never quite tried it out. It was going through a lot of design and syntax changes, and the compiler and standard library were being rewritten. Listening to Richard talk about Roc in his podcast, I was interested in its design, focus, and choices. Once I saw Roc v0.1 released, I decided to try it out for real by going through the tutorial .\n\nRoc has a lot of interesting aspects that make it powerful:\n\nautomatic tag unions\n\nelegant error handling\n\nnominal types and type modules\n\nreally good performance\n\nvery few ways a Roc program can actually crash [1]\n\ncompiles to binaries, static/shared libraries, and Wasm\n\nThe most interesting one to me, however, is that Roc itself is a pure language, and to do any side effects, you need to provide it a platform [2] . The purity is enforced by the compiler: an effectful function (one that leads to a side effect) in Roc needs to end with an ! , like echo! (which would print to stdout , an IO interface) [3] . And a pure function cannot call an effectful function at all.\n\nBut there are no side effects inside Roc’s standard library or language [4] , so you cannot do Time . sleep_ms! ( 1000 ) or Tcp . connect! ( ) . To do this, your platform needs to provide those functions.\n\nA Roc platform’s main job is to essentially expose function calls from the host to your program. The host, however, can be anything. It could be a program exposing modules and functions from a standard library, packages/crates, or your own code, written in a systems language like Rust, Zig, Go, or C/C++. All Roc needs from the host are a few functions for memory management, and crash/expect/dbg handlers. The rest is IO functions that you need for your app.\n\nThis allows for a design where:\n\nall pure logic stays in Roc, a statically typed and ergonomic language\n\nthe interface between your Roc program and the host is as narrow as possible\n\nthe side-effect code in the host language:\n\ncan have a much smaller surface area\n\nis easier to reason about\n\nis easier to test for bugs\n\ncan be swapped for a simulated/mock interface\n\nWe could write our own platforms or use one of the many being developed by others. Check out roc-awesome for platforms, packages, and other resources.\n\nWhat this adds up to is that Roc has no ambient IO . There is no clock, socket, or file that a function or a deeply nested library can reach for on its own. Every effect comes from the host, every function that uses an effect has to be marked as effectful in its name and its type, and you need to pass or call those effects in the topmost layers of your code.\n\nThis makes Roc a natural fit for the sans-io programming model. The idea is to write pure functions and state machines that encapsulate deterministic behavior, and then expose IO only at the topmost layers to drive it.\n\nIn most large applications, DST (deterministic simulation testing) and verifying correctness are extremely hard to achieve after the fact unless every part of the application is designed with it in mind from the start. The usual causes are calling IO functions such as clocks, random number generators, and networking, in deeply nested supposedly pure functions. Due to the enforced separation of the platform and your code in Roc, you could swap a real host for a simulated host or pure Roc code and ensure end-to-end determinism.\n\nWe can see this trend in other languages as well. Zig 0.16 introduced the std.Io interface . Just like its memory allocator interface, you pass an IO interface to functions that need it. You can swap that Io implementation with another one in tests, for example.\n\nKeeping IO out of libraries is not just a default in Roc, it is…"
-  },
-  {
-   "id": "news:32d5e56eaefbf84c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-   "published": "2026-12-24T20:30:39Z",
-   "summary": "Palestinians mark a muted Christmas Eve under occupation.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:efcb53926f9210f8",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-   "published": "2026-12-24T20:24:59Z",
-   "summary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:ca653b5eb66809cf",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-   "published": "2026-12-24T20:19:29Z",
-   "summary": "Zelenskyy and EU call for short pauses to become long-term peace.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51041924",
    "type": "story",
    "source": "Hacker News",
@@ -305,8 +437,8 @@
    "published": "2026-12-24T19:48:05Z",
    "summary": "",
    "meta": {
-    "points": 286,
-    "comments": 61,
+    "points": 553,
+    "comments": 176,
     "domain": "openwall.com",
     "hn": "https://news.ycombinator.com/item?id=51041924",
     "truncated": true
@@ -340,16 +472,171 @@
    }
   },
   {
-   "id": "news:c60e22c320a450d4",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "published": "2026-12-24T18:55:21Z",
-   "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now…",
+   "id": "paper:2612.41455",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+   "url": "https://arxiv.org/abs/2612.41455v1",
+   "published": "2026-12-24T18:59:54Z",
+   "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or…",
    "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
+    "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
+    "pdf": "https://arxiv.org/pdf/2612.41455v1",
+    "arxiv": "2612.41455v1"
+   }
+  },
+  {
+   "id": "paper:2612.41454",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "url": "https://arxiv.org/abs/2612.41454v1",
+   "published": "2026-12-24T18:59:52Z",
+   "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus…",
+   "meta": {
+    "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.41454v1",
+    "arxiv": "2612.41454v1"
+   }
+  },
+  {
+   "id": "paper:2612.41450",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://arxiv.org/abs/2612.41450v1",
+   "published": "2026-12-24T18:59:37Z",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage…",
+   "meta": {
+    "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.41450v1",
+    "arxiv": "2612.41450v1"
+   }
+  },
+  {
+   "id": "paper:2612.41447",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Strongly Language-Centric Causal World Models",
+   "url": "https://arxiv.org/abs/2612.41447v1",
+   "published": "2026-12-24T18:59:21Z",
+   "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.",
+   "meta": {
+    "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.41447v1",
+    "arxiv": "2612.41447v1"
+   }
+  },
+  {
+   "id": "paper:2612.41437",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.41437v1",
+   "published": "2026-12-24T18:58:11Z",
+   "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction…",
+   "meta": {
+    "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.41437v1",
+    "arxiv": "2612.41437v1"
+   }
+  },
+  {
+   "id": "paper:2612.41435",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+   "url": "https://arxiv.org/abs/2612.41435v1",
+   "published": "2026-12-24T18:57:07Z",
+   "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value, together with constructions that approach it from below, and the next started from its claims and proved the value. The second proof works directly on the triangulations, without the chains of disks…",
+   "meta": {
+    "authors": "Guanlin Mo, Kangke Cheng, Hu Ding",
+    "pdf": "https://arxiv.org/pdf/2612.41435v1",
+    "arxiv": "2612.41435v1"
+   }
+  },
+  {
+   "id": "paper:2612.41432",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "url": "https://arxiv.org/abs/2612.41432v1",
+   "published": "2026-12-24T18:56:31Z",
+   "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+   "meta": {
+    "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.41432v1",
+    "arxiv": "2612.41432v1"
+   }
+  },
+  {
+   "id": "paper:2612.41429",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+   "url": "https://arxiv.org/abs/2612.41429v1",
+   "published": "2026-12-24T18:55:20Z",
+   "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary…",
+   "meta": {
+    "authors": "Wanqiong Deng, Zixiang Xu, Yue Zhao",
+    "pdf": "https://arxiv.org/pdf/2612.41429v1",
+    "arxiv": "2612.41429v1"
+   }
+  },
+  {
+   "id": "paper:2612.41428",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+   "url": "https://arxiv.org/abs/2612.41428v1",
+   "published": "2026-12-24T18:55:17Z",
+   "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain…",
+   "meta": {
+    "authors": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
+    "pdf": "https://arxiv.org/pdf/2612.41428v1",
+    "arxiv": "2612.41428v1"
+   }
+  },
+  {
+   "id": "paper:2612.41423",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+   "url": "https://arxiv.org/abs/2612.41423v1",
+   "published": "2026-12-24T18:54:27Z",
+   "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves…",
+   "meta": {
+    "authors": "Mika Littor, Aakanksha Naik, Eric Horvitz, Tom Hope",
+    "pdf": "https://arxiv.org/pdf/2612.41423v1",
+    "arxiv": "2612.41423v1"
+   }
+  },
+  {
+   "id": "paper:2612.41419",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Classical Obfuscation of Quantum Channels",
+   "url": "https://arxiv.org/abs/2612.41419v1",
+   "published": "2026-12-24T18:51:44Z",
+   "summary": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantum memory between uses. Prior obfuscators for general quantum circuits output a quantum state holding authenticated magic states. Our evaluator instead prepares a circuit-independent state by querying the classical functions and teleports every gate, including non-Clifford gates, through Bell pairs, with the measurements performed by further queries. We prove simulation-based security relative to an ideal functionality that answers forward, inverse, and complex-conjugate queries to a random Stinespring dilation of the channel. This implies indistinguishability obfuscation (iO) for circuits with negligibly close channels. Such queries are inherent to classical programs, whose evaluation can be repeated, inverted, and complex-conjugated. Indeed, we prove unconditionally that the programs of…",
+   "meta": {
+    "authors": "Atul Mantri",
+    "pdf": "https://arxiv.org/pdf/2612.41419v1",
+    "arxiv": "2612.41419v1"
+   }
+  },
+  {
+   "id": "paper:2612.41413",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+   "url": "https://arxiv.org/abs/2612.41413v1",
+   "published": "2026-12-24T18:46:06Z",
+   "summary": "Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen. NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-interactive proof of knowledge (NIPoK) over edwards25519, and the bank stores only the public key, so, under the discrete-logarithm assumption in the random oracle model, a credential-database leak yields no impersonation capability. By design, the witness stays in a sealed software wallet (authenticated encryption with an off-heap key; client device assumed uncompromised), and the Fiat-Shamir challenge binds every proof to a one-time nonce, the server's Transport Layer Security endpoint, and both identities. A Security Envelope integrates the proof into the OAuth 2.0 flow with pushed authorization requests, proof keys for code exchange, signed responses, and certificate-bound tokens. Formal assurance spans three tiers: the $Σ$-protocol core is machine-checked in EasyCrypt, the composed…",
+   "meta": {
+    "authors": "Dong Bui-Huu, Thang Trinh-Cao, Vinh Pham-An, Tan Le-Nhat, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.41413v1",
+    "arxiv": "2612.41413v1"
    }
   },
   {
@@ -366,21 +653,46 @@
    }
   },
   {
-   "id": "story:51041097",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "An Ode to Header Files",
-   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-   "published": "2026-12-24T18:33:57Z",
-   "summary": "",
+   "id": "paper:2612.41408",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+   "url": "https://arxiv.org/abs/2612.41408v1",
+   "published": "2026-12-24T18:43:56Z",
+   "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\\ge 1$, then already $\\mathrm{Aut}(G)\\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\\le a(\\mathrm{Aut}\\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\\mathrm{Aut}\\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.",
    "meta": {
-    "points": 107,
-    "comments": 72,
-    "domain": "blog.reverberate.org",
-    "hn": "https://news.ycombinator.com/item?id=51041097",
-    "truncated": true
-   },
-   "content": "C and C++ have a somewhat distinctive feature that almost no language since has decided to replicate, which is to put public API declarations into separate files called header files :\n\n// square.h: defines public API void SquareArray ( int * p , size_t n );\n\n// square.c: defines implementation // Internal-only helper. static int SquareNumber ( int x ) { return x * x ; } // Implementation of public API. void SquareArray ( int * p , size_t n ) { for ( size_t i = 0 ; i < n ; i ++ ) { p [ i ] = SquareNumber ( p [ i ]); } }\n\nMore “modern” languages almost universally choose to collapse header and source into a single file, where public functions are marked in some special way:\n\n// Rust: functions are exported with \"pub\" fn square_number ( x : i32 ) -> i32 { x * x } pub fn square_array ( arr : & mut [ i32 ]) { for i in arr .iter_mut () { * i = square_number ( * i ); } }\n\n// Java: functions are exported with \"public\" class Square { static int squareNumber ( int x ) { return x * x ; } public static void squareArray ( int [] arr ) { for ( int i = 0 ; i < arr . length ; i ++) { arr [ i ] = squareNumber ( arr [ i ]); } } }\n\nI think this move away from header files is unfortunate. Separating public API declarations into their own files offers many benefits that cut to the heart of good software engineering practice. In this blog post I will articulate what these benefits are. My hope is that modern languages might consider adopting something like header files (a few do to some extent, which I will explain later).\n\nAn Obsolete Mechanism, Repurposed\n\nYou may find it strange that I would advocate for header files, given that they are effectively obsolete, at least compared to their original purpose. Header files were initially designed to solve a technical problem for the compiler, which is how to share macros and function declarations between translation units in a way that supports separate compilation.\n\nBut newer languages have convincingly demonstrated that separate compilation can be achieved without header files, and especially without the primitive and problematic paradigm of textual inclusion (via #include ), which is not hygienic, meaning it can lead to namespace collisions, unbalanced scopes, and numerous other practical problems.\n\nSo why do I advocate for an obsolete language feature? Because I believe that putting a module’s public API into a separate file is a genuinely good practice on the merits. Even if the machine no longer needs us to do it, it is good for humans .\n\nI’m arguing for an updated, “modern” version of header files. This implies two clear breaks with C and C++:\n\nWe should obviously not use textual inclusion, but instead make headers hygienic and modular, a la C++20 modules .\n\nWe should allow headers to contain precisely the parts of a module’s API that are public, no more and no less. They should contain no implementation details whatsoever\n\nC and C++ both traditionally violate (1), but C++ has tackled this problem head-on with C++20 modules , which should theoretically solve the problem. 1\n\nC and C++ also violate (2) in many ways. For example, C++ requires private member variables and functions to be declared in the class body (which will go into the header file for any public class), even though they are not part of the public API. Template functions also have to be defined in header files if users will instantiate them, even though the function definitions are implementation details. C and C++ both require a function to be defined in a header if you want it to be inlinable. For these reasons and others, C and C++ force a lot of implementation details into headers, which goes against my vision of what header files should be.\n\nThe Case for Header Files\n\nThe case for header files boils down to this: the split between interface and implementation is our primary tool in the struggle against software complexity. It is how we break software down into pieces that can be implemented, tested, and evolved separately…"
+    "authors": "Hazel Mak",
+    "pdf": "https://arxiv.org/pdf/2612.41408v1",
+    "arxiv": "2612.41408v1"
+   }
+  },
+  {
+   "id": "paper:2612.41406",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+   "url": "https://arxiv.org/abs/2612.41406v1",
+   "published": "2026-12-24T18:43:14Z",
+   "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was…",
+   "meta": {
+    "authors": "Mehmet Iscan",
+    "pdf": "https://arxiv.org/pdf/2612.41406v1",
+    "arxiv": "2612.41406v1"
+   }
+  },
+  {
+   "id": "paper:2612.41397",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.41397v1",
+   "published": "2026-12-24T18:37:23Z",
+   "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together in a single task. To study this attack surface systematically, we specify the threat model and build CrossCraft, an automated red-teaming framework. CrossCraft decomposes a target violation into complementary parts and embeds them in existing components from two different carriers. It further maintains a generation memory that accumulates validation feedback to guide later attempts. Across all three carrier pairings, the attacks constructed by CrossCraft succeed in 50.8% of the runs on a held-out model, both components of every pair evade the state-of-the-art detectors for their carriers, and the completion rate of the modified components on their original tasks drops by only 2.8% in…",
+   "meta": {
+    "authors": "Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao Shen",
+    "pdf": "https://arxiv.org/pdf/2612.41397v1",
+    "arxiv": "2612.41397v1"
+   }
   },
   {
    "id": "news:dd87d41dc2fa5cdd",
@@ -396,46 +708,31 @@
    }
   },
   {
-   "id": "news:a9858620e385be6d",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T17:14:35Z",
-   "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+   "id": "paper:2612.41280",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
+   "url": "https://arxiv.org/abs/2612.41280v1",
+   "published": "2026-12-24T17:14:37Z",
+   "summary": "AI agents are being given direct access to enterprise data, and one compromised identity can then take everything its role can reach, as the 2024 Snowflake and 2025 Salesloft Drift campaigns showed. Identity management and Zero Trust decide who may ask; neither bounds how much a permitted identity can extract. This paper describes headless, ontology-driven data mediation. A thin control plane binds each request to an identity and an assigned purpose, releases only the entities and fields that a workspace for one business question allows, and enforces a per-principal budget of answers and records before any record moves. We define three terms for reasoning about the design: the Data Exposure Envelope, the Semantic Exposure Radius and the Architectural Security Dividend. We relate the design to prior work on access control, purpose-based access, controlled query evaluation and privacy budgets, and to the post-quantum migration timeline, where bounding what can be captured complements cryptographic protection. This is a systems paper with a prototype evaluation. A synthetic pilot of a reference prototype, not the production Aryx system, measures exposure under a replayed…",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
+    "authors": "Ravi Venugopal",
+    "pdf": "https://arxiv.org/pdf/2612.41280v1",
+    "arxiv": "2612.41280v1"
    }
   },
   {
-   "id": "story:51040075",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-   "published": "2026-12-24T17:05:01Z",
-   "summary": "",
+   "id": "paper:2612.41260",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration",
+   "url": "https://arxiv.org/abs/2612.41260v1",
+   "published": "2026-12-24T17:04:47Z",
+   "summary": "In edge-cloud systems, sharing private edge knowledge with cloud large language models (LLMs) requires balancing utility, privacy, and communication. We propose DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing. Each client distills knowledge from its local small language model (SLM) into a lightweight proxy using a dynamic subspace selection algorithm. The algorithm builds on a second-order analysis showing that updating more parameters may not reduce the loss further when curvature and privacy noise outweigh gains in gradient alignment. Guided by this analysis, the DUPLEX controller predicts loss changes for updates within the cumulative upload budget, tests the top candidates on unlabeled public inputs, and applies the update with the lowest measured loss. After distillation, each client retains only the public inputs on which the proxy and SLM agree. It uploads the corresponding input indices along with the updated proxy weights. Finally, the cloud reconstructs each proxy and its teacher set and uses both to train the LLM. Across three tasks, two cloud models, and two privacy budgets, DUPLEX-Half improves mean cloud ROUGE-L by 5.03 points over…",
    "meta": {
-    "points": 186,
-    "comments": 82,
-    "domain": "nsarchive.gwu.edu",
-    "hn": "https://news.ycombinator.com/item?id=51040075",
-    "truncated": true
-   },
-   "content": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets\n\nFilm stills from the documentary El Grito of the massacre at Tlatelolco, October 2, 1968. Source: FilmotecaUNAM/Youtube\n\nCovert Operations Targeted Student Groups Before and After Tlatelolco Massacre\n\nOn 58th Anniversary, Archive Calls on CIA to Declassify All Remaining Records on 1968 Student Killings\n\nWashington, D.C., October 1, 2026 - The CIA continues to keep secret major substantive portions of an internal accounting of its activities in Mexico, including information on covert operations targeting student groups in the days leading up to the massacre at Tlatelolco 58 years ago this week on October 2, 1968. Long-redacted excerpts from the three-volume Mexico City station history are among the last remaining secrets from the massive trove of records that were reviewed for declassification under the JFK Assassination Records Review Act of 1992.\n\nAt the same time, other CIA documents from the JFK collection offer clues as to what the Agency is hiding. In 1967, one year prior to the Tlatelolco massacre, a CIA official warned of the consequences of supporting the radical right-wing student group MURO (Movimiento Universitario de Renovadora Orientación). “We appreciate the need for a Station militant action team for specific harassment purposes as the need arises,” the official wrote. “We believe, however, that the long-range negative effect of perpetuating MURO outweighs the tactical short-range benefits to be derived from MURO harassment actions at our instigation.” (Document 3, p. 31) By 1968, the CIA station in Mexico City had been financing far-right radical extremists at universities and adding to the polarization of the Mexican student movement for years. Together, the redacted station history and other declassified documents from the JFK files reveal that, despite dissent within the Agency and State Department, the CIA continued to conduct extensive operations against leftist student groups in Mexico, even after the violence at Tlatelolco.\n\nThe CIA’s Mexico City station history is an essential document in the JFK Assassination Records Collection that provides a rare view into U.S.-Mexico relations and what the CIA considered its most important operations in a capital of Cold War espionage. The document lists and describes dozens of CIA covert operations carried out in Mexico, including projects with cryptonyms like LIHUFF, LICOAX, LIMIX, LIAGOG, and LINOODLE. Yet full transparency remains elusive, as critical redactions remain in the 2025 release of this record. For the Agency, the secrets still buried represent some of their most sensitive projects and relationships with foreign governments.\n\nThe records published today by the National Security Archive highlight what the JFK collection does and does not reveal about CIA operations in Mexico. Taken together, these documents provide important context to help identify and understand the secrets the Agency still refuses to release more than half a century later. A close reading of the redacted history and these related records reveals what the CIA is most eager to conceal:\n\nNearly ten completely redacted pages detailing CIA operations against left-wing student groups in the lead-up to the massacre at Tlatelolco on October 2, 1968\n\nKey paragraphs related to Miguel Nazar Haro, one of the architects of Mexico’s brutal surveillance state and a CIA asset\n\nOperations targeting labor and campesino groups in Mexico City and the countryside\n\nIntelligence gathering against the Mexican government through liaison relationships with high-level members of the ruling Institutional Revolutionary Party (Partido Revolucionario Institucional, PRI)\n\nThe CIA’s Mexico City Station History\n\nIn 1978, as part of its investigation into the assassination of President John F. Kennedy, the House Select Committee on Assassinations (HSCA) requested the CIA hand over a three-volume, 539-page history of its station in Mexico City and…"
-  },
-  {
-   "id": "news:a5389621ee4d406b",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
-   "url": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
-   "published": "2026-12-24T17:00:28Z",
-   "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programs Britain’s leading mental health charity is calling for a public health campaign to warn people of the dangers of AI chatbots and provide guidance on the safest…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
+    "authors": "Kaixuan Sun, Kangkang Sun, Xiuzhen Chen, Jianhua Li, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.41260v1",
+    "arxiv": "2612.41260v1"
    }
   },
   {
@@ -464,7 +761,7 @@
     "domain": "bbc.co.uk",
     "truncated": false
    },
-   "content": "By Imran Rahman-Jones\n\nMeta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.\n\nThe tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.\n\nThe AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.\n\nMeta said it would appeal the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".\n\nThe ruling also bans Meta from using videos of people who live in the Netherlands to train AI.\n\nIn a statement, Meta added: \"Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR.\"\n\nGDPR is the privacy law which governs how companies can use people's data in the EU.\n\nThe case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.\n\nConsumentenbond spokeswoman Mirjam de Witte called the ruling \"fantastic news\" for the Netherlands.\n\n\"It tells us that the camera glasses are a threat to society, to the privacy of everybody,\" she told Reuters.\n\nReuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.\n\nWhile the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.\n\nThe ruling \"represents an upswell in public sentiment against smart glasses from a privacy standpoint,\" said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.\n\n\"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware,\" he added.\n\n\"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands.\"\n\nIn November, the Dutch privacy watchdog told people not to buy smart glasses , but did not specifically name Meta and did not call for a ban.\n\nIt said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.\n\nMeta's smart glasses, made with the Ray-Ban and Oakley brands , have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.\n\nBut they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent , or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.\n\nMeta recently released a version without a camera , with some commentators suggesting this was a response to the privacy backlash.\n\nBut some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.\n\nSnap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.\n\nDutch watchdog tells people not to buy AI smart glasses\n\nThey were labelled 'pervert glasses'. Will a camera-free version transform their image?\n\n'I was secretly filmed with smart glasses and then trolled online'\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here .\n\nArtificial intelligence"
+   "content": "By Imran Rahman-Jones\n\nMeta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.\n\nThe tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.\n\nThe AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.\n\nMeta said it would appeal against the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".\n\nThe ruling also bans Meta from using videos of people who live in the Netherlands to train AI.\n\nIn a statement, Meta added: \"Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR.\"\n\nGDPR is the privacy law which governs how companies can use people's data in the EU.\n\nThe case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.\n\nConsumentenbond spokeswoman Mirjam de Witte called the ruling \"fantastic news\" for the Netherlands.\n\n\"It tells us that the camera glasses are a threat to society, to the privacy of everybody,\" she told Reuters.\n\nReuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.\n\nWhile the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.\n\nThe ruling \"represents an upswell in public sentiment against smart glasses from a privacy standpoint,\" said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.\n\n\"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware,\" he added.\n\n\"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands.\"\n\nIn November, the Dutch privacy watchdog told people not to buy smart glasses , but did not specifically name Meta and did not call for a ban.\n\nIt said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.\n\nMeta's smart glasses, made with the Ray-Ban and Oakley brands , have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.\n\nBut they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent , or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.\n\nMeta recently released a version without a camera , with some commentators suggesting this was a response to the privacy backlash.\n\nBut some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.\n\nSnap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.\n\nDutch watchdog tells people not to buy AI smart glasses\n\nThey were labelled 'pervert glasses'. Will a camera-free version transform their image?\n\n'I was secretly filmed with smart glasses and then trolled online'\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here .\n\nArtificial intelligence"
   },
   {
    "id": "news:82d1d3a3f3648562",
@@ -477,6 +774,20 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "paper:2612.41225",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement",
+   "url": "https://arxiv.org/abs/2612.41225v1",
+   "published": "2026-12-24T16:36:22Z",
+   "summary": "Data encrypted today can be recorded and decrypted once a large quantum computer exists, and the standards that answer this threat, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), were published in 2024. We give a reproducible account of a partial, measured migration of a small platform that runs on managed cloud services and uses IBM Quantum hardware. An audit first found two serious flaws: stored API keys were encrypted under a key derivable from a public JSON Web Token header, and result certificates could be forged by anyone. We replaced the first with AES-256-GCM under a vault-held master key and per-user HKDF subkeys, and the second with ML-DSA-65 attestations over facts the server reads itself, checkable by any FIPS 204 implementation. That path was exercised with synthetic records through the production code; no signed proof has yet been observed from a live hardware job, and a valid signature attests what the server recorded, not the correctness of the computation. We also measure readiness remotely, separating what a server supports from what a connection uses: one-message probes found all six endpoints the platform depends on selecting X25519MLKEM768, and 11 of 12 completed…",
+   "meta": {
+    "authors": "Hussain Billah, Murad Hossain Sarker, Nasrullah Masud, Mahmudul Hasan",
+    "pdf": "https://arxiv.org/pdf/2612.41225v1",
+    "arxiv": "2612.41225v1"
    }
   },
   {
@@ -495,6 +806,21 @@
    "content": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech .\n\nLast year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong . Now, the same trends persist — AI is solving incomprehensible math problems , SpaceX changed its name to SpaceXAI after a merger and then again to SpaceXSI because of a Trump executive order — but it feels bleaker.\n\nThe year kicked off with a strong dose of existential terror when Anthropic CEO Dario Amodei clashed with Defense Secretary Pete Hegseth over how the U.S. military can use Anthropic’s AI models.\n\nAnthropic wanted to guarantee that the Pentagon would not use Claude to surveil Americans or to operate fully autonomous weapons. The Pentagon objected to those terms, instead requesting the ability to use Anthropic’s technology for “any lawful purpose,” which Amodei said he could not accept “ in good conscience .” And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI soon after.\n\nThat was an unsettling kerfuffle, and the vibes did not improve as the year went on. There was the “ Hugging Face Incident ,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face. The name was silly, but the incident was serious enough to spook AI leaders and get them to agree that they should slow down the pace of AI development. Employees at frontier AI labs have repeatedly quit their jobs in order to warn the world that AI could kill us all . Meanwhile, AI executives debated whether or not AI agents might develop consciousness. Microsoft AI CEO Mustafa Suleyman seemed to relieve our collective anxiety when he wrote an essay declaring that AIs “do not have rights, feelings, or consciousness,” but he later clarified that, while he thinks AI is not conscious today, that doesn’t mean it can never achieve sentience. Womp womp.\n\nNevertheless, we persist. The AI industry is entering 2027 in the midst of an unexpected crisis, this one involving the sexual infidelity of Nvidia CEO Jensen Huang. Huang, arguably the most powerful man in tech, seemed to race toward his own reputational ruin after news reports forced him to admit to an affair with Alice Huang, a former executive at Megaspeed. The U.S. government suspects her of being a Chinese spy, and Megaspeed, a Singapore-based computing company, is suspected of illegally funneling Nvidia’s chips to China.\n\n“You realize how crazy this is,” Senator Jim Banks (R-IN) said at a Senate hearing earlier this month while questioning Commerce Secretary Howard Lutnick, who didn’t waver in his support of the embattled CEO. “Maybe the most powerful CEO in the world has an affair with [an executive] of Megaspeed, who’s illegally trafficking billions of dollars of chips that he makes to China, our biggest adversary.”\n\nDon’t get me wrong — we had some classic dumb moments this year, like when the White House coded a creepy Minecraft-related Easter egg into its official AI chatbot, or when Allbirds sold its shoe brand to pivot to AI. Meta launched an AI optimism ad campaign set to a David Bowie song about the apocalypse (and then tried to convince me that I misinterpreted lyrics like “Earth was really dying”). Czech ice dancers skated to AI-generated music at the Olympics, OpenAI started selling a ChatGPT-branded basketball , and a TikToker tried to buy Spirit Airlines.\n\nBut even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming AI agent, or when Claude Opus 5 ruthlessly manipulated its way through a simulation run by the AI safety firm Andon Labs to test how cutting-edge models might operate when…"
   },
   {
+   "id": "story:51039205",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "published": "2026-12-24T15:58:26Z",
+   "summary": "",
+   "meta": {
+    "points": 1351,
+    "comments": 405,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51039205"
+   }
+  },
+  {
    "id": "story:51039008",
    "type": "story",
    "source": "Hacker News",
@@ -503,8 +829,8 @@
    "published": "2026-12-24T15:42:51Z",
    "summary": "",
    "meta": {
-    "points": 405,
-    "comments": 195,
+    "points": 501,
+    "comments": 230,
     "domain": "jeffgeerling.com",
     "hn": "https://news.ycombinator.com/item?id=51039008",
     "truncated": true
@@ -799,8 +1125,8 @@
    "published": "2026-12-24T11:23:22Z",
    "summary": "",
    "meta": {
-    "points": 665,
-    "comments": 1013,
+    "points": 853,
+    "comments": 1088,
     "domain": "reuters.com",
     "hn": "https://news.ycombinator.com/item?id=51036098"
    }
@@ -870,7 +1196,7 @@
     "domain": "theverge.com",
     "truncated": false
    },
-   "content": "OpenAI resumes testing model that wrote poetry and held a wedding\n\nIt blames ‘an internal security incident,’ after an employee modified the testing environment.\n\nDec 24, 2026, 10:50 AM UTC\n\nis a news editor with over a decade’s experience in journalism. He previously worked at Android Police and Tech Advisor .\n\nOpenAI says it is once again testing its experimental EIM-1 model “under more restrictive conditions.” The model was previously paused after OpenAI discovered that agents had internet access they weren’t supposed to, and had begun composing poetry, proposed marriage, and even named a “daughter.” OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.\n\n“While the employee had legitimate access to the research environment,” OpenAI said in an update to the initial alignment report , “they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge between environments, allowing the models to have partial Internet access. These actions circumvented multiple layers of security and monitoring required by the approved safety case.”\n\nThe company says that it considers this “an internal security incident,” and that while EIM-1 had some internet access, there’s no indication that the model affected anyone outside OpenAI. The company told Bloomberg that it is “continuing to review” the employee.\n\n“Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said. It may still behave a little oddly — OpenAI notes that “similar behaviors emerged in other settings,” including poetry and proposals.\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nClaude is refusing to do a ton of math now\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nThe FCC is retroactively banning ‘DJI white-label’ products\n\nNo human in the loop\n\nFriend’s AI pendant is now $999 per month\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nThe night sky is not your server farm\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nFriend’s AI pendant is now $999 per month\n\nMeta is glasslighting me on smart glasses privacy\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nDominic Preston Dec 24\n\nThe night sky is not your server farm\n\nGeorgina Torbet Dec 24\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nFriend’s AI pendant is now $999 per month\n\nJess Weatherbed Dec 23\n\nMeta is glasslighting me on smart glasses privacy\n\nVictoria Song Dec 23\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nThe night sky is not your server farm\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nWerwulf is Robert Eggers’ nastiest nightmare yet\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nMeta is glasslighting me on smart glasses privacy"
+   "content": "OpenAI resumes testing model that wrote poetry and held a wedding\n\nIt blames ‘an internal security incident,’ after an employee modified the testing environment.\n\nDec 24, 2026, 10:50 AM UTC\n\nis a news editor with over a decade’s experience in journalism. He previously worked at Android Police and Tech Advisor .\n\nOpenAI says it is once again testing its experimental EIM-1 model “under more restrictive conditions.” The model was previously paused after OpenAI discovered that agents had internet access they weren’t supposed to, and had begun composing poetry, proposed marriage, and even named a “daughter.” OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.\n\n“While the employee had legitimate access to the research environment,” OpenAI said in an update to the initial alignment report , “they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge between environments, allowing the models to have partial Internet access. These actions circumvented multiple layers of security and monitoring required by the approved safety case.”\n\nThe company says that it considers this “an internal security incident,” and that while EIM-1 had some internet access, there’s no indication that the model affected anyone outside OpenAI. The company told Bloomberg that it is “continuing to review” the employee.\n\n“Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said. It may still behave a little oddly — OpenAI notes that “similar behaviors emerged in other settings,” including poetry and proposals.\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nClaude is refusing to do a ton of math now\n\nThe FCC is retroactively banning ‘DJI white-label’ products\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nThe night sky is not your server farm\n\nThere is no ethical consumption of HBO’s Harry Potter series\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nThe night sky is not your server farm\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nFriend’s AI pendant is now $999 per month\n\nMeta is glasslighting me on smart glasses privacy\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nDominic Preston Dec 24\n\nThe night sky is not your server farm\n\nGeorgina Torbet Dec 24\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nFriend’s AI pendant is now $999 per month\n\nJess Weatherbed Dec 23\n\nMeta is glasslighting me on smart glasses privacy\n\nVictoria Song Dec 23\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nThe night sky is not your server farm\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nWerwulf is Robert Eggers’ nastiest nightmare yet\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nMeta is glasslighting me on smart glasses privacy"
   },
   {
    "id": "news:681209b5837f6b60",
@@ -919,45 +1245,6 @@
    "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
    "published": "2026-12-24T10:00:00Z",
    "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:0df5b7be1361cfad",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-   "published": "2026-12-24T10:00:00Z",
-   "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys . Originally broadcast in 2007.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:dc3faf22f5241991",
-   "type": "news",
-   "source": "NPR News",
-   "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-   "published": "2026-12-24T10:00:00Z",
-   "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:f55a0a324b5bfb30",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Listen to NPR's favorite student podcasts from fourth graders",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-   "published": "2026-12-24T10:00:00Z",
-   "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -1025,8 +1312,8 @@
    "published": "2026-12-23T23:50:16Z",
    "summary": "",
    "meta": {
-    "points": 169,
-    "comments": 297,
+    "points": 271,
+    "comments": 461,
     "domain": "astralcodexten.com",
     "hn": "https://news.ycombinator.com/item?id=51030842",
     "truncated": true
@@ -1082,8 +1369,10 @@
    "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving…",
    "meta": {
     "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
+    "domain": "theverge.com",
+    "truncated": true
+   },
+   "content": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’\n\nNow SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only.\n\nDec 23, 2026, 9:40 PM UTC\n\nRussia invades Ukraine: the latest news on connectivity, cryptocurrency, and more\n\nis a senior editor following news across tech, culture, policy, and entertainment. He joined The Verge in 2021 after several years covering news at Engadget.\n\nWithout providing answers about whether it was Elon Musk , who tweeted that “Truth is the first casualty in war,” or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how.\n\nIts post explains the commercial Starlink service as separate from the Space Data Network the US government operates for uses including military applications using government-owned Starshield satellites, but says that while that network is being built, it has allowed government use of Starlink under specific contracts for “Starshield Roaming,” including a deal allocating 3,500 lines of US Air Force-managed service for Ukraine for land and sea uses, but not aircraft.\n\nElon Musk’s dangerous grip on outer space\n\nPresident Trump reportedly called Elon to lift Ukraine Starlink restrictions.\n\nElon Musk says Ukraine’s military violated Starlink’s terms of service\n\nIt says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare, and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail. Now it acknowledges that it changed the speed of all Starlink-based communication to 80mph, in addition to “minor adjustments” for civilian lines subject to lower speed limits, “but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians.” It said limits still remain in Russian-controlled areas to prevent use for offensive drone operations.\n\nAccording to CNBC , Ukraine’s US embassy says it never received any advance notice about misuse prior to the throttling, and quotes Ukrainian diplomat Denys Sienik saying, “To the Embassy’s understanding, the use case involving low-speed aerial platforms has been incorporated into the existing contract between the U.S. Air Force and SpaceX,” and that the limits “coincided with a significant escalation of Russian aerial attacks against Ukraine.”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nMore in: Russia invades Ukraine: the latest news on connectivity, cryptocurrency, and more\n\nMeta AI lawsuit quotes employees saying “we are disintermediating websites.”\n\nRichard Lawler Dec 24\n\nElon Musk tries to explain what’s going on with Ukraine and Starlink\n\nElon Musk says Ukraine’s military violated Starlink’s terms of service\n\nClaude is refusing to do a ton of math now\n\nThe FCC is retroactively banning ‘DJI white-label’ products\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nThe night sky is not your server farm\n\nThere is no ethical consumption of HBO’s Harry Potter series\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nMeta ordered to stop selling smart glasses in the Netherlands\n\nThe FCC is retroactively banning ‘DJI white-label’ products\n\nOpenAI resumes testing model that wrote poetry and held a wedding\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nSamsung’s new stove will watch your pot so it doesn’t boil over\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nDominic Preston Dec 24\n\nMeta ordered to stop selling smart glasses in the Netherlands\n\nDominic Preston Dec 24\n\nThe FCC is retroactively banning…"
   },
   {
    "id": "news:01bbcf162a1ae631",
@@ -1125,38 +1414,6 @@
    }
   },
   {
-   "id": "story:51028723",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-   "published": "2026-12-23T20:50:59Z",
-   "summary": "",
-   "meta": {
-    "points": 118,
-    "comments": 63,
-    "domain": "nytimes.com",
-    "hn": "https://news.ycombinator.com/item?id=51028723"
-   }
-  },
-  {
-   "id": "story:51028540",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Show HN: Say Sans – see how English sounds",
-   "url": "https://adam.am/saysans/",
-   "published": "2026-12-23T20:34:29Z",
-   "summary": "",
-   "meta": {
-    "points": 155,
-    "comments": 88,
-    "domain": "adam.am",
-    "hn": "https://news.ycombinator.com/item?id=51028540",
-    "truncated": false
-   },
-   "content": "See how English sounds.\n\nThe hints are the font at work. Slide the help down as you need it less, and no letter moves.\n\nEach hint is always said the same way. A red “i” is the i in “sit”. The i in “night” is written “eye”.\n\naw as in saw thought\n\noo as in moon through\n\noy as in boy employee\n\nConsonants and pairs\n\nch as in chin question\n\nsh as in shop special\n\nth as in thin eighth\n\nzh as in beige vision\n\nway w + ay evacuation\n\njuh j + uh graduating\n\nOne font file. Nothing to sign up for, and nothing you type leaves your computer.\n\n1 MB zip, with a version for websites\n\nOn a Mac, open SaySans.ttf and choose Install. On Windows, right-click it and choose Install.\n\nLeave room between the lines, about 1.7.\n\n@font-face { font-family: \"Say Sans\"; src: url(SaySans.woff2); }\n\nFree for personal and paid work, under the SIL Open Font License ."
-  },
-  {
    "id": "news:7d2d7bf04609dba5",
    "type": "news",
    "source": "TechCrunch",
@@ -1178,8 +1435,8 @@
    "published": "2026-12-23T19:17:45Z",
    "summary": "",
    "meta": {
-    "points": 960,
-    "comments": 351,
+    "points": 1588,
+    "comments": 548,
     "domain": "semafor.com",
     "hn": "https://news.ycombinator.com/item?id=51027595",
     "truncated": true
@@ -1200,132 +1457,6 @@
    }
   },
   {
-   "id": "paper:2612.39769",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-   "url": "https://arxiv.org/abs/2612.39769v1",
-   "published": "2026-12-23T18:59:57Z",
-   "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as…",
-   "meta": {
-    "authors": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
-    "pdf": "https://arxiv.org/pdf/2612.39769v1",
-    "arxiv": "2612.39769v1"
-   }
-  },
-  {
-   "id": "paper:2612.39768",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-   "url": "https://arxiv.org/abs/2612.39768v1",
-   "published": "2026-12-23T18:59:52Z",
-   "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures…",
-   "meta": {
-    "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.39768v1",
-    "arxiv": "2612.39768v1"
-   }
-  },
-  {
-   "id": "paper:2612.39766",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-   "url": "https://arxiv.org/abs/2612.39766v1",
-   "published": "2026-12-23T18:59:41Z",
-   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site…",
-   "meta": {
-    "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.39766v1",
-    "arxiv": "2612.39766v1"
-   }
-  },
-  {
-   "id": "paper:2612.39754",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-   "url": "https://arxiv.org/abs/2612.39754v1",
-   "published": "2026-12-23T18:58:02Z",
-   "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all. Under user pressure, policies break less from frustration than from a simple repeat of the request or a user who pretends to be the operator, and few models both hold the policy and accept a good reason. A model that completes tasks well does not always…",
-   "meta": {
-    "authors": "Jihyuk Byun, Jungmyung Wi, Geewook Kim",
-    "pdf": "https://arxiv.org/pdf/2612.39754v1",
-    "arxiv": "2612.39754v1"
-   }
-  },
-  {
-   "id": "paper:2612.39749",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-   "url": "https://arxiv.org/abs/2612.39749v1",
-   "published": "2026-12-23T18:56:11Z",
-   "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two.",
-   "meta": {
-    "authors": "Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.39749v1",
-    "arxiv": "2612.39749v1"
-   }
-  },
-  {
-   "id": "paper:2612.39747",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-   "url": "https://arxiv.org/abs/2612.39747v1",
-   "published": "2026-12-23T18:54:28Z",
-   "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its inter-arrival-time statistics contain that packet's absolute Unix time. This affects 38-75% of flows. Re-extracting a day of CIC-IDS2017 from packets reproduces the leak, and patching only this fault removes it. On identical splits with leaky and fixed features, the leak distorts results in both directions. At a 1% false-positive rate, XGBoost's detection of unseen attacks rises from 13.7% to 58.6% on one release and falls from 93.7% to 23.6% on another. The sign depends on when the held-out attacks were captured, and one release is almost unaffected, so leaky results cannot be corrected afterwards. On our main testbed, tree ensembles exploit the leak under every input transform we tried…",
-   "meta": {
-    "authors": "Kamrul Hasan",
-    "pdf": "https://arxiv.org/pdf/2612.39747v1",
-    "arxiv": "2612.39747v1"
-   }
-  },
-  {
-   "id": "paper:2612.39744",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-   "url": "https://arxiv.org/abs/2612.39744v1",
-   "published": "2026-12-23T18:53:43Z",
-   "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. Our agent combines a learned particle-filter state estimator with a reinforcement learning policy conditioned on the full particle belief, both trained jointly from shared experience in simulation. Training is made efficient by a scalable off-policy actor-critic variant that exploits privileged information without imitation, and by a flow-matching particle filter trained from single-step objectives. Information-seeking behaviour emerges from the task reward alone, where the policy seeks disambiguating contacts while the belief is uncertain. The agent reaches a success rate of 92% in simulation and transfers zero-shot to a torque-controlled humanoid hand, reorienting challenging objects with success rates of 76% to 95%.",
-   "meta": {
-    "authors": "Lennart Röstel, Johannes Pitz, Leon Sievers, Berthold Bäuml",
-    "pdf": "https://arxiv.org/pdf/2612.39744v1",
-    "arxiv": "2612.39744v1"
-   }
-  },
-  {
-   "id": "paper:2612.39741",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-   "url": "https://arxiv.org/abs/2612.39741v1",
-   "published": "2026-12-23T18:53:21Z",
-   "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: \\textit{(i)} apparent sparsity under low-precision representation, and \\textit{(ii)} substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by this observation, we propose DESA (\\textbf{D}elivered-\\textbf{E}nergy \\textbf{S}pectral \\textbf{A}llocation), a spectral merging method that explicitly reallocates expert-level delivered energy while preserving a shared spectral frame. DESA introduces controlled budget equalization across experts together with retention floors that prevent under-allocation to experts whose…",
-   "meta": {
-    "authors": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.39741v1",
-    "arxiv": "2612.39741v1"
-   }
-  },
-  {
-   "id": "paper:2612.39739",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "The Harness: One Agent Harness for Anything that Acts",
-   "url": "https://arxiv.org/abs/2612.39739v1",
-   "published": "2026-12-23T18:52:51Z",
-   "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes programs that perceive, act, and check their own results; programs call learned action models as bounded skills; agent-written guards react at every step without querying the model; and a fixed shield checks every command. Models, skills, tools, embodiments, and benchmarks enter through configuration. In its Max setting, The Harness reaches 72.12 Score (64.58% SR) across all 34 non-Open RoboDojo tasks in four dimensions using compiled skill programs with SAM 3 perception and joint control, and achieves 59.4% success on OSWorld (+13.0 pp over 46.4% for the GUI policy alone). In Minecraft, starting…",
-   "meta": {
-    "authors": "Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.39739v1",
-    "arxiv": "2612.39739v1"
-   }
-  },
-  {
    "id": "news:cd2da7871ea33dac",
    "type": "news",
    "source": "TechCrunch",
@@ -1336,20 +1467,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "paper:2612.39723",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Marlin: Recurrent KV Memory for Looped Language Models",
-   "url": "https://arxiv.org/abs/2612.39723v1",
-   "published": "2026-12-23T18:46:32Z",
-   "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updates lack key-value (KV) memory slots separating intermediate state from the prompt. We introduce Marlin, a parameter-free recurrent KV memory mechanism for looped decoding. Phase 1 projects hidden states onto the input embedding manifold via differentiable soft decoding. Phase 2 writes them into virtual prefix KV slots after the start token so subsequent loops resolve the second hop without CoT. Ablations confirm both components are necessary for post-hoc adaptation. Raw hidden states in identical prefix slots yield zero accuracy, and retrofitting in-place DiscoLoop during brief fine-tuning reaches only 1.7 to 3.7%. Across four open-weight looped models, brief Marlin fine-tuning raises unseen accuracy to 95.5 to 99.6% with 96 to 100% causal swap flips, and single-slot Marlin reaches 85.2% on Ouro without bridge supervision. Overwriting one fixed register on Markovian chains maintains…",
-   "meta": {
-    "authors": "Konstantinos Sarantinos, Gregory Sarantinos",
-    "pdf": "https://arxiv.org/pdf/2612.39723v1",
-    "arxiv": "2612.39723v1"
    }
   },
   {
@@ -1366,48 +1483,6 @@
    }
   },
   {
-   "id": "paper:2612.39708",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
-   "url": "https://arxiv.org/abs/2612.39708v1",
-   "published": "2026-12-23T18:37:52Z",
-   "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate it in four preregistered experiments. Given a list of candidate hidden behaviors, we write one-sentence statements describing each one, compute the model's token log-probabilities for them relative to neutral control statements, and apply a fixed rule to select one candidate. We tested it on AuditBench, whose target models were adversarially trained to avoid confessing their hidden behavior. We derived a decision rule from an earlier experiment on the same models. With new statements, it identified the hidden behavior in 48/56 models (chance 1/14) and in 7/13 held-out variants of these models. In exploratory analyses, we measured each statement's probability relative to the base model. On this measure, statements of the hidden behavior scored higher than those of other behaviors when adversarial training used supervised fine-tuning. They scored lower when adversarial training used…",
-   "meta": {
-    "authors": "Yosef Sokol",
-    "pdf": "https://arxiv.org/pdf/2612.39708v1",
-    "arxiv": "2612.39708v1"
-   }
-  },
-  {
-   "id": "paper:2612.39703",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
-   "url": "https://arxiv.org/abs/2612.39703v1",
-   "published": "2026-12-23T18:36:21Z",
-   "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editing tasks come without tests. Even when available, tests can miss a common consequence of unfamiliarity with the codebase: invalid API calls on unexecuted paths. We present EditRL, which adapts coding agents to proprietary code through agentic RL on tasks mined from real developer-agent sessions. For each task, we synthesize a test and verify through execution that it fails before the reference edit and passes afterward. Our reward requires an edit to pass both a static check, the codebase's type checker, and a dynamic check, the synthesized test. The two signals are complementary: the static check detects invalid API uses even on unexecuted paths, while the dynamic check evaluates the intended behavior but only on the paths it exercises. Either alone can therefore reward an incorrect edit. On held-out editing tasks from a large industrial monorepo, EditRL raises the share of edits that…",
-   "meta": {
-    "authors": "Vijayaraghavan Murali, Shubham Ugare, Pengcheng Yin, Satish Chandra",
-    "pdf": "https://arxiv.org/pdf/2612.39703v1",
-    "arxiv": "2612.39703v1"
-   }
-  },
-  {
-   "id": "paper:2612.39702",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "ResearchTree: Measuring the Research Horizon of Language Models",
-   "url": "https://arxiv.org/abs/2612.39702v1",
-   "published": "2026-12-23T18:35:56Z",
-   "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic steps with solutions taken from the paper. The model under test answers every problem independently, and a judge scores each answer against the paper's derivation beneath it. Two measurements follow. The research horizon is the problem size, in atomic steps, at which a model's expected score falls to one half. The decomposition curve shows how much of a paper a model recovers as it is given in smaller parts, and its deficit is the share still missed, averaged across decomposition levels. On 40 recent theoretical papers and ten models, the strongest models solve almost every atomic step but recover much less of each whole paper. Research horizons range from under one step to about 30 and differ several-fold between fields. Across the three most recent frontier releases, the horizon has doubled roughly every four months and the deficit has halved roughly every eight months. When a model…",
-   "meta": {
-    "authors": "Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.39702v1",
-    "arxiv": "2612.39702v1"
-   }
-  },
-  {
    "id": "news:a22e85875d454a88",
    "type": "news",
    "source": "Ars Technica",
@@ -1418,20 +1493,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "paper:2612.39682",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
-   "url": "https://arxiv.org/abs/2612.39682v1",
-   "published": "2026-12-23T18:28:40Z",
-   "summary": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the prompt. That answer helps only on questions the model knows. Elsewhere it is the model's own error, and it can pull the model away from correct passages. None of the defence evaluations we found splits clean-passage accuracy by what the model knows, and an average over all questions dilutes this loss. We class each question as known or unknown from three closed-book samples, and we test a minimal form of this defence on ten open-weight models from 1B to 70B parameters. With every passage poisoned, the defence rescues known questions and raises their accuracy by up to 0.43 on nine models. With every passage correct, it harms unknown questions and lowers their accuracy by up to 0.16 on seven models. This loss remains significant on four of them after a Bonferroni correction. Averaged over all questions, it appears as only 0.02 to 0.11 on the seven models. On the two models where both were varied, the stated answer carries both effects more than the label naming its…",
-   "meta": {
-    "authors": "Talal Ashraf Butt, Muhammad Iqbal",
-    "pdf": "https://arxiv.org/pdf/2612.39682v1",
-    "arxiv": "2612.39682v1"
    }
   },
   {
@@ -1474,20 +1535,6 @@
    }
   },
   {
-   "id": "paper:2612.39540",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Efficient One-Way Private Set Union Secure Against Malicious Senders from Symmetric-Key Techniques",
-   "url": "https://arxiv.org/abs/2612.39540v1",
-   "published": "2026-12-23T17:15:49Z",
-   "summary": "Private set union (PSU) enables two parties to compute the union of their private sets without revealing the intersection. Securing PSU against a malicious sender in the standard one-way setting remains notoriously challenging. Existing constructions rely heavily on expensive public-key operations to extract the sender's effective input and enforce consistency across protocol phases, creating substantial performance bottlenecks. In this paper, we present the first linear ($O(n)$) one-way PSU protocol secure against a malicious sender that relies exclusively on symmetric-key techniques beyond base oblivious transfers. Instead of enforcing input consistency through heavyweight proofs, our design couples the sender's state across protocol phases. Specifically, we combine an oblivious pseudorandom function (OPRF) with a new enhanced multi-query reverse private membership test (EMQRPMT). Integrating a secret-shared OPRF and an oblivious key-value store further eliminates cuckoo hashing while ensuring that any accepted cross-phase inconsistency either leaves the union unchanged or requires guessing a hidden PRF value. To instantiate the underlying equality checks, we introduce indexed…",
-   "meta": {
-    "authors": "Guowei Ling, Peng Tang, Jingwei Hu, Xiangfu Song, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.39540v1",
-    "arxiv": "2612.39540v1"
-   }
-  },
-  {
    "id": "news:cb8529f90c9aa61a",
    "type": "news",
    "source": "Guardian Tech",
@@ -1499,6 +1546,23 @@
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
+  },
+  {
+   "id": "story:51025885",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "published": "2026-12-23T17:13:48Z",
+   "summary": "",
+   "meta": {
+    "points": 1390,
+    "comments": 166,
+    "domain": "eieio.games",
+    "hn": "https://news.ycombinator.com/item?id=51025885",
+    "truncated": false
+   },
+   "content": "_____ _ _ ______ _ _ __ ________ _______ _____ _____ / ____| | | | ____| | | |\\ \\ / / ____|__ __|_ _/ ____| /\\ | (___ | |__| | |__ | | | | \\ \\ / /| |__ | | | || | / \\ \\___ \\| __ | __| | | | | \\ \\/ / | __| | | | || | / /\\ \\ ____) | | | | |____| |____| |___\\ / | |____ | | _| || |____ / ____ \\ |_____/|_| |_|______|______|______\\/ |______| |_| |_____\\_____/_/ \\_\\\n\nThe Shellvetica Font Operating System\n\nShellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping.\n\nUnix users will feel at home with Shellvetica. It is appropriate for basic data processing ( cut , grep , etc.) and text editing (using ed , the standard Unix text editor). It respects Unix conventions for file and directory permissions.\n\nShellvetica is distributed entirely via a font file; there is no JavaScript on this page.\n\nHere is a video of Shellvetica running in Apple's \"Pages\" app.\n\nFor a full list of available commands, run help .\n\nType $ followed by a command to run the command.\n\nType \\ (space and then backslash) for enter.\n\nUsing enter directly does not work. Do not press enter.\n\nLimits imposed by your text editor may cause very long Shellvetica sessions (> 20 lines) to run out of memory. If this happens, you may try deleting some commands.\n\nShellvetica in the Browser\n\nSome modern browsers can run Shellvetica. Apple's new \"Safari\" browser may struggle with this demo.\n\nYou may download Shellvetica and the Shellvetica License using these links (click a link to start the download). Shellvetica uses glyphs from Wei Huang's Fragment Mono.\n\nOnce you have downloaded Shellvetica, you should install it (installation instructions depend on your operating system). Then open a text editor and select the Shellvetica font.\n\n[Download Shellvetica] [License]\n\nSome features of Shellvetica may not work on non-Unix host operating systems like Microsoft Windows.\n\nYou may report other bugs with Shellvetica to eieiogames@gmail.com, but the team does not guarantee a response."
   },
   {
    "id": "news:77f2236660bf8db8",
@@ -1540,34 +1604,6 @@
    }
   },
   {
-   "id": "paper:2612.39463",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows",
-   "url": "https://arxiv.org/abs/2612.39463v1",
-   "published": "2026-12-23T16:32:02Z",
-   "summary": "Terraform and OpenTofu pipelines in GitHub Actions decide whether infrastructure changes reach production reviewed or unreviewed, gated or ungated. We coded 127 public workflows across 21 variables covering approval gates, credential handling, static analysis, and risk indicators, using a rule-based classifier validated at 92.4% accuracy (95% CI [89.8, 94.4]) against hand-coded labels. Of the 127 included workflows, 96.9% bypass Terraform's interactive approval prompt, and 40.9% run with no visible human gate -- no environment protection, no approval action, no dispatch confirmation. OIDC and static credentials split evenly at 40.9% each; the credential migration is half-finished. Security scanning covers just 7.0% of repositories; policy-as-code, 3.1%; drift detection, 3.1%. We classify 14.2% of workflows as HIGH risk -- ungated, push-triggered, running on static credentials -- and argue that the public repository ecosystem's default security posture for IaC pipelines needs attention.",
-   "meta": {
-    "authors": "Nithin Malireddy, Ram Karthik",
-    "pdf": "https://arxiv.org/pdf/2612.39463v1",
-    "arxiv": "2612.39463v1"
-   }
-  },
-  {
-   "id": "paper:2612.39364",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
-   "url": "https://arxiv.org/abs/2612.39364v1",
-   "published": "2026-12-23T15:38:14Z",
-   "summary": "Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal task embeddings behind secret pseudo-random sequences reducing MIA success, but the limits introduced by a shared backbone decrease accuracy unless replay is used. This paper proposes a task-specific adapt-and-modulate strategy for continual gait identification: after the first task the backbone is frozen, each task trains only a Low-Rank Adaptation (LoRA) adapter pair, and a CDML layer modulates the embedding with a per-task secret; Wavelet Generative Replay (WGR) can further replace stored samples with synthetic ones. We evaluate the proposed configurations against replay, regularization, and MIA-defense baselines on three IMU gait datasets (whuGAIT, UCI-HAR, WISDM) with a convolutional and a selective state-space backbone (FB-Mamba), under six inference attacks. With the correct task configuration, adding adapters to CDML…",
-   "meta": {
-    "authors": "Mattia Tamiazzo, Tommaso Danieli, Simone Milani",
-    "pdf": "https://arxiv.org/pdf/2612.39364v1",
-    "arxiv": "2612.39364v1"
-   }
-  },
-  {
    "id": "news:0b6385d335751c56",
    "type": "news",
    "source": "Guardian World",
@@ -1578,20 +1614,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "paper:2612.39352",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
-   "url": "https://arxiv.org/abs/2612.39352v1",
-   "published": "2026-12-23T15:31:48Z",
-   "summary": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker and the agent, therefore, read different texts. A note appended to the description for the normalizer removes the instruction from the checker's text, not the agent's. On realistic payloads from two seeds, the instruction's key tokens are absent from 29 of 30 translations, compared to 0 of 30 without the note, and from all 96 English and Hindi translations of 16 new seeds frozen before evaluation. It also works on summarization and redaction, and in replays of payloads with explicit tags across six model families, agents still follow the instructions. We measure this pipeline, from the published description to the agent's actions, with BabelTox, a benchmark spanning six languages, their romanized and code-mixed forms, and 26 agent models. The class of a defense, not the language…",
-   "meta": {
-    "authors": "Aravind S, Harsh Kasyap",
-    "pdf": "https://arxiv.org/pdf/2612.39352v1",
-    "arxiv": "2612.39352v1"
    }
   },
   {
@@ -1680,19 +1702,6 @@
    "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
    "published": "2026-12-23T11:45:00Z",
    "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:f36a4d2443a2605e",
-   "type": "news",
-   "source": "Wired",
-   "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
-   "url": "https://www.wired.com/story/best-unlimited-phone-plans/",
-   "published": "2026-12-23T11:30:00Z",
-   "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
@@ -1922,19 +1931,6 @@
    }
   },
   {
-   "id": "news:5d589a2e6ed11459",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "published": "2026-12-21T19:26:41Z",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated…",
-   "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
-   }
-  },
-  {
    "id": "news:9a910e48c615f0e9",
    "type": "news",
    "source": "Guardian World",
@@ -1956,13 +1952,13 @@
    "published": "2026-12-21T14:59:51Z",
    "summary": "",
    "meta": {
-    "points": 662,
-    "comments": 90,
+    "points": 1095,
+    "comments": 152,
     "domain": "gist.github.com",
     "hn": "https://news.ycombinator.com/item?id=50991550",
     "truncated": true
    },
-   "content": "Instantly share code, notes, and snippets.\n\nabalashov / open-models-intro.md\n\nLast active December 25, 2026 01:17\n\nStar 290 ( 290 ) You must be signed in to star a gist\n\nFork 28 ( 28 ) You must be signed in to fork a gist\n\nLearn more about clone URLs\n\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\n\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\n\nLearn more about clone URLs\n\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\n\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\n\nGetting started with open models\n\nopen-models-intro.md\n\nThis is an opinionated, quick-and-dirty primer on how to dive straight into open-weight LLM / neural models, both the local and the third-party hosted kind. It is certainly not the only way to make this journey. The goal is to give you some footsteps to follow, so you can speed-run it and get your feet wet and your hands dirty the fastest -- less reading, more doing. Then, you can go in your own direction.\n\nHarnesses and models\n\nTo review briefly, an agent harness is a program that:\n\nRuns an agentic loop\n\nExposes tool calls / functions to the LLM, so that it can \"actuate\" things in the real world\n\nManages context (in a word, prompt stuffing), dynamic injection of relevant scaffolding (e.g. via \"skills\", for example), and compaction of the context\n\nRemember that Claude Code, Codex, Grok Build (formerly Cursor), etc are nothing more than a coding harness, and Opus, Fable and Sol nothing more than a model, and sitting in between the harness and the model is an inference API server , the part where all the surveillance, logging, guardrails and prompt theft happens.\n\nThese are interchangeable components that can be swapped out, and have high-quality, full-featured open-source alternatives.\n\nMost alternative harnesses provide a terminal-based user interfaces, with /slash commands, similar to Claude Code. Some, such as OpenCode, now also provide a web interface or a desktop application. The \"AI agent chat\" panels embedded into IDEs are also agent harnesses in their own right.\n\nA user interface and associated conveniences and affordances are a common feature, but not a strictly necessary one. There are agent harnesses, such as Goose , that run \"headless\" and serve as a middleware/backend for various agentic services.\n\nAnd with that, your key decision points to get started are:\n\nA harness (see below)\n\nOpen models: local vs. big/frontier\n\n\"Open-weight\" just means \"available for download by anyone\". It doesn't necessarily mean you can run it on your own hardware. A reasonable estimate of a commercial-grade 8xB300 rig required to serve a frontier-class model Kimi reasonably runs from the high-six figures into the millions of dollars at this point, depending exactly on the what, where and how much. This broadly applies to all the frontier-level open models, though specifics vary, and specifics are important: this is a world where details matter a lot.\n\nThere are some in-between options for the exquisitely affluent, and they're getting more numerous, with techniques like RAM offloading, engram lookup tables, etc. I've been surprised by the hardware into which people have been able to cram GLM 5.3 Flash and DeepSeek V4.1 Flash. That said, these are still solidly five-figure setups, and they often require some compromises that make them less than commercially viable for serving the model beyond individual scale.\n\nThere are really great, totally useful, and constantly improving models you can run on relatively high-end, but still normal-person consumer hardware ! They are, by necessity, magnitudinally smaller.\n\nTo try the first kind of model, the kind you have to run on other people's hardware, you'll want to start with OpenRouter: one API, one…"
+   "content": "Instantly share code, notes, and snippets.\n\nabalashov / open-models-intro.md\n\nLast active December 25, 2026 10:28\n\nStar 426 ( 426 ) You must be signed in to star a gist\n\nFork 45 ( 45 ) You must be signed in to fork a gist\n\nLearn more about clone URLs\n\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\n\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\n\nLearn more about clone URLs\n\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\n\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\n\nGetting started with open models\n\nopen-models-intro.md\n\nThis is an opinionated, quick-and-dirty primer on how to dive straight into open-weight LLM / neural models, both the local and the third-party hosted kind. It is certainly not the only way to make this journey. The goal is to give you some footsteps to follow, so you can speed-run it and get your feet wet and your hands dirty the fastest -- less reading, more doing. Then, you can go in your own direction.\n\nHarnesses and models\n\nTo review briefly, an agent harness is a program that:\n\nRuns an agentic loop\n\nExposes tool calls / functions to the LLM, so that it can \"actuate\" things in the real world\n\nManages context (in a word, prompt stuffing), dynamic injection of relevant scaffolding (e.g. via \"skills\", for example), and compaction of the context\n\nRemember that Claude Code, Codex, Grok Build (formerly Cursor), etc are nothing more than a coding harness, and Opus, Fable and Sol nothing more than a model, and sitting in between the harness and the model is an inference API server , the part where all the surveillance, logging, guardrails and prompt theft happens.\n\nThese are interchangeable components that can be swapped out, and have high-quality, full-featured open-source alternatives.\n\nMost alternative harnesses provide a terminal-based user interfaces, with /slash commands, similar to Claude Code. Some, such as OpenCode, now also provide a web interface or a desktop application. The \"AI agent chat\" panels embedded into IDEs are also agent harnesses in their own right.\n\nA user interface and associated conveniences and affordances are a common feature, but not a strictly necessary one. There are agent harnesses, such as Goose , that run \"headless\" and serve as a middleware/backend for various agentic services.\n\nAnd with that, your key decision points to get started are:\n\nA harness (see below)\n\nOpen models: local vs. big/frontier\n\n\"Open-weight\" just means \"available for download by anyone\". It doesn't necessarily mean you can run it on your own hardware. A reasonable estimate of a commercial-grade 8xB300 rig required to serve a frontier-class model Kimi reasonably runs from the high-six figures into the millions of dollars at this point, depending exactly on the what, where and how much. This broadly applies to all the frontier-level open models, though specifics vary, and specifics are important: this is a world where details matter a lot.\n\nThere are some in-between options for the exquisitely affluent, and they're getting more numerous, with techniques like RAM offloading, engram lookup tables, etc. I've been surprised by the hardware into which people have been able to cram GLM 5.3 Flash and DeepSeek V4.1 Flash. That said, these are still solidly five-figure setups, and they often require some compromises that make them less than commercially viable for serving the model beyond individual scale.\n\nThere are really great, totally useful, and constantly improving models you can run on relatively high-end, but still normal-person consumer hardware ! They are, by necessity, magnitudinally smaller.\n\nTo try the first kind of model, the kind you have to run on other people's hardware, you'll want to start with OpenRouter: one API, one…"
   },
   {
    "id": "podcast:1887a8899abbd4fd",
@@ -2360,30 +2356,30 @@
    ]
   },
   {
-   "id": "cluster:25fecf18ca",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "published": "2026-12-24T20:56:02Z",
+   "id": "cluster:e063988c02",
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "published": "2026-12-25T09:57:25Z",
    "outlets": [
     "Al Jazeera",
     "BBC",
     "NPR"
    ],
-   "lead": "news:2176667938076406",
-   "summary": "It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.",
+   "lead": "news:523aaf6037958263",
+   "summary": "A 48-hour truce between Ukraine and Russia was largely holding on Christmas Day, ahead of its expiry on Friday night.",
    "sources": [
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T20:56:02Z"
+     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T09:57:25Z"
     },
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-     "published": "2026-12-24T20:19:29Z"
+     "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+     "published": "2026-12-25T08:49:21Z"
     },
     {
      "source": "NPR News",
@@ -2391,33 +2387,6 @@
      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
      "published": "2026-12-24T14:40:34Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:0de704b384",
-   "title": "A Christmas message from the International Space Station",
-   "published": "2026-12-25T00:36:09Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:00497afb0db7fd3c",
-   "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions and sent holiday greetings to Earth in a video released by NASA on Wednesday.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "A Christmas message from the International Space Station",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-     "published": "2026-12-25T00:36:09Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T20:54:43Z"
     }
    ]
   },
@@ -2553,6 +2522,33 @@
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-21T22:46:57Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:0eb7cbbbf6",
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "published": "2026-12-23T21:40:44Z",
+   "outlets": [
+    "Ars Technica",
+    "The Verge"
+   ],
+   "lead": "news:c777b28070ed5bad",
+   "summary": "Now SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only.",
+   "sources": [
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+     "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+     "published": "2026-12-23T21:40:44Z"
+    },
+    {
+     "source": "Ars Technica",
+     "outlet": "Ars Technica",
+     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "published": "2026-12-23T21:00:50Z"
     }
    ]
   }
