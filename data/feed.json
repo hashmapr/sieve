@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T10:31:45Z",
+ "generatedAt": "2026-12-25T18:43:36Z",
  "count": 167,
  "byType": {
   "news": 109,
@@ -9,21 +9,21 @@
   "video": 16
  },
  "bySource": {
-  "NPR News": 10,
-  "Wired": 10,
-  "MIT Tech Review": 10,
-  "BBC World": 10,
   "Al Jazeera": 10,
-  "Guardian Tech": 10,
+  "NPR News": 10,
+  "BBC World": 10,
   "Hacker News": 12,
+  "Guardian Tech": 10,
+  "The Verge": 10,
+  "Wired": 10,
+  "Ars Technica": 10,
+  "MIT Tech Review": 10,
   "TechCrunch": 10,
   "arXiv cs.AI": 10,
   "arXiv cs.CL": 2,
   "arXiv cs.CR": 6,
-  "Ars Technica": 10,
-  "The Verge": 10,
-  "Guardian World": 10,
   "BBC Tech": 9,
+  "Guardian World": 10,
   "Huberman Lab": 3,
   "Fireship": 4,
   "Lex Fridman Podcast": 3,
@@ -37,6 +37,532 @@
  },
  "errors": [],
  "items": [
+  {
+   "id": "news:be1636ca8d5ba90f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "published": "2026-12-25T18:23:08Z",
+   "summary": "This is a breaking news story.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:3b7820a6775efbba",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+   "published": "2026-12-25T18:18:20Z",
+   "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:cb749278770d6fd5",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+   "published": "2026-12-25T17:57:12Z",
+   "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:c31017e66d7b63ce",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Air attack kills two at Yemen fuel port",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+   "published": "2026-12-25T17:51:58Z",
+   "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:60bc9f5795072ee3",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+   "published": "2026-12-25T17:33:44Z",
+   "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:99a62b64b2bddaa0",
+   "type": "news",
+   "source": "BBC World",
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T17:30:13Z",
+   "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:52a9c15736a045d9",
+   "type": "news",
+   "source": "BBC World",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T17:00:53Z",
+   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:bf0430179b98dc18",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+   "published": "2026-12-25T16:09:27Z",
+   "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:5f7d64360c958f77",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T16:09:00Z",
+   "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a \"wake-up call\" to \"act with humanity\".\n\n\"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us,\" the Pope said.\n\nHe spoke of the darkness of youth violence and \"societies driven more by the thirst for profit\", as well as that felt by the lonely and homeless.\n\n\"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscience,\" he said.\n\nThe Pope told those assembled to hear him at St Peter's Basilica on Friday that \"insufficient\" humanitarian aid had been delivered to Gaza and that the \"plight\" of children there \"has been made worse by insufficient humanitarian aid and the rains of recent months\".\n\nMost of Gaza's population is displaced and an estimated 1.4 million people are currently living in tents or makeshift shelters that offer little protection from the cold, rain and wind. Flooding has made conditions even worse recently.\n\nThe Israeli defence ministry unit responsible for controlling access to Gaza said on Friday it remained committed to coordinating aid for the territory, in the face of increased international pressure, to boost food, shelter and medical supplies.\n\nMeanwhile, Israeli attacks on Gaza have continued. At least seven Palestinians were killed earlier this week, according to first responders and health officials. The Israeli military said the strikes were targeting Hamas fighters.\n\nGaza's health ministry says more than 74,940 people have been killed in Israeli attacks in the territory since the conflict was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when about 1,200 people were killed and 251 others were taken hostage.\n\nThe Pope also spoke about the war in Ukraine and the \"darkness and cold that children are enduring\" and \"where civilian casualties are becoming even more numerous\".\n\nA 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.\n\nOn Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: \"It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine.\"\n\nMore than 150,000 people have died in the country, and more than 12 million have been displaced, after civil war broke out in 2023.\n\n\"It is the darkness of the many conflicts being fought around the world at this moment in which grave violations of humanitarian international of war are also taking place,\" Pope Leo said.\n\nThe pontiff's remarks on technological advances follow a year of international debate over the growing power of artificial intelligence (AI), something he himself has weighed in on.\n\nDespite much of his speech focusing on darkness, Pope Leo also struck a lighter note, saying: \"Yet in the darkness a star shines, inviting us to reawaken, and to look beyond the gloom.\"\n\n\"We are grateful for the good things we receive. We are grateful to those who bring us comfort, to those who protect our cities, and to those who care for the sick, the poor, the marginalised and migrants,\" he added.\n\n\"We are grateful to all men and women of goodwill, to those who work for peace, to all who tirelessly strive to foster harmony and heal divisions, to those who believe in the power of law and not in the law of power.\"\n\nFamilies of the Disappeared to meet the Pope\n\nPope Leo speaks of community 'suffering' on visit to remote Andes town"
+  },
+  {
+   "id": "story:51050669",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Inference Cooperative is AI under users' control",
+   "url": "https://docs.inference.coop/",
+   "published": "2026-12-25T15:49:54Z",
+   "summary": "",
+   "meta": {
+    "points": 126,
+    "comments": 39,
+    "domain": "docs.inference.coop",
+    "hn": "https://news.ycombinator.com/item?id=51050669",
+    "truncated": false
+   },
+   "content": "Inference Cooperative docs ¶\n\nAI, governed together.\n\nThe Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov , a nonprofit, and funded through our Open Collective .\n\nNew here? → Getting started — join, use the chat, and get involved in governance.\n\nWhy does this exist? → Background — a one-page summary of the mission and history.\n\nWhich models can I use? → Models — the full catalog of providers and models.\n\nWhat happens to my data? → What happens with your data — what the gateway, the chat server and each provider keep.\n\nWant API access? → API access — use our models programmatically.\n\nWhat does it cost? → Pricing — dues, the monthly allowance, credit packs and what happens if dues stop.\n\nWant community chat? → Getting started · Matrix — our federated Matrix server, including how to connect from any client and how to use an existing Matrix account.\n\nCurious how it works? → Infrastructure — a map of the stack and the codebase.\n\nNeed help or have an idea? → Support & feature requests — open an issue.\n\nWebsite: inference.coop\n\nAI Chat: chat.inference.coop\n\nMatrix chat: matrix.inference.coop\n\nMember Dashboard: dashboard.inference.coop\n\nGovernance forum: forum.inference.coop\n\nCo-op calendar: cloud.inference.coop\n\nSource code: git.inference.coop\n\nFediverse: @inferencecoop@social.coop\n\nContact: info@inference.coop\n\nTechnical contact: infrastructure@inference.coop\n\nGovernance & legal ¶\n\nCharter — values, membership, and governance."
+  },
+  {
+   "id": "story:51050528",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "published": "2026-12-25T15:34:21Z",
+   "summary": "",
+   "meta": {
+    "points": 141,
+    "comments": 96,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51050528"
+   }
+  },
+  {
+   "id": "news:b2a828b9c7566c7b",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Europe’s far right says it is saving Christmas; but from whom?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+   "published": "2026-12-25T15:11:51Z",
+   "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:fe22329a900c5aad",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "published": "2026-12-25T15:10:36Z",
+   "summary": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:580f76ca21d6cf1f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+   "published": "2026-12-25T15:10:00Z",
+   "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:56be1ab1f4204f5b",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+   "published": "2026-12-25T15:02:20Z",
+   "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "By Andy Hirschfeld and Reuters\n\nPublished On 25 Dec 2026 25 Dec 2026\n\nChina is pushing back as the United States moves to tighten Beijing’s access to advanced American technology, warning that a new US export control bill could send shockwaves through global supply chains if President Donald Trump signs it into law.\n\nBeijing warned on Friday that the legislation would create “enormous shocks and chaos in international industrial and supply chains”, echoing concerns raised by China’s Ministry of Commerce on Wednesday following the bill’s passage through the US Congress on Monday.\n\nlist 1 of 4 Can India challenge China’s manufacturing dominance?\n\nlist 2 of 4 China accuses US of ‘weaponising’ trade as Trump to sign chip export bill\n\nlist 3 of 4 Did Iran use smuggled Nvidia chips on its drones to target US bases?\n\nlist 4 of 4 Trump set to sign bill seeking AI chip curbs on China: What we know\n\n“The unilateral regulatory measures in the US bill forcibly sever the supply chain, directly leading to global capacity mismatch, increased corporate costs, and disruption of collaborative research,” China’s commerce minister told reporters.\n\nThe remarks come a day after Trump pledged to sign the legislation into law, raising the stakes in the technological tug-of-war between the world’s two largest economies by tightening restrictions on exports of advanced artificial intelligence (AI) chips to China.\n\nBeyond adding more roadblocks to Beijing’s path to acquiring US chips, the legislation seeks to close loopholes that let Chinese companies tap American computing power remotely through overseas data centres.\n\nThe bill would also extend Washington’s regulatory reach by giving it greater authority to restrict sales of semiconductor manufacturing equipment by foreign companies whose governments fail to adopt comparable export restrictions.\n\nThe legislation comes as Congress turns up the heat on both the Trump administration and Silicon Valley over China’s access to advanced US technology. Earlier this month, Commerce Secretary Howard Lutnick was grilled before the Senate Banking Committee over his approach to export controls, following similar congressional scrutiny of Nvidia CEO Jensen Huang.\n\n“Bipartisan support for tougher controls has been building since the Megaspeed smuggling allegations surfaced and hardened after Jensen Huang conceded under oath earlier this month that computers carrying Nvidia chips are being smuggled into China,” Dan Ives, managing partner at Yorkville Ives, said in a note on Tuesday.\n\nMeanwhile, Nvidia’s shares were feeling the pinch, slipping 0.7 percent in after-hours trading and erasing gains made during Thursday’s trading session. US markets are closed on Friday for the Christmas holiday."
+  },
+  {
+   "id": "story:51050196",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "published": "2026-12-25T14:59:10Z",
+   "summary": "",
+   "meta": {
+    "points": 353,
+    "comments": 222,
+    "domain": "discourse.nixos.org",
+    "hn": "https://news.ycombinator.com/item?id=51050196"
+   }
+  },
+  {
+   "id": "news:5091478ee0d29022",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+   "published": "2026-12-25T14:29:32Z",
+   "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:519d26c22706b3e1",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "China launches remote-sensing satellites",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+   "published": "2026-12-25T14:28:11Z",
+   "summary": "China launches remote-sensing satellites",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51049880",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "published": "2026-12-25T14:24:43Z",
+   "summary": "",
+   "meta": {
+    "points": 187,
+    "comments": 39,
+    "domain": "crypto.news",
+    "hn": "https://news.ycombinator.com/item?id=51049880",
+    "truncated": true
+   },
+   "content": "The payment rail for your crypto. One card. Every chain. No limits. Spend with Apple Pay or Google Pay in 180+ countries.\n\nCoinbase has confirmed that individuals exploited a vulnerability in its cryptocurrency trading platform to steal corporate funds, while maintaining that customer assets remain unaffected.\n\nCoinbase confirmed corporate funds were stolen through a vulnerability in its platform.\n\nReports estimated $80 million in withdrawals, but Coinbase did not confirm the figure.\n\nThe withdrawn assets were reportedly converted into 38,000 ETH and 18.7 million DAI.\n\nCoinbase patched the vulnerability and is pursuing those responsible for the theft.\n\nThe exchange said customer funds, accounts and corporate operations remain unaffected.\n\nIn a December 25 statement on X, Coinbase Support addressed reports of suspicious cryptocurrency withdrawals involving nearly $80 million in digital assets. The exchange said it had resolved the underlying vulnerability and was working to recover the stolen funds.\n\n“There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform,” Coinbase stated.\n\nYou might also like: $80m Coinbase withdrawal raises suspicions of another bank heist\n\nCoinbase addresses reports of $80 million in crypto withdrawals\n\nThe exchange’s response followed reports of unusual cryptocurrency transactions involving several wallet addresses believed to be associated with the same entity.\n\nThe initial report claimed that almost $80 million worth of digital assets had been withdrawn from Coinbase within a few hours. Most of the withdrawals consisted of USDC, alongside a smaller quantity of Coinbase Wrapped Bitcoin (cbBTC).\n\nThe withdrawn cryptocurrencies were subsequently exchanged for nearly 38,000 ETH, valued at $61 million at the time of the transactions, and 18.7 million DAI.\n\nAlthough Coinbase acknowledged that its corporate funds had been stolen, the company did not confirm the reported $80 million figure. Instead, it characterized the amount taken as a small portion of its corporate cash.\n\nThe exchange also did not specify whether the entire volume of cryptocurrency withdrawals identified in the report was connected to the platform vulnerability.\n\nCoinbase patches vulnerability and begins recovery efforts\n\nCoinbase said it had corrected the software bug that allowed individuals to withdraw company funds. However, the exchange did not disclose which platform function contained the vulnerability or how long the flaw had existed before its discovery.\n\n“The bug has been patched, and we are pursuing the individuals responsible and working to recover the funds,” the company said.\n\nCoinbase maintains separate financial records for corporate assets and funds held on behalf of customers. Its quarterly filing with the United States Securities and Exchange Commission showed that the company held $8.6 billion in cash and cash equivalents as of September 30, 2026.\n\nMeanwhile, customer custodial funds stood at $4.46 billion, with an equivalent amount recorded as liabilities representing Coinbase’s obligation to return those funds to customers.\n\nCoinbase also held or managed $376.65 billion worth of digital assets and payment stablecoins on behalf of customers at the end of September. Bitcoin accounted for $252.48 billion of that amount, followed by Ethereum at $53.25 billion.\n\nRegarding the latest incident, Coinbase emphasized that “This incident does not impact Coinbase’s corporate operations, or any customer funds.”\n\nHow Coinbase safeguards customer cryptocurrency holdings\n\nEarlier in November, Coinbase outlined its security arrangements , explaining how it manages cryptocurrency holdings and monitors transfers between its wallets.\n\nAt the time, the exchange disclosed that it kept more than 99% of customer assets in cold storage , where private keys remain offline. The remaining assets are held in internet-connected wallets to accommodate customers’ deposits…"
+  },
+  {
+   "id": "news:6b2f25790700802d",
+   "type": "news",
+   "source": "BBC World",
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T14:01:20Z",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51049398",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "published": "2026-12-25T13:35:44Z",
+   "summary": "",
+   "meta": {
+    "points": 433,
+    "comments": 144,
+    "domain": "grugbrain.dev",
+    "hn": "https://news.ycombinator.com/item?id=51049398",
+    "truncated": true
+   },
+   "content": "The Grug Brained Developer A layman's guide to thinking like the self-aware smol brained\n\nthis collection of thoughts on software development gathered by grug brain developer\n\ngrug brain developer not so smart, but grug brain developer program many long year and learn some things although mostly still confused\n\ngrug brain developer try collect learns into small, easily digestible and funny page, not only for you, the young grug, but also for him because as grug brain developer get older he forget important things, like what had for breakfast or if put pants on\n\nbig brained developers are many, and some not expected to like this, make sour face\n\nTHINK they are big brained developers many, many more, and more even definitely probably maybe not like this, many sour face (such is internet)\n\n(note: grug once think big brained but learn hard way)\n\nis free country sort of and end of day not really matter too much, but grug hope you fun reading and maybe learn from many, many mistake grug make over long program life\n\nThe Eternal Enemy: Complexity\n\napex predator of grug is complexity\n\ncomplexity very , very bad\n\ngiven choice between complexity or one on one against t-rex, grug take t-rex: at least grug see t-rex\n\ncomplexity is spirit demon that enter codebase through well-meaning but ultimately very clubbable non grug-brain developers and project managers who not fear complexity spirit demon or even know about sometime\n\none day code base understandable and grug can get work done, everything good!\n\nnext day impossible: complexity demon spirit has entered code and very dangerous situation!\n\ngrug no able see complexity demon, but grug sense presence in code base\n\ndemon complexity spirit mocking him make change here break unrelated thing there what!?! mock mock mock ha ha so funny grug love programming and not becoming shiney rock speculator like grug senior advise\n\nclub not work on demon spirit complexity and bad idea actually hit developer who let spirit in with club: sometimes grug himself!\n\nsadly, often grug himself\n\nso grug say again and say often: complexity very , very bad\n\nbest weapon against complexity spirit demon is magic word: \"no\"\n\n\"no, grug not build that feature\"\n\n\"no, grug not build that abstraction\"\n\n\"no, grug not put water on body every day or drink less black think juice you stop repeat ask now\"\n\nnote, this good engineering advice but bad career advice: \"yes\" is magic word for more shiney rock and put in charge of large tribe of developer\n\nsad but true: learn \"yes\" then learn blame other grugs when fail, ideal career advice\n\nbut grug must to grug be true, and \"no\" is magic grug word. Hard say at first, especially if you nice grug and don't like disappoint people (many such grugs!) but easier over time even though shiney rock pile not as high as might otherwise be\n\nis ok: how many shiney rock grug really need anyway?\n\nsometimes compromise necessary or no shiney rock, mean no dinosaur meat, not good, wife firmly remind grug about young grugs at home need roof, food, and so forth, no interest in complexity demon spirit rant by grug for fiftieth time\n\nin this situation, grug recommend \"ok\"\n\n\"ok, grug build that feature\"\n\nthen grug spend time think of 80/20 solution to problem and build that instead. 80/20 solution say \"80 want with 20 code\" solution maybe not have all bell-whistle that project manager want, maybe a little ugly, but work and deliver most value, and keep demon complexity spirit at bay for most part to extent\n\nsometimes probably best just not tell project manager and do it 80/20 way. easier forgive than permission, project managers mind like butterfly at times overworked and dealing with many grugs. often forget what even feature supposed to do or move on or quit or get fired grug see many such cases\n\nanyway is in project managers best interest anyway so grug not to feel too bad for this approach usually\n\nnext strategy very harder: break code base up properly (fancy word: \"factor your code properly\") here is…"
+  },
+  {
+   "id": "news:523aaf6037958263",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T13:03:48Z",
+   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:eed303663640fe0c",
+   "type": "news",
+   "source": "The Verge",
+   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+   "published": "2026-12-25T13:00:00Z",
+   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:51048999",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "published": "2026-12-25T12:52:34Z",
+   "summary": "",
+   "meta": {
+    "points": 109,
+    "comments": 28,
+    "domain": "hol.org",
+    "hn": "https://news.ycombinator.com/item?id=51048999",
+    "truncated": true
+   },
+   "content": "France stopped taking online fine payments on Amendes.gouv.fr on December 24, 2026, as reported by TF1 Info with AFP and franceinfo , as a 6.31 GB archive of fine and payment information was posted on a cybercrime site. The Paris prosecutor's office said to Le Monde that ANSSI, the French national cybersecurity agency, had confirmed a compromise of the system for paying fines.\n\nOn December 24, prosecutors started an initial enquiry into unauthorised access to an automated data processing system and passed this to the cybercrime team. There is no information on any CVE, type of vulnerability or how the system was first accessed.\n\nANTAI provider scope and official statements\n\nThe French Interior Ministry drew a distinction between the payment processor and ANTAI, the agency in charge of automated traffic offenses. It was stated by officials that the data that were leaked were on the systems of a company providing online payment services for ANTAI, not on ANTAI's own systems. This company has not been identified by the ministry.\n\nThe ministry says that there is no evidence of any direct access to ANTAI's internal systems. They also said that no personal information was involved and that they intended to file a formal complaint. Third-party payment and analytics vendors show up repeatedly in large consumer breaches, such as the KFC Japan prepaid card breach and the Coupler.io credential theft .\n\nWhat FrenchBreaches found inside the 6.31 GB archive\n\nAt 14:12 on December 24, a user on a forum using the name Angel_Batista uploaded what they said was a database from Amendes.gouv.fr, the payment site for the Direction generale des finances publiques (DGFiP), according to Le Monde Informatique . The French breach-tracking site FrenchBreaches got hold of and looked through the unzipped 6.31 GB archive.\n\nDistinct fine references\n\nValid JSON records in supporting documents file\n\nRecords with payment and notice details\n\nRecords with partial bank card numbers\n\nRecords with a non-empty payment history\n\nThe dump runs from March 15, 2005 to December 19, 2026, over 21 years' worth of traffic penalties, and finishes five days before the files were released. Alongside the masked card numbers, records include card type, date of expiry, amount of the fine, payment history, transaction reference and payment status.\n\nFrenchBreaches did not find any full bank card numbers in the inspected fields. They also pointed out that the 2,731,067 fine references could not be taken to mean 2,731,067 different people, as a single driver can be given a number of fines over a period of 20 years. There is no figure given for the number of individuals affected.\n\nWhere the ministry and the dump disagree\n\nThe Interior Ministry's claim that no personal data was affected is at odds with an archive of 2.73 million fines, payment details, masked card numbers, card types and expiry dates. Both of these are in the public domain, so investigators will need to clarify what the ministry considers to be personal data in this set.\n\nFrenchBreaches also relayed two other claims on December 24: that this vulnerability was still active and that data had been taken without being noticed for three days. Both of these were said by the group to be unconfirmed, to be checked by the relevant authorities, and neither has been confirmed by ANSSI or prosecutors.\n\nPaying fines now and spotting tailored phishing\n\nAmendes.gouv.fr was still offline for making payments on December 25, with no indication as to when it would be back up. The Interior Ministry said that it was still possible for those with outstanding fines to pay these by cheque in the post, by telephone, at authorised tobacconists or at Francaise des Jeux points of sale.\n\nAs there were no complete card numbers in any of the fields examined, it's not possible to make any direct card-not-present payments using just this dump. A greater risk is social engineering. There have been various fake ANTAI fine messages going around in France…"
+  },
+  {
+   "id": "story:51048950",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+   "url": "https://news.ycombinator.com/item?id=51048950",
+   "published": "2026-12-25T12:47:03Z",
+   "summary": "",
+   "meta": {
+    "points": 123,
+    "comments": 42,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51048950"
+   }
+  },
+  {
+   "id": "story:51048937",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "published": "2026-12-25T12:45:18Z",
+   "summary": "",
+   "meta": {
+    "points": 667,
+    "comments": 273,
+    "domain": "twitter.com",
+    "hn": "https://news.ycombinator.com/item?id=51048937"
+   }
+  },
+  {
+   "id": "news:4802a2fc5fb0e316",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+   "published": "2026-12-25T12:21:37Z",
+   "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:23c24982b69a4ab2",
+   "type": "news",
+   "source": "NPR News",
+   "title": "How AI companies can avoid paying their fair share",
+   "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:c1091c55604d60f6",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:24bf34fe365c0d9d",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Volkswagen is the canary in China’s automotive coal mine",
+   "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:68fc7f027f5e6557",
+   "type": "news",
+   "source": "Wired",
+   "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+   "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+   "published": "2026-12-25T12:00:00Z",
+   "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:ed78a8617eefe67b",
+   "type": "news",
+   "source": "Wired",
+   "title": "Element Roku TV Smart Projector Review: Simply Budget",
+   "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+   "published": "2026-12-25T11:15:00Z",
+   "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "story:51048325",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "KFC Japan breach exposes up to 17.45M app accounts",
+   "url": "https://japan.kfc.co.jp/news_release/8208",
+   "published": "2026-12-25T11:12:12Z",
+   "summary": "",
+   "meta": {
+    "points": 194,
+    "comments": 114,
+    "domain": "japan.kfc.co.jp",
+    "hn": "https://news.ycombinator.com/item?id=51048325",
+    "truncated": false
+   },
+   "content": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ\n\n平素よりケンタッキーフライドチキンをご利用いただき、誠にありがとうございます。 このたび、当社が利用する外部事業者のクラウド型データ分析サービスにおいて、第三者による不正アクセスが発生し、当社のお客さまの個人情報の一部が外部に流出した可能性があることが判明いたしました。 お客さまならびに関係者の皆さまには、多大なるご心配とご迷惑をおかけする事態になりましたことを、深くお詫び申し上げます。 現時点で判明している内容と当社の対応について、以下のとおりお知らせいたします。\n\n1. 流出した可能性のある情報について 2026年12月18日、当該サービスにおいて、第三者による不正アクセスが発生し、お客さまの個人情報に対する不正なデータ抽出操作が行われたことが12月19日に判明いたしました。 現時点で流出した可能性のある情報は、以下のとおりです。 ① お客さまの個人情報\n\n・ 対象：KFCアプリ会員の情報［最大約1,745万人分］\n\n※上記は調査対象となる会員情報の規模であり、実際の流出人数が確定したものではありません。\n\n・ 対象となる情報：会員番号、氏名（カナ、一部漢字）、電話番号、生年月日、メールアドレス（一部のお客さま）、KFCカード（プリペイドカード）番号および暗証番号（PIN）、外部サービスとの連携情報（Ponta会員ID、V会員番号／一部のお客さま）\n\n※クレジットカード番号は当社で保持しておらず、流出しておりません。\n\n※当社アプリはメール認証方式のため、ログインパスワードは保有しておりません。\n\n② 従業員等の個人情報 従業員等の個人情報についても流出した可能性があり、対象となる情報およびその範囲について、現在調査を進めております。 2. 当社の対応について 当社では、本件の把握後、当該サービスの提供事業者と連携し、不正アクセスの経路を遮断するなど、被害拡大防止に向けた措置を講じるとともに、影響範囲の特定に向けた調査を進めております。 また、KFCカード(プリペイドカード)の不正利用の可能性を踏まえ、一部機能をすでに停止しております。現在、調査および必要な対応を進めるとともに、二次被害の防止に努めております。 なお、本件については、個人情報保護委員会への報告および関係機関への相談を行っております。 3. お客さまへのお願い 当社や関連サービス等を装った不審な電話・SMS・メール等にご注意ください。不審なURLへのアクセスや添付ファイルの開封、個人情報等の入力はお控えください。当社が、電話・SMS・メール等でお客さまの暗証番号（PIN）やパスワード、クレジットカード情報をお尋ねすることはございません。 なお、KFCアプリでの注文、ネット予約およびクリスマス予約の店頭受取り含め、通常どおりご利用いただけます。 KFCカード等にお心当たりのない利用等が確認された場合には、下記お問い合わせ窓口までご連絡くださいますようお願いいたします。 4. 今後の対応について 当社では、引き続き当該サービスの提供事業者等と連携し、個人情報の流出の有無や影響範囲の調査を進めてまいります。 調査結果に応じて、対象となるご本人さまへのご連絡を含め、必要な対応を進めるとともに、新たにお知らせすべき事項が判明した場合には、速やかにご案内いたします。 改めまして、お客さまに多大なるご心配とご迷惑をおかけしておりますことを、心よりお詫び申し上げます。\n\n【本件に関するお問い合わせ先】 お客さま・関係者さまお問い合わせ先： 日本ケンタッキー・フライド・チキン株式会社 お客様サービス係 電話番号：0120-197074 受付時間：日曜日を除く/ 9:30～17:30 ※休業日（毎週土曜日17:30以降翌週月曜日9:30まで、および年末年始（12/30〜1/3））"
+  },
+  {
+   "id": "news:f0b9365ea687f524",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "published": "2026-12-25T11:00:28Z",
+   "summary": "This holiday season, give the gift of repairability.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:8de58f2cfe06a1b2",
+   "type": "news",
+   "source": "Wired",
+   "title": "Folding Phones Finally Broke Through in 2026",
+   "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+   "published": "2026-12-25T11:00:00Z",
+   "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:256ac72b6984fea4",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+   "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+   "published": "2026-12-25T11:00:00Z",
+   "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:550945b02c339de3",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "published": "2026-12-25T10:56:42Z",
+   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:5daf21bf16c678bf",
+   "type": "news",
+   "source": "Wired",
+   "title": "Everything to Look for When Buying a New Laptop Right Now",
+   "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+   "published": "2026-12-25T10:30:00Z",
+   "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
   {
    "id": "news:2a2c0ff08a104b7e",
    "type": "news",
@@ -77,34 +603,6 @@
    }
   },
   {
-   "id": "news:523aaf6037958263",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T09:57:25Z",
-   "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "25 December 2026, 03:16 GMT\n\nUpdated 34 minutes ago\n\nA 48-hour truce between Ukraine and Russia was largely holding on Christmas Day, ahead of its expiry on Friday night.\n\nPope Leo XIV prayed for the \"peace of Christmas\" all over the world as he led a Christmas Eve Mass in the Vatican.\n\n\"May this peace of Christmas grow and spread throughout the world today,\" the pontiff said, without mentioning any current conflict.\n\nIn Ukraine, President Volodymyr Zelensky said there had been no major aerial Russian strikes on Thursday - but there were \"dead and injured\" from smaller drone attacks, shelling and gunfire.\n\nHis Russian counterpart Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".\n\nThree short ceasefires, timed to coincide with Christmas, New Year's Eve and Day and the Orthodox Christmas on 7 January, were brokered by the US earlier this month.\n\nRussia launched a full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.\n\nIn his sermon at St Peter's Basilica, the Pope spoke about \"the many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions\".\n\nThe US-born pontiff has repeatedly publicly pleaded for an end to wars in Ukraine, Gaza and Iran.\n\nOn Friday, he is due to celebrate a Christmas Day Mass with a traditional Urbi et Orbi (to the city and the world) message.\n\nThe current ceasefire between Russia and Ukraine began at 21:00 GMT on Wednesday and is due to expire at 21:01 GMT on Friday.\n\nZelensky on Thursday thanked the US for the truce agreement \"that makes a period of silence possible over Christmas and the New Year holidays\".\n\nHe described the situation on the front line as largely \"calm\", but also said there were Russian \"drone strikes, shelling and the use of small arms\".\n\nUkraine's military on Thursday evening reported 99 Russian attacks in the past 24 hours.\n\nOn Friday morning a senior official in Ukraine's southern Zaporizhzhia region, Ivan Fedorov, said four people had been injured in Russian attacks.\n\nHe reported 516 Russian strikes on 47 regional settlements in the past 24 hours.\n\nHours later, Russia's defence ministry accused Ukraine of violating the ceasefire 3,210 times over the previous 24 hours, while claiming Russian troops had \"strictly observed\" it.\n\nOn Thursday, Putin told Russia's state-run media: \"There are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory.\"\n\n\"We shall see what happens next,\" he added.\n\nUkraine's allies in Europe - including the UK, France, Germany, Italy and Poland - have called for a \"full and continuous ceasefire, on land, in the sky and at sea\" between the Christmases.\n\nIn a joint statement on Thursday, they said they hoped the individual breaks in fighting \"bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine\".\n\nThe statement added that this moment \"represents a unique opportunity to move towards a more permanent peace\".\n\nThe Kremlin said it had not discussed extending the current ceasefire.\n\nUkrainians greeted the start of the first ceasefire with a mixture of relief and scepticism.\n\nVictoria, who lives in the capital Kyiv, told the BBC on Thursday the truce would allow people to \"have some rest\" and celebrate \"peacefully\".\n\n\"We wish it would last longer than just two days,\" she said, adding that she hoped it would not be violated.\n\nOlha, another Kyiv resident, told the BBC she planned to spend the day with friends and catching up on sleep - but remained unconvinced the short reprieve would usher in a longer period of peace.\n\n\"I don't believe the war will finish soon, honestly - and I don't have any friends who believe it will either.\"\n\nUkraine said at least 16 people were killed in Russian missile and drone attacks in the…"
-  },
-  {
-   "id": "news:a4ceacad3730a124",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israeli army probe finds it killed its own soldier in Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "published": "2026-12-25T09:54:06Z",
-   "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:8a85acbb2299df20",
    "type": "news",
    "source": "NPR News",
@@ -118,120 +616,29 @@
    }
   },
   {
-   "id": "news:92ec020c2bb283bf",
+   "id": "news:fdd04c03796b832a",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "The language of Jesus, on the lips of Syria’s children",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-   "published": "2026-12-25T09:28:42Z",
-   "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+   "source": "NPR News",
+   "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+   "published": "2026-12-25T09:47:07Z",
+   "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "NPR",
+    "domain": "npr.org"
    }
   },
   {
-   "id": "news:eca8890f37729c19",
+   "id": "news:2a9c5d35d1a001f8",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "Syrians celebrate Christmas amid instability",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-   "published": "2026-12-25T09:00:52Z",
-   "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+   "source": "NPR News",
+   "title": "Woman recalls how she became an organ donor for a child",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+   "published": "2026-12-25T09:46:32Z",
+   "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:7fa19527aa4486cb",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-   "published": "2026-12-25T08:54:51Z",
-   "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:e3ffb0b6a8bf0e42",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-   "published": "2026-12-25T08:49:21Z",
-   "summary": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:fcdd0930bd9c9492",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "A Christmas of grief for Venezuela families six months after earthquake",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-   "published": "2026-12-25T08:46:24Z",
-   "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:b1f317e408193444",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-   "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-   "published": "2026-12-25T08:15:01Z",
-   "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:f9d4e8fb443f5e2c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Christmas is becoming a luxury for too many Africans",
-   "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
-   "published": "2026-12-25T08:06:18Z",
-   "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:f441bff6c9e01319",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-   "published": "2026-12-25T07:47:58Z",
-   "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:9a37798205146c0b",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
-   "published": "2026-12-25T07:26:31Z",
-   "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "NPR",
+    "domain": "npr.org"
    }
   },
   {
@@ -256,8 +663,8 @@
    "published": "2026-12-25T05:34:38Z",
    "summary": "",
    "meta": {
-    "points": 635,
-    "comments": 202,
+    "points": 1311,
+    "comments": 389,
     "domain": "twitter.com",
     "hn": "https://news.ycombinator.com/item?id=51046440"
    }
@@ -297,54 +704,13 @@
    "published": "2026-12-25T02:58:54Z",
    "summary": "",
    "meta": {
-    "points": 169,
-    "comments": 62,
+    "points": 258,
+    "comments": 122,
     "domain": "nithinbekal.com",
     "hn": "https://news.ycombinator.com/item?id=51045612",
     "truncated": true
    },
    "content": "What's new in Ruby 4.1\n\nAs is the tradition, the next version of Ruby, 4.1.0, will be released today, on Christmas Day. This brings a few more stdlib methods and performance wins.\n\n(This is only a list of things I found most interesting about this release. If you’re looking for a more complete list, take a look at the release announcement .)\n\nZJIT was added to Ruby last year and has made rapid progress. In Ruby 4.0, YJIT was still the recommended JIT compiler, but now things are a bit more hazy. ZJIT is now production ready. It has surpassed YJIT on many benchmarks, and is only slightly behind on others. YJIT has continued to improve and is noticeably faster during warmup. Pick whichever one performs better for your workloads.\n\nIs ZJIT as Fast as YJIT Yet?\n\nLast year, Ractors seemed a long way away from being viable in production. Although I wouldn’t run a production app on ractors yet, they are significantly closer to working for Rails apps than I would have expected. Today, you can scaffold a brand new Rails app and see it rendered via ractors, although don’t expect a more complex app to work.\n\nRactors also handle their own garbage collection now, which will help even more with performance.\n\nBringing Rails into the Ractor-age\n\nBoot time is 3.8x faster!\n\nGems that are used for error display (error_highlight, syntax_suggest, did_you_mean) are now loaded lazily. According to hsbt, who wrote the patch , this dropped boot time for a Ruby script on an Apple M1 Pro from 114ms to 30ms - an improvement of 3.8x!\n\nTrailing commas in method params\n\nThis is something I’ve wanted for a long time. In the following example, the comma after third would have caused an error in previous Rubies, even though it was allowed when passing arguments to method calls. This change will keep diffs cleaner when adding new parameters to methods with lots of params.\n\ndef foo ( first , second , third , ) # ... end\n\nA couple of years ago, I wrote about why we shouldn’t use NotImplementedError when defining abstract methods . We now have a clear path forward for designing abstract methods - raise AbstractMethodError if the method should be implemented by a subclass. ( Issue )\n\nEnumerator::Lazy#tap_each\n\nA new method called tap_each has been introduced to debug lazy enumerators.\n\n( 1 .. ). lazy . tap_each { | n | puts \"n = #{ n } \" } . select ( & :odd? ) . first ( 2 ) # n = 1 # n = 2 # n = 3 #=> [1, 3]\n\nString#tr with a hash\n\nThis method replaces each character in a string with a corresponding replacement. Now you can pass a hash with single character keys with their replacements in the value.\n\n# Before \"hello\" . tr ( \"el\" , \"ip\" ) # After \"hello\" . tr ( \"e\" => \"i\" , \"l\" => \"p\" )\n\nA counterpart to ancestors , this method returns all the modules and classes that include or inherit from the current module or class.\n\nmodule A ; end module B include A end class C include B end class D < C ; end A . descendants #=> [B, C, D] B . descendants #=> [C, D] C . descendants #=> [D]\n\nautoload_relative has been added so that you can autoload a constant from a file relative to the current file. This is a nice counterpart to require_relative .\n\n# Before autoload :Foo , File . expand_path ( \"foo\" , __dir__ ) # After autoload_relative :Foo , \"foo\"\n\nSymbol#to_s is frozen\n\nWhen converting a symbol to a string, the result is frozen by default.\n\n# Before :foo . to_s . frozen? # false # After :foo . to_s . frozen? # true\n\nFetches multiple env values, and fails if one of them is missing.\n\nENV . fetch_values ( \"USER\" ) #=> [\"nithin\"] ENV . fetch_values ( \"USER\" , \"FOO\" ) #=> 💥 in 'fetch_values': key not found: \"FOO\" (KeyError)\n\nMatchData#integer_at\n\nThis new method avoids an intermediate string allocation by directly returning the integer.\n\nregexp = /(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2})/ match = '2026-12-25' . match ( regexp ) # => #<MatchData \"2026-12-25\" year:\"2026\" month:\"12\" day:\"25\"> match [ 0 ] # => \"2026-12-25\" match . integer_at ( 0 ) # => 2026\n\ndef foo(&nil) will…"
-  },
-  {
-   "id": "story:51045551",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Zerotier Data Security Incident",
-   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-   "published": "2026-12-25T02:49:27Z",
-   "summary": "",
-   "meta": {
-    "points": 121,
-    "comments": 51,
-    "domain": "status.zerotier.com",
-    "hn": "https://news.ycombinator.com/item?id=51045551"
-   }
-  },
-  {
-   "id": "news:febdabda67457962",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T01:21:15Z",
-   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:a6231a97974caba9",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "published": "2026-12-25T00:33:24Z",
-   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
   },
   {
    "id": "news:b4f94f99cd634acb",
@@ -354,6 +720,19 @@
    "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-25T00:22:28Z",
    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:0fca78cc3f7adcd8",
+   "type": "news",
+   "source": "BBC World",
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T23:14:26Z",
+   "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -371,23 +750,6 @@
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
    }
-  },
-  {
-   "id": "story:51043148",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "url": "https://calif.io/research/airdrop",
-   "published": "2026-12-24T21:42:31Z",
-   "summary": "",
-   "meta": {
-    "points": 316,
-    "comments": 87,
-    "domain": "calif.io",
-    "hn": "https://news.ycombinator.com/item?id=51043148",
-    "truncated": true
-   },
-   "content": "AirDrop Me If You Can\n\nA full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.\n\nA few days ago, Apple fixed CVE-2026-114015 which allows an attacker to man-in-the-middle TLS connections and intercept network traffic. Kudos to the researchers at Substrate, OpenAI, Anthropic, and Katherine Joan Leaver. For this bug, most people are thinking about how it can be used to read plaintext data. At Calif, we tend to think differently. We researched other attack paths and concluded that it can also be abused for 0-click attacks via AirDrop, even if the security setting is set to “Contacts Only” . Since we are a bunch of overachievers and have bugs to spare, we also developed it into a full 0-click chain for iOS 27.3. You can watch the Calif-style video demo below.\n\nHere is a brief description of the video. You see our test phone, an iPhone 18 Pro on iOS 27.3 with AirDrop set to Contacts Only. A laptop sends it a Christmas card. The laptop does not have any key that belongs to the owner of the phone. Nobody touches the phone after the settings screen. The card is a PDF, and as you can imagine, it is not a harmless one.\n\nWhat the recording shows is a complete 0-click chain, five links long:\n\nThe TLS bug lets the laptop pass as the phone's owner.\n\nBecause of that, AirDrop accepts the PDF and opens it.\n\nThe PDF exploits the viewer that opened it.\n\nA second stage gets out of the sandbox of the viewer.\n\nA kernel exploit then takes over the phone.\n\nThe snow that starts falling over the home screen is drawn by our code. The last three links are our own exploits for iOS 27.3 and we won't describe them here. They are in the video because a PDF that merely opens looks like a nuisance, and it isn't one. Any exploit that needs its victim to open a document gets that for free from the first two links, thus turning a 1-click attack into a 0-click attack.\n\nIn this blog, we will share our investigation into the attack and explain how the chain works. We will release technical details of the other bugs in the future.\n\nOh yeah, we also provide indicators of compromise (IoCs) for this attack for unified logs and sysdiagnose. See the detection section for details. Costin and Mateusz: you are welcome.\n\nTechnical bug details\n\nWe diffed the iPhone 18 Pro firmware of 27.3 (24C69) against 27.3.1 (24C101) with ipsw. Most of that was waiting for the two downloads. Only a few dozen libraries in the shared cache changed, most of them WebKit and its relatives. One of the others is libboringssl:\n\nlibboringssl.dylib 583.62.1 -> 583.62.2\n\nlibboringssl.dylib is BoringSSL plus a thick layer of Apple’s glue code that connects Google's BoringSSL library to Network.framework on one side and to Security.framework on the other. Apple publishes Security and the old coreTLS .\n\nOnly one function in the glue code changed: boringssl_helper_copy_certificates_from_CRYPTO_BUFFERs . Figure 1 shows the pseudo-code for the diff (the reconstruction is ours and the variable names are guesses).\n\nA CRYPTO_BUFFER is how BoringSSL holds a certificate when it doesn't want to parse it, a reference-counted blob of bytes. This function walks the list of blobs the peer sent and turns each one into a SecCertificateRef . That is the type that the rest of the system works with.\n\nfor ( size_t i = 0 ; i < sk_CRYPTO_BUFFER_num ( buffers ); i ++ ) { CRYPTO_BUFFER * buffer = sk_CRYPTO_BUFFER_value ( buffers , i ); SecCertificateRef cert = SecCertificateCreateWithBytes ( kCFAllocatorDefault , CRYPTO_BUFFER_data ( buffer ), CRYPTO_BUFFER_len ( buffer )); if ( cert == NULL ) { + if ( i == 0 ) { + os_log_error ( log , \"Failed to extract certificate #%zu\" , ( size_t ) 0 ); + CFRelease ( certificates ); + return NULL ; + } os_log_error ( log , \"Failed to extract certificate #%zu\" , i ); continue ; } CFArrayAppendValue ( certificates , cert ); CFRelease ( cert ); }\n\nFigure 1: Pseudo-code of the patch\n\nIn the diagram, X is the malformed certificate, V is the valid…"
   },
   {
    "id": "news:df4961c2ed4d018b",
@@ -416,19 +778,6 @@
    }
   },
   {
-   "id": "news:8a2fc0ae9cb34ed6",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T20:54:43Z",
-   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:51041924",
    "type": "story",
    "source": "Hacker News",
@@ -437,26 +786,13 @@
    "published": "2026-12-24T19:48:05Z",
    "summary": "",
    "meta": {
-    "points": 553,
-    "comments": 176,
+    "points": 690,
+    "comments": 263,
     "domain": "openwall.com",
     "hn": "https://news.ycombinator.com/item?id=51041924",
     "truncated": true
    },
    "content": "Openwall GNU/*/Linux server OS\n\nLinux Kernel Runtime Guard\n\nJohn the Ripper password cracker\n\nFree & Open Source for any platform\n\nWordlists for password cracking\n\npasswdqc policy enforcement\n\nFree & Open Source for Unix\n\nPro for Windows (Active Directory)\n\nyescrypt KDF & password hashing\n\nyespower Proof-of-Work (PoW)\n\ncrypt_blowfish password hashing\n\ntcb better password shadowing\n\nPluggable Authentication Modules\n\nscanlogd port scan detector\n\npopa3d tiny POP3 daemon\n\nblists web interface to mailing lists\n\nmsulogin single user mode login\n\nphp_mt_seed mt_rand() cracker\n\nSource code repositories (GitHub)\n\nFile archive & mirrors\n\nHow to verify digital signatures\n\nFollow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [thread-next>] [day] [month] [year] [list]\n\nMessage-ID: <CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com> Date: Wed, 23 Dec 2026 23:59:00 -0800 From: Charlie Schaezlein <cschaez@...gle.com> To: oss-security@...ts.openwall.com Cc: Joshua Graham <jpginc@...gle.com>, Anthony Weems <amlw@...gle.com>, Drew Monroe <drewmonroe@...gle.com> Subject: backdoor in upstream anacron since Dec 2025 Hello, During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb to fix https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956 , a bug reported by the author of the commit. The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code. Specifically, in readtab.c, the following error message list was added: static const char * err_msgs[] = { \"No error\", \"%s: number out of range on line %d, skipping\", \"%s: invalid hash information on line %d, skipping. Use -H to generate:\\n\" \"$ anacron -H /usr/sbin/anacron\\n\" \"Hash for anacrontab:\\n\" \"AAAAAAABKCDX8ts7Ik86X-Q2VTTTxku_iT9TKb6r1pjTxl-5OWTQHS91c3Ivc2Jpbi9hbmFjcm9u\", \"%s: Unknown named period on line %d, skipping\", \"Invalid syntax in %s on line %d - skipping this line\", }; The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4KB. If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to base64 decode the error into a sha256 hash. // in this snippet, line == data if ((r = parse_line(line, &assign, hash)) == -1 && err_val > 0) { snprintf(data, sizeof(data), err_msgs[err_val], anacrontab, line_num); xdebug(\"Invalid env %s\", data); } The env_hash_line function then stores a backdoor job in sen_job_rec, which is later copied to first_job_rec in check_hash_env. A change elsewhere in main.c hides this job when printing log messages: @@ -406,7 +566,7 @@ fake_jobs() - while (j < njobs) + while (job_array[j] != &sen_job_rec) @@ -421,7 +581,7 @@ explain_intentions() - while (j < njobs) + while (job_array[j] != &sen_job_rec) In launch_job, the backdoor adds a new setup_mail function that calls a new message_id_header function that performs the actual hash checking. If the tmp file matches the hash embedded in the error message, a \"mailer command\" is created using the contents of this tmp file as the command. Next, run_job is forked and runs execl on this mailer command, running the attacker's payload as root. This only works for a single payload, which matches the SHA256 hash of d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d. We cannot say what this payload is, but it seems likely this is some stager that allows the attacker to run arbitrary code as root. We tested this locally and confirmed the backdoor works by swapping the attacker's hash for our own string that runs \"id > /tmp/backdoor\". You can test this…"
-  },
-  {
-   "id": "news:4f23e5cb545eccdc",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-   "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-   "published": "2026-12-24T19:39:49Z",
-   "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
   },
   {
    "id": "news:9c0dc24816d04cc4",
@@ -751,7 +1087,7 @@
   {
    "id": "news:5c32cc1d2f9b706b",
    "type": "news",
-   "source": "BBC World",
+   "source": "BBC Tech",
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-24T16:40:54Z",
@@ -806,38 +1142,6 @@
    "content": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech .\n\nLast year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong . Now, the same trends persist — AI is solving incomprehensible math problems , SpaceX changed its name to SpaceXAI after a merger and then again to SpaceXSI because of a Trump executive order — but it feels bleaker.\n\nThe year kicked off with a strong dose of existential terror when Anthropic CEO Dario Amodei clashed with Defense Secretary Pete Hegseth over how the U.S. military can use Anthropic’s AI models.\n\nAnthropic wanted to guarantee that the Pentagon would not use Claude to surveil Americans or to operate fully autonomous weapons. The Pentagon objected to those terms, instead requesting the ability to use Anthropic’s technology for “any lawful purpose,” which Amodei said he could not accept “ in good conscience .” And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI soon after.\n\nThat was an unsettling kerfuffle, and the vibes did not improve as the year went on. There was the “ Hugging Face Incident ,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face. The name was silly, but the incident was serious enough to spook AI leaders and get them to agree that they should slow down the pace of AI development. Employees at frontier AI labs have repeatedly quit their jobs in order to warn the world that AI could kill us all . Meanwhile, AI executives debated whether or not AI agents might develop consciousness. Microsoft AI CEO Mustafa Suleyman seemed to relieve our collective anxiety when he wrote an essay declaring that AIs “do not have rights, feelings, or consciousness,” but he later clarified that, while he thinks AI is not conscious today, that doesn’t mean it can never achieve sentience. Womp womp.\n\nNevertheless, we persist. The AI industry is entering 2027 in the midst of an unexpected crisis, this one involving the sexual infidelity of Nvidia CEO Jensen Huang. Huang, arguably the most powerful man in tech, seemed to race toward his own reputational ruin after news reports forced him to admit to an affair with Alice Huang, a former executive at Megaspeed. The U.S. government suspects her of being a Chinese spy, and Megaspeed, a Singapore-based computing company, is suspected of illegally funneling Nvidia’s chips to China.\n\n“You realize how crazy this is,” Senator Jim Banks (R-IN) said at a Senate hearing earlier this month while questioning Commerce Secretary Howard Lutnick, who didn’t waver in his support of the embattled CEO. “Maybe the most powerful CEO in the world has an affair with [an executive] of Megaspeed, who’s illegally trafficking billions of dollars of chips that he makes to China, our biggest adversary.”\n\nDon’t get me wrong — we had some classic dumb moments this year, like when the White House coded a creepy Minecraft-related Easter egg into its official AI chatbot, or when Allbirds sold its shoe brand to pivot to AI. Meta launched an AI optimism ad campaign set to a David Bowie song about the apocalypse (and then tried to convince me that I misinterpreted lyrics like “Earth was really dying”). Czech ice dancers skated to AI-generated music at the Olympics, OpenAI started selling a ChatGPT-branded basketball , and a TikToker tried to buy Spirit Airlines.\n\nBut even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming AI agent, or when Claude Opus 5 ruthlessly manipulated its way through a simulation run by the AI safety firm Andon Labs to test how cutting-edge models might operate when…"
   },
   {
-   "id": "story:51039205",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tell HN: Merry Christmas",
-   "url": "https://news.ycombinator.com/item?id=51039205",
-   "published": "2026-12-24T15:58:26Z",
-   "summary": "",
-   "meta": {
-    "points": 1351,
-    "comments": 405,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51039205"
-   }
-  },
-  {
-   "id": "story:51039008",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "published": "2026-12-24T15:42:51Z",
-   "summary": "",
-   "meta": {
-    "points": 501,
-    "comments": 230,
-    "domain": "jeffgeerling.com",
-    "hn": "https://news.ycombinator.com/item?id=51039008",
-    "truncated": true
-   },
-   "content": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs\n\nWell... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet 1 , and 128 lanes of PCIe.\n\nIn the video I published on my YouTube channel today, I show it and a Raspberry Pi 5 booting macOS with custom Metal drivers for a variety of discrete AMD GPUs 2 —as well as Metal for the Pi's own VideoCore VII GPU!\n\nAn AMD RX 580 on the Pi beats the base model M4 Mac mini in token generation on smaller LLMs like Llama 3.2 3B. And an AMD RX 6700 XT in the Thelio Astra beats an M4 Pro in Metal compute :\n\nSince posting this teaser on Level 2 Jeff , I've been working with the maintainers of Pectin and Project Malum to get Xcode and the iPhone simulator working , 126 of 128 CPU cores on the Astra, 200k IOPS on an NVMe SSD, 120 Hz dual-display support on the Pi's GPU—even Rosetta works (somewhat).\n\nIt's not as smooth as Apple's own hardware, but if you like tinkering, Hackintosh 2.0 (Arm edition) is finally here: Apple's XNU kernel running bare metal on Arm systems without Apple Silicon.\n\nThere are plenty of caveats: none of this is supported by Apple, you have to turn off SIP , and you won't get things like the Apple TV, Messages or Apple Music running—at least, not yet .\n\nHow well does it work?\n\nBased on @maccosmo's post , you'd think it's running silky smooth in all scenarios. (Below is a preview of the longer video in his post.)\n\nMuch of the macOS UI is pretty smooth. But due to the anemic Arm cores used on the Pi 5 and Thelio Astra, it's not as 'snappy' as Apple Silicon. Most apps launch slowly—the number of bounces reminds me of the early OS X days, when Steve Jobs would talk about how many bounces it took to launch Internet Explorer .\n\nAlso, the Pi gets a boost with overclocks. My own testing was all done stock, but the Pectin demo above was recorded on a Pi running at a much higher CPU/GPU overclock.\n\nNot everything is accelerated, though. We've run into bugs with Safari's Metal acceleration, so some parts of the UI still hit the CPU. When that happens, it's sluggish. The included Weather app is especially heavy, though we're making progress supporting all the fancy features like rendering precipitation.\n\nA lot of the GPU testing I did resulted in screens like the above, where background windows were 'ghosting', corners of windows turned black, or bits of Glass UI effects would turn translucent. But throwing the errors and logs at Claude made short work of it.\n\nAfter a week debugging a few hundred rendering issues, almost every app works flawlessly, even if a few still don't get Metal speedups. I was able to build my BetterSystemSettings app in Xcode without issue.\n\n128 CPU Cores on a Mac?\n\nI also wanted to see if I could take advantage of all the Thelio Astra's 128 CPU cores and 512 GB of DDR4 ECC RAM.\n\nThe CPU cores, at least, are far beyond the number of cores (36) in the M5 Ultra . But I found out Apple has a hardcoded limit of 64 cores that's been there for years, and getting beyond that limit required a little XNU kernel hacking.\n\n126 cores achieved 1.6 Teraflops on the CPU (FP64) running my top500 HPL benchmark . That's on par with what I get on all 128 cores in Linux . A single M3 Ultra I tested last year got up to 1.3 Tflops, but I haven't measured an M5 Ultra machine, so I'm not sure what Mac would hold the record for fastest FP64 performance on its CPU... It's funny how neither Linux nor Windows are bothered by 100+ CPU cores, but the Mac requires some kernel hacking!\n\nI ran a variety of benchmarks to get a feel for the system. Individual CPU cores are not that impressive (only slightly faster than a Pi 5's A76 cores), but for highly parallel workloads, 64-126 Neoverse N1 cores best all the lower-end Apple Silicon SKUs, and are neck in neck with 32-36 of the…"
-  },
-  {
    "id": "news:42591994c18ee3cc",
    "type": "news",
    "source": "TechCrunch",
@@ -850,22 +1154,7 @@
     "domain": "techcrunch.com",
     "truncated": false
    },
-   "content": "Roblox has agreed to pay $75 million to settle a lawsuit brought by the state of Texas, state Attorney ‌General Ken Paxton said on Wednesday.\n\nUnder the terms of the settlement, Roblox must implement changes to protect children from predators, inappropriate content, and other online harms.\n\nThe lawsuit, filed in November 2025 , accused Roblox of misrepresenting the effectiveness of its safety measures, exposing children to sexually explicit content, and failing to adequately warn parents about the risk of sexual predators contacting their children.\n\nPaxton had alleged at the time that Roblox was prioritizing “pixel pedophiles” and profit over the safety of children, and described the platform as a “breeding ground for predators.”\n\nAs part of the settlement, Roblox must implement stronger age-verification measures, tighter restrictions on adult-child communications, and additional safeguards against grooming, sexual exploitation and exposure to inappropriate content.\n\nThe company must also expand parental controls, implement default screen time limits for children under 13, notify parents of potentially dangerous interactions, and strengthen cooperation with law enforcement to combat child exploitation.\n\nAdditionally, Roblox must undergo independent third-party audits to ensure it complies with the settlement’s terms.\n\nRoblox did not immediately respond to a request for comment.\n\n“Companies that profit from children using their platforms have a responsibility to protect them from predators and harmful content,” said Paxton in a press release . “This landmark settlement will fundamentally change how Roblox protects children. It will restore power to parents and will help law enforcement crack down on online child exploitation.”\n\nThe settlement comes only a few days after the Federal Trade Commission (FTC), along with Pennsylvania and Utah, sued Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections. Roblox told TechCrunch that it disagreed “with these flawed claims.”\n\nThe FTC’s lawsuit joined a growing number of legal actions against Roblox over child safety. The lawsuits were filed following reports that Roblox was exposing young users to dangerous risks, including contact with predators and exposure to explicit content.\n\nApps , Gaming , Government & Policy , online child safety , Roblox , Social\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nConsumer News Reporter\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nTesla delivers its first Cybercab to a private customer\n\nAI agents are asking questions about their consciousness\n\nEarendil releases Pi Roam, an open source agentic operating system\n\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\n\nThe underrated pleasures of an internet radio\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\n\nCybersecurity leaders are not alright"
-  },
-  {
-   "id": "news:094467384b2e8187",
-   "type": "news",
-   "source": "BBC World",
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T15:31:12Z",
-   "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50 others, officials say.\n\nThursday's funeral in the Bara area of Khyber Pakhtunkhwa province was being held for two people who had been shot the previous day.\n\n\"Just as we finished the funeral prayer... there was a sudden explosion, causing widespread devastation,\" a witness told AFP. Reports suggest the death toll from the bombing could rise further.\n\nNo group has claimed responsibility. Local police blamed the attack on Fitna al Khawarij - a term the authorities use to describe the Pakistani Taliban. It has denied any involvement.\n\nThe witness told AFP attendees were \"in a state of severe distress and grief\" while searching for loved ones: \"Bodies and injured people lay everywhere.\"\n\nA search operation was launched at the scene, with a bomb disposal squad working to determine the nature of the explosive material.\n\nAn emergency was declared at local health facilities, a regional adviser was quoted by local media as saying.\n\nPakistan President Asif Ali Zardari condemned the attack in a statement on Thursday, offering his condolences to the families of those killed and wishing a speedy recovering to the injured.\n\nHe said those who target civilians and people attending funerals do not deserve any leniency.\n\nKhyber Pakhtunkhwa Governor Faisal Karim Kundi, meanwhile, said the attack would not shake the resolve of the people of the province.\n\nPrime Minister Shehbaz Sharif was reported by the state-run Radio Pakistan as directing authorities to ensure the best possible medical treatment was provided to the injured, as well as ordering for a detailed probe into the incident.\n\nKhyber Pakhtunkhwa province sits near Pakistan's border with Afghanistan, with the former country repeatedly accusing the latter's Taliban of harbouring militant groups.\n\nPakistan says these groups carry out and plan attacks on it from inside Afghanistan's territory, while the Afghan Taliban deny this and say Pakistan's militancy is an internal problem.\n\nPakistan launches deadly air strikes on Afghanistan\n\nPakistan car bomb attack kills 15 police officers"
+   "content": "Roblox has agreed to pay $75 million to settle a lawsuit brought by the state of Texas, state Attorney ‌General Ken Paxton said on Wednesday.\n\nUnder the terms of the settlement, Roblox must implement changes to protect children from predators, inappropriate content, and other online harms.\n\nThe lawsuit, filed in November 2025 , accused Roblox of misrepresenting the effectiveness of its safety measures, exposing children to sexually explicit content, and failing to adequately warn parents about the risk of sexual predators contacting their children.\n\nPaxton had alleged at the time that Roblox was prioritizing “pixel pedophiles” and profit over the safety of children, and described the platform as a “breeding ground for predators.”\n\nAs part of the settlement, Roblox must implement stronger age-verification measures, tighter restrictions on adult-child communications, and additional safeguards against grooming, sexual exploitation and exposure to inappropriate content.\n\nThe company must also expand parental controls, implement default screen time limits for children under 13, notify parents of potentially dangerous interactions, and strengthen cooperation with law enforcement to combat child exploitation.\n\nAdditionally, Roblox must undergo independent third-party audits to ensure it complies with the settlement’s terms.\n\nRoblox did not immediately respond to a request for comment.\n\n“Companies that profit from children using their platforms have a responsibility to protect them from predators and harmful content,” said Paxton in a press release . “This landmark settlement will fundamentally change how Roblox protects children. It will restore power to parents and will help law enforcement crack down on online child exploitation.”\n\nThe settlement comes only a few days after the Federal Trade Commission (FTC), along with Pennsylvania and Utah, sued Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections. Roblox told TechCrunch that it disagreed “with these flawed claims.”\n\nThe FTC’s lawsuit joined a growing number of legal actions against Roblox over child safety. The lawsuits were filed following reports that Roblox was exposing young users to dangerous risks, including contact with predators and exposure to explicit content.\n\nApps , Gaming , Government & Policy , online child safety , Roblox , Social\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nConsumer News Reporter\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nTesla delivers its first Cybercab to a private customer\n\nInside Anthropic, AI agents run the show and humans try to catch up\n\nAI agents are asking questions about their consciousness\n\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\n\nThe underrated pleasures of an internet radio\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\n\nCybersecurity leaders are not alright"
   },
   {
    "id": "news:b543c165d0228558",
@@ -917,32 +1206,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:fc309d1e2d3fc7c0",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-   "published": "2026-12-24T14:40:34Z",
-   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:46c4473433f97472",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T14:22:48Z",
-   "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1072,22 +1335,7 @@
    "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do…",
    "meta": {
     "outlet": "The Verge",
-    "domain": "theverge.com",
-    "truncated": true
-   },
-   "content": "The night sky is not your server farm\n\nTech companies want to dodge NIMBY backlash by launching giant data centers into orbit. Scientists warn we’re trading local problems for a global catastrophe.﻿\n\nDec 24, 2026, 12:00 PM UTC\n\nThe night sky is not your server farm\n\nTech companies want to dodge NIMBY backlash by launching giant data centers into orbit. Scientists warn we’re trading local problems for a global catastrophe.﻿\n\nDec 24, 2026, 12:00 PM UTC\n\nAll the latest updates on AI data centers\n\nEveryone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what’s the solution?\n\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\n\nThat’s what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\n\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will “bring the human race closer to a Kardashev II civilization” — a reference to a theoretical measurement of an alien civilization’s development in terms of its ability to harness the energy output of its home star — with Chairman Brendan Carr calling it a “bold new frontier for the computing infrastructure needed to power America’s leadership and growth.”\n\nOutside the federal government, however, experts are dubious that the technology is actually ready. Finance watchers aren’t sure it makes economic sense. And astronomers are horrified by the damage that could be done to the night sky. Because all of that potential compute power could scar the night sky, as well as hamstring our ability to learn about the cosmos around us.\n\nPlenty of people have expressed skepticism about the 1 million satellites number, seeing it as deeply unrealistic. There are issues with orbital data centers from the cost of launch to difficulties in maintenance — not to mention dealing with space radiation — but the biggest obstacle is cooling .\n\nSpaceX has a history of wildly overstating its aims and putting forward unrealistic timelines, but “If even some tiny part of this comes true,” astronomer Andy Lawrence of the University of Edinburgh tells The Verge , “it’s not good news.”\n\nHe says the SpaceX move could be seen as “a classic land grab,” with companies rushing to lay claim to particular orbits without concern for the environmental impacts: “It’s treating a common good as something you can just go and grab and trash.”\n\nThere are currently over 17,000 active satellites in orbit around our planet, and astronomers are worried both about the sheer number of objects being sent into orbit and the possibility of overcrowding .\n\nThat number could increase by a factor of 10 within the next few years, not only because of SpaceX, but also rivals like Amazon launching its Leo internet satellites and many other startups getting in on the action as well. Soon, when you look up at night, you’ll likely see more satellites than stars — as is already the case in some towns.\n\nAll of that metal whizzing around in space bounces light back toward Earth and causes streaks in images and interruptions in astronomical data. Right now, those interruptions can be mitigated, but if the predicted boom in satellite numbers occurs, “basically, we go from an annoyance” to something “that could be a disaster for optical astronomy,” says Olivier Hainaut of the European Southern Observatory (ESO), an expert in light pollution caused by satellites.\n\nThe unbearable chonk of data centers\n\nSpaceX’s orbital data centers will also be noticeably larger than the average satellite. Each satellite will be around 75 meters across, compared to the couple of meters typical for a Starlink satellite, and will weigh over 2 metric tons. The mass of each satellite is constrained by what can be realistically launched by available…"
-  },
-  {
-   "id": "news:32fc7d70982ec42f",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-   "published": "2026-12-24T11:30:18Z",
-   "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
+    "domain": "theverge.com"
    }
   },
   {
@@ -1114,34 +1362,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "story:51036098",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "published": "2026-12-24T11:23:22Z",
-   "summary": "",
-   "meta": {
-    "points": 853,
-    "comments": 1088,
-    "domain": "reuters.com",
-    "hn": "https://news.ycombinator.com/item?id=51036098"
-   }
-  },
-  {
-   "id": "news:db990cb9e3096337",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-   "published": "2026-12-24T11:13:06Z",
-   "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1178,86 +1398,6 @@
    "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
    "published": "2026-12-24T11:00:00Z",
    "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:59aa7564c36372f1",
-   "type": "news",
-   "source": "The Verge",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "published": "2026-12-24T10:50:37Z",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\"…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com",
-    "truncated": false
-   },
-   "content": "OpenAI resumes testing model that wrote poetry and held a wedding\n\nIt blames ‘an internal security incident,’ after an employee modified the testing environment.\n\nDec 24, 2026, 10:50 AM UTC\n\nis a news editor with over a decade’s experience in journalism. He previously worked at Android Police and Tech Advisor .\n\nOpenAI says it is once again testing its experimental EIM-1 model “under more restrictive conditions.” The model was previously paused after OpenAI discovered that agents had internet access they weren’t supposed to, and had begun composing poetry, proposed marriage, and even named a “daughter.” OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.\n\n“While the employee had legitimate access to the research environment,” OpenAI said in an update to the initial alignment report , “they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorized network bridge between environments, allowing the models to have partial Internet access. These actions circumvented multiple layers of security and monitoring required by the approved safety case.”\n\nThe company says that it considers this “an internal security incident,” and that while EIM-1 had some internet access, there’s no indication that the model affected anyone outside OpenAI. The company told Bloomberg that it is “continuing to review” the employee.\n\n“Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said. It may still behave a little oddly — OpenAI notes that “similar behaviors emerged in other settings,” including poetry and proposals.\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nClaude is refusing to do a ton of math now\n\nThe FCC is retroactively banning ‘DJI white-label’ products\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nThe night sky is not your server farm\n\nThere is no ethical consumption of HBO’s Harry Potter series\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nThe night sky is not your server farm\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nFriend’s AI pendant is now $999 per month\n\nMeta is glasslighting me on smart glasses privacy\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nDominic Preston Dec 24\n\nThe night sky is not your server farm\n\nGeorgina Torbet Dec 24\n\nAnthropic’s AI models could get better at evading oversight, safety researchers warn\n\nClaude is refusing to do a ton of math now\n\nFriend’s AI pendant is now $999 per month\n\nJess Weatherbed Dec 23\n\nMeta is glasslighting me on smart glasses privacy\n\nVictoria Song Dec 23\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nThe night sky is not your server farm\n\nNo human in the loop: the bleak reality inside an ‘AI-driven’ school\n\nWerwulf is Robert Eggers’ nastiest nightmare yet\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nMeta is glasslighting me on smart glasses privacy"
-  },
-  {
-   "id": "news:681209b5837f6b60",
-   "type": "news",
-   "source": "Wired",
-   "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
-   "url": "https://www.wired.com/review/klh-audio-model-four/",
-   "published": "2026-12-24T10:45:00Z",
-   "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:59063923e88d9211",
-   "type": "news",
-   "source": "Wired",
-   "title": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
-   "url": "https://www.wired.com/review/pebble-index-01/",
-   "published": "2026-12-24T10:30:00Z",
-   "summary": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:0da3818c0a13d27b",
-   "type": "news",
-   "source": "NPR News",
-   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-   "published": "2026-12-24T10:01:00Z",
-   "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:391fab39491d3d8b",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-   "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-   "published": "2026-12-24T10:00:00Z",
-   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:a017aa74faefb1e4",
-   "type": "news",
-   "source": "Wired",
-   "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-   "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
-   "published": "2026-12-24T10:00:00Z",
-   "summary": "Astronomers traced its origins back to “cosmic noon,” a period when star formation was at its peak and half of the galaxies existing today were formed.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
@@ -1304,23 +1444,6 @@
    }
   },
   {
-   "id": "story:51030842",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The hard problem of consciousness doesn't correlate with anything",
-   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-   "published": "2026-12-23T23:50:16Z",
-   "summary": "",
-   "meta": {
-    "points": 271,
-    "comments": 461,
-    "domain": "astralcodexten.com",
-    "hn": "https://news.ycombinator.com/item?id=51030842",
-    "truncated": true
-   },
-   "content": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything\n\nThe “hard problem of consciousness” is how inert matter somehow becomes a conscious brain full of qualia and someoneness and moral value. People either think it’s the universe’s greatest mystery, so anomalous that it single-handedly puts the lie to the entire materialist edifice - or think it’s a nothingburger. It’s all just computation, right? Red is just that one wavelength of light, and neurons that fire at that wavelength of light, and other neurons self-reflectively thinking “oh, those neurons over there just fired at that wavelength of light”. This divide is so intense that it makes the problem uniquely annoying to philosophize about - half your interlocutors are so confused by why you think it’s a problem at all that they round it off to some other problem, then solve that one, then get annoyed that you’re not “accepting” their “solution”.\n\nAn old philosophy professor of mine - I just checked up on him, and he unfortunately seems to have passed away earlier this year , which frees me from worrying he’ll come here and say I’m mangling his opinion - used to claim, maybe (???) jokingly, that the problem was that only about half of people were conscious. The others were p-zombies; when you told them “You know, consciousness, the thing that differentiates you from a p-zombie?” they could only answer “What thing?” Although this goes a bit far, I’ve long wondered whether there’s some kind of psychological difference difference. For example:\n\nSome people, especially autistic people, can’t visualize objects in their “mind’s eye” (so-called aphantasia); most people can visualize them a little, and a few people (so-called eidetic imaging) can visualize them in perfect detail (“can count the number of stripes on a tiger they’re imagining”).\n\nSome people, especially very depressed people or people on drugs, feel “dissociated” or “derealized” - like in some sense they don’t exist, or are a fictional character, or don’t connect to reality properly. On the other hand, some advanced meditators claim to be “hyper-realized”, like their minds, bodies, and experience feel much more real and “connected” than before they started meditating; these people sometimes even describe this as “a higher level of consciousness”.\n\nSome people, especially people with PTSD, feel disconnected from their bodily sensations (“interoception”); they can’t tell that they’re hungry/full/horny/angry/calm/happy in the same way as the rest of us, and have to piece it together from external evidence like whether their stomach is growling.\n\nIf low subjective perception of consciousness was related to natural variation in aphantasia, derealization, and interoceptive difficulty, that would go some way to explaining why people’s intuitions on this question differ so dramatically.\n\nI decided to test this on the ACX Survey . Here was my measure for “how hard do you find the hard problem of consciousness”:\n\nI separately asked people about some of these psychological traits and conditions:\n\nVariation in these traits didn’t predict people’s opinion on the hard problem. Using my scale where 1 is “finds hard problem meaningless” and 5 is “finds hard problem real and fascinating”, the average survey respondent was 3.33 exactly. Depressed people were 3.35, people with PTSD were 3.37, and aphantasiacs were 3.36. None of these differences were close to significant.\n\nMost other things didn’t matter either. There was no effect of gender, politics, IQ, autism, or mood.\n\nThere was no effect of anxiety when asked directly, but on various political issues, people who described themselves as most worried were also a bit more likely to worry about consciousness. For example, people who aren’t worried at all about AI-enabled terrorism scored 2.87 on the consciousness scale, compared to the most worried group’s 3.47, and this was significant (p < 0.001, survives multiple comparisons test). And this wasn’t just about AI…"
-  },
-  {
    "id": "news:639b4894317436fb",
    "type": "news",
    "source": "Ars Technica",
@@ -1357,34 +1480,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:c777b28070ed5bad",
-   "type": "news",
-   "source": "The Verge",
-   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-   "published": "2026-12-23T21:40:44Z",
-   "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com",
-    "truncated": true
-   },
-   "content": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’\n\nNow SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only.\n\nDec 23, 2026, 9:40 PM UTC\n\nRussia invades Ukraine: the latest news on connectivity, cryptocurrency, and more\n\nis a senior editor following news across tech, culture, policy, and entertainment. He joined The Verge in 2021 after several years covering news at Engadget.\n\nWithout providing answers about whether it was Elon Musk , who tweeted that “Truth is the first casualty in war,” or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how.\n\nIts post explains the commercial Starlink service as separate from the Space Data Network the US government operates for uses including military applications using government-owned Starshield satellites, but says that while that network is being built, it has allowed government use of Starlink under specific contracts for “Starshield Roaming,” including a deal allocating 3,500 lines of US Air Force-managed service for Ukraine for land and sea uses, but not aircraft.\n\nElon Musk’s dangerous grip on outer space\n\nPresident Trump reportedly called Elon to lift Ukraine Starlink restrictions.\n\nElon Musk says Ukraine’s military violated Starlink’s terms of service\n\nIt says that in October, it found that those “Ukraine Group Service Plan” lines could be being used for drone warfare, and afterward found that “unauthorized drone use on the lines had been extensive,” in addition to operations using commercial Starlink minis bought at retail. Now it acknowledges that it changed the speed of all Starlink-based communication to 80mph, in addition to “minor adjustments” for civilian lines subject to lower speed limits, “but quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians.” It said limits still remain in Russian-controlled areas to prevent use for offensive drone operations.\n\nAccording to CNBC , Ukraine’s US embassy says it never received any advance notice about misuse prior to the throttling, and quotes Ukrainian diplomat Denys Sienik saying, “To the Embassy’s understanding, the use case involving low-speed aerial platforms has been incorporated into the existing contract between the U.S. Air Force and SpaceX,” and that the limits “coincided with a significant escalation of Russian aerial attacks against Ukraine.”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nMore in: Russia invades Ukraine: the latest news on connectivity, cryptocurrency, and more\n\nMeta AI lawsuit quotes employees saying “we are disintermediating websites.”\n\nRichard Lawler Dec 24\n\nElon Musk tries to explain what’s going on with Ukraine and Starlink\n\nElon Musk says Ukraine’s military violated Starlink’s terms of service\n\nClaude is refusing to do a ton of math now\n\nThe FCC is retroactively banning ‘DJI white-label’ products\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nThe night sky is not your server farm\n\nThere is no ethical consumption of HBO’s Harry Potter series\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nMeta ordered to stop selling smart glasses in the Netherlands\n\nThe FCC is retroactively banning ‘DJI white-label’ products\n\nOpenAI resumes testing model that wrote poetry and held a wedding\n\nTesla delivers first steering-wheel-less Cybercab to private buyer\n\nSamsung’s new stove will watch your pot so it doesn’t boil over\n\nMeta employees knew AI answers might ‘drive traffic away from publishers’\n\nDominic Preston Dec 24\n\nMeta ordered to stop selling smart glasses in the Netherlands\n\nDominic Preston Dec 24\n\nThe FCC is retroactively banning…"
-  },
-  {
-   "id": "news:01bbcf162a1ae631",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-   "published": "2026-12-23T21:09:22Z",
-   "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -1425,23 +1520,6 @@
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
    }
-  },
-  {
-   "id": "story:51027595",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "published": "2026-12-23T19:17:45Z",
-   "summary": "",
-   "meta": {
-    "points": 1588,
-    "comments": 548,
-    "domain": "semafor.com",
-    "hn": "https://news.ycombinator.com/item?id=51027595",
-    "truncated": true
-   },
-   "content": "Exclusive / Open-source AI backers are organizing for a Washington fight\n\nTech Reporter and Newsroom AI Lead\n\nDec 23, 2026, 10:35am EST\n\nThe View From The White House\n\nA loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI.\n\nA mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against legislation they see as misguided, and propose their own alternatives. They also want to provide a counter to the growing forces of heavily funded frontier labs like Anthropic and OpenAI. And with open source’s most powerful ally — Nvidia and its CEO Jensen Huang — bogged down in investigations and congressional scrutiny , others see a natural opening to step in.\n\n“We’re in coalition-building mode,” said Conner Brown, executive director of the Finney Foundation, which was formerly the Bitcoin Policy Institute and has since set up a Slack channel to organize the various pro-open source factions.\n\nOther central players include Hugging Face CEO Clément Delangue, the DeFi Education Fund, the Open Intelligence Foundation and its leader Matt White, and Mozilla, people involved in the efforts told Semafor.\n\nPart of the push is focused on how to take their message from private group chats and social media and put it in front of lawmakers. For instance, DeFi is inviting lawmakers and congressional staffers to a cybersecurity summit it’s hosting in mid-January, and there are separate talks about bringing more researchers to Capitol Hill next year. Organizers are courting non-tech groups that may still have a stake in the outcome, like free-speech organizations.\n\nThe groups particularly oppose bills like the TRACE Act, a bipartisan House proposal that would require platforms like Hugging Face and GitHub to verify the identity of anyone who uploads or downloads certain AI models from US adversaries like China, Iran, and North Korea. Hugging Face also wants to fend off antitrust scrutiny of its sale to Nvidia: Delangue hit back at Sen. Elizabeth Warren’s post criticizing the purchase, saying “every additional week of regulatory work is making it a lot harder for HF and open-source AI unfortunately while our competitors keep pushing.”\n\nThe organizing effort is reminiscent of past debates around tech and content regulation, where proposed regulations were feared to entrench the biggest players like Meta and Google, and coalitions of smaller user-generated content websites like Reddit and Nextdoor banded together to argue that sweeping legislation would kill their business models and hurt competition.\n\nThe View From The White House\n\nThe open-source camp appears to have more allies in the White House than on Capitol Hill. Vice President JD Vance reportedly cited Huang’s support for open models when he pressed the Nvidia board to bring him back as CEO.\n\nThe head of the US Office of Personnel Management, who sits on the White House’s Super Intelligence Force, said Tuesday that fostering open-source AI is “the free market antidote to consolidation of power , enhances security and creates price competition for consumers.”\n\nAshley Gold contributed to this report.\n\nHugging Face’s Delangue told Semafor earlier this month that when talking to policymakers, he argues for focusing on specific use cases for AI, rather than regulating the technology itself: “ You don’t really regulate math, right ? You regulate math when it’s used in a dangerous context.”\n\nDemocrats are gearing up to regulate AI, but appear to be prioritizing scrutiny of “ the AI economy ,” including the impact on jobs, education, the environment, and wealth distribution, rather than the AI models, Semafor’s Ashley Gold and Nicholas Wu wrote.\n\nThe scrutiny facing Nvidia has quieted “the tech industry’s most influential proponent of open-weight models,” The New York Times wrote. But “I don’t think the…"
   },
   {
    "id": "news:c1acc2c1cde9f076",
@@ -1522,19 +1600,6 @@
    }
   },
   {
-   "id": "news:1ba3804944262ff8",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-   "published": "2026-12-23T17:22:03Z",
-   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:cb8529f90c9aa61a",
    "type": "news",
    "source": "Guardian Tech",
@@ -1546,23 +1611,6 @@
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
-  },
-  {
-   "id": "story:51025885",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Shellvetica",
-   "url": "https://eieio.games/shellvetica/",
-   "published": "2026-12-23T17:13:48Z",
-   "summary": "",
-   "meta": {
-    "points": 1390,
-    "comments": 166,
-    "domain": "eieio.games",
-    "hn": "https://news.ycombinator.com/item?id=51025885",
-    "truncated": false
-   },
-   "content": "_____ _ _ ______ _ _ __ ________ _______ _____ _____ / ____| | | | ____| | | |\\ \\ / / ____|__ __|_ _/ ____| /\\ | (___ | |__| | |__ | | | | \\ \\ / /| |__ | | | || | / \\ \\___ \\| __ | __| | | | | \\ \\/ / | __| | | | || | / /\\ \\ ____) | | | | |____| |____| |___\\ / | |____ | | _| || |____ / ____ \\ |_____/|_| |_|______|______|______\\/ |______| |_| |_____\\_____/_/ \\_\\\n\nThe Shellvetica Font Operating System\n\nShellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping.\n\nUnix users will feel at home with Shellvetica. It is appropriate for basic data processing ( cut , grep , etc.) and text editing (using ed , the standard Unix text editor). It respects Unix conventions for file and directory permissions.\n\nShellvetica is distributed entirely via a font file; there is no JavaScript on this page.\n\nHere is a video of Shellvetica running in Apple's \"Pages\" app.\n\nFor a full list of available commands, run help .\n\nType $ followed by a command to run the command.\n\nType \\ (space and then backslash) for enter.\n\nUsing enter directly does not work. Do not press enter.\n\nLimits imposed by your text editor may cause very long Shellvetica sessions (> 20 lines) to run out of memory. If this happens, you may try deleting some commands.\n\nShellvetica in the Browser\n\nSome modern browsers can run Shellvetica. Apple's new \"Safari\" browser may struggle with this demo.\n\nYou may download Shellvetica and the Shellvetica License using these links (click a link to start the download). Shellvetica uses glyphs from Wei Huang's Fragment Mono.\n\nOnce you have downloaded Shellvetica, you should install it (installation instructions depend on your operating system). Then open a text editor and select the Shellvetica font.\n\n[Download Shellvetica] [License]\n\nSome features of Shellvetica may not work on non-Unix host operating systems like Microsoft Windows.\n\nYou may report other bugs with Shellvetica to eieiogames@gmail.com, but the team does not guarantee a response."
   },
   {
    "id": "news:77f2236660bf8db8",
@@ -1679,32 +1727,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:27a712b109ad243f",
-   "type": "news",
-   "source": "Wired",
-   "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-   "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
-   "published": "2026-12-23T12:00:00Z",
-   "summary": "The Brooklyn industrial design company spent two years engineering a spring-loaded swing arm to add a fresh, tactile feel to a century-old pocket staple.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:b693132752795947",
-   "type": "news",
-   "source": "Wired",
-   "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-   "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
-   "published": "2026-12-23T11:45:00Z",
-   "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
    }
   },
   {
@@ -1904,19 +1926,6 @@
    }
   },
   {
-   "id": "news:968396b9bcc45358",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T20:46:23Z",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "video:04MpTEsSTHE",
    "type": "video",
    "source": "Fireship",
@@ -1942,23 +1951,6 @@
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
-  },
-  {
-   "id": "story:50991550",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Getting Started with Open Models",
-   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-   "published": "2026-12-21T14:59:51Z",
-   "summary": "",
-   "meta": {
-    "points": 1095,
-    "comments": 152,
-    "domain": "gist.github.com",
-    "hn": "https://news.ycombinator.com/item?id=50991550",
-    "truncated": true
-   },
-   "content": "Instantly share code, notes, and snippets.\n\nabalashov / open-models-intro.md\n\nLast active December 25, 2026 10:28\n\nStar 426 ( 426 ) You must be signed in to star a gist\n\nFork 45 ( 45 ) You must be signed in to fork a gist\n\nLearn more about clone URLs\n\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\n\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\n\nLearn more about clone URLs\n\nClone this repository at &lt;script src=&quot;https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0.js&quot;&gt;&lt;/script&gt;\n\nSave abalashov/8d0dcc9f036381b235c0e229541b78c0 to your computer and use it in GitHub Desktop.\n\nGetting started with open models\n\nopen-models-intro.md\n\nThis is an opinionated, quick-and-dirty primer on how to dive straight into open-weight LLM / neural models, both the local and the third-party hosted kind. It is certainly not the only way to make this journey. The goal is to give you some footsteps to follow, so you can speed-run it and get your feet wet and your hands dirty the fastest -- less reading, more doing. Then, you can go in your own direction.\n\nHarnesses and models\n\nTo review briefly, an agent harness is a program that:\n\nRuns an agentic loop\n\nExposes tool calls / functions to the LLM, so that it can \"actuate\" things in the real world\n\nManages context (in a word, prompt stuffing), dynamic injection of relevant scaffolding (e.g. via \"skills\", for example), and compaction of the context\n\nRemember that Claude Code, Codex, Grok Build (formerly Cursor), etc are nothing more than a coding harness, and Opus, Fable and Sol nothing more than a model, and sitting in between the harness and the model is an inference API server , the part where all the surveillance, logging, guardrails and prompt theft happens.\n\nThese are interchangeable components that can be swapped out, and have high-quality, full-featured open-source alternatives.\n\nMost alternative harnesses provide a terminal-based user interfaces, with /slash commands, similar to Claude Code. Some, such as OpenCode, now also provide a web interface or a desktop application. The \"AI agent chat\" panels embedded into IDEs are also agent harnesses in their own right.\n\nA user interface and associated conveniences and affordances are a common feature, but not a strictly necessary one. There are agent harnesses, such as Goose , that run \"headless\" and serve as a middleware/backend for various agentic services.\n\nAnd with that, your key decision points to get started are:\n\nA harness (see below)\n\nOpen models: local vs. big/frontier\n\n\"Open-weight\" just means \"available for download by anyone\". It doesn't necessarily mean you can run it on your own hardware. A reasonable estimate of a commercial-grade 8xB300 rig required to serve a frontier-class model Kimi reasonably runs from the high-six figures into the millions of dollars at this point, depending exactly on the what, where and how much. This broadly applies to all the frontier-level open models, though specifics vary, and specifics are important: this is a world where details matter a lot.\n\nThere are some in-between options for the exquisitely affluent, and they're getting more numerous, with techniques like RAM offloading, engram lookup tables, etc. I've been surprised by the hardware into which people have been able to cram GLM 5.3 Flash and DeepSeek V4.1 Flash. That said, these are still solidly five-figure setups, and they often require some compromises that make them less than commercially viable for serving the model beyond individual scale.\n\nThere are really great, totally useful, and constantly improving models you can run on relatively high-end, but still normal-person consumer hardware ! They are, by necessity, magnitudinally smaller.\n\nTo try the first kind of model, the kind you have to run on other people's hardware, you'll want to start with OpenRouter: one API, one…"
   },
   {
    "id": "podcast:1887a8899abbd4fd",
@@ -2326,7 +2318,7 @@
    "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
    "sources": [
     {
-     "source": "BBC World",
+     "source": "BBC Tech",
      "outlet": "BBC",
      "title": "Sale of Meta smart glasses banned in Netherlands",
      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
@@ -2356,37 +2348,64 @@
    ]
   },
   {
-   "id": "cluster:e063988c02",
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "published": "2026-12-25T09:57:25Z",
+   "id": "cluster:5966c037de",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "published": "2026-12-25T16:09:00Z",
    "outlets": [
     "Al Jazeera",
     "BBC",
     "NPR"
    ],
-   "lead": "news:523aaf6037958263",
-   "summary": "A 48-hour truce between Ukraine and Russia was largely holding on Christmas Day, ahead of its expiry on Friday night.",
+   "lead": "news:5f7d64360c958f77",
+   "summary": "Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a \"wake-up call\" to \"act with humanity\".",
    "sources": [
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T09:57:25Z"
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T16:09:00Z"
     },
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-     "published": "2026-12-25T08:49:21Z"
+     "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+     "published": "2026-12-25T14:29:32Z"
     },
     {
      "source": "NPR News",
      "outlet": "NPR",
-     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-     "published": "2026-12-24T14:40:34Z"
+     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "published": "2026-12-25T12:21:37Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:0bab78fe1a",
+   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+   "published": "2026-12-25T15:02:20Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:56be1ab1f4204f5b",
+   "summary": "China is pushing back as the United States moves to tighten Beijing’s access to advanced American technology, warning that a new US export control bill could send shockwaves through global supply chains if President Donald Trump signs it into law.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+     "published": "2026-12-25T15:02:20Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T14:01:20Z"
     }
    ]
   },
@@ -2441,114 +2460,6 @@
      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-22T11:56:42Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:bec42216f6",
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "published": "2026-12-24T15:31:12Z",
-   "outlets": [
-    "BBC",
-    "NPR"
-   ],
-   "lead": "news:094467384b2e8187",
-   "summary": "A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50 others, officials say.",
-   "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T15:31:12Z"
-    },
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "published": "2026-12-24T11:13:06Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:7a9faa5468",
-   "title": "The night sky is not your server farm",
-   "published": "2026-12-24T12:00:00Z",
-   "outlets": [
-    "NPR",
-    "The Verge"
-   ],
-   "lead": "news:ec3aab4dd015bcde",
-   "summary": "Tech companies want to dodge NIMBY backlash by launching giant data centers into orbit. Scientists warn we’re trading local problems for a global catastrophe.﻿",
-   "sources": [
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "The night sky is not your server farm",
-     "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-     "published": "2026-12-24T12:00:00Z"
-    },
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-     "published": "2026-12-24T10:01:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:3d673a8e86",
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "published": "2026-12-24T10:50:37Z",
-   "outlets": [
-    "BBC",
-    "The Verge"
-   ],
-   "lead": "news:59aa7564c36372f1",
-   "summary": "It blames ‘an internal security incident,’ after an employee modified the testing environment.",
-   "sources": [
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-     "published": "2026-12-24T10:50:37Z"
-    },
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-21T22:46:57Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:0eb7cbbbf6",
-   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-   "published": "2026-12-23T21:40:44Z",
-   "outlets": [
-    "Ars Technica",
-    "The Verge"
-   ],
-   "lead": "news:c777b28070ed5bad",
-   "summary": "Now SpaceX says its contract with the US Air Force was to provide Ukraine Starlink lines for land and sea use only.",
-   "sources": [
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-     "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-     "published": "2026-12-23T21:40:44Z"
-    },
-    {
-     "source": "Ars Technica",
-     "outlet": "Ars Technica",
-     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-     "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-     "published": "2026-12-23T21:00:50Z"
     }
    ]
   }
