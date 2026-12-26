@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T09:59:04Z",
- "count": 167,
+ "generatedAt": "2026-12-26T17:40:37Z",
+ "count": 168,
  "byType": {
-  "news": 109,
+  "news": 110,
   "story": 12,
   "paper": 18,
   "podcast": 12,
@@ -10,15 +10,15 @@
  },
  "bySource": {
   "Al Jazeera": 10,
-  "BBC World": 10,
   "NPR News": 10,
-  "Guardian Tech": 10,
-  "Guardian World": 10,
+  "BBC World": 10,
   "Hacker News": 12,
-  "BBC Tech": 9,
   "TechCrunch": 10,
+  "Guardian Tech": 10,
   "The Verge": 10,
+  "Guardian World": 10,
   "Wired": 10,
+  "BBC Tech": 10,
   "Ars Technica": 10,
   "MIT Tech Review": 10,
   "arXiv cs.AI": 10,
@@ -38,30 +38,359 @@
  "errors": [],
  "items": [
   {
-   "id": "news:d37d94d00777672d",
+   "id": "news:96f184f4eb2fbd8f",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "‘Declaration of war’: What’s happening along the Sudan-Ethiopia border?",
-   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-   "published": "2026-12-26T09:48:32Z",
-   "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+   "title": "Peruvians fight on Christmas Day to settle disputes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+   "published": "2026-12-26T17:24:30Z",
+   "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:a6610a9d498d1bb4",
+   "id": "news:996780c19602cffe",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "published": "2026-12-26T17:13:16Z",
+   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org",
+    "truncated": true
+   },
+   "content": "Israeli fire kills at least 4 people in Gaza, and other Mideast news Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.\n\nIsraeli fire kills at least 4 people in Gaza, and other Mideast news\n\nDecember 26, 2026 12:13 PM ET\n\nThe Associated Press\n\nA masked Hezbollah supporter gestures as passengers pull their luggage past burning tires on their way to Beirut International Airport during ongoing protests against the Lebanese government in Beirut, Lebanon, Saturday, Dec. 26, 2026. Hassan Ammar/AP hide caption\n\nAt least four Palestinians were killed by Israeli gunfire and strikes in Gaza, according to health officials.\n\nTwo men, aged 19 and 21, were shot and killed in Beit Lahiya in northern Gaza, and a 12-year-old girl was wounded, officials at Shifa Hospital said. Two other Palestinians were killed in a strike on the al-Shati refugee camp in western Gaza City, health officials said.\n\nIsrael's military said it struck a militant in Beit Lahiya and killed two others who crossed the so-called yellow line and approached its troops in a manner that posed an \"immediate threat.\" It did not mention the fourth person.\n\nThe army identified one of the people killed as Alaa' Rafat Ghaban, saying he was a fighter in the rocket unit of the Islamic Jihad militant group.\n\nAt least 1,820 Palestinians have been killed in Gaza since a ceasefire was reached between Israel and the Hamas militant group in October 2025, according to Gaza's Health Ministry.\n\nHere's a round-up of more news from the Middle East:\n\nIran-backed group in Iraq appears to threaten US Embassy\n\nThe Iran-backed Iraqi militia Kataib Hezbollah issued an apparent threat to the U.S. Embassy in Baghdad after the group said several members were arrested by Iraqi authorities.\n\nThe group urged residents within 250 meters (820 feet) of the embassy to leave the area. Kataib Hezbollah has accused the U.S. of carrying out airstrikes targeting its officials in recent days. The U.S. has not claimed responsibility.\n\nIraq's Interior Ministry ordered security forces to deploy across Baghdad, while the Defense Ministry and Counterterrorism Service said they would respond firmly to threats.\n\nThe government has cracked down on Kataib Hezbollah, ordering three affiliated brigades to disband and bring their weapons and facilities under state control.\n\nPalestinian mourners sit inside a vehicle with the shrouded bodies of cousins Mujahed Ghaban, 19, right, and Allam Ghaban, 23, who were killed by Israeli fire, during their funeral outside Al-Shifa Hospital in Gaza City, Saturday, Dec. 26, 2026. Abdel Kareem Hana/AP hide caption\n\nAbdel Kareem Hana/AP\n\nIran's top diplomat, Abbas Araghchi, said he expressed concern and called for restraint by all parties in Iraq during a call with his Iraqi counterpart.\n\nDebris from intercepted missile kills 2 in Saudi capital\n\nSaudi Arabia said two women were killed in Riyadh by debris from an intercepted missile that the kingdom blamed on the Houthis.\n\nThe Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said 24 other people of several nationalities were hurt and civilian facilities in Riyadh were damaged.\n\nThe Houthis earlier said they struck two power stations in Riyadh, damaging one and starting a fire at the other. The Saudi capital has come under repeated attacks since hostilities escalated over the summer.\n\nStrikes in Yemen kill at least 6\n\nThe latest strikes in Yemen killed at least six people, the Houthi-run Health Ministry said. It blamed Saudi Arabia, which did not immediately respond to a request for comment. The Associated Press could not independently verify the claims.\n\nThe deadliest strike hit a home in the Sabir al-Mawadim district of Taiz province, killing two women and a child, the ministry said.\n\nA girl was killed in Taiz's Salah district, ministry spokesman Anees al-Asbahi said. And…"
+  },
+  {
+   "id": "news:05863a7f92ac1444",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-   "published": "2026-12-26T09:35:41Z",
-   "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+   "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+   "published": "2026-12-26T17:05:04Z",
+   "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
+  },
+  {
+   "id": "news:f4910aba37770643",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "published": "2026-12-26T16:55:29Z",
+   "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:8880e91fd7ac62ae",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T16:48:08Z",
+   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:d53dcc51c7852740",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+   "published": "2026-12-26T16:39:26Z",
+   "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51062875",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "published": "2026-12-26T16:19:19Z",
+   "summary": "",
+   "meta": {
+    "points": 162,
+    "comments": 68,
+    "domain": "epoch.ai",
+    "hn": "https://news.ycombinator.com/item?id=51062875",
+    "truncated": true
+   },
+   "content": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider. We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use.\n\nWe see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Small open models are closer to the frontier in agentic coding and STEM reasoning, but are farther behind in offline world knowledge. Meanwhile, open-weight providers have made local workflows more practical through multi-token prediction , weight compression , and memory-efficient architectures . If this trend holds, we could see capabilities matching Claude Fable 5 in a laptop-sized open model around the middle of 2027 (90% confidence interval (CI): May to November 2027).\n\nEpoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.\n\nLearn more about this graph\n\nOpen-weight models small enough to run on a 48GB Mac, such as a $3,299 MacBook Pro, are on track to reach Claude Fable 5–level performance around mid-2027. Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026).\n\nSince January 2024, record-setting open-weight models under 40 billion parameters have improved at an annual rate below that of the overall frontier (about 13.5 ECI points per year, against 17.2 for the frontier, as of the December 21, 2026 ECI refit), reaching the frontier trend’s level an average of 11.2 months later (90% CI: 9.8 to 12.2 months), but they still trend reliably upward.\n\nWhile ECI captures overall capability, individual benchmarks diverge sharply from this trend. Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified).\n\nSince January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines’ Inkling Mini, and Meta’s Muse Glimmer have topped the under-40-billion category on the ECI. To verify that these models are practical to run, we coded with the three top-scoring ones on a 48GB MacBook Pro with room for at least a 256,000-token context window.\n\nSeveral architectural and training innovations have driven this progress:\n\nMulti-token prediction: Predicting multiple tokens at once to speed up text generation\n\nOffloaded n-gram lookup tables: Offloading lookup tables for common token sequences to SSD or system RAM, leaving VRAM for weights and context\n\nSparse and linear attention: Lowering memory and compute costs for long prompts, making 256,000-token context windows practical on a laptop\n\nLayer looping: Reusing layers to scale inference-time compute without requiring more memory\n\nMixture-of-experts (MoE): Activating only a fraction of parameters per token to cut compute requirements\n\nOur analysis uses benchmark data from the Epoch Capabilities Index (ECI) as of December 21, 2026. (ECI scores are re-estimated as new results are added, so the scores and points-per-year rates reported here are as of that refit and are not directly comparable with figures from earlier ECI snapshots.) We compare the overall frontier across all evaluated models against Epoch-tested open-weight models with fewer than 40 billion parameters (excluding privately hosted variants such as “Qwen Flash” models). The frontier includes limited-access models, such…"
+  },
+  {
+   "id": "news:9e1a1a02dbb0efee",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T16:14:23Z",
+   "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "By Mizanur Khan and Qadir Kallol , Reporting from Bangladesh\n\nThousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.\n\nActivists from her Awami League party, which is banned in Bangladesh, erected barricades on roads in the central Faridpur district, a stronghold of the former prime minister.\n\nMore than 20 districts in the south and south-west of the country have been cut off from the capital as a result.\n\nSheikh Hasina, 79, was ousted following a student-led mass uprising in 2024 and went into exile in India. She was later sentenced to death in absentia over the violent crackdown on the protests.\n\nThe UN has estimated that up to 1,400 may have been killed during the violence.\n\nWhile living in exile in India, Hasina has repeatedly vowed to return to Bangladesh.\n\nOn Saturday, she sounded a defiant note, saying in a statement that \"a death warrant does not frighten me\".\n\n\"No force has ever been able to keep me apart from my people,\" the Reuters news agency quoted her as saying.\n\nTensions have escalated in the Benapole area, which is on the border with India, following an announcement on Friday that she planned to return via the crossing point there.\n\nBorder Guard Bangladesh (BGB) has increased routine patrols, installed high power lights and erected wired fences along key points.\n\nBenapole Port police say they have set up 43 checkpoints along the highway leading to the town, in expectation that Awami League activists may try to gather here.\n\nPolice have also ordered all the hotels to vacate, to prevent outsiders apart from journalists from staying there.\n\nAll import and export activities through the land port have been suspended for the next two days.\n\nThe BGB said three of its vehicles had been set on fire in Faridpur and police said two people suffered gunshot wounds during the violence, although it did not clarify how this happened. Several others were also injured.\n\nIt has also been reported that a local office of the ruling Bangladesh Nationalist Party (BNP) was vandalised, and a residence of a local leader set on fire.\n\nAccording to police and local journalists, Awami League activists and supporters arrived in the Bhanga area - about 130km (80 miles) from Benapole - and took up positions at a roundabout and surrounding highways. Police said the protesters threw petrol bombs and set fire to piles of tyres.\n\nAdditional reporting by Nagib Bahar in Benapole\n\nWhy Sheikh Hasina's vow to return is dividing Bangladesh\n\nSheikh Hasina's planned return puts Bangladesh on edge - and India in a bind"
+  },
+  {
+   "id": "news:66f30a4bb19ff841",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-26T16:00:00Z",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:5792256eb2caf853",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+   "published": "2026-12-26T15:46:05Z",
+   "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau\n\nPakistan’s government has shut down Al Jazeera’s office in Islamabad over terminology used by the network with which the government disagrees. Al Jazeera English Director of News Ibrahim Helal responds to the decision.\n\nPublished On 26 Dec 2026 26 Dec 2026"
+  },
+  {
+   "id": "news:fb7b996c2c0679aa",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "published": "2026-12-26T15:43:43Z",
+   "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:fbea6dfb41802ef6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters block Beirut airport road as protests resume",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+   "published": "2026-12-26T15:42:01Z",
+   "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51062162",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "published": "2026-12-26T15:33:02Z",
+   "summary": "",
+   "meta": {
+    "points": 221,
+    "comments": 70,
+    "domain": "reddit.com",
+    "hn": "https://news.ycombinator.com/item?id=51062162"
+   }
+  },
+  {
+   "id": "story:51062125",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "published": "2026-12-26T15:29:30Z",
+   "summary": "",
+   "meta": {
+    "points": 126,
+    "comments": 88,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=51062125",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nRepository files navigation\n\n72.9M SOTA frontier reasoning language model.\n\nSuperintelligence 1 is a 72.9M-parameter frontier reasoning language model trained on just 20B tokens . It sets the SOTA sub-100M reasoning frontier, outperforming billion-parameter models up to 2,400x larger (including GPT-3 175B , LaMDA 137B , LLaMA-1 13B , Llama-2 13B , Gemma 1 2B , BLOOM 1.7B , and Pythia 1B ) across math and science reasoning while using 100x to 300x fewer training tokens than modern small models.\n\nSuperintelligence 1 ( v1.1.0 , 72.9M params, 20B tokens) beats every major open model under 400M on GSM8K math reasoning alongside Gemma 1 2B , TinyLlama 1.1B , Qwen1.5 0.5B , Falcon 7B , Llama-2 7B , LLaMA-1 13B , LaMDA 137B , and GPT-3 175B , while also beating Llama-2 13B on single-try competition math ( MATH-500 ) and BLOOM 1.7B / Pythia 1B on ARC-Challenge . Single-answer scores are shown below; 8-try voting reaches 23.58% on GSM8K and 7.20% on MATH-500 ( 19.00% pass@8).\n\nSuperintelligence 1 (72.9M)\n\nNotable Larger & Peer Models Beaten\n\n18.95% (23.58% with 8-try voting)\n\nLLaMA-1 13B (17.8%, 178x), Gemma 1 2B (17.7%, 27x), MobileLLM-R1 140M (16.3%, 210x data), GPT-3 175B (15.6%, 2,400x), Llama-2 7B (14.6%, 96x), LaMDA 137B (14.3%, 1,879x), Qwen1.5 0.5B (12.2%, 7x), LLaMA-1 7B (11.0%), SmolLM2 360M (7.4%, 200x data), Falcon 7B (6.8%), TinyLlama 1.1B (1.4%, 150x data), Gemma 3 270M (1.4%, 300x data), SmolLM2 135M (1.4%)\n\n4.00% (7.20% maj@8 · 19.00% pass@8)\n\nSingle-try beats Llama-2 13B (3.9%, 178x), LLaMA-1 13B (3.9%), LLaMA-1 7B (2.9%), Llama-2 7B (2.5%), PaLM 8B (1.5%); 8-try voting also beats GPT-3 175B (5.2%) & MobileLLM-R1 140M Base (4.6%)\n\nBLOOM 1.7B (26.9%, 23x), Pythia 1B (26.5%, 14x), BLOOM 1.1B (25.7%, 15x), Pythia 410M (24.3%), BLOOM 560M (24.1%), OPT-350M (23.9%), Pythia 160M (23.3%), OPT-125M (22.8%), GPT-2 124M (22.7%), Pythia 70M (22.1%)\n\nOPT-125M (75.1%), OPT-350M (74.8%, 4.8x), Pythia 160M (74.1%), Pythia 70M (60.1%), GPT-Neo 125M (55.0%)\n\nOPT-350M (44.0%, 4.8x), GPT-2 124M (43.8%), Pythia 160M (43.5%), OPT-125M (43.5%), GPT-Neo 125M (38.5%), Pythia 70M (37.4%)\n\nBLOOM 560M (50.4%, 7.7x), OPT-125M (50.3%), GPT-Neo 125M (49.1%), GPT-2 124M (48.5%)\n\nOPT-125M (31.3%), GPT-2 124M (31.1%), Pythia 160M (30.2%), Pythia 70M (27.3%)\n\nReproduce Benchmarks\n\npip install lm-eval accelerate lm_eval --model hf \\ --model_args pretrained=plasmova/Superintelligence-1,trust_remote_code=True,dtype=bfloat16 \\ --tasks arc_easy,arc_challenge,hellaswag,piqa,winogrande,sciq \\ --batch_size 64\n\n72.9M parameter deep-and-thin decoder-only transformer (20 layers, d_model 512, 8Q/2KV GQA, 2048 context)\n\nBlock Attention Residuals (Block AttnRes across 5 depth blocks) replacing fixed residual addition with learned depth-wise softmax attention\n\nSandwich RMSNorm (pre- and post-sublayer), SwiGLU (d_ff 1408), and tied embeddings\n\nDual-base shared RoPE (theta 10k local / 100k global)\n\nGrouped-query attention with QK normalization, Value Residual connections, and head-specific Gated Attention\n\nHybrid sliding-window (1024) and global attention (every 4th layer, including final layer) with fused intra-document FlexAttention masking\n\nNative KV-cache support for fast generation and RL rollouts\n\nFinal logit soft-capping (30.0)\n\nNorMuon (neuron-wise normalized) with Polar Switch (PS2-55) orthogonalization and Cautious Weight Decay + fused AdamW, 1-sqrt WSD schedule, and native multi-GPU DDP ( torchrun ) support\n\nPretraining : 20B tokens across a 70/30 two-phase curriculum of general, educational, raw code, math, and reasoning data with local data/ caching, intra-document attention and boundary loss masking, background prefetching, DDP scaling, and instant resume.\n\nSupervised Fine-Tuning : concise-CoT and multi-turn chat distillation (OpenMathInstruct-2, MetaMathQA, GSM8K, Hendrycks MATH, SciQ, OpenCodeReasoning, AI2 ARC, plus Llama-Nemotron Chat and SmolTalk2) supporting native <think>...</think> reasoning effort levels ( none , low…"
+  },
+  {
+   "id": "news:dc27523586121c82",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Ukrainian war widow joins border guards after husband’s death",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+   "published": "2026-12-26T15:27:40Z",
+   "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:21f0408716a4a5cb",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T15:19:58Z",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "By Hafsa Khalil and Makuochi Okafor , BBC Africa\n\n26 December 2026, 08:34 GMT\n\nBoko Haram has killed 56 Chadian soldiers and injured 145 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.\n\nMore than 200 Boko Haram members were killed, including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.\n\nChadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.\n\nFrance, of which Chad was once a colony, has condemned the attack and pledged solidarity with its people.\n\n\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.\n\nHe wished a \"speedy recovery to the wounded\", who included the area commander.\n\nAcheikha's statement on state television came the day after the attack, which he said occurred on Thursday.\n\nAn earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.\n\nChad's President Mahamat Idriss Déby vowed to continue military operations against Boko Haram after the attack.\n\nSpeaking to journalists during a visit to wounded soldiers in hospital on Saturday, Déby said the military was pursuing the fighters, who he said had fled towards neighbouring Niger.\n\nFor more than a decade, the Lake Chad region has been a stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.\n\nIn May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.\n\nBoko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.\n\nThe Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.\n\nNiger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.\n\nAfrican Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.\n\n\"Terrorism strikes Chad once again,\" French President Emmanuel Macron said on Friday, as he condemned the attack. \"[France] stands with the Chadian people.\"\n\nDiplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.\n\nEarlier this month, French forces took part in military exercises in the West African nation.\n\n'They sent a letter asking to preach. Then they massacred us' - Nigerians on jihadist attack\n\n'Peace is a gradual thing': How land, cattle and identity fuel a deadly Nigerian conflict\n\nThe kidnap gangs, jihadists and separatists wreaking havoc in Nigeria"
+  },
+  {
+   "id": "news:75ad73475198c7b6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+   "published": "2026-12-26T15:13:38Z",
+   "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:99a62b64b2bddaa0",
+   "type": "news",
+   "source": "BBC World",
+   "title": "US storm continues to disrupt holiday travel",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T15:12:08Z",
+   "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "By Hafsa Khalil and Madeline Halpert\n\nParts of the US will see calmer weather into the weekend after a Christmas storm brought gusty winds, snow and rain, leading to cancelled and delayed flights\n\nAt one point on Christmas Day, some 200,000 customers, mainly on the East Coast, were without power, according to tracker PowerOutage. On Saturday, outages were concentrated mostly in Washington state.\n\nMore than 1,800 flights to or from the US had been delayed as of Saturday morning and some 685 were cancelled, according to flight tracker FlightAware.\n\nThe National Weather Service (NWS) on Saturday said the Great Lakes and eastern US would continue to be affected by cold air following the storms.\n\nAt midday on Friday, more than 100,000 customers in Maine were without power, along with 22,000 in Connecticut and 11,000 in New York.\n\nOn Christmas Eve, power companies Con Edison and PSEG said they brought in extra crews to respond to outages across New York and New Jersey.\n\nThe NWS said on Saturday that a fast-moving low-pressure system is expected to bring a period of showers and thunderstorms to southern states over the weekend.\n\nThe system could intensify on Sunday night, bringing heavy rain and high winds along the East Coast, and wintry precipitation to parts of the Northeast.\n\nTravel plans have been disrupted in what was set to be the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.\n\nEarlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).\n\nThe NWS has also issued various flood warnings. New Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region throughout the weekend.\n\nWeather alerts also extended north into Canada, where heavy snow has hit parts of the country.\n\nIn the Atlantic province of New Brunswick, some 6,000 customers were without power on Saturday morning after a windstorm in the region. Meanwhile, parts of British Columbia, on Canada's west coast, were under coastal flood alerts.\n\nSouthern Quebec is expecting significant snowfall in the coming days.\n\nChristmas Eve storms bring flight chaos and flood warnings to US"
+  },
+  {
+   "id": "story:51061881",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "published": "2026-12-26T15:10:46Z",
+   "summary": "",
+   "meta": {
+    "points": 386,
+    "comments": 285,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51061881"
+   }
+  },
+  {
+   "id": "news:1963134254e9073c",
+   "type": "news",
+   "source": "NPR News",
+   "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+   "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+   "published": "2026-12-26T15:10:21Z",
+   "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:f2ce0a3613f1ff7e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+   "published": "2026-12-26T15:05:29Z",
+   "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:36ebc8e99fdd8e9b",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-26T15:00:00Z",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "story:51061295",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+   "published": "2026-12-26T14:19:02Z",
+   "summary": "",
+   "meta": {
+    "points": 99,
+    "comments": 42,
+    "domain": "tomshardware.com",
+    "hn": "https://news.ycombinator.com/item?id=51061295"
+   }
+  },
+  {
+   "id": "story:51061126",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: Why are phone networks not compromised yet?",
+   "url": "https://news.ycombinator.com/item?id=51061126",
+   "published": "2026-12-26T14:04:54Z",
+   "summary": "",
+   "meta": {
+    "points": 90,
+    "comments": 88,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51061126"
+   }
+  },
+  {
+   "id": "story:51060641",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev/#",
+   "published": "2026-12-26T13:08:10Z",
+   "summary": "",
+   "meta": {
+    "points": 205,
+    "comments": 105,
+    "domain": "namios.dev",
+    "hn": "https://news.ycombinator.com/item?id=51060641",
+    "truncated": true
+   },
+   "content": "~/.config/nami/user.nami The nami language\n\n// Your apps, on any Linux\n\nfrom nixpkgs import firefox\n\nfrom aur import spotify\n\nThe declarative package system environment dotfile manager for Linux and macOS.\n\nPackages, dotfiles, environment and services, declared in one file.\n\nHow does nami relate to Nix? nami is its own package manager, written in Rust, with its own language for your files. nixpkgs is one of its sources , next to Flathub, Homebrew, the AUR and language registries. nami installs nixpkgs’ ready-built packages and doesn’t depend on Nix or the Nix language.\n\nInstall Search packages Docs\n\nAll nixpkgs Homebrew Flathub Community AUR\n\nApp Store Mac apps Registries PyPI, npm… Releases On GitHub Downloads .deb, .rpm…\n\nRuns on All Linux macOS\n\nPrebuilt binaries with isolated dependencies.\n\n$ nami install firefox ✓ Installed firefox 160.0 · in your user.nami · opens from the launcher $ nami install python3@3.12 # newest 3.12.x\n\nfrom nixpkgs import ripgrep from flathub import com.spotify.Client from cask import visual-studio-code from formula import yt-dlp from appstore import xcode from github.com/ada/tools import lint from aur import google-chrome from pypi import ruff from ./packages import zed …\n\nnixpkgs 154,875 packages\n\nHomebrew Formulae and 7,111 Mac apps\n\nApp Store Mac Your App Store apps\n\nCommunity Tested on every change\n\nAUR Linux 131,544 packages\n\nRegistries PyPI, npm, crates.io and more\n\nGitHub releases Linux Always the newest\n\nDownloads .deb, .rpm, AppImage\n\nPlays well with both humans and agents.\n\nfrom nixpkgs import { firefox ripgrep } user ada { packages { firefox You ripgrep Claude } }\n\nCasks, formulae, App Store\n\nmacOS 14 and later, Apple silicon and Intel.\n\nLearn about Mac apps\n\n~/.config/nami/user.nami\n\n// on a Mac from nixpkgs import ripgrep from cask import visual-studio-code from formula import blueutil from appstore import xcode user ada { packages { ripgrep visual-studio-code blueutil xcode } }\n\nOne declarative file\n\nPackages, aliases, environment and desktop settings. Plain text, versioned in git.\n\nSee the nami language\n\n~/.config/nami/user.nami\n\n// your setup, on every computer from nixpkgs import helix from aur import google-chrome user ada { packages { helix google-chrome } aliases { ll \"ls -l\" } environment { EDITOR \"hx\" } settings { org.gnome.desktop.interface { color-scheme \"prefer-dark\" } } }\n\nFiles in home/ are symlinked to the same path in your home directory.\n\nLearn about dotfiles\n\n├── user.nami # your apps └── home/ # linked into place ├── .gitconfig ├── .zshrc └── .config/ ├── helix/config.toml └── zed/settings.json\n\n$ nami home adopt ~/.gitconfig ~/.config/helix ✓ 2 files in your setup now\n\nEach change creates a generation. Rollback switches a symlink.\n\n$ nami history ● 4 just now + vlc · in use 3 yesterday + gimp 2 last week + firefox, ripgrep $ nami undo − vlc 3.0.24 ✓ Back at change 3 · user.nami and nami.lock restored\n\nProject environments\n\nTools, tasks and services per directory, pinned in nami.lock.\n\n~/code/shop/project.nami\n\n// project.nami, in the project's folder from nixpkgs import nodejs from ./services import postgres project shop { packages { nodejs 22 } tasks { test \"npm test\" dev \"npm run dev\" } services { postgres } }\n\n$ cd shop && nami shell $ nami run test\n\nSingle-file executables\n\nIncludes all dependencies, down to glibc. Signed delta updates.\n\nLearn about nami bundle\n\nproject: Rust (Cargo.toml)\n\nname myapp (Cargo.toml)\n\nversion 1.2.0 (Cargo.toml)\n\ndesktop assets/myapp.desktop (in the repo)\n\nicon assets/myapp.svg (in the repo)\n\n✓ myapp-x86_64 · 25 MB · runs on any Linux distribution (x86_64, glibc)\n\n101 MB unpacked · 38 parts · hash badc59ad9c245cb4…\n\nConfiguration replicated through a git repository.\n\nlaptop Ubuntu + blender\n\ngithub:ada/nami-config\n\ndesktop Fedora + blender\n\nLinux and macOS. Edits the same files.\n\nPackage management apt, dnf, pacman, Flatpak, Homebrew nami install\n\nVersion pinning PPAs, building it yourself firefox 150\n\nToolchains nvm, pyenv…"
   },
   {
    "id": "news:d641aa3fbebdb68b",
@@ -69,11 +398,290 @@
    "source": "BBC World",
    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T09:35:19Z",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "published": "2026-12-26T13:05:14Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:496dd7e422478255",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "published": "2026-12-26T13:00:23Z",
+   "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:56340134cd82cbab",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Perspective: Another year, another chat with the man in the big red suit",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+   "published": "2026-12-26T13:00:00Z",
+   "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:b53fef626f0302ad",
+   "type": "news",
+   "source": "The Verge",
+   "title": "One company says Congress just gave it a green light for deep-sea mining",
+   "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+   "published": "2026-12-26T13:00:00Z",
+   "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:145f76001269ce3b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T12:10:29Z",
+   "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:dbf991f6e4b9941f",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+   "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+   "published": "2026-12-26T12:00:22Z",
+   "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:588894669ce23ab8",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "published": "2026-12-26T12:00:00Z",
+   "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:0932c97655ab47e0",
+   "type": "news",
+   "source": "Wired",
+   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "published": "2026-12-26T12:00:00Z",
+   "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:09670392f8ef4c11",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Boko Haram attack kills dozens of Chadian soldiers",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "published": "2026-12-26T11:32:03Z",
+   "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:dd0a0f39ea450e8c",
+   "type": "news",
+   "source": "Wired",
+   "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+   "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
+   "published": "2026-12-26T11:31:00Z",
+   "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:a98f0b290c93437c",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+   "published": "2026-12-26T11:00:22Z",
+   "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too. The…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:3ae279782a721e14",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+   "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+   "published": "2026-12-26T11:00:21Z",
+   "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:3dcf06424102e833",
+   "type": "news",
+   "source": "Wired",
+   "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
+   "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
+   "published": "2026-12-26T11:00:00Z",
+   "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:9130b681f3ee7457",
+   "type": "news",
+   "source": "Wired",
+   "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+   "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+   "published": "2026-12-26T11:00:00Z",
+   "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:32245929b9446c2e",
+   "type": "news",
+   "source": "Wired",
+   "title": "Prediction Markets Are Ruining Reality TV",
+   "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+   "published": "2026-12-26T11:00:00Z",
+   "summary": "Your favorite competition show is now a prediction market. But when spoiled insiders cash in, everyone else loses—and Jeff Probst gets pissed.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com",
+    "truncated": true
+   },
+   "content": "In 2026, reality TV fandom became a tradable commodity. The stakes were real, the spoilers were relentless, and watching your favorite show was no longer a harmless pastime.\n\nFor nearly three decades, reality television has been dismissed as trash . All the while, the genre has grown into an empire: It mints its own micro-celebrities, launches cruises , and demands the cultish devotion of fan bases like Bachelor Nation and Bravo-holics. Still, the community has never quite shaken its lowbrow reputation. And now, America has found a way to monetize it. Prediction markets are turning reality TV’s manufactured drama into tradable bets, hoping to recruit a new generation of traders and, in doing so, change the game for the people watching.\n\nSuperfans were doing the forecasting for free before anyone put a price on it. In the early aughts, Bachelor stans threw watch parties, clocked which contestants “weren’t here for the right reasons,” and filled out brackets for the final rose. Survivor sleuths staked out airports, analyzed the edits , and guessed returning players’ finishing places from weight-loss inferences . By the 2020s, there were TikTok theories, a podcast for every housewife by every Housewife, and the holy rite that is BravoCon . It was a gift economy of speculation, powered by group chats and an absurd amount of free time.\n\nKalshi and Polymarket saw all that unpaid labor and naturally wanted a cut. They offered lucrative markets on the questions keeping fans up at night: Will Eric Adams appear on Dancing With the Stars ? Will ABC air an episode of the as-yet-unseen season of The Bachelorette before 2027? (Probably not, but at the time of writing, a $100 bet on “yes” could return as much as $1,875.20.) And will a brainy former journalist somehow win the most hyped all-star Survivor season in years?\n\nEarly in the year, we started to see the consequences of the reality TV prediction market. Weeks before the February premiere of Survivor 50: In the Hands of the Fans , Aubry Bracco’s odds of winning were already floating around 80 percent on both Kalshi and Polymarket . She was officially declared Sole Survivor in May, although filming had wrapped 11 months earlier—plenty of time for secrets to slip. The winners of The Masked Singer and Next Level Chef were also effectively spoiled before their finales aired, and Bachelorette contestant Doug Mason’s likelihood of winning hit 93 percent on Kalshi —a hell of a return on a show that never aired.\n\nKalshi’s entertainment markets, including those for reality TV, pulled in more than $813 million in trading volume through September 25, compared with just over $300 million in all of 2025 and $43 million in 2024, as reported by Bloomberg. But who loses when someone profits off leaked intel? Well, viewers. “It’s like reading a whodunit, and you already know whodunit,” says two-time Survivor contestant and novelist Stephen Fishbach . “You’re not going to read the next 300 pages.”\n\nSpoilers have always existed, but they used to live in Reddit threads and niche blogs à la Reality Steve , where people went searching for them. Now they come looking for you. “Even if you’re trying to avoid spoilers, you’ll see an ad from Kalshi that’s like, ‘Aubry is predicted to go home tonight on Survivor, ’” says one reality TV content creator, who asked to remain anonymous. “I wasn’t seeking this out, but now you’ve ruined the viewing experience for me.”\n\nThe appearance of early odds on prediction markets raised the obvious question: Was someone on the inside cashing in? Survivor host and executive producer Jeff Probst was offended at the suggestion. “We keep [the show] very tightly contained, but if you are foolish and naive enough to not think that somebody might leak it, that’s your problem,” he told Variety last May . “And if I found out somebody on our show bet on this, they’d be fired.” (PrizePicks, Polymarket, and Probst declined to comment for this story.)\n\nIn November, DWTS pros Ezra Sosa and…"
+  },
+  {
+   "id": "news:c2ac9fa1e6e7099d",
+   "type": "news",
+   "source": "Wired",
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "published": "2026-12-26T10:30:00Z",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:521c5681cc8f9c7d",
+   "type": "news",
+   "source": "Wired",
+   "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+   "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+   "published": "2026-12-26T10:30:00Z",
+   "summary": "For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "story:51059526",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "published": "2026-12-26T10:26:18Z",
+   "summary": "",
+   "meta": {
+    "points": 180,
+    "comments": 51,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=51059526",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nchips/ indicator-rp2040\n\n.clang-format-ignore\n\n.git-blame-ignore-revs\n\ncalibration.example.yaml\n\nsecrets.yaml.example\n\nRepository files navigation\n\nI have a day job that pays the bills, and it comes first. Tessera keeps getting bigger, and I simply don't have the time it needs. To keep it alive, I need funding: so I can give it the time it deserves, or hire someone to help. Help now with a donation, or mail me an offer or an idea.\n\nSponsor on GitHub · Buy me a coffee · Mail an offer or idea\n\nMax, maker of Tessera\n\nTouch screens for Home Assistant. A screen for every room, one simple editor.\n\nWebsite · Quick start · Supported screens · Community · My screen works\n\nTessera is not in the standard App store. This button adds its repository to your Home Assistant. After that, Tessera Screen Manager is in the store like any other app.\n\nTessera is the new name for ESP Screens. In Home Assistant the app is called Tessera Screen Manager and its panel Tessera (app 0.3.18); the repository, the add-on and your screens stay exactly as they are.\n\nLooking for e-ink? Tessera is for colour LCD touch screens. For calm dashboards on e-ink panels, have a look at Tesserae (tesserae.ink) , a separate open-source project for Home Assistant with a similar name.\n\nThank you! I work on this project with a lot of love, and every bit of support helps. I truly love the Home Assistant community.\n\nI lead Tessera's development and maintenance, with contributions from the community. Your support gives me more time to build, review and test improvements. A small monthly contribution or a one-time coffee is welcome.\n\nJoin our brand-new Discord\n\nor buy me a coffee once\n\nA touch screen for every room that you lay out yourself, and manage from Home Assistant. Incredibly easy to set up and to use.\n\nWhy. Your phone is in the other room and a tablet on the wall is expensive. A small ESP32 touch panel costs a fraction of that, sits on a table or in a wall box, and is always at hand for the lights, the heating or the vacuum.\n\nWhat. Firmware for affordable panels, five of them today, from the 2.8-inch CYD to the 10.1-inch Guition, with tiles over up to eight pages, or more on the boards with the memory for them, as many per page as the glass holds: lights, climate, humidifiers, blinds and curtains, the vacuum, media, the weather, history graphs, the energy of your house live, clocks and timers, your alarm with its keypad, and your cameras and a map of where everyone is on every screen with room for pictures. A tile can take the whole page, one big switch you push without looking, and a tile can go to another page. An automation can put an alert on every screen when someone rings the bell, and a screen with room for pictures shows who is there with the doorbell camera's picture. A tap can run any action Home Assistant has for a tile, and Dark mode suits a screen beside the bed.\n\nHow. Tessera Screen Manager is an app inside Home Assistant. It flashes a new screen over USB, updates it over Wi-Fi and sends it your tiles. Changing a screen is pick, drag and Save & send : no reflash, no YAML to write, no blueprint, MQTT or token. Brightness, night hours and Dark mode can also be changed on the screen or by an automation, and your own YAML for one screen survives every update.\n\nInstall it · The manual · Pages · Screen settings · Troubleshooting · What's new\n\nThe manual is on the Tessera website : from the quick start to every tile, every screen setting, every supported screen and troubleshooting, with search. Anyone with a GitHub account can improve a page with Edit this page . This README is the overview; the files under docs/ are the reference for contributors.\n\nRequests, questions and bugs\n\nGitHub Issues are for bugs only. Feature requests, improvements and new board requests posted on GitHub will not be reviewed. Submit and discuss them on the Tessera wishlist . Questions and general discussions are handled in Community , not GitHub…"
+  },
+  {
+   "id": "news:5e005bd659eed29e",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Ahead of 2028, Vance navigates the VP trap",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "published": "2026-12-26T10:00:00Z",
+   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:8272f37d8060fabb",
+   "type": "news",
+   "source": "NPR News",
+   "title": "How one family went from auto shop owners to environmental campaigners",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+   "published": "2026-12-26T10:00:00Z",
+   "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:cca13ec831814188",
+   "type": "news",
+   "source": "Wired",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "published": "2026-12-26T10:00:00Z",
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:bd3d10a16edcce3a",
+   "type": "news",
+   "source": "Wired",
+   "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+   "url": "https://www.wired.com/story/att-vs-tmobile/",
+   "published": "2026-12-26T10:00:00Z",
+   "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
    }
   },
   {
@@ -87,49 +695,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:e2482f58f260477e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Chad says 56 soldiers killed in Boko Haram attack",
-   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-   "published": "2026-12-26T09:08:28Z",
-   "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "Published On 26 Dec 2026 26 Dec 2026\n\nAt least 56 Chadian soldiers have been killed in an attack by Boko Haram fighters in the Lake Chad region, Chad’s army says.\n\nAnother 145 soldiers were injured, including the area’s commander, General Baradine Souleymane Ahmat, the army said in a statement released late on Friday.\n\nlist 1 of 4 Nigeria’s counterterrorism gains carry a warning\n\nlist 2 of 4 Nigeria and the Sahel: A growing security divide\n\nlist 3 of 4 Nigeria, Boko Haram reportedly reach secret three-month ceasefire\n\nlist 4 of 4 The Sahel and the UN: a smaller footprint, a different role\n\nThe military said the attack happened on Thursday near the border with Niger and fighting lasted nearly five hours. It was one of the deadliest recent cross-border attacks by the Nigeria-based ⁠armed group.\n\n“We mourn 56 martyrs who fell in the field of honour,” General Chanane Issakha Acheikh said on national television. “The General Staff of the armed forces pays tribute to the memory of these ‌‌martyrs ‌‌and wishes a speedy recovery to the wounded.”\n\nAcheikh put the casualties for Boko Haram at more than 200 dead and 79 injured.\n\nThe army spokesman said four senior leaders of the armed group were among those killed.\n\nThe African Union and the French president condemned the attack.\n\nMahmoud Ali Youssouf, the president of the AU Commission, “strongly condemns the terrorist attack attributed to Boko Haram”, a statement from the body said on Saturday.\n\nYoussouf also called “for a strengthened and coordinated regional response, as well as increased international support, to contain this destructive phenomenon, which knows no borders”, the statement said.\n\nFrench President Emmanuel Macron wrote on X: “Terrorism strikes Chad once again. Solidarity with the bereaved families and the injured. France strongly condemns this Boko Haram attack and stands with the Chadian people.”\n\nSurge in regional attacks\n\nAttacks by armed groups, including Boko Haram and the ISIL (ISIS) affiliate in West Africa Province, have intensified in recent months in Nigeria despite years of military operations aimed at ⁠containing the violence in northeastern Nigeria.\n\nNeighbouring Niger announced in March 2025 that it was quitting the Multinational Joint Task Force with Nigeria, Chad, Cameroon and Benin. It ⁠was created in 2015 to fight Boko Haram and other armed groups in the Lake Chad region.\n\nRecent months have seen a surge in attacks, including kidnappings and assaults on military posts, by a Boko Haram faction, Jama’at Ahl al-Sunna li-Da’wa wal-Jihad (JAS), especially on the Niger side of the basin.\n\nThursday’s attack happened while Chadian soldiers were on a military patrol.\n\nThe Lake Chad basin is a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad.\n\nIn May, another attack by Boko Haram on a Chadian military outpost in the same region killed 23 soldiers.\n\nChad’s president launched a counteroffensive against the group after another attack in October 2024. After that offensive ended in February last year, the army insisted that Boko Haram had “no more sanctuary on Chadian territory”."
-  },
-  {
-   "id": "news:f084e0614d2992e5",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-   "published": "2026-12-26T08:46:41Z",
-   "summary": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns\n\nEmpty display shelves were seen in eyewear stores in the Netherlands after a Dutch court banned the sale of Meta’s smart glasses. The halt comes amid growing concerns over privacy and the potential for the technology to be abused.\n\nPublished On 26 Dec 2026 26 Dec 2026"
-  },
-  {
-   "id": "news:21f0408716a4a5cb",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T08:34:20Z",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -172,34 +737,6 @@
    }
   },
   {
-   "id": "news:3c322f28f9314da9",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-   "published": "2026-12-26T07:55:15Z",
-   "summary": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:7254ca7c6134e489",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "At least 14 people killed in retirement home fire in southern Brazil",
-   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-   "published": "2026-12-26T07:30:35Z",
-   "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "By Al Jazeera Staff and AFP\n\nPublished On 26 Dec 2026 26 Dec 2026\n\nAt least 14 people have been killed and eight others injured in a fire at a retirement home in the state of Santa Catarina, in southern Brazil , local authorities said.\n\nThe Santa Catarina Military Fire Department said it responded to a Christmas Day fire in the town of Porto Belo at 7:24pm local time (22:24 GMT) on Friday.\n\nlist 1 of 4 Record El Nino unleashes deadly South American floods ahead of holidays\n\nlist 2 of 4 What’s behind the $1 trillion US holiday shopping spree?\n\nlist 3 of 4 Peru landslide death toll climbs to 64 as rescue operations continue\n\nlist 4 of 4 Brazil swelters on Christmas Day as Rio hits its highest heat alert\n\nIt said the fire “is now under control”, though the structure still faces a risk of collapse, the Brazilian TV network Globo reported.\n\nThe identities of the victims have not been released, and it is unclear if the deceased were elderly people. However, a fire department spokesman told the AFP news agency that “the probability is high”.\n\nThe injured were taken to different hospitals in the region.\n\nPorto Belo mayor Joel Orlando Lucinda said the victims’ families were receiving support at a nearby church from psychologists and other mental health professionals.\n\nFirefighters entered the building with caution as “some areas still pose risks and are in an unsafe condition”, Porto Belo’s municipal government said in a statement.\n\nResponders will aim to “inspect all areas of the building to help clarify the circumstances of the incident,” it added.\n\nThe government of Santa Catarina state, where Porto Belo is located, said it is working “quickly to give answers to families”.\n\nIt will conduct a “forensic investigation in order to determine the cause of the fire and any possible liability”.\n\nSanta Catarina governor Jorginho Mello shared his condolences with the relatives of the deceased and announced that he would decree a seven-day mourning period in the coastal state.\n\n“I receive with deep sadness the news of the fire at a nursing home in Porto Belo, precisely the day of Christmas … In memory of the victims, I will decree official mourning in the state of Santa Catarina,” he said, in a post on his social media networks."
-  },
-  {
    "id": "news:bf870791dc54cbc4",
    "type": "news",
    "source": "Guardian World",
@@ -210,19 +747,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:fbf01688a40eb65c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-   "published": "2026-12-26T07:22:36Z",
-   "summary": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -239,19 +763,6 @@
    }
   },
   {
-   "id": "news:9df0eb98985c8e62",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "What the Middle East needs in 2027",
-   "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
-   "published": "2026-12-26T07:06:49Z",
-   "summary": "The region needs states that protect their people, not governments that prioritise their own survival.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:3118295a8b86a1c0",
    "type": "news",
    "source": "BBC World",
@@ -265,29 +776,18 @@
    }
   },
   {
-   "id": "news:6fbc53297aad8c72",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
-   "published": "2026-12-26T07:04:22Z",
-   "summary": "Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA.",
+   "id": "story:51058181",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Happy Eyeballs v3 in Firefox",
+   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+   "published": "2026-12-26T06:49:32Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:a9c0c6fc4491a775",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Humiliation is a pillar of Zionism",
-   "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
-   "published": "2026-12-26T07:00:34Z",
-   "summary": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "points": 148,
+    "comments": 85,
+    "domain": "datatracker.ietf.org",
+    "hn": "https://news.ycombinator.com/item?id=51058181"
    }
   },
   {
@@ -304,23 +804,10 @@
    }
   },
   {
-   "id": "news:145f76001269ce3b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T05:23:39Z",
-   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:895bc756ad2dcced",
    "type": "news",
    "source": "BBC World",
-   "title": "Japan's defence minister admits communication failures over soldier's death",
+   "title": "Japan's defence minister admits failures over soldier's death",
    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T05:10:00Z",
    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
@@ -330,23 +817,6 @@
    }
   },
   {
-   "id": "story:51055742",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Thin NbP wires outperform copper in computer chips",
-   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-   "published": "2026-12-26T00:39:14Z",
-   "summary": "",
-   "meta": {
-    "points": 81,
-    "comments": 52,
-    "domain": "asminternational.org",
-    "hn": "https://news.ycombinator.com/item?id=51055742",
-    "truncated": false
-   },
-   "content": "Home Copper Electronics ... Thin NbP wires outperform copper in computer chips\n\nThin NbP wires outperform copper in computer chips\n\nSource: ASM International\n\nA team of electrical engineers, materials scientists and physicists at Stanford University, Calif., has discovered that in the smallest wires, niobium phosphide (NbP) becomes a better and more energy-efficient conductor of electricity than copper. Their findings could be a game changer for the chip industry.\n\nIt is all about scale, explains senior author Eric Pop, the Pease-Ye professor of electrical engineering in the School of Engineering. It is like the difference between a pipe and a straw, he says. Copper pipes carry water through a house just fine, but if the pipes narrow to straws, flow is constrained by their surfaces. The same is true in data transmission by electrons, where physical confinement starts to compromise the electrical efficiency of copper.\n\n“As you shrink the pipe down to a straw, the walls become relatively rougher, impeding the flow of water or, in this case, electricity,” Pop said. “With niobium phosphide, the wall surfaces are just electrically more slippery at these small scales.”\n\nWhat is equally promising to the researchers—and to chipmakers—is that niobium phosphide achieves all this at room temperature and can be manufactured using industry-standard fabrication techniques. Both are promising outcomes for eventual mass production of chips that do not need to be supercooled to excel.\n\n“Niobium phosphide and similar semimetals could become a new platform for nanoscale wires and interconnects in future nanoelectronics,” said Shan Wang, a professor of materials science and a senior co-author of the study. “If we are talking about high-density chips, these wires may shine at both the temperature scale and the dimensional scale.”\n\nTo study the smallest niobium phosphide wires, the researchers created flat nanoribbons as small as 5–6 nanometers wide and only about 1.5 nanometers thick.\n\n“Patterning films into such narrow ribbons required substantial fabrication effort. But we found that niobium phosphide’s electrical resistivity decreases as these nanoribbons become skinnier,” says first author Haotian Su, a graduate student in electrical engineering, who led the patterning and probing of the niobium phosphide nanoribbons. “That makes this material particularly appealing for interconnects, as industry keeps pushing toward smaller dimensions.”\n\nImage – Niobium phosphide wires are better conductors of electricity as they get skinnier. Courtesy of Pop Lab/Standford University.\n\n************ For more information: Stanford University\n\nDecember 16, 2026 Record-fast micro-LED could reduce data center communication power\n\nNitiBrite Nitinol features one-step oxide removal\n\nVac Aero refurbishes hot zone of aerospace heat treatment furnace\n\nTwo more Nitrex furnaces for the Capi Group\n\nKeysight addresses cross-domain physics issues that leave electronic designs vulnerable to late-stage failure"
-  },
-  {
    "id": "news:c19c8191276f9658",
    "type": "news",
    "source": "BBC Tech",
@@ -354,6 +824,19 @@
    "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T00:15:05Z",
    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:571d8911876f2b87",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+   "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T00:02:20Z",
+   "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -386,23 +869,6 @@
    }
   },
   {
-   "id": "story:51054657",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "150 Years of the Telephone",
-   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "published": "2026-12-25T22:34:07Z",
-   "summary": "",
-   "meta": {
-    "points": 100,
-    "comments": 29,
-    "domain": "spectrum.ieee.org",
-    "hn": "https://news.ycombinator.com/item?id=51054657",
-    "truncated": true
-   },
-   "content": "The Institute History of Technology Article\n\nIEEE Commemorates 150 Years of the Telephone\n\nVirtual exhibits explore the lasting impact of Bell’s patent\n\nJoanna Goodrich is the associate editor of The Institute.\n\nAttendees at the 150th anniversary event saw replicas of Bell’s 1876 patent and the experimental liquid transmitter.\n\nIEEE Content Transformation and Immersive Experiences\n\nYou might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph .\n\nTo celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s ( USPTO ) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T , the U.S. Library of Congress , Qualcomm , the Smithsonian Institution , and a number of patent and professional organizations.\n\nPanelists at the event discussed the history of patents and why they are still important. The IEEE History and Heritage group debuted two IEEE Global Museum virtual exhibits and documentary shorts about Bell and the landmark first telephone call .\n\n“As one of IEEE’s founders, Alexander Graham Bell represents exactly the kind of curiosity-driven, cross-disciplinary thinking that has always defined our community,” Jill Gostin , 2026 IEEE president-elect, said in a news release . Bell was a founding vice president of the American Institute of Electrical Engineers , an IEEE predecessor society.\n\n“This exhibit shows the full arc of Bell’s work and the inventive thinking that helped shape modern communication, right through to the Internet and artificial intelligence,” Gostin said.\n\nBell’s groundbreaking work is honored with three separate IEEE Milestones : first intelligible voice transmission over electric wire; first distant speech transmission in Canada ; and the early achievements of Bell Telephone Laboratories .\n\nReviewed by the IEEE History Committee and approved by the IEEE Board of Directors , IEEE Milestones recognize outstanding technical developments around the world that are at least 25 years old. The program is administered by the IEEE History and Heritage group.\n\nHow the telephone came to be\n\nBell was born and raised in Edinburgh. His father, Alexander Melville Bell , was an educator and researcher who devised a set of symbols that represented speech sounds, which he called “visible speech.” The elder Bell used the technique to teach deaf people to speak , according to the Engineering and Technology History Wiki .\n\nThe younger Bell followed in his father’s footsteps and taught visible speech in London. In 1872 he joined Boston University as a professor of elocution, but he was interested in the technological application of electricity and conducted research on the side.\n\nCombining his passions, Bell began developing a “harmonic telegraph” in 1872. It would transmit multiple messages by using musical tones of several frequencies. He based it off of a telegraph, which encoded text as sequences of on-and-off electrical pulses—Morse code—sent over a conducting wire. The pulses were decoded at the receiving end into readable text. Two years later Bell had the idea to use an “induced undulating current,” or an analog signal rather than a digital one, to transmit a person’s voice electrically. By June 1875 he had succeeded in transmitting sounds.\n\nHe filed an application for a U.S. patent in February 1876 describing a process for transmitting vocal sounds, according to the IEEE Global Museum exhibit . The USPTO issued it to Bell on 7 March.\n\nThree days later, Bell spoke to his assistant Thomas Watson , who was in the next room, using the harmonic telegraph.\n\nWhy…"
-  },
-  {
    "id": "news:2e0146ffa6c117ed",
    "type": "news",
    "source": "NPR News",
@@ -424,8 +890,8 @@
    "published": "2026-12-25T21:29:57Z",
    "summary": "",
    "meta": {
-    "points": 415,
-    "comments": 357,
+    "points": 824,
+    "comments": 694,
     "domain": "highcaffeinecontent.com",
     "hn": "https://news.ycombinator.com/item?id=51054158",
     "truncated": true
@@ -433,51 +899,17 @@
    "content": "Home Mastodon | Patreon | Blog | Archive\n\nTraditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it's a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.\n\nThis year, however, I'm mourning the end of software as we know it.\n\nAll throughout the year I've been watching agent-driven-development grow from a nice-to-have accelerator to an unstoppable force. I wrote about my first real experiences with Codex back in March , in a blog post that now seems quaint, using it for traditional apps and a little bit of porting work. Every month it was getting better, and tasks that it struggled with one month were trivial only weeks later.\n\nTowards the end of September we got a new wave of model releases from Anthropic and OpenAI, including the GPT-6 family of models. Just another cycle, so I thought.\n\nBut then, software started to break.\n\nWe started to see it with a sudden rise of game decompiles/recompiles — porting large titles to platforms they weren't written for. Suddenly you could play native versions of Nintendo Switch games, like Tears of the Kingdom, on Macs and iPads. A Grand Theft Auto V port for iPad. Classic games were being resurrected with modern features, unofficially. People were playing the brand-new Switch-2-exclusive Ocarina of Time on Mac on launch day .\n\nThen, we started to see the same start to happen with operating systems and emulators. iOS was booted on a custom kernel, and then the floodgates opened to running modern and legacy versions of iOS on non-Apple hardware like Android phones, and even Nintendo devices like the Switch and 3DS. macOS on Android tablets, and then on Raspberry Pi. At first, these ports were slow and broken. Rapidly they started getting fixes and features, accelerated graphics drivers, and more.\n\nEncryption started to fall; FairPlay, the cornerstone of the App Store's encryption model, was suddenly trivial to defeat. Once something that required a jailbroken iOS device, now it's a thing you can just do right on your desktop in seconds.\n\nThese results were reflected throughout the industry, in every field. It seemed clear that very little, software-wise, was now impossible to the current generation of models, given enough time.\n\nAfter getting Broadcasts 4 and all my other apps out the door for iOS 27 and iPhone Duo, all still majority-hand-written apps, it gave me much-needed breathing room to reflect and experiment. I moved from GPT-6 Astra to GPT-6.1 Sol as my daily workhorse model, as it went a long way with the usage quotas on the lower end of OpenAI's subscription pricing, and I wanted to experiment with some gnarly projects.\n\nI set about a full from-scratch qemu-ios (did you know you could emulate a bunch of early iOS versions now? I didn't!) emulation of iPhone 5. If anything could be emulated now, why not make some progress with iOS? Within a day, I had an iPhone 5 emulation core that could install and boot iOS 6 from the original firmware files, reusing qemu-ios's accelerated 3D graphics support. Day by day, I added more OSes, all the way up to iOS 10.3.4, the maximum supported by the iPhone 5. These are the kinds of projects that traditionally would have taken an incredible developer years of intense reverse-engineering effort, well beyond my skill level. Codex was handling a new one every day. Trivial. It dug into and debugged kernel and private frameworks and incredibly-complex bundles of proprietary code like it were a fully-documented open-source project, doing deep analysis and fixing of visual bugs and hitches and broken aspects of the OS.\n\nNot stopping there, I had Sol implement the iPhone 5's Qualcomm cellular modem so I could make calls, receive SMSes and handle GPS location updates. Camera too, with host device camera pass-through, so I could take photos and record videos using the camera attached to my Mac. And when there was nothing left to do on…"
   },
   {
-   "id": "news:99a62b64b2bddaa0",
+   "id": "news:a03ae2823fe66868",
    "type": "news",
    "source": "BBC World",
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T21:15:05Z",
-   "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "title": "Bruce Willis' wife calls for US dementia registry",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T21:01:04Z",
+   "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "story:51053511",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "url": "https://github.com/daedlock/hyperbox",
-   "published": "2026-12-25T20:26:59Z",
-   "summary": "",
-   "meta": {
-    "points": 178,
-    "comments": 97,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51053511",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nWebsite · Install · Features · Screenshots · Compare · Docs · Donate · Discord\n\nHyperbox is an email client for Linux , macOS and Windows . Every account in one calm window. A calendar and booking links beside your mail. Your mail stays on your computer.\n\n17 ms from a click to an open mail\n\nNo browser inside HTML mail drawn on the GPU\n\nOffline read, write and search on a train\n\ncurl -fsSL https://hyperbox.email/install.sh | sh\n\nLinux x86_64 and aarch64 (beta) · macOS on Apple silicon and Intel · the app updates itself · sh -s -- --uninstall removes it · Windows: below\n\nNix · NixOS and Nix on Linux\n\nnix profile install github:daedlock/hyperbox\n\nThe flake builds Hyperbox from source with the Qt of nixpkgs. nix profile upgrade hyperbox updates it. In a NixOS configuration, add the flake as an input and inputs.hyperbox.packages.${pkgs.system}.default to environment.systemPackages .\n\nAppImage · Ubuntu, Debian, Fedora and others\n\nDownload the AppImage from the releases page ( linux-aarch64 on an ARM machine: beta, Ubuntu 24.04 or later).\n\nMake it executable and start it once:\n\nmkdir -p ~ /Applications && mv ~ /Downloads/Hyperbox- * -linux-x86_64.AppImage ~ /Applications/Hyperbox.AppImage chmod +x ~ /Applications/Hyperbox.AppImage && ~ /Applications/Hyperbox.AppImage\n\nHyperbox is now in your launcher.\n\nNo start? Install fuse3 . On a tiling window manager, start a keyring first.\n\nmacOS · Homebrew or DMG\n\nbrew install --cask daedlock/tap/hyperbox\n\nDownload the DMG for your Mac from the releases page : macos-arm64 for Apple silicon (M1 and later), macos-x86_64 for an Intel Mac.\n\nDrag Hyperbox to Applications.\n\nAt the first open, macOS cannot verify Hyperbox (it is signed, not notarized). Click Done , then System Settings › Privacy & Security › Open Anyway . This happens once.\n\nWindows · installer or Scoop\n\nirm https: // hyperbox.email / install.ps1 | iex\n\nIt takes the installer for your PC (x64, or ARM64: beta), checks it against SHA256SUMS and installs Hyperbox for your user. With Scoop :\n\nscoop bucket add hyperbox https: // github.com / daedlock / scoop - bucket scoop install hyperbox / hyperbox\n\nDownload Hyperbox-<version>-windows-x86_64-Setup.exe from the releases page ( windows-arm64 for an ARM PC, such as a Snapdragon laptop: beta, not yet tested on an ARM device).\n\nOpen it. It installs Hyperbox for your user only (no administrator) and adds it to the Start menu and the desktop.\n\nWindows can say \"Windows protected your PC\": Hyperbox does not have a code signing certificate from a known publisher yet. Click More info , then Run anyway . This happens once.\n\nNo install: download Hyperbox-<version>-windows-x86_64-Portable.zip (or windows-arm64 ), unzip it and start Hyperbox.exe .\n\nWindows 10 (version 1903) or later, x64; Windows 11 on ARM64 (beta).\n\nRust 1.89 or later, Qt 6 (Quick, Multimedia), clang and sccache . On Arch Linux:\n\nsudo pacman -S --needed base-devel git clang rustup sqlite \\ qt6-base qt6-declarative qt6-shadertools qt6-svg qt6-multimedia rustup default stable && cargo install sccache --locked git clone https://github.com/daedlock/hyperbox.git && cd hyperbox cargo run --release -- --demo # demo accounts first\n\nMore: launcher install · dev setup\n\nEvery step and every system: install guide .\n\nOne inbox for every account Gmail, Outlook, Fastmail, iCloud, Proton and any IMAP or JMAP server, each with its own color.\n\nLocal-first Every action changes your computer first and the server after. Press Z to undo.\n\nSearch as you type Full-text search over all your mail, on your computer, with each key.\n\nCalendar and booking links Google, Microsoft 365 and CalDAV calendars, and one link where people book your free time.\n\nAI agents, on your terms A built-in MCP server for Claude Code, Codex and Cursor, with access per account and Undo. Connect an agent\n\nPrivate by design No scripts in mail, remote images blocked until you allow them, tokens in the system keyring.\n\nAt home on your…"
-  },
-  {
-   "id": "story:51053272",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "I Built a Ruby Compiler",
-   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-   "published": "2026-12-25T20:05:39Z",
-   "summary": "",
-   "meta": {
-    "points": 150,
-    "comments": 87,
-    "domain": "mpov.timmorgan.org",
-    "hn": "https://news.ycombinator.com/item?id=51053272",
-    "truncated": true
-   },
-   "content": "I Built a Ruby Compiler, part 2\n\nDec 25, 2026 · 1364 words · 7 minute read\n\nTL;DR: For 6 years, I, along with many contributors , worked on Natalie , an ahead-of-time Ruby compiler. Progress was slow, but fun, until Claude happened. Then I got my mojo back and set GPT-6 to the task, rewrote it in Rust, and improved compatibility and performance. Now Natalie is nearing something I’d consider using to ship software.\n\nNo AI was used to write these words. They’re my own. :-)\n\nIt’s been more than four years since I last talked about Natalie here: I Built a Ruby Compiler . That’s crazy! It’s the project I just keep coming back to.\n\nIn late 2019, I started Natalie as a “for fun” project. At some point I remember watching Andreas Kling build SerenityOS and was inspired – you don’t need a better reason to create something. I fielded many questions from the HN crowd and people in the Ruby community, at conferences, weird looks, derisive questions. I kept going anyway. justforfunnoreally.dev was born out of that frustration. (Which reminds me, I need to update the site for modern times – its manifesto is no less true today than it was back then, but it could use some updating.)\n\nInspired by Andreas, I recorded some of my coding sessions and uploaded them to my YouTube channel . I had a feeling my grandkids might want to know what programming was like in the 2020s – little did I know that it wouldn’t take a full generation to vastly alter the landscape!\n\nMany people dropped in… CompSci students, language experts, hackers. Natalie has close to 50 contributors! It’s the most collaborative project I’ve ever built. ❤️ I made many friends along the way, and if that were all, it would still be worth it.\n\nFrom 2019 to 2025, Natalie was my main spare-time project. It’s what I hacked on while casually watching TV, or sitting with my morning coffee. I thought this is it . I’m coding for fun, and no one can take this away from me.\n\nBut, as with many other hackers, Claude stole that obsession from me.\n\nJames Randall wrote about this feeling more eloquently than I can, so I’ll be brief. We started using Claude at my day job late in 2025 and it gave me an existential panic attack. My superpower has always been persistence and excellent debugging skills and understanding more of the stack than many care to – but now Claude can do it faster and more thoroughly. I started to feel like a relic of the past.\n\nI took a break from Natalie for most of 2026 and focused on my photography hobby instead.\n\nI have never traveled outside of the United States. I find that the states offer enough variety (for me), and my wife and I still want to visit all 50. The journeys are part of the experience, and we can drive for most, seeing lots of little things along the way.\n\nIt was that way with Natalie for many years – I was happy with progress made, going slow, and seeing all the little things. I learned how to write a garbage collector. I learned how to make a hash map data structure. I learned how to make a Pratt parser. And so much more.\n\nBut at my day job, we started going faster and farther. It’s like flying to every destination. I got to see Europe, metaphorically. And I realized there is fun to be had in larger trips, getting more software written at a time. Shipping more features per day.\n\nI still miss the old days, of course. I remember an old programmer once telling me about how good he used to be at writing assembly language, and that he missed it. I appreciated his story, but I didn’t understand it until recently. This is my assembly story – I can tell my grandkids I used to write code by hand. :-) But like him, I can also appreciate that those days are long gone, and this new way is objectively better if our goal is to ship software that people use.\n\nI took a brief side quest, which you can read about here: I Built a Ruby Interpreter . That was fun and instructive. But it was a separate project because I held up the Natalie codebase as something beautiful…"
   },
   {
    "id": "story:51053147",
@@ -488,23 +920,10 @@
    "published": "2026-12-25T19:53:20Z",
    "summary": "",
    "meta": {
-    "points": 414,
-    "comments": 642,
+    "points": 558,
+    "comments": 816,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51053147"
-   }
-  },
-  {
-   "id": "news:52a9c15736a045d9",
-   "type": "news",
-   "source": "BBC World",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T19:26:38Z",
-   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -521,21 +940,6 @@
    }
   },
   {
-   "id": "story:51052363",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "published": "2026-12-25T18:32:19Z",
-   "summary": "",
-   "meta": {
-    "points": 180,
-    "comments": 21,
-    "domain": "washingtonpost.com",
-    "hn": "https://news.ycombinator.com/item?id=51052363"
-   }
-  },
-  {
    "id": "story:51052051",
    "type": "story",
    "source": "Hacker News",
@@ -544,43 +948,13 @@
    "published": "2026-12-25T18:01:56Z",
    "summary": "",
    "meta": {
-    "points": 1110,
-    "comments": 374,
+    "points": 1331,
+    "comments": 487,
     "domain": "freenet.org",
     "hn": "https://news.ycombinator.com/item?id=51052051",
     "truncated": false
    },
    "content": "December 25, 2026 · Ian Clarke\n\nToday we’re releasing Freenet 1.0.\n\nFreenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application’s creator, inherent control over its users.\n\nPeople reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand.\n\nPeople are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas , a discovery directory built on Freenet.\n\nThe network has now been up and running for a year. We’ve spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions.\n\nIn many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things you can’t learn about a decentralized network until enough people are using it. If that exposes problems we haven’t anticipated, we’ll fix them.\n\nWhat does 1.0 mean for developers?\n\n1.0 is a commitment to backwards compatibility for applications. We’ll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves.\n\nTo read more about the design, see the Freenet whitepaper , or check out the Quickstart , Tutorial , and Manual to get started.\n\nYou can try Freenet in your browser through a gateway we host, or download and run your own node .\n\nIf you’d like to meet other Freenet users and developers, come and join us on River , our decentralized group chat application.\n\nFinally, I’d like to thank everyone who has contributed to Freenet, whether by writing code, running a node, reporting bugs, donating money, or helping to spread the word.\n\nIan Clarke Founder, Freenet"
-  },
-  {
-   "id": "story:51051998",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "World's largest telescope dome perform its first half-turn",
-   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-   "published": "2026-12-25T17:57:49Z",
-   "summary": "",
-   "meta": {
-    "points": 127,
-    "comments": 60,
-    "domain": "nautil.us",
-    "hn": "https://news.ycombinator.com/item?id=51051998",
-    "truncated": false
-   },
-   "content": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn\n\nNeedless to say, moving a 6,000 metric ton structure isn’t quick or easy\n\n11:00 AM CST on December 25, 2026\n\nAdd Nautilus to Google\n\nBehold the Extremely Large Telescope (ELT) being constructed at the European South Observatory (ESO) in Chile’s Atacama Desert. It won’t become fully operational until 2029, but it still just reached a significant milestone: Engineers have used the telescope’s electric motors to rotate the entire dome 180 degrees, a full half-turn.\n\nAs the world’s largest telescope dome—measuring 262 feet high and 305 feet across, and weighing more than 13 million pounds—it’s obviously not an easy structure to shift. The dome itself moves separately to the actual telescope, to reduce vibrations and improve clarity, but the telescope is huge too. In fact, when it’s finished, it’ll be the largest optical telescope on the planet.\n\nTo get the gigantic dome to the right rotation, the ELT structure uses a system similar to a mini-railroad, only it’s upside down. The dome sits on 36 separate trolleys, with a track attached to the dome rolling on top of the wheels on the trolleys.\n\nAdmittedly, the 180-degree half-turn was a slow one. It took around 100 minutes in total, with movements of 0.03 degrees per second, so engineers could check and make sure everything was working properly (the video supplied by the ESO was sped up significantly). Once the ELT is fully up and running, it’ll be able to do the same half-turn in around 90 seconds.\n\nThe main job of the ELT is to scan the skies for Earth-like planets and possible signs of life outside of Earth. It’s also going to be tasked with looking as deep into space as possible for traces of the earliest galaxies to exist. If anything, given the capabilities of the telescope, some of its most important discoveries might end up being ones we can’t even imagine yet, according to the ESO team.\n\nThe structure construction is expected to be completed next year. It will then take another 12 months to get the mirror installed, and another couple of years for everything to be calibrated and aligned. From that point on, though, we can look forward to sharper images of the universe than we’ve ever seen before .\n\nEnjoying Nautilus ? Subscribe to our free newsletter .\n\nLead Image: ESO/Cimolai\n\nShare on X (formerly Twitter)\n\nDavid Nield has written about science and technology for more than 20 years. His work has appeared in a wide range of publications, including Wired, Popular Science, The Guardian , and Gizmodo .\n\nSign up for our free newsletter\n\nThe Best Images from the James Webb Space Telescope\n\nOn the fifth anniversary of its launch\n\nThe Milky Way’s Last Galactic Collision Let Loose a Stellar Firework\n\nAnd we finally tracked it down\n\nNASA Has Discovered Some Strange New Structures at the Edges of Our Solar System\n\nIt’s the heliosphere’s world, we’re just living in it\n\nWe’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before\n\nFrom a time when stars were made differently\n\nWhat Was the Star of Bethlehem?\n\nIt’s proved to be a frustrating puzzle for astronomers for centuries\n\nThe Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way\n\nStars on stars on stars"
-  },
-  {
-   "id": "news:0abfe2a67a01893b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Harry Potter fans and critics give their verdicts on new TV show",
-   "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T17:42:42Z",
-   "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
   },
   {
    "id": "news:60bc9f5795072ee3",
@@ -609,23 +983,6 @@
    }
   },
   {
-   "id": "story:51050669",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Inference Cooperative",
-   "url": "https://docs.inference.coop/",
-   "published": "2026-12-25T15:49:54Z",
-   "summary": "",
-   "meta": {
-    "points": 372,
-    "comments": 124,
-    "domain": "docs.inference.coop",
-    "hn": "https://news.ycombinator.com/item?id=51050669",
-    "truncated": false
-   },
-   "content": "Inference Cooperative docs ¶\n\nAI, governed together.\n\nThe Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov , a nonprofit, and funded through our Open Collective .\n\nNew here? → Getting started — join, use the chat, and get involved in governance.\n\nWhy does this exist? → Background — a one-page summary of the mission and history.\n\nWhich models can I use? → Models — the full catalog of providers and models.\n\nWhat happens to my data? → What happens with your data — what the gateway, the chat server and each provider keep.\n\nWant API access? → API access — use our models programmatically.\n\nWhat does it cost? → Pricing — dues, the monthly allowance, credit packs and what happens if dues stop.\n\nWant community chat? → Getting started · Matrix — our federated Matrix server, including how to connect from any client and how to use an existing Matrix account.\n\nCurious how it works? → Infrastructure — a map of the stack and the codebase.\n\nNeed help or have an idea? → Support & feature requests — open an issue.\n\nWebsite: inference.coop\n\nAI Chat: chat.inference.coop\n\nMatrix chat: matrix.inference.coop\n\nMember Dashboard: dashboard.inference.coop\n\nGovernance forum: forum.inference.coop\n\nCo-op calendar: cloud.inference.coop\n\nSource code: git.inference.coop\n\nFediverse: @inferencecoop@social.coop\n\nContact: info@inference.coop\n\nTechnical contact: infrastructure@inference.coop\n\nGovernance & legal ¶\n\nCharter — values, membership, and governance."
-  },
-  {
    "id": "news:fe22329a900c5aad",
    "type": "news",
    "source": "Guardian Tech",
@@ -641,7 +998,7 @@
   {
    "id": "news:6b2f25790700802d",
    "type": "news",
-   "source": "BBC World",
+   "source": "BBC Tech",
    "title": "China warns of global economic chaos over US chip law",
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-25T14:01:20Z",
@@ -650,23 +1007,6 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "story:51049398",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The Grug Brained Developer (2022)",
-   "url": "https://grugbrain.dev/",
-   "published": "2026-12-25T13:35:44Z",
-   "summary": "",
-   "meta": {
-    "points": 662,
-    "comments": 206,
-    "domain": "grugbrain.dev",
-    "hn": "https://news.ycombinator.com/item?id=51049398",
-    "truncated": true
-   },
-   "content": "The Grug Brained Developer A layman's guide to thinking like the self-aware smol brained\n\nthis collection of thoughts on software development gathered by grug brain developer\n\ngrug brain developer not so smart, but grug brain developer program many long year and learn some things although mostly still confused\n\ngrug brain developer try collect learns into small, easily digestible and funny page, not only for you, the young grug, but also for him because as grug brain developer get older he forget important things, like what had for breakfast or if put pants on\n\nbig brained developers are many, and some not expected to like this, make sour face\n\nTHINK they are big brained developers many, many more, and more even definitely probably maybe not like this, many sour face (such is internet)\n\n(note: grug once think big brained but learn hard way)\n\nis free country sort of and end of day not really matter too much, but grug hope you fun reading and maybe learn from many, many mistake grug make over long program life\n\nThe Eternal Enemy: Complexity\n\napex predator of grug is complexity\n\ncomplexity very , very bad\n\ngiven choice between complexity or one on one against t-rex, grug take t-rex: at least grug see t-rex\n\ncomplexity is spirit demon that enter codebase through well-meaning but ultimately very clubbable non grug-brain developers and project managers who not fear complexity spirit demon or even know about sometime\n\none day code base understandable and grug can get work done, everything good!\n\nnext day impossible: complexity demon spirit has entered code and very dangerous situation!\n\ngrug no able see complexity demon, but grug sense presence in code base\n\ndemon complexity spirit mocking him make change here break unrelated thing there what!?! mock mock mock ha ha so funny grug love programming and not becoming shiney rock speculator like grug senior advise\n\nclub not work on demon spirit complexity and bad idea actually hit developer who let spirit in with club: sometimes grug himself!\n\nsadly, often grug himself\n\nso grug say again and say often: complexity very , very bad\n\nbest weapon against complexity spirit demon is magic word: \"no\"\n\n\"no, grug not build that feature\"\n\n\"no, grug not build that abstraction\"\n\n\"no, grug not put water on body every day or drink less black think juice you stop repeat ask now\"\n\nnote, this good engineering advice but bad career advice: \"yes\" is magic word for more shiney rock and put in charge of large tribe of developer\n\nsad but true: learn \"yes\" then learn blame other grugs when fail, ideal career advice\n\nbut grug must to grug be true, and \"no\" is magic grug word. Hard say at first, especially if you nice grug and don't like disappoint people (many such grugs!) but easier over time even though shiney rock pile not as high as might otherwise be\n\nis ok: how many shiney rock grug really need anyway?\n\nsometimes compromise necessary or no shiney rock, mean no dinosaur meat, not good, wife firmly remind grug about young grugs at home need roof, food, and so forth, no interest in complexity demon spirit rant by grug for fiftieth time\n\nin this situation, grug recommend \"ok\"\n\n\"ok, grug build that feature\"\n\nthen grug spend time think of 80/20 solution to problem and build that instead. 80/20 solution say \"80 want with 20 code\" solution maybe not have all bell-whistle that project manager want, maybe a little ugly, but work and deliver most value, and keep demon complexity spirit at bay for most part to extent\n\nsometimes probably best just not tell project manager and do it 80/20 way. easier forgive than permission, project managers mind like butterfly at times overworked and dealing with many grugs. often forget what even feature supposed to do or move on or quit or get fired grug see many such cases\n\nanyway is in project managers best interest anyway so grug not to feel too bad for this approach usually\n\nnext strategy very harder: break code base up properly (fancy word: \"factor your code properly\") here is…"
   },
   {
    "id": "news:eed303663640fe0c",
@@ -679,32 +1019,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:4802a2fc5fb0e316",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-   "published": "2026-12-25T12:21:37Z",
-   "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:23c24982b69a4ab2",
-   "type": "news",
-   "source": "NPR News",
-   "title": "How AI companies can avoid paying their fair share",
-   "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-   "published": "2026-12-25T12:00:00Z",
-   "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -747,19 +1061,6 @@
    }
   },
   {
-   "id": "news:ed78a8617eefe67b",
-   "type": "news",
-   "source": "Wired",
-   "title": "Element Roku TV Smart Projector Review: Simply Budget",
-   "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-   "published": "2026-12-25T11:15:00Z",
-   "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:f0b9365ea687f524",
    "type": "news",
    "source": "Ars Technica",
@@ -773,86 +1074,6 @@
    }
   },
   {
-   "id": "news:8de58f2cfe06a1b2",
-   "type": "news",
-   "source": "Wired",
-   "title": "Folding Phones Finally Broke Through in 2026",
-   "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-   "published": "2026-12-25T11:00:00Z",
-   "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:256ac72b6984fea4",
-   "type": "news",
-   "source": "Wired",
-   "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-   "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-   "published": "2026-12-25T11:00:00Z",
-   "summary": "In 2026, I couldn’t spend time online without seeing ads for “anti-doomscrolling hobbies.” But can buying a journal, Frisbee, or ball of yarn really save us from our phones?",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:550945b02c339de3",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-   "published": "2026-12-25T10:56:42Z",
-   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org",
-    "truncated": true
-   },
-   "content": "Trump says he will sign a bill curbing China's access to advanced U.S. chips President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.\n\nInternational Politics\n\nTrump says he will sign a bill curbing China's access to advanced U.S. computing chips\n\nDecember 25, 2026 5:56 AM ET\n\nThe Associated Press\n\nPresident Donald Trump participates in a call with service members, at the Mar-a-Lago estate in Palm Beach, Fla., Thursday, Dec. 24, 2026. Jacquelyn Martin/AP hide caption\n\nWASHINGTON — President Donald Trump on Thursday said that he will sign sweeping legislation that would further restrict China's access to powerful computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.\n\n\"I'll sign it,\" Trump said, after noting he would be \"reading it tonight ... shortly before Christmas.\"\n\n\"But a lot of the details are up to the president,\" Trump said. \"We want to guard our lead chips, but other chips we want to sell, we want to sell all over the world.\"\n\nTrump made the remarks at his Mar-a-Lago resort in Florida after having earlier shared his misgivings about the legislation, which has drawn stern protests from Beijing.\n\nThe bill, which Congress passed unanimously, is testing Trump's policy on China at a time that the president is seeking to maintain a stable relationship with Beijing. U.S. lawmakers are growing more hawkish on Washington's primary economic and tech competitor.\n\nIt gained tremendous support in Congress after revelations that Nvidia's advanced artificial intelligence chips wound up in China, the United States' top rival in the AI race.\n\nThe bill also is landing on Trump's desk in the same week when the Trump administration and the Chinese government agreed to extend a fragile trade truce — first struck in late 2025 — through July 2027 to keep trade ties stable.\n\nThrough the truce, the two countries pledge to keep tariffs low and ease export restrictions on goods such as China's rare-earth minerals that are essential to manufacturing products such as electric vehicles, fighter jets and missiles.\n\nThe extension came about a week after Trump spoke with Chinese leader Xi Jinping around the Group of 20 summit in the Miami area. It was the fourth meeting of the year between the two leaders.\n\nOn Thursday, Beijing denounced the U.S. chip export bill as \"a serious departure from the common understanding\" between Trump and Xi.\n\n\"The legislation is detrimental to bilateral ties and, if enacted, will seriously jeopardize the international economic and trade order, destabilize global semiconductor industrial and supply chains, and thwart global AI cooperation for progress and for good,\" the Chinese Foreign Ministry said in a Thursday statement posted on the social platform X.\n\nOn Friday, Beijing repeated the same sentiments when asked about the bill becoming law, with Foreign Ministry spokesperson Guo Jiakun saying, \"Nobody, not even the U.S. itself, stands to gain from such a regressive move.\"\n\nIn the statement from Thursday, the ministry promised that China would \"respond with resolute countermeasures.\" Trump dismissed concerns about retaliation.\n\n\"I think we're going to be in good shape. China and I have a good relationship,\" the president said. \"I think they understand what's happening.\"\n\nTrump said that he would allow sales of chips that are no longer the top performers.\n\n\"These are chips that are more standard — also very good, very high quality, but more standard,\" Trump said. \"And those we sell.\"\n\nThe legislation mandates congressional notification for export licenses, requires anti-smuggling features and compels U.S. allies, including the Netherlands, not to sell advanced chipmaking equipment to China.\n\nTrump told NBC News in a telephone interview earlier Thursday that the bill \"can cause lots of problems\" but said, \"I'm going to sign…"
-  },
-  {
-   "id": "news:5daf21bf16c678bf",
-   "type": "news",
-   "source": "Wired",
-   "title": "Everything to Look for When Buying a New Laptop Right Now",
-   "url": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-   "published": "2026-12-25T10:30:00Z",
-   "summary": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:2a2c0ff08a104b7e",
-   "type": "news",
-   "source": "NPR News",
-   "title": "How 'love thy neighbor' became a political rallying cry",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-   "published": "2026-12-25T10:00:00Z",
-   "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:0879cee55fb6d14a",
-   "type": "news",
-   "source": "Wired",
-   "title": "This Is What a Quantum Guitar Sounds Like",
-   "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-   "published": "2026-12-25T10:00:00Z",
-   "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:2c42585982cc88c7",
    "type": "news",
    "source": "MIT Tech Review",
@@ -863,32 +1084,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:8a85acbb2299df20",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Morning news brief",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-   "published": "2026-12-25T09:47:36Z",
-   "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:fdd04c03796b832a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-   "published": "2026-12-25T09:47:07Z",
-   "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -918,21 +1113,6 @@
    }
   },
   {
-   "id": "story:51046184",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "A proposal for a new KDE design system",
-   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-   "published": "2026-12-25T04:38:21Z",
-   "summary": "",
-   "meta": {
-    "points": 207,
-    "comments": 104,
-    "domain": "thelibre.news",
-    "hn": "https://news.ycombinator.com/item?id=51046184"
-   }
-  },
-  {
    "id": "news:a6231a97974caba9",
    "type": "news",
    "source": "Guardian Tech",
@@ -943,19 +1123,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:b4f94f99cd634acb",
-   "type": "news",
-   "source": "BBC World",
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T00:22:28Z",
-   "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1245,8 +1412,10 @@
    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "By Imran Rahman-Jones\n\nMeta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.\n\nThe tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.\n\nThe AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.\n\nMeta said it would appeal against the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".\n\nThe ruling also bans Meta from using videos of people who live in the Netherlands to train AI.\n\nIn a statement, Meta added: \"Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR.\"\n\nGDPR is the privacy law which governs how companies can use people's data in the EU.\n\nThe case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.\n\nConsumentenbond spokeswoman Mirjam de Witte called the ruling \"fantastic news\" for the Netherlands.\n\n\"It tells us that the camera glasses are a threat to society, to the privacy of everybody,\" she told Reuters.\n\nReuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.\n\nWhile the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.\n\nThe ruling \"represents an upswell in public sentiment against smart glasses from a privacy standpoint,\" said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.\n\n\"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware,\" he added.\n\n\"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands.\"\n\nIn November, the Dutch privacy watchdog told people not to buy smart glasses , but did not specifically name Meta and did not call for a ban.\n\nIt said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.\n\nMeta's smart glasses, made with the Ray-Ban and Oakley brands , have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.\n\nBut they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent , or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.\n\nMeta recently released a version without a camera , with some commentators suggesting this was a response to the privacy backlash.\n\nBut some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.\n\nSnap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.\n\nDutch watchdog tells people not to buy AI smart glasses\n\nThey were labelled 'pervert glasses'. Will a camera-free version transform their image?\n\n'I was secretly filmed with smart glasses and then trolled online'\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here .\n\nArtificial intelligence"
   },
   {
    "id": "news:82d1d3a3f3648562",
@@ -1300,10 +1469,8 @@
    "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
    "meta": {
     "outlet": "TechCrunch",
-    "domain": "techcrunch.com",
-    "truncated": false
-   },
-   "content": "Roblox has agreed to pay $75 million to settle a lawsuit brought by the state of Texas, state Attorney ‌General Ken Paxton said on Wednesday.\n\nUnder the terms of the settlement, Roblox must implement changes to protect children from predators, inappropriate content, and other online harms.\n\nThe lawsuit, filed in November 2025 , accused Roblox of misrepresenting the effectiveness of its safety measures, exposing children to sexually explicit content, and failing to adequately warn parents about the risk of sexual predators contacting their children.\n\nPaxton had alleged at the time that Roblox was prioritizing “pixel pedophiles” and profit over the safety of children, and described the platform as a “breeding ground for predators.”\n\nAs part of the settlement, Roblox must implement stronger age-verification measures, tighter restrictions on adult-child communications, and additional safeguards against grooming, sexual exploitation and exposure to inappropriate content.\n\nThe company must also expand parental controls, implement default screen time limits for children under 13, notify parents of potentially dangerous interactions, and strengthen cooperation with law enforcement to combat child exploitation.\n\nAdditionally, Roblox must undergo independent third-party audits to ensure it complies with the settlement’s terms.\n\nRoblox did not immediately respond to a request for comment.\n\n“Companies that profit from children using their platforms have a responsibility to protect them from predators and harmful content,” said Paxton in a press release . “This landmark settlement will fundamentally change how Roblox protects children. It will restore power to parents and will help law enforcement crack down on online child exploitation.”\n\nThe settlement comes only a few days after the Federal Trade Commission (FTC), along with Pennsylvania and Utah, sued Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections. Roblox told TechCrunch that it disagreed “with these flawed claims.”\n\nThe FTC’s lawsuit joined a growing number of legal actions against Roblox over child safety. The lawsuits were filed following reports that Roblox was exposing young users to dangerous risks, including contact with predators and exposure to explicit content.\n\nApps , Gaming , Government & Policy , online child safety , Roblox , Social\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nConsumer News Reporter\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nTesla delivers its first Cybercab to a private customer\n\nInside Anthropic, AI agents run the show and humans try to catch up\n\nAI agents are asking questions about their consciousness\n\nEarendil releases Pi Roam, an open source agentic operating system\n\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\n\nThe underrated pleasures of an internet radio\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
+    "domain": "techcrunch.com"
+   }
   },
   {
    "id": "news:b543c165d0228558",
@@ -1355,19 +1522,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:4d3e17ecbcd2b448",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-   "published": "2026-12-24T14:01:14Z",
-   "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1462,84 +1616,6 @@
    }
   },
   {
-   "id": "news:ec3aab4dd015bcde",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The night sky is not your server farm",
-   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "published": "2026-12-24T12:00:00Z",
-   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:648b0224b5b62172",
-   "type": "news",
-   "source": "Wired",
-   "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-   "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/",
-   "published": "2026-12-24T11:30:00Z",
-   "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:cf46db0ee3d6fa35",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-   "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-   "published": "2026-12-24T11:27:03Z",
-   "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:cae5eb3f3c4ba4ea",
-   "type": "news",
-   "source": "Wired",
-   "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-   "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-   "published": "2026-12-24T11:02:00Z",
-   "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:ea0435ff4917cc0c",
-   "type": "news",
-   "source": "Wired",
-   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-   "published": "2026-12-24T11:00:00Z",
-   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:f3478768fd79a472",
-   "type": "news",
-   "source": "Wired",
-   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-   "published": "2026-12-24T11:00:00Z",
-   "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:28332c26199ef9fd",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1593,32 +1669,6 @@
    }
   },
   {
-   "id": "news:42cf06b5c4d9aff6",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-   "published": "2026-12-23T22:46:32Z",
-   "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:afb5de3acfc74262",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "published": "2026-12-23T22:19:38Z",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
    "id": "news:70d1a57d32e96ba1",
    "type": "news",
    "source": "Ars Technica",
@@ -1642,19 +1692,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:7d2d7bf04609dba5",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Tesla delivers its first Cybercab to a private customer",
-   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-   "published": "2026-12-23T19:27:01Z",
-   "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -1694,19 +1731,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:cb8529f90c9aa61a",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "published": "2026-12-23T17:14:53Z",
-   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1916,19 +1940,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:6bc79b49399d938f",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-   "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-   "published": "2026-12-22T05:00:56Z",
-   "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -2311,39 +2322,93 @@
  ],
  "clusters": [
   {
-   "id": "cluster:465eb65d98",
-   "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-   "published": "2026-12-26T08:46:41Z",
+   "id": "cluster:ea9322484f",
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "published": "2026-12-26T17:13:16Z",
    "outlets": [
-    "Al Jazeera",
     "BBC",
-    "TechCrunch",
-    "The Guardian",
-    "The Verge"
+    "NPR",
+    "The Guardian"
    ],
-   "lead": "news:f084e0614d2992e5",
-   "summary": "Empty display shelves were seen in eyewear stores in the Netherlands after a Dutch court banned the sale of Meta’s smart glasses. The halt comes amid growing concerns over privacy and the potential for the technology to be abused.",
+   "lead": "news:996780c19602cffe",
+   "summary": "Israeli fire kills at least 4 people in Gaza, and other Mideast news Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in…",
    "sources": [
     {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-     "published": "2026-12-26T08:46:41Z"
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "published": "2026-12-26T17:13:16Z"
     },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T12:10:29Z"
+    },
+    {
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "At least 14 die in retirement home fire in Brazil",
+     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+     "published": "2026-12-26T05:27:33Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:8548671ce6",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "published": "2026-12-26T15:19:58Z",
+   "outlets": [
+    "BBC",
+    "NPR",
+    "The Guardian"
+   ],
+   "lead": "news:21f0408716a4a5cb",
+   "summary": "Boko Haram has killed 56 Chadian soldiers and injured 145 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T15:19:58Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "published": "2026-12-26T11:32:03Z"
+    },
+    {
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "published": "2026-12-26T07:15:27Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:121be5c48f",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "published": "2026-12-24T16:40:54Z",
+   "outlets": [
+    "BBC",
+    "TechCrunch",
+    "The Verge"
+   ],
+   "lead": "news:5c32cc1d2f9b706b",
+   "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+   "sources": [
     {
      "source": "BBC Tech",
      "outlet": "BBC",
      "title": "Sale of Meta smart glasses banned in Netherlands",
      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-24T16:40:54Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-     "published": "2026-12-24T14:01:14Z"
     },
     {
      "source": "TechCrunch",
@@ -2362,99 +2427,110 @@
    ]
   },
   {
-   "id": "cluster:f06bad6989",
-   "title": "Chad says 56 soldiers killed in Boko Haram attack",
-   "published": "2026-12-26T09:08:28Z",
+   "id": "cluster:7d0fbb5259",
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "published": "2026-12-26T16:14:23Z",
    "outlets": [
     "Al Jazeera",
-    "BBC",
-    "The Guardian"
+    "BBC"
    ],
-   "lead": "news:e2482f58f260477e",
-   "summary": "At least 56 Chadian soldiers have been killed in an attack by Boko Haram fighters in the Lake Chad region, Chad’s army says.",
+   "lead": "news:9e1a1a02dbb0efee",
+   "summary": "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.",
    "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Chad says 56 soldiers killed in Boko Haram attack",
-     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-     "published": "2026-12-26T09:08:28Z"
-    },
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T08:34:20Z"
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:14:23Z"
     },
     {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-     "published": "2026-12-26T07:15:27Z"
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+     "published": "2026-12-26T15:13:38Z"
     }
    ]
   },
   {
-   "id": "cluster:8bf5e18be4",
-   "title": "At least 14 people killed in retirement home fire in southern Brazil",
-   "published": "2026-12-26T07:30:35Z",
+   "id": "cluster:7ff8ac9e99",
+   "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "published": "2026-12-26T15:46:05Z",
    "outlets": [
     "Al Jazeera",
-    "BBC",
-    "The Guardian"
+    "BBC"
    ],
-   "lead": "news:7254ca7c6134e489",
-   "summary": "At least 14 people have been killed and eight others injured in a fire at a retirement home in the state of Santa Catarina, in southern Brazil , local authorities said.",
+   "lead": "news:5792256eb2caf853",
+   "summary": "Pakistan’s government has shut down Al Jazeera’s office in Islamabad over terminology used by the network with which the government disagrees. Al Jazeera English Director of News Ibrahim Helal responds to the decision.",
    "sources": [
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "At least 14 people killed in retirement home fire in southern Brazil",
-     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
-     "published": "2026-12-26T07:30:35Z"
-    },
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "At least 14 die in retirement home fire in Brazil",
-     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-     "published": "2026-12-26T05:27:33Z"
+     "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+     "published": "2026-12-26T15:46:05Z"
     },
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T05:23:39Z"
+     "title": "Al Jazeera network banned from operating in Pakistan",
+     "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T07:05:51Z"
     }
    ]
   },
   {
-   "id": "cluster:fe13724f66",
-   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-   "published": "2026-12-25T10:56:42Z",
+   "id": "cluster:11f8796cde",
+   "title": "US storm continues to disrupt holiday travel",
+   "published": "2026-12-26T15:12:08Z",
    "outlets": [
-    "NPR",
-    "The Guardian"
+    "BBC",
+    "NPR"
    ],
-   "lead": "news:550945b02c339de3",
-   "summary": "Trump says he will sign a bill curbing China's access to advanced U.S. chips President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide…",
+   "lead": "news:99a62b64b2bddaa0",
+   "summary": "Parts of the US will see calmer weather into the weekend after a Christmas storm brought gusty winds, snow and rain, leading to cancelled and delayed flights",
    "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "US storm continues to disrupt holiday travel",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T15:12:08Z"
+    },
     {
      "source": "NPR News",
      "outlet": "NPR",
-     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-     "published": "2026-12-25T10:56:42Z"
+     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+     "published": "2026-12-25T18:50:32Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:6d7a5c59c9",
+   "title": "Prediction Markets Are Ruining Reality TV",
+   "published": "2026-12-26T11:00:00Z",
+   "outlets": [
+    "BBC",
+    "Wired"
+   ],
+   "lead": "news:32245929b9446c2e",
+   "summary": "In 2026, reality TV fandom became a tradable commodity. The stakes were real, the spoilers were relentless, and watching your favorite show was no longer a harmless pastime.",
+   "sources": [
+    {
+     "source": "Wired",
+     "outlet": "Wired",
+     "title": "Prediction Markets Are Ruining Reality TV",
+     "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+     "published": "2026-12-26T11:00:00Z"
     },
     {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-     "published": "2026-12-25T00:33:24Z"
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "US passes bill to ban prediction market bets on death and war",
+     "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-22T02:55:57Z"
     }
    ]
   },
@@ -2482,33 +2558,6 @@
      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
      "published": "2026-12-22T13:10:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:413c68db32",
-   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-   "published": "2026-12-24T15:40:17Z",
-   "outlets": [
-    "BBC",
-    "TechCrunch"
-   ],
-   "lead": "news:42591994c18ee3cc",
-   "summary": "Roblox has agreed to pay $75 million to settle a lawsuit brought by the state of Texas, state Attorney ‌General Ken Paxton said on Wednesday.",
-   "sources": [
-    {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-     "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-     "published": "2026-12-24T15:40:17Z"
-    },
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-     "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-22T11:56:42Z"
     }
    ]
   }
