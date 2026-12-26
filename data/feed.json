@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T01:11:53Z",
- "count": 166,
+ "generatedAt": "2026-12-26T09:59:04Z",
+ "count": 167,
  "byType": {
-  "news": 108,
+  "news": 109,
   "story": 12,
   "paper": 18,
   "podcast": 12,
@@ -10,12 +10,13 @@
  },
  "bySource": {
   "Al Jazeera": 10,
-  "BBC Tech": 8,
-  "TechCrunch": 10,
   "BBC World": 10,
   "NPR News": 10,
-  "Hacker News": 12,
   "Guardian Tech": 10,
+  "Guardian World": 10,
+  "Hacker News": 12,
+  "BBC Tech": 9,
+  "TechCrunch": 10,
   "The Verge": 10,
   "Wired": 10,
   "Ars Technica": 10,
@@ -23,7 +24,6 @@
   "arXiv cs.AI": 10,
   "arXiv cs.CL": 2,
   "arXiv cs.CR": 6,
-  "Guardian World": 10,
   "Huberman Lab": 3,
   "Fireship": 4,
   "Lex Fridman Podcast": 3,
@@ -38,19 +38,313 @@
  "errors": [],
  "items": [
   {
-   "id": "news:c24f852e7c294141",
+   "id": "news:d37d94d00777672d",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "King Charles warns of technology’s potential for harm in Christmas message",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-   "published": "2026-12-26T00:19:26Z",
-   "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+   "title": "‘Declaration of war’: What’s happening along the Sudan-Ethiopia border?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+   "published": "2026-12-26T09:48:32Z",
+   "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:a6610a9d498d1bb4",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+   "published": "2026-12-26T09:35:41Z",
+   "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d641aa3fbebdb68b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T09:35:19Z",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:8473312d8a4cef84",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "published": "2026-12-26T09:09:57Z",
+   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:e2482f58f260477e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+   "published": "2026-12-26T09:08:28Z",
+   "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com",
     "truncated": false
    },
-   "content": "King Charles warns of technology’s potential for harm in his Christmas message\n\nBritain’s King Charles III used his annual Christmas address to reflect on the rapid advancement of technology, warning of its potential for harm while emphasising the importance of human compassion and selflessness.\n\nPublished On 26 Dec 2026 26 Dec 2026"
+   "content": "Published On 26 Dec 2026 26 Dec 2026\n\nAt least 56 Chadian soldiers have been killed in an attack by Boko Haram fighters in the Lake Chad region, Chad’s army says.\n\nAnother 145 soldiers were injured, including the area’s commander, General Baradine Souleymane Ahmat, the army said in a statement released late on Friday.\n\nlist 1 of 4 Nigeria’s counterterrorism gains carry a warning\n\nlist 2 of 4 Nigeria and the Sahel: A growing security divide\n\nlist 3 of 4 Nigeria, Boko Haram reportedly reach secret three-month ceasefire\n\nlist 4 of 4 The Sahel and the UN: a smaller footprint, a different role\n\nThe military said the attack happened on Thursday near the border with Niger and fighting lasted nearly five hours. It was one of the deadliest recent cross-border attacks by the Nigeria-based ⁠armed group.\n\n“We mourn 56 martyrs who fell in the field of honour,” General Chanane Issakha Acheikh said on national television. “The General Staff of the armed forces pays tribute to the memory of these ‌‌martyrs ‌‌and wishes a speedy recovery to the wounded.”\n\nAcheikh put the casualties for Boko Haram at more than 200 dead and 79 injured.\n\nThe army spokesman said four senior leaders of the armed group were among those killed.\n\nThe African Union and the French president condemned the attack.\n\nMahmoud Ali Youssouf, the president of the AU Commission, “strongly condemns the terrorist attack attributed to Boko Haram”, a statement from the body said on Saturday.\n\nYoussouf also called “for a strengthened and coordinated regional response, as well as increased international support, to contain this destructive phenomenon, which knows no borders”, the statement said.\n\nFrench President Emmanuel Macron wrote on X: “Terrorism strikes Chad once again. Solidarity with the bereaved families and the injured. France strongly condemns this Boko Haram attack and stands with the Chadian people.”\n\nSurge in regional attacks\n\nAttacks by armed groups, including Boko Haram and the ISIL (ISIS) affiliate in West Africa Province, have intensified in recent months in Nigeria despite years of military operations aimed at ⁠containing the violence in northeastern Nigeria.\n\nNeighbouring Niger announced in March 2025 that it was quitting the Multinational Joint Task Force with Nigeria, Chad, Cameroon and Benin. It ⁠was created in 2015 to fight Boko Haram and other armed groups in the Lake Chad region.\n\nRecent months have seen a surge in attacks, including kidnappings and assaults on military posts, by a Boko Haram faction, Jama’at Ahl al-Sunna li-Da’wa wal-Jihad (JAS), especially on the Niger side of the basin.\n\nThursday’s attack happened while Chadian soldiers were on a military patrol.\n\nThe Lake Chad basin is a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad.\n\nIn May, another attack by Boko Haram on a Chadian military outpost in the same region killed 23 soldiers.\n\nChad’s president launched a counteroffensive against the group after another attack in October 2024. After that offensive ended in February last year, the army insisted that Boko Haram had “no more sanctuary on Chadian territory”."
+  },
+  {
+   "id": "news:f084e0614d2992e5",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+   "published": "2026-12-26T08:46:41Z",
+   "summary": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns\n\nEmpty display shelves were seen in eyewear stores in the Netherlands after a Dutch court banned the sale of Meta’s smart glasses. The halt comes amid growing concerns over privacy and the potential for the technology to be abused.\n\nPublished On 26 Dec 2026 26 Dec 2026"
+  },
+  {
+   "id": "news:21f0408716a4a5cb",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T08:34:20Z",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:6795f32abb823211",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Western public opinion towards AI defined by distrust, survey finds",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+   "published": "2026-12-26T08:08:11Z",
+   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:88ae1fa4d8433f2a",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+   "published": "2026-12-26T08:00:17Z",
+   "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:052a2f33638f2292",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+   "published": "2026-12-26T08:00:16Z",
+   "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:3c322f28f9314da9",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+   "published": "2026-12-26T07:55:15Z",
+   "summary": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:7254ca7c6134e489",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "At least 14 people killed in retirement home fire in southern Brazil",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+   "published": "2026-12-26T07:30:35Z",
+   "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "By Al Jazeera Staff and AFP\n\nPublished On 26 Dec 2026 26 Dec 2026\n\nAt least 14 people have been killed and eight others injured in a fire at a retirement home in the state of Santa Catarina, in southern Brazil , local authorities said.\n\nThe Santa Catarina Military Fire Department said it responded to a Christmas Day fire in the town of Porto Belo at 7:24pm local time (22:24 GMT) on Friday.\n\nlist 1 of 4 Record El Nino unleashes deadly South American floods ahead of holidays\n\nlist 2 of 4 What’s behind the $1 trillion US holiday shopping spree?\n\nlist 3 of 4 Peru landslide death toll climbs to 64 as rescue operations continue\n\nlist 4 of 4 Brazil swelters on Christmas Day as Rio hits its highest heat alert\n\nIt said the fire “is now under control”, though the structure still faces a risk of collapse, the Brazilian TV network Globo reported.\n\nThe identities of the victims have not been released, and it is unclear if the deceased were elderly people. However, a fire department spokesman told the AFP news agency that “the probability is high”.\n\nThe injured were taken to different hospitals in the region.\n\nPorto Belo mayor Joel Orlando Lucinda said the victims’ families were receiving support at a nearby church from psychologists and other mental health professionals.\n\nFirefighters entered the building with caution as “some areas still pose risks and are in an unsafe condition”, Porto Belo’s municipal government said in a statement.\n\nResponders will aim to “inspect all areas of the building to help clarify the circumstances of the incident,” it added.\n\nThe government of Santa Catarina state, where Porto Belo is located, said it is working “quickly to give answers to families”.\n\nIt will conduct a “forensic investigation in order to determine the cause of the fire and any possible liability”.\n\nSanta Catarina governor Jorginho Mello shared his condolences with the relatives of the deceased and announced that he would decree a seven-day mourning period in the coastal state.\n\n“I receive with deep sadness the news of the fire at a nursing home in Porto Belo, precisely the day of Christmas … In memory of the victims, I will decree official mourning in the state of Santa Catarina,” he said, in a post on his social media networks."
+  },
+  {
+   "id": "news:bf870791dc54cbc4",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+   "published": "2026-12-26T07:27:33Z",
+   "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:fbf01688a40eb65c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+   "published": "2026-12-26T07:22:36Z",
+   "summary": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:ec64b96615ce0da8",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "published": "2026-12-26T07:15:27Z",
+   "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:9df0eb98985c8e62",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "What the Middle East needs in 2027",
+   "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+   "published": "2026-12-26T07:06:49Z",
+   "summary": "The region needs states that protect their people, not governments that prioritise their own survival.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:3118295a8b86a1c0",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T07:05:51Z",
+   "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:6fbc53297aad8c72",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+   "published": "2026-12-26T07:04:22Z",
+   "summary": "Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:a9c0c6fc4491a775",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Humiliation is a pillar of Zionism",
+   "url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+   "published": "2026-12-26T07:00:34Z",
+   "summary": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:8a2f18fbdbb1c722",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "At least 14 die in retirement home fire in Brazil",
+   "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+   "published": "2026-12-26T05:27:33Z",
+   "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:145f76001269ce3b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T05:23:39Z",
+   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:895bc756ad2dcced",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Japan's defence minister admits communication failures over soldier's death",
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T05:10:00Z",
+   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51055742",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "published": "2026-12-26T00:39:14Z",
+   "summary": "",
+   "meta": {
+    "points": 81,
+    "comments": 52,
+    "domain": "asminternational.org",
+    "hn": "https://news.ycombinator.com/item?id=51055742",
+    "truncated": false
+   },
+   "content": "Home Copper Electronics ... Thin NbP wires outperform copper in computer chips\n\nThin NbP wires outperform copper in computer chips\n\nSource: ASM International\n\nA team of electrical engineers, materials scientists and physicists at Stanford University, Calif., has discovered that in the smallest wires, niobium phosphide (NbP) becomes a better and more energy-efficient conductor of electricity than copper. Their findings could be a game changer for the chip industry.\n\nIt is all about scale, explains senior author Eric Pop, the Pease-Ye professor of electrical engineering in the School of Engineering. It is like the difference between a pipe and a straw, he says. Copper pipes carry water through a house just fine, but if the pipes narrow to straws, flow is constrained by their surfaces. The same is true in data transmission by electrons, where physical confinement starts to compromise the electrical efficiency of copper.\n\n“As you shrink the pipe down to a straw, the walls become relatively rougher, impeding the flow of water or, in this case, electricity,” Pop said. “With niobium phosphide, the wall surfaces are just electrically more slippery at these small scales.”\n\nWhat is equally promising to the researchers—and to chipmakers—is that niobium phosphide achieves all this at room temperature and can be manufactured using industry-standard fabrication techniques. Both are promising outcomes for eventual mass production of chips that do not need to be supercooled to excel.\n\n“Niobium phosphide and similar semimetals could become a new platform for nanoscale wires and interconnects in future nanoelectronics,” said Shan Wang, a professor of materials science and a senior co-author of the study. “If we are talking about high-density chips, these wires may shine at both the temperature scale and the dimensional scale.”\n\nTo study the smallest niobium phosphide wires, the researchers created flat nanoribbons as small as 5–6 nanometers wide and only about 1.5 nanometers thick.\n\n“Patterning films into such narrow ribbons required substantial fabrication effort. But we found that niobium phosphide’s electrical resistivity decreases as these nanoribbons become skinnier,” says first author Haotian Su, a graduate student in electrical engineering, who led the patterning and probing of the niobium phosphide nanoribbons. “That makes this material particularly appealing for interconnects, as industry keeps pushing toward smaller dimensions.”\n\nImage – Niobium phosphide wires are better conductors of electricity as they get skinnier. Courtesy of Pop Lab/Standford University.\n\n************ For more information: Stanford University\n\nDecember 16, 2026 Record-fast micro-LED could reduce data center communication power\n\nNitiBrite Nitinol features one-step oxide removal\n\nVac Aero refurbishes hot zone of aerospace heat treatment furnace\n\nTwo more Nitrex furnaces for the Capi Group\n\nKeysight addresses cross-domain physics issues that leave electronic designs vulnerable to late-stage failure"
   },
   {
    "id": "news:c19c8191276f9658",
@@ -63,32 +357,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:69b0e69039f49a6c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "published": "2026-12-26T00:00:00Z",
-   "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:d391e17cc2ded8f6",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Pro-unification parties agree to form Northern Cyprus government",
-   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-   "published": "2026-12-25T23:50:58Z",
-   "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -105,19 +373,6 @@
    }
   },
   {
-   "id": "news:ca1fb3e0bf46c8f4",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "AI Disaster Deadlines",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-   "published": "2026-12-25T23:31:32Z",
-   "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:a8120882957d1798",
    "type": "news",
    "source": "TechCrunch",
@@ -131,32 +386,21 @@
    }
   },
   {
-   "id": "news:d641aa3fbebdb68b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T23:21:36Z",
-   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "id": "story:51054657",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "150 Years of the Telephone",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "published": "2026-12-25T22:34:07Z",
+   "summary": "",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
+    "points": 100,
+    "comments": 29,
+    "domain": "spectrum.ieee.org",
+    "hn": "https://news.ycombinator.com/item?id=51054657",
+    "truncated": true
    },
-   "content": "By Raffi Berg and Jaroslav Lukiv\n\nRussia launched a ballistic missile attack on Ukraine a little over an hour after a two-day Christmas ceasefire between them expired on Friday night, Ukrainian authorities said.\n\n\"Explosions in Kyiv,\" said Mayor Vitaly Klitschko, urging residents to shelter. No casualties were immediately reported.\n\nThe two sides had reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) on Friday - although both accused each other of repeated violations.\n\nThe truce was the first of three brokered by the US covering Christmas, New Year and the Orthodox Christmas on 7 January. Kyiv and its allies had called for a \"full and continuous\" truce - but Moscow refused an extension.\n\nRussia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.\n\nSirens sounded in Kyiv just after midnight on Saturday. Moments later came the first of a series of explosions . Klitschko later said an infrastructure facility had been hit but did not provide further detail.\n\nThe warnings, sirens and explosions will have come as little surprise. When the BBC spoke to people earlier - who were out in large numbers enjoying some Christmas festivities - there was a general, grim recognition that the night would bring fresh horror.\n\nThe only real question was how much.\n\nShortly before the truce expired, the Finnish defence ministry said a Russian military aircraft was suspected of violating the country's airspace.\n\nThe aircraft was detected above the Gulf of Finland, off the coast of Porvoo, it said on X.\n\nEarlier on Friday, Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December.\n\nFinland said it had summoned the Russian ambassador.\n\nKremlin spokesman Dmitry Peskov told the AFP news agency he would not comment \"until a proper investigation has been conducted\".\n\nRussia and Ukraine, meanwhile, accused each other of violating the truce.\n\nRussia's defence ministry said on Friday morning that Ukraine had broken the ceasefire 3,210 times in the past 24 hours. Ukraine reported more than 1,300 violations by Russia over the past two days.\n\nIn Ukraine's southern Zaporizhzhia region, a woman was killed on Friday when a Russian drone hit a car with civilians evacuating from a village near the front line town of Orikhiv, local officials said.\n\nIn the eastern Donetsk region, one person was killed in a drone attack on the city of Sloviansk, regional head Vadym Filashkin said.\n\nUkraine earlier said at least 16 people had been killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.\n\nIn the central city of Dnipro, a 58-year-old woman was killed.\n\nRussia also reported losses. On Thursday, the governor of the Rostov region said two people had been killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.\n\nIt was unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect on Wednesday night.\n\nIn his annual Christmas Day blessing, Pope Leo XIV on Friday prayed for civilian victims of conflicts around the world, including Ukraine.\n\n\"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us,\" the Pope said from Saint Peter's Basilica in Vatican City.\n\nRussia and Ukraine Christmas truce holds but Kremlin resists calls to extend it\n\n'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins\n\nMusk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
-  },
-  {
-   "id": "news:d5b5aa4164e94d94",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
-   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
-   "published": "2026-12-25T23:08:46Z",
-   "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+   "content": "The Institute History of Technology Article\n\nIEEE Commemorates 150 Years of the Telephone\n\nVirtual exhibits explore the lasting impact of Bell’s patent\n\nJoanna Goodrich is the associate editor of The Institute.\n\nAttendees at the 150th anniversary event saw replicas of Bell’s 1876 patent and the experimental liquid transmitter.\n\nIEEE Content Transformation and Immersive Experiences\n\nYou might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph .\n\nTo celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office ’s ( USPTO ) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T , the U.S. Library of Congress , Qualcomm , the Smithsonian Institution , and a number of patent and professional organizations.\n\nPanelists at the event discussed the history of patents and why they are still important. The IEEE History and Heritage group debuted two IEEE Global Museum virtual exhibits and documentary shorts about Bell and the landmark first telephone call .\n\n“As one of IEEE’s founders, Alexander Graham Bell represents exactly the kind of curiosity-driven, cross-disciplinary thinking that has always defined our community,” Jill Gostin , 2026 IEEE president-elect, said in a news release . Bell was a founding vice president of the American Institute of Electrical Engineers , an IEEE predecessor society.\n\n“This exhibit shows the full arc of Bell’s work and the inventive thinking that helped shape modern communication, right through to the Internet and artificial intelligence,” Gostin said.\n\nBell’s groundbreaking work is honored with three separate IEEE Milestones : first intelligible voice transmission over electric wire; first distant speech transmission in Canada ; and the early achievements of Bell Telephone Laboratories .\n\nReviewed by the IEEE History Committee and approved by the IEEE Board of Directors , IEEE Milestones recognize outstanding technical developments around the world that are at least 25 years old. The program is administered by the IEEE History and Heritage group.\n\nHow the telephone came to be\n\nBell was born and raised in Edinburgh. His father, Alexander Melville Bell , was an educator and researcher who devised a set of symbols that represented speech sounds, which he called “visible speech.” The elder Bell used the technique to teach deaf people to speak , according to the Engineering and Technology History Wiki .\n\nThe younger Bell followed in his father’s footsteps and taught visible speech in London. In 1872 he joined Boston University as a professor of elocution, but he was interested in the technological application of electricity and conducted research on the side.\n\nCombining his passions, Bell began developing a “harmonic telegraph” in 1872. It would transmit multiple messages by using musical tones of several frequencies. He based it off of a telegraph, which encoded text as sequences of on-and-off electrical pulses—Morse code—sent over a conducting wire. The pulses were decoded at the receiving end into readable text. Two years later Bell had the idea to use an “induced undulating current,” or an analog signal rather than a digital one, to transmit a person’s voice electrically. By June 1875 he had succeeded in transmitting sounds.\n\nHe filed an application for a U.S. patent in February 1876 describing a process for transmitting vocal sounds, according to the IEEE Global Museum exhibit . The USPTO issued it to Bell on 7 March.\n\nThree days later, Bell spoke to his assistant Thomas Watson , who was in the next room, using the harmonic telegraph.\n\nWhy…"
   },
   {
    "id": "news:2e0146ffa6c117ed",
@@ -172,30 +416,21 @@
    }
   },
   {
-   "id": "news:55c36fb3eabbf3cd",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-   "published": "2026-12-25T22:13:39Z",
-   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "id": "story:51054158",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "published": "2026-12-25T21:29:57Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:8906dbfcf3998658",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-   "published": "2026-12-25T21:58:09Z",
-   "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "points": 415,
+    "comments": 357,
+    "domain": "highcaffeinecontent.com",
+    "hn": "https://news.ycombinator.com/item?id=51054158",
+    "truncated": true
+   },
+   "content": "Home Mastodon | Patreon | Blog | Archive\n\nTraditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it's a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.\n\nThis year, however, I'm mourning the end of software as we know it.\n\nAll throughout the year I've been watching agent-driven-development grow from a nice-to-have accelerator to an unstoppable force. I wrote about my first real experiences with Codex back in March , in a blog post that now seems quaint, using it for traditional apps and a little bit of porting work. Every month it was getting better, and tasks that it struggled with one month were trivial only weeks later.\n\nTowards the end of September we got a new wave of model releases from Anthropic and OpenAI, including the GPT-6 family of models. Just another cycle, so I thought.\n\nBut then, software started to break.\n\nWe started to see it with a sudden rise of game decompiles/recompiles — porting large titles to platforms they weren't written for. Suddenly you could play native versions of Nintendo Switch games, like Tears of the Kingdom, on Macs and iPads. A Grand Theft Auto V port for iPad. Classic games were being resurrected with modern features, unofficially. People were playing the brand-new Switch-2-exclusive Ocarina of Time on Mac on launch day .\n\nThen, we started to see the same start to happen with operating systems and emulators. iOS was booted on a custom kernel, and then the floodgates opened to running modern and legacy versions of iOS on non-Apple hardware like Android phones, and even Nintendo devices like the Switch and 3DS. macOS on Android tablets, and then on Raspberry Pi. At first, these ports were slow and broken. Rapidly they started getting fixes and features, accelerated graphics drivers, and more.\n\nEncryption started to fall; FairPlay, the cornerstone of the App Store's encryption model, was suddenly trivial to defeat. Once something that required a jailbroken iOS device, now it's a thing you can just do right on your desktop in seconds.\n\nThese results were reflected throughout the industry, in every field. It seemed clear that very little, software-wise, was now impossible to the current generation of models, given enough time.\n\nAfter getting Broadcasts 4 and all my other apps out the door for iOS 27 and iPhone Duo, all still majority-hand-written apps, it gave me much-needed breathing room to reflect and experiment. I moved from GPT-6 Astra to GPT-6.1 Sol as my daily workhorse model, as it went a long way with the usage quotas on the lower end of OpenAI's subscription pricing, and I wanted to experiment with some gnarly projects.\n\nI set about a full from-scratch qemu-ios (did you know you could emulate a bunch of early iOS versions now? I didn't!) emulation of iPhone 5. If anything could be emulated now, why not make some progress with iOS? Within a day, I had an iPhone 5 emulation core that could install and boot iOS 6 from the original firmware files, reusing qemu-ios's accelerated 3D graphics support. Day by day, I added more OSes, all the way up to iOS 10.3.4, the maximum supported by the iPhone 5. These are the kinds of projects that traditionally would have taken an incredible developer years of intense reverse-engineering effort, well beyond my skill level. Codex was handling a new one every day. Trivial. It dug into and debugged kernel and private frameworks and incredibly-complex bundles of proprietary code like it were a fully-documented open-source project, doing deep analysis and fixing of visual bugs and hitches and broken aspects of the OS.\n\nNot stopping there, I had Sol implement the iPhone 5's Qualcomm cellular modem so I could make calls, receive SMSes and handle GPS location updates. Camera too, with host device camera pass-through, so I could take photos and record videos using the camera attached to my Mac. And when there was nothing left to do on…"
   },
   {
    "id": "news:99a62b64b2bddaa0",
@@ -211,32 +446,6 @@
    }
   },
   {
-   "id": "news:505909ddfd9d77dd",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "UK homeless remain on streets despite PM’s festive pledge",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-   "published": "2026-12-25T20:56:10Z",
-   "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:398bbaf5fc6dae95",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-   "published": "2026-12-25T20:51:52Z",
-   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51053511",
    "type": "story",
    "source": "Hacker News",
@@ -245,26 +454,13 @@
    "published": "2026-12-25T20:26:59Z",
    "summary": "",
    "meta": {
-    "points": 105,
-    "comments": 49,
+    "points": 178,
+    "comments": 97,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=51053511",
     "truncated": true
    },
    "content": "Open more actions menu\n\nRepository files navigation\n\nWebsite · Install · Features · Screenshots · Compare · Docs · Donate · Discord\n\nHyperbox is an email client for Linux , macOS and Windows . Every account in one calm window. A calendar and booking links beside your mail. Your mail stays on your computer.\n\n17 ms from a click to an open mail\n\nNo browser inside HTML mail drawn on the GPU\n\nOffline read, write and search on a train\n\ncurl -fsSL https://hyperbox.email/install.sh | sh\n\nLinux x86_64 and aarch64 (beta) · macOS on Apple silicon and Intel · the app updates itself · sh -s -- --uninstall removes it · Windows: below\n\nNix · NixOS and Nix on Linux\n\nnix profile install github:daedlock/hyperbox\n\nThe flake builds Hyperbox from source with the Qt of nixpkgs. nix profile upgrade hyperbox updates it. In a NixOS configuration, add the flake as an input and inputs.hyperbox.packages.${pkgs.system}.default to environment.systemPackages .\n\nAppImage · Ubuntu, Debian, Fedora and others\n\nDownload the AppImage from the releases page ( linux-aarch64 on an ARM machine: beta, Ubuntu 24.04 or later).\n\nMake it executable and start it once:\n\nmkdir -p ~ /Applications && mv ~ /Downloads/Hyperbox- * -linux-x86_64.AppImage ~ /Applications/Hyperbox.AppImage chmod +x ~ /Applications/Hyperbox.AppImage && ~ /Applications/Hyperbox.AppImage\n\nHyperbox is now in your launcher.\n\nNo start? Install fuse3 . On a tiling window manager, start a keyring first.\n\nmacOS · Homebrew or DMG\n\nbrew install --cask daedlock/tap/hyperbox\n\nDownload the DMG for your Mac from the releases page : macos-arm64 for Apple silicon (M1 and later), macos-x86_64 for an Intel Mac.\n\nDrag Hyperbox to Applications.\n\nAt the first open, macOS cannot verify Hyperbox (it is signed, not notarized). Click Done , then System Settings › Privacy & Security › Open Anyway . This happens once.\n\nWindows · installer or Scoop\n\nirm https: // hyperbox.email / install.ps1 | iex\n\nIt takes the installer for your PC (x64, or ARM64: beta), checks it against SHA256SUMS and installs Hyperbox for your user. With Scoop :\n\nscoop bucket add hyperbox https: // github.com / daedlock / scoop - bucket scoop install hyperbox / hyperbox\n\nDownload Hyperbox-<version>-windows-x86_64-Setup.exe from the releases page ( windows-arm64 for an ARM PC, such as a Snapdragon laptop: beta, not yet tested on an ARM device).\n\nOpen it. It installs Hyperbox for your user only (no administrator) and adds it to the Start menu and the desktop.\n\nWindows can say \"Windows protected your PC\": Hyperbox does not have a code signing certificate from a known publisher yet. Click More info , then Run anyway . This happens once.\n\nNo install: download Hyperbox-<version>-windows-x86_64-Portable.zip (or windows-arm64 ), unzip it and start Hyperbox.exe .\n\nWindows 10 (version 1903) or later, x64; Windows 11 on ARM64 (beta).\n\nRust 1.89 or later, Qt 6 (Quick, Multimedia), clang and sccache . On Arch Linux:\n\nsudo pacman -S --needed base-devel git clang rustup sqlite \\ qt6-base qt6-declarative qt6-shadertools qt6-svg qt6-multimedia rustup default stable && cargo install sccache --locked git clone https://github.com/daedlock/hyperbox.git && cd hyperbox cargo run --release -- --demo # demo accounts first\n\nMore: launcher install · dev setup\n\nEvery step and every system: install guide .\n\nOne inbox for every account Gmail, Outlook, Fastmail, iCloud, Proton and any IMAP or JMAP server, each with its own color.\n\nLocal-first Every action changes your computer first and the server after. Press Z to undo.\n\nSearch as you type Full-text search over all your mail, on your computer, with each key.\n\nCalendar and booking links Google, Microsoft 365 and CalDAV calendars, and one link where people book your free time.\n\nAI agents, on your terms A built-in MCP server for Claude Code, Codex and Cursor, with access per account and Undo. Connect an agent\n\nPrivate by design No scripts in mail, remote images blocked until you allow them, tokens in the system keyring.\n\nAt home on your…"
-  },
-  {
-   "id": "news:34b2e37cd4f12b31",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "published": "2026-12-25T20:18:38Z",
-   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "story:51053272",
@@ -275,8 +471,8 @@
    "published": "2026-12-25T20:05:39Z",
    "summary": "",
    "meta": {
-    "points": 89,
-    "comments": 54,
+    "points": 150,
+    "comments": 87,
     "domain": "mpov.timmorgan.org",
     "hn": "https://news.ycombinator.com/item?id=51053272",
     "truncated": true
@@ -292,8 +488,8 @@
    "published": "2026-12-25T19:53:20Z",
    "summary": "",
    "meta": {
-    "points": 136,
-    "comments": 285,
+    "points": 414,
+    "comments": 642,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51053147"
    }
@@ -333,28 +529,11 @@
    "published": "2026-12-25T18:32:19Z",
    "summary": "",
    "meta": {
-    "points": 117,
-    "comments": 4,
+    "points": 180,
+    "comments": 21,
     "domain": "washingtonpost.com",
     "hn": "https://news.ycombinator.com/item?id=51052363"
    }
-  },
-  {
-   "id": "story:51052301",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Challenging projects every programmer should try (2019)",
-   "url": "https://austinhenley.com/blog/challengingprojects.html",
-   "published": "2026-12-25T18:26:27Z",
-   "summary": "",
-   "meta": {
-    "points": 124,
-    "comments": 59,
-    "domain": "austinhenley.com",
-    "hn": "https://news.ycombinator.com/item?id=51052301",
-    "truncated": true
-   },
-   "content": "I build tools for people\n\naustin.henley@microsoft.com @austinzhenley github/AZHenley\n\nHome | Publications | Teaching | Blog\n\nChallenging projects every programmer should try\n\nThis post spurred a lot of discussion on Hacker News , Reddit , and again on Hacker News . I collected some of the suggested projects and put them in a list at the end of this post.\n\nCheck out the sequel to this post: More challenging projects every programmer should try .\n\nCheck out the second sequel too: Challenging algorithms and data structures every programmer should try .\n\nI talk to a lot of students and professional developers that often want to start a side project, but aren't sure what to build. Below is a handful of software projects that taught me a lot. In fact, they're great because you could build them multiple times and learn new things each time. So whenever I don't know what to build or I want to learn a new programming language or framework, I start with one of these:\n\n2D game - Space Invaders\n\nCompiler - Tiny BASIC\n\nMini operating system\n\nSpreadsheet ( hard! )\n\nVideo game console emulator ( hard! )\n\nWe use text editors every day, but do you know how they really work? Ignoring all of the fancy features that your favorite editor has, how would you implement a textbox that supports a movable text cursor and selecting, inserting, and deleting text? No, you can't use the builtin textbox component from your favorite GUI framework!\n\nThe biggest challenge is figuring out how to store the text document in memory. My first thought was to use an array, but that has horrible performance if the user inserts text anywhere other than the end of the document. Luckily, there are some nice data structures to learn to solve this.\n\nAnother hurdle was learning how a text cursor behaves in popular editors. For example, if I press the up arrow key with the cursor in the middle of the document, where will the cursor move? Same column? Not if that line is shorter. Keep pressing up. The cursor will snap back to the original column once a line is long enough. It turns out that the cursor has a memory for the column and tries to get back to it. It is these details that I never noticed until I tried to implement it.\n\nAfter implementing the basic editor, I challenge you to implement two more features: undo/redo and word wrapping. Implementing undo/redo in an efficient way was mind blowing to me! I first tried keeping an array of previous states, then tried the Memento pattern, before finally settling on the Command pattern. Word wrapping forces you to separate the visual aspects of a text line from the memory aspects.\n\nData structures for storing the text: array, rope , gap buffer , piece table .\n\nBehavior and implementation of the text cursor.\n\nDesign patterns for undo/redo: memento , command .\n\nAbstractions to separate the visual and memory aspects of the text.\n\nText Editor: Data Structures ( web )\n\nDesign and Implementation of a Win32 Text Editor ( web )\n\nData Structures and Algorithms in Java ( Amazon )\n\n2D game - Space Invaders\n\nEven the most simple games require some unique data structures and design patterns. The idea here is to implement a well-defined game from start to finish without getting bogged down on the other fun stuff (e.g., game design and art). Also, it is best if you use a barebones 2D graphics library (e.g., SDL, SFML, PyGame), not a big game engine that'll hide all of the interesting bits from you.\n\nFirst, you'll have to learn to draw to the screen. I had no idea how this worked. You are actually clearing the screen then drawing each portion of the screen in rapid succession, many times a second, to create the effect that objects are moving.\n\nSecond, you'll learn all about the game loop. A game is effectively looping between drawing, getting user input, and processing the game logic.\n\nThird, you'll learn how to process user input. I never paid attention to the subtleties of initially pressing, holding, and releasing keys or mouse buttons, let…"
   },
   {
    "id": "story:51052051",
@@ -365,13 +544,43 @@
    "published": "2026-12-25T18:01:56Z",
    "summary": "",
    "meta": {
-    "points": 697,
-    "comments": 232,
+    "points": 1110,
+    "comments": 374,
     "domain": "freenet.org",
     "hn": "https://news.ycombinator.com/item?id=51052051",
     "truncated": false
    },
    "content": "December 25, 2026 · Ian Clarke\n\nToday we’re releasing Freenet 1.0.\n\nFreenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application’s creator, inherent control over its users.\n\nPeople reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand.\n\nPeople are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas , a discovery directory built on Freenet.\n\nThe network has now been up and running for a year. We’ve spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions.\n\nIn many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things you can’t learn about a decentralized network until enough people are using it. If that exposes problems we haven’t anticipated, we’ll fix them.\n\nWhat does 1.0 mean for developers?\n\n1.0 is a commitment to backwards compatibility for applications. We’ll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves.\n\nTo read more about the design, see the Freenet whitepaper , or check out the Quickstart , Tutorial , and Manual to get started.\n\nYou can try Freenet in your browser through a gateway we host, or download and run your own node .\n\nIf you’d like to meet other Freenet users and developers, come and join us on River , our decentralized group chat application.\n\nFinally, I’d like to thank everyone who has contributed to Freenet, whether by writing code, running a node, reporting bugs, donating money, or helping to spread the word.\n\nIan Clarke Founder, Freenet"
+  },
+  {
+   "id": "story:51051998",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "World's largest telescope dome perform its first half-turn",
+   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+   "published": "2026-12-25T17:57:49Z",
+   "summary": "",
+   "meta": {
+    "points": 127,
+    "comments": 60,
+    "domain": "nautil.us",
+    "hn": "https://news.ycombinator.com/item?id=51051998",
+    "truncated": false
+   },
+   "content": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn\n\nNeedless to say, moving a 6,000 metric ton structure isn’t quick or easy\n\n11:00 AM CST on December 25, 2026\n\nAdd Nautilus to Google\n\nBehold the Extremely Large Telescope (ELT) being constructed at the European South Observatory (ESO) in Chile’s Atacama Desert. It won’t become fully operational until 2029, but it still just reached a significant milestone: Engineers have used the telescope’s electric motors to rotate the entire dome 180 degrees, a full half-turn.\n\nAs the world’s largest telescope dome—measuring 262 feet high and 305 feet across, and weighing more than 13 million pounds—it’s obviously not an easy structure to shift. The dome itself moves separately to the actual telescope, to reduce vibrations and improve clarity, but the telescope is huge too. In fact, when it’s finished, it’ll be the largest optical telescope on the planet.\n\nTo get the gigantic dome to the right rotation, the ELT structure uses a system similar to a mini-railroad, only it’s upside down. The dome sits on 36 separate trolleys, with a track attached to the dome rolling on top of the wheels on the trolleys.\n\nAdmittedly, the 180-degree half-turn was a slow one. It took around 100 minutes in total, with movements of 0.03 degrees per second, so engineers could check and make sure everything was working properly (the video supplied by the ESO was sped up significantly). Once the ELT is fully up and running, it’ll be able to do the same half-turn in around 90 seconds.\n\nThe main job of the ELT is to scan the skies for Earth-like planets and possible signs of life outside of Earth. It’s also going to be tasked with looking as deep into space as possible for traces of the earliest galaxies to exist. If anything, given the capabilities of the telescope, some of its most important discoveries might end up being ones we can’t even imagine yet, according to the ESO team.\n\nThe structure construction is expected to be completed next year. It will then take another 12 months to get the mirror installed, and another couple of years for everything to be calibrated and aligned. From that point on, though, we can look forward to sharper images of the universe than we’ve ever seen before .\n\nEnjoying Nautilus ? Subscribe to our free newsletter .\n\nLead Image: ESO/Cimolai\n\nShare on X (formerly Twitter)\n\nDavid Nield has written about science and technology for more than 20 years. His work has appeared in a wide range of publications, including Wired, Popular Science, The Guardian , and Gizmodo .\n\nSign up for our free newsletter\n\nThe Best Images from the James Webb Space Telescope\n\nOn the fifth anniversary of its launch\n\nThe Milky Way’s Last Galactic Collision Let Loose a Stellar Firework\n\nAnd we finally tracked it down\n\nNASA Has Discovered Some Strange New Structures at the Edges of Our Solar System\n\nIt’s the heliosphere’s world, we’re just living in it\n\nWe’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before\n\nFrom a time when stars were made differently\n\nWhat Was the Star of Bethlehem?\n\nIt’s proved to be a frustrating puzzle for astronomers for centuries\n\nThe Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way\n\nStars on stars on stars"
+  },
+  {
+   "id": "news:0abfe2a67a01893b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Harry Potter fans and critics give their verdicts on new TV show",
+   "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T17:42:42Z",
+   "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "news:60bc9f5795072ee3",
@@ -387,19 +596,17 @@
    }
   },
   {
-   "id": "news:5f7d64360c958f77",
+   "id": "news:928704e82a21f9ef",
    "type": "news",
-   "source": "BBC World",
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T16:09:00Z",
-   "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+   "source": "Guardian Tech",
+   "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+   "published": "2026-12-25T17:30:01Z",
+   "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of…",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a \"wake-up call\" to \"act with humanity\".\n\n\"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us,\" the Pope said.\n\nHe spoke of the darkness of youth violence and \"societies driven more by the thirst for profit\", as well as that felt by the lonely and homeless.\n\n\"The age in which we live, marked by extraordinary technological advances but also by so many contradictions, demands an awakening of our conscience,\" he said.\n\nThe Pope told those assembled to hear him at St Peter's Basilica on Friday that \"insufficient\" humanitarian aid had been delivered to Gaza and that the \"plight\" of children there \"has been made worse by insufficient humanitarian aid and the rains of recent months\".\n\nMost of Gaza's population is displaced and an estimated 1.4 million people are currently living in tents or makeshift shelters that offer little protection from the cold, rain and wind. Flooding has made conditions even worse recently.\n\nThe Israeli defence ministry unit responsible for controlling access to Gaza said on Friday it remained committed to coordinating aid for the territory, in the face of increased international pressure, to boost food, shelter and medical supplies.\n\nMeanwhile, Israeli attacks on Gaza have continued. At least seven Palestinians were killed earlier this week, according to first responders and health officials. The Israeli military said the strikes were targeting Hamas fighters.\n\nGaza's health ministry says more than 74,940 people have been killed in Israeli attacks in the territory since the conflict was triggered by the Hamas-led attack on southern Israel on 7 October 2023, when about 1,200 people were killed and 251 others were taken hostage.\n\nThe Pope also spoke about the war in Ukraine and the \"darkness and cold that children are enduring\" and \"where civilian casualties are becoming even more numerous\".\n\nA 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.\n\nOn Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: \"It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine.\"\n\nMore than 150,000 people have died in the country, and more than 12 million have been displaced, after civil war broke out in 2023.\n\n\"It is the darkness of the many conflicts being fought around the world at this moment in which grave violations of humanitarian international of war are also taking place,\" Pope Leo said.\n\nThe pontiff's remarks on technological advances follow a year of international debate over the growing power of artificial intelligence (AI), something he himself has weighed in on.\n\nDespite much of his speech focusing on darkness, Pope Leo also struck a lighter note, saying: \"Yet in the darkness a star shines, inviting us to reawaken, and to look beyond the gloom.\"\n\n\"We are grateful for the good things we receive. We are grateful to those who bring us comfort, to those who protect our cities, and to those who care for the sick, the poor, the marginalised and migrants,\" he added.\n\n\"We are grateful to all men and women of goodwill, to those who work for peace, to all who tirelessly strive to foster harmony and heal divisions, to those who believe in the power of law and not in the law of power.\"\n\nFamilies of the Disappeared to meet the Pope\n\nPope Leo speaks of community 'suffering' on visit to remote Andes town"
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
   },
   {
    "id": "story:51050669",
@@ -410,28 +617,13 @@
    "published": "2026-12-25T15:49:54Z",
    "summary": "",
    "meta": {
-    "points": 286,
-    "comments": 110,
+    "points": 372,
+    "comments": 124,
     "domain": "docs.inference.coop",
     "hn": "https://news.ycombinator.com/item?id=51050669",
     "truncated": false
    },
    "content": "Inference Cooperative docs ¶\n\nAI, governed together.\n\nThe Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov , a nonprofit, and funded through our Open Collective .\n\nNew here? → Getting started — join, use the chat, and get involved in governance.\n\nWhy does this exist? → Background — a one-page summary of the mission and history.\n\nWhich models can I use? → Models — the full catalog of providers and models.\n\nWhat happens to my data? → What happens with your data — what the gateway, the chat server and each provider keep.\n\nWant API access? → API access — use our models programmatically.\n\nWhat does it cost? → Pricing — dues, the monthly allowance, credit packs and what happens if dues stop.\n\nWant community chat? → Getting started · Matrix — our federated Matrix server, including how to connect from any client and how to use an existing Matrix account.\n\nCurious how it works? → Infrastructure — a map of the stack and the codebase.\n\nNeed help or have an idea? → Support & feature requests — open an issue.\n\nWebsite: inference.coop\n\nAI Chat: chat.inference.coop\n\nMatrix chat: matrix.inference.coop\n\nMember Dashboard: dashboard.inference.coop\n\nGovernance forum: forum.inference.coop\n\nCo-op calendar: cloud.inference.coop\n\nSource code: git.inference.coop\n\nFediverse: @inferencecoop@social.coop\n\nContact: info@inference.coop\n\nTechnical contact: infrastructure@inference.coop\n\nGovernance & legal ¶\n\nCharter — values, membership, and governance."
-  },
-  {
-   "id": "story:51050528",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "url": "https://news.ycombinator.com/item?id=51050528",
-   "published": "2026-12-25T15:34:21Z",
-   "summary": "",
-   "meta": {
-    "points": 252,
-    "comments": 167,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51050528"
-   }
   },
   {
    "id": "news:fe22329a900c5aad",
@@ -445,38 +637,6 @@
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
-  },
-  {
-   "id": "story:51050196",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Found a backdoor on my NixOS laptop",
-   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-   "published": "2026-12-25T14:59:10Z",
-   "summary": "",
-   "meta": {
-    "points": 512,
-    "comments": 393,
-    "domain": "discourse.nixos.org",
-    "hn": "https://news.ycombinator.com/item?id=51050196"
-   }
-  },
-  {
-   "id": "story:51049767",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Post-Millennium Problem 1",
-   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-   "published": "2026-12-25T14:11:51Z",
-   "summary": "",
-   "meta": {
-    "points": 100,
-    "comments": 37,
-    "domain": "johncarlosbaez.wordpress.com",
-    "hn": "https://news.ycombinator.com/item?id=51049767",
-    "truncated": true
-   },
-   "content": "Post-Millennium Problem 1\n\nI’ll now start listing candidate post-millennium problems , one a day. Each is an updated version of one of the seven existing Millennium Prize Problems in mathematics.\n\nFor each one, I’ll start with a sketchy hand-wavy explanation that I hope even nonmathematicians will find interesting. Then I’ll more formally state the old Millennium Prize Problem and describe some recent progress on it. Then I’ll state the new post-millennium problem. By that point I expect only a few people will follow what I’m talking about… perhaps not even me.\n\nThere’s no way for anyone to be an expert on all seven Millennium Prize Problems, much less the new harder versions. In many cases my understanding will be very superficial. So I may get some things wrong, and I welcome corrections—and suggestions for improved problems.\n\nThe first three post-millennium problems aim to clarify how three of the old problems—the Riemann Hypothesis, the Birch and Swinnerton-Dyer conjecture, and the Hodge conjecture—are tightly interconnected.\n\nLet’s start with the famous Riemann Hypothesis . The new improved version is a double whammy: the ‘Grand Riemann Hypothesis’ and ‘Langlands reciprocity’.\n\nThe original Riemann Hypothesis says something about where the Riemann zeta function equals zero. But in fact there are many other ‘zeta functions’, one for each shape that we can define using polynomial equations with integer coefficients! So for example the circle\n\nhas a zeta function, and so do many more complicated shapes. The Riemann zeta function is the simplest of all, because it’s the zeta function of a point!\n\nFor each of these shapes, people have a version of the Riemann Hypothesis. It’s a conjecture about where the zeta function of that shape equals zero—and also where it equals infinity, if that happens.\n\nProving the original Riemann Hypothesis settles this question when the shape is a point. In some ways it’s a big deal, but in other ways it’s like taking a geometry class and saying “I understand what a point looks like—am I done yet?”\n\nThe original Riemann Hypothesis is exciting because it tells us a lot about prime numbers. Prime numbers are certain integers, and you can think of an integer as a function on a point: imagine an integer sitting at that point. But other shapes have more interesting functions on them… and they also have their own version of primes . Yes, we can talk about primes for a circle! I won’t say what they are. I just want to say that the Riemann Hypothesis for the circle tells us a lot about the primes for a circle. And so on for any other shape.\n\nWe want to prove the Riemann Hypothesis for the zeta functions of all shapes described by polynomial equations. In fact we’d like to settle them all at once by proving one big super-duper Riemann Hypothesis.\n\nIt’s called the ‘Grand Riemann Hypothesis’, and it goes even further than I’ve let on.\n\nYou see, there’s a way to chop up shapes described by polynomial equations into pieces called ‘motives’. These pieces are very abstract: most of them don’t look like any sort of shape you can visualize! They were dreamt up by the great mathematician Alexander Grothendieck—and they will be the focus of the third post-millennium problem.\n\nOne great thing about motives is that we can compute the zeta function of a shape by chopping it into motives and multiplying the zeta functions of these motives. But just to confuse us, people usually call the zeta function of a motive its ‘L-function’.\n\nOur super-duper version of the Riemann Hypothesis tells us, among other things, the lines along which the L-function of a motive can be zero or infinity.\n\nFor example, we can take a shape and chop it into a bunch of motives that consist of the 0-dimensional part of the 1-dimensional part, and so on. The motive for the -dimensional part has an L-function, which is a function of a complex number And part of the super-duper Riemann Hypothesis claims that this function has zeros along the…"
   },
   {
    "id": "news:6b2f25790700802d",
@@ -500,8 +660,8 @@
    "published": "2026-12-25T13:35:44Z",
    "summary": "",
    "meta": {
-    "points": 573,
-    "comments": 188,
+    "points": 662,
+    "comments": 206,
     "domain": "grugbrain.dev",
     "hn": "https://news.ycombinator.com/item?id=51049398",
     "truncated": true
@@ -648,8 +808,10 @@
    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
    "meta": {
     "outlet": "NPR",
-    "domain": "npr.org"
-   }
+    "domain": "npr.org",
+    "truncated": true
+   },
+   "content": "Trump says he will sign a bill curbing China's access to advanced U.S. chips President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.\n\nInternational Politics\n\nTrump says he will sign a bill curbing China's access to advanced U.S. computing chips\n\nDecember 25, 2026 5:56 AM ET\n\nThe Associated Press\n\nPresident Donald Trump participates in a call with service members, at the Mar-a-Lago estate in Palm Beach, Fla., Thursday, Dec. 24, 2026. Jacquelyn Martin/AP hide caption\n\nWASHINGTON — President Donald Trump on Thursday said that he will sign sweeping legislation that would further restrict China's access to powerful computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.\n\n\"I'll sign it,\" Trump said, after noting he would be \"reading it tonight ... shortly before Christmas.\"\n\n\"But a lot of the details are up to the president,\" Trump said. \"We want to guard our lead chips, but other chips we want to sell, we want to sell all over the world.\"\n\nTrump made the remarks at his Mar-a-Lago resort in Florida after having earlier shared his misgivings about the legislation, which has drawn stern protests from Beijing.\n\nThe bill, which Congress passed unanimously, is testing Trump's policy on China at a time that the president is seeking to maintain a stable relationship with Beijing. U.S. lawmakers are growing more hawkish on Washington's primary economic and tech competitor.\n\nIt gained tremendous support in Congress after revelations that Nvidia's advanced artificial intelligence chips wound up in China, the United States' top rival in the AI race.\n\nThe bill also is landing on Trump's desk in the same week when the Trump administration and the Chinese government agreed to extend a fragile trade truce — first struck in late 2025 — through July 2027 to keep trade ties stable.\n\nThrough the truce, the two countries pledge to keep tariffs low and ease export restrictions on goods such as China's rare-earth minerals that are essential to manufacturing products such as electric vehicles, fighter jets and missiles.\n\nThe extension came about a week after Trump spoke with Chinese leader Xi Jinping around the Group of 20 summit in the Miami area. It was the fourth meeting of the year between the two leaders.\n\nOn Thursday, Beijing denounced the U.S. chip export bill as \"a serious departure from the common understanding\" between Trump and Xi.\n\n\"The legislation is detrimental to bilateral ties and, if enacted, will seriously jeopardize the international economic and trade order, destabilize global semiconductor industrial and supply chains, and thwart global AI cooperation for progress and for good,\" the Chinese Foreign Ministry said in a Thursday statement posted on the social platform X.\n\nOn Friday, Beijing repeated the same sentiments when asked about the bill becoming law, with Foreign Ministry spokesperson Guo Jiakun saying, \"Nobody, not even the U.S. itself, stands to gain from such a regressive move.\"\n\nIn the statement from Thursday, the ministry promised that China would \"respond with resolute countermeasures.\" Trump dismissed concerns about retaliation.\n\n\"I think we're going to be in good shape. China and I have a good relationship,\" the president said. \"I think they understand what's happening.\"\n\nTrump said that he would allow sales of chips that are no longer the top performers.\n\n\"These are chips that are more standard — also very good, very high quality, but more standard,\" Trump said. \"And those we sell.\"\n\nThe legislation mandates congressional notification for export licenses, requires anti-smuggling features and compels U.S. allies, including the Netherlands, not to sell advanced chipmaking equipment to China.\n\nTrump told NBC News in a telephone interview earlier Thursday that the bill \"can cause lots of problems\" but said, \"I'm going to sign…"
   },
   {
    "id": "news:5daf21bf16c678bf",
@@ -730,19 +892,6 @@
    }
   },
   {
-   "id": "news:2a9c5d35d1a001f8",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Woman recalls how she became an organ donor for a child",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
-   "published": "2026-12-25T09:46:32Z",
-   "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:f3f703be8340c859",
    "type": "news",
    "source": "Guardian Tech",
@@ -777,10 +926,23 @@
    "published": "2026-12-25T04:38:21Z",
    "summary": "",
    "meta": {
-    "points": 96,
-    "comments": 59,
+    "points": 207,
+    "comments": 104,
     "domain": "thelibre.news",
     "hn": "https://news.ycombinator.com/item?id=51046184"
+   }
+  },
+  {
+   "id": "news:a6231a97974caba9",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "published": "2026-12-25T00:33:24Z",
+   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -797,19 +959,6 @@
    }
   },
   {
-   "id": "news:0fca78cc3f7adcd8",
-   "type": "news",
-   "source": "BBC World",
-   "title": "DR Congo floods kill at least 115 in Kinshasa",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T23:14:26Z",
-   "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:c556a47a1de8ae24",
    "type": "news",
    "source": "TechCrunch",
@@ -820,32 +969,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:8a2fc0ae9cb34ed6",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T20:54:43Z",
-   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:9c0dc24816d04cc4",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T19:16:27Z",
-   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1115,17 +1238,15 @@
   {
    "id": "news:5c32cc1d2f9b706b",
    "type": "news",
-   "source": "BBC World",
+   "source": "BBC Tech",
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-24T16:40:54Z",
    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "By Imran Rahman-Jones\n\nMeta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.\n\nThe tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.\n\nThe AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.\n\nMeta said it would appeal against the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".\n\nThe ruling also bans Meta from using videos of people who live in the Netherlands to train AI.\n\nIn a statement, Meta added: \"Our glasses were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR.\"\n\nGDPR is the privacy law which governs how companies can use people's data in the EU.\n\nThe case was brought to the court by consumer association Consumentenbond and rights groups Offlimits and The Firewall.\n\nConsumentenbond spokeswoman Mirjam de Witte called the ruling \"fantastic news\" for the Netherlands.\n\n\"It tells us that the camera glasses are a threat to society, to the privacy of everybody,\" she told Reuters.\n\nReuters reported that from 18 January, Meta could face fines of €100,000 (£83,653) per day for non-compliance, up to a cap of €10m.\n\nWhile the sale of the glasses has been stopped, it is not thought that usage of previously purchased pairs has been made illegal.\n\nThe ruling \"represents an upswell in public sentiment against smart glasses from a privacy standpoint,\" said Tom Ffiske, editor of The Immersive Wire, a newsletter on smart glasses and other wearables.\n\n\"That feeling has grown all year, and in the second half of 2026 we saw more glasses arrive with privacy features, which is quick going for hardware,\" he added.\n\n\"By banning sales, the court has clearly put a high value on privacy, and I am curious to see how this affects places beyond the Netherlands.\"\n\nIn November, the Dutch privacy watchdog told people not to buy smart glasses , but did not specifically name Meta and did not call for a ban.\n\nIt said in its tests of six glasses available on the Dutch market, the devices advised a user on how to date a child, misread medicine instructions, and claimed to have called an ambulance when they had not.\n\nMeta's smart glasses, made with the Ray-Ban and Oakley brands , have been advertised by the likes of Kris and Kendall Jenner, Chris Pratt and Chris Hemsworth.\n\nBut they have been at the centre of privacy concerns - in particular the misuse of the tech to film women without consent , or to record in places where filming is usually prohibited such as healthcare settings, have been highlighted.\n\nMeta recently released a version without a camera , with some commentators suggesting this was a response to the privacy backlash.\n\nBut some people, especially those with visual impairment, say they find the glasses to be useful as its camera and AI can describe things in the wearer's environment or to read text.\n\nSnap and Google also released their own smart glasses this year, while Apple is rumoured to be working on a product to be released in 2027.\n\nDutch watchdog tells people not to buy AI smart glasses\n\nThey were labelled 'pervert glasses'. Will a camera-free version transform their image?\n\n'I was secretly filmed with smart glasses and then trolled online'\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here .\n\nArtificial intelligence"
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "news:82d1d3a3f3648562",
@@ -1325,19 +1446,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:3d18ecb4e81b53ae",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-   "published": "2026-12-24T12:00:22Z",
-   "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datacenters on US soil…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1563,19 +1671,6 @@
    }
   },
   {
-   "id": "news:4ec36536058abe74",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Six people arrested in Panama over deaths of two American women",
-   "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-   "published": "2026-12-23T18:40:47Z",
-   "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence. Lyn Bishop and her friend, Desiree Wells…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:a22e85875d454a88",
    "type": "news",
    "source": "Ars Technica",
@@ -1654,45 +1749,6 @@
    }
   },
   {
-   "id": "news:0b6385d335751c56",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-   "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-   "published": "2026-12-23T15:37:13Z",
-   "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:86f6fc738b061807",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-   "published": "2026-12-23T14:38:20Z",
-   "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:2911bdcc7ce2fef3",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-   "published": "2026-12-23T13:35:13Z",
-   "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:04267a1b341b1b07",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1706,19 +1762,6 @@
    }
   },
   {
-   "id": "news:858f24eb9bae02ce",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-   "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-   "published": "2026-12-23T12:48:31Z",
-   "summary": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:9db8da8ad3c73f31",
    "type": "news",
    "source": "BBC Tech",
@@ -1729,19 +1772,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:e31852d10bf7c3d3",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-   "published": "2026-12-23T10:03:28Z",
-   "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1926,19 +1956,6 @@
    "meta": {
     "channel": "Fireship",
     "views": null
-   }
-  },
-  {
-   "id": "news:9a910e48c615f0e9",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-   "published": "2026-12-21T16:37:32Z",
-   "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -2294,20 +2311,28 @@
  ],
  "clusters": [
   {
-   "id": "cluster:121be5c48f",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "published": "2026-12-24T16:40:54Z",
+   "id": "cluster:465eb65d98",
+   "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+   "published": "2026-12-26T08:46:41Z",
    "outlets": [
+    "Al Jazeera",
     "BBC",
     "TechCrunch",
     "The Guardian",
     "The Verge"
    ],
-   "lead": "news:5c32cc1d2f9b706b",
-   "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+   "lead": "news:f084e0614d2992e5",
+   "summary": "Empty display shelves were seen in eyewear stores in the Netherlands after a Dutch court banned the sale of Meta’s smart glasses. The halt comes amid growing concerns over privacy and the potential for the technology to be abused.",
    "sources": [
     {
-     "source": "BBC World",
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+     "published": "2026-12-26T08:46:41Z"
+    },
+    {
+     "source": "BBC Tech",
      "outlet": "BBC",
      "title": "Sale of Meta smart glasses banned in Netherlands",
      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
@@ -2337,83 +2362,99 @@
    ]
   },
   {
-   "id": "cluster:b42b59b690",
-   "title": "King Charles warns of technology’s potential for harm in Christmas message",
-   "published": "2026-12-26T00:19:26Z",
+   "id": "cluster:f06bad6989",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "published": "2026-12-26T09:08:28Z",
    "outlets": [
     "Al Jazeera",
+    "BBC",
     "The Guardian"
    ],
-   "lead": "news:c24f852e7c294141",
-   "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the rapid advancement of technology, warning of its potential for harm while emphasising the importance of human compassion and selflessness.",
+   "lead": "news:e2482f58f260477e",
+   "summary": "At least 56 Chadian soldiers have been killed in an attack by Boko Haram fighters in the Lake Chad region, Chad’s army says.",
    "sources": [
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "King Charles warns of technology’s potential for harm in Christmas message",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-     "published": "2026-12-26T00:19:26Z"
+     "title": "Chad says 56 soldiers killed in Boko Haram attack",
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+     "published": "2026-12-26T09:08:28Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T08:34:20Z"
+    },
+    {
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "published": "2026-12-26T07:15:27Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:8bf5e18be4",
+   "title": "At least 14 people killed in retirement home fire in southern Brazil",
+   "published": "2026-12-26T07:30:35Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC",
+    "The Guardian"
+   ],
+   "lead": "news:7254ca7c6134e489",
+   "summary": "At least 14 people have been killed and eight others injured in a fire at a retirement home in the state of Santa Catarina, in southern Brazil , local authorities said.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "At least 14 people killed in retirement home fire in southern Brazil",
+     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+     "published": "2026-12-26T07:30:35Z"
+    },
+    {
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "At least 14 die in retirement home fire in Brazil",
+     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+     "published": "2026-12-26T05:27:33Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T05:23:39Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:fe13724f66",
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "published": "2026-12-25T10:56:42Z",
+   "outlets": [
+    "NPR",
+    "The Guardian"
+   ],
+   "lead": "news:550945b02c339de3",
+   "summary": "Trump says he will sign a bill curbing China's access to advanced U.S. chips President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide…",
+   "sources": [
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "published": "2026-12-25T10:56:42Z"
     },
     {
      "source": "Guardian Tech",
      "outlet": "The Guardian",
-     "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
-     "published": "2026-12-25T15:10:36Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:331340c870",
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "published": "2026-12-25T23:21:36Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:d641aa3fbebdb68b",
-   "summary": "Russia launched a ballistic missile attack on Ukraine a little over an hour after a two-day Christmas ceasefire between them expired on Friday night, Ukrainian authorities said.",
-   "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T23:21:36Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-     "published": "2026-12-25T20:18:38Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:5966c037de",
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "published": "2026-12-25T16:09:00Z",
-   "outlets": [
-    "BBC",
-    "NPR"
-   ],
-   "lead": "news:5f7d64360c958f77",
-   "summary": "Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a \"wake-up call\" to \"act with humanity\".",
-   "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T16:09:00Z"
-    },
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-     "published": "2026-12-25T12:21:37Z"
+     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+     "published": "2026-12-25T00:33:24Z"
     }
    ]
   },
