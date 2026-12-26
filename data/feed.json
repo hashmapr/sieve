@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:40:37Z",
+ "generatedAt": "2026-12-26T21:49:58Z",
  "count": 168,
  "byType": {
   "news": 110,
@@ -9,11 +9,11 @@
   "video": 16
  },
  "bySource": {
-  "Al Jazeera": 10,
-  "NPR News": 10,
   "BBC World": 10,
-  "Hacker News": 12,
   "TechCrunch": 10,
+  "Al Jazeera": 10,
+  "Hacker News": 12,
+  "NPR News": 10,
   "Guardian Tech": 10,
   "The Verge": 10,
   "Guardian World": 10,
@@ -37,6 +37,224 @@
  },
  "errors": [],
  "items": [
+  {
+   "id": "news:e0673e17422fc860",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T21:38:10Z",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:1088c21ad7967c5b",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "published": "2026-12-26T21:30:32Z",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:d4d2be5c086cc3de",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Poland and Finland report new Russian military airspace violations",
+   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "published": "2026-12-26T21:25:48Z",
+   "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Published On 26 Dec 2026 26 Dec 2026\n\nPoland’s military says a Russian drone has crossed into the country’s airspace.\n\nThe Polish military said in a statement on X that its initial findings on Saturday’s incursion suggested Ukrainian efforts to disrupt electronic signals had likely diverted the drone.\n\nlist 1 of 2 ‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival\n\nlist 2 of 2 Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant\n\nA team was dispatched to search for the drone south of Hrubieszow, a town in southeastern Poland, where the military believes it came down.\n\nPoland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.\n\nMeanwhile, Finland said it had detected a new suspected violation by a Russian military plane. The Ministry of Defence said the plane was monitored over the Gulf of Finland near the southern city of Porvoo on Friday.\n\n“We take the suspected territorial violation seriously and an investigation has been initiated immediately,” Defence Minister Antti Hakkanen said in a statement.\n\nThese new incidents are the latest in a series of similar incidents in recent days, which have again raised concerns that Russia’s war in Ukraine could spread to NATO countries.\n\nOn Friday, Finland announced that an object its air force shot down two days earlier was likely an armed Russian cruise missile.\n\nSpeaking at a news conference in Helsinki, Finnish President Alexander Stubb said there was no evidence that Russia had deliberately targeted his country, which joined NATO in 2023.\n\nWarsaw has urged its NATO allies to consider intercepting missiles and drones threatening their territory after three Russian cruise missiles crossed into Poland in November and crashed.\n\nThe latest breaches came as Russia resumed attacks on Ukraine on Saturday after a 48-hour Christmas ceasefire brokered by the United States expired.\n\nUkrainian President Volodymyr Zelenskyy warned in his evening address on Saturday that Russia could launch large-scale attacks before New Year.\n\nTwo further holiday ceasefires are scheduled around New Year’s Eve and Orthodox Christmas in January."
+  },
+  {
+   "id": "news:18cc41dc14edaa7f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+   "published": "2026-12-26T21:21:51Z",
+   "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:dd7a0d337166cbd4",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "It’s a tough time for influencers",
+   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+   "published": "2026-12-26T20:56:38Z",
+   "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:ffa2e99f98af0014",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+   "published": "2026-12-26T20:47:28Z",
+   "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:b58b822137a00210",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T20:45:16Z",
+   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:27eb5cbf4ab5c39c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "published": "2026-12-26T20:22:46Z",
+   "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:96ab7758f07cc185",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+   "published": "2026-12-26T19:31:34Z",
+   "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d46119c7f25b5568",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Can the US block China’s access to AI chips?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "published": "2026-12-26T19:04:00Z",
+   "summary": "Trump says he will sign a bill tightening export controls.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Video Duration 25 minutes 25 seconds 25:25\n\nIt has been going on for years.\n\nBut the tech rivalry between China and the US seems to be taking on a new dimension.\n\nPresident Donald Trump has announced he will sign legislation to tighten controls on advanced AI chip exports to Beijing.\n\nThe US Congress unanimously voted to approve the bill. But China has promised to retaliate if the measures are approved – it says the plan could trigger chaos in the supply chain.\n\nPresenter: Mohammed Jamjoom\n\nMark Pfeifle, Republican strategist and former White House official Henry Huiyao Wang, President of the Center for China and Globalization think tank and a former Chinese Commerce Ministry official Ramesh Srinivasan, Professor at the University of California, Los Angeles and host of the Utopias podcast.\n\nPublished On 26 Dec 2026 26 Dec 2026"
+  },
+  {
+   "id": "news:6f31c0b8c4379143",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T19:03:59Z",
+   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:f4530f7d48e5dd9c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "published": "2026-12-26T18:44:12Z",
+   "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "By Al Jazeera Staff and AP\n\nPublished On 26 Dec 2026 26 Dec 2026\n\nUkraine has accused Russia of launching North Korean ballistic missiles to strike a power plant in its capital, Kyiv.\n\nPresident Volodymyr Zelenskyy made the accusation on Saturday, hours after a 48-hour Christmas ceasefire expired. He also warned that Moscow was preparing new strikes before a second holiday cessation is due to begin next week.\n\nlist 1 of 4 Russia launches blitz on Ukraine before ceasefire, insists it is winning\n\nlist 2 of 4 Russia says ceasefire holding as both sides report thousands of violations\n\nlist 3 of 4 Finland says it likely shot down an armed Russian cruise missile\n\nlist 4 of 4 Russian missile attack kills one in Ukraine after Christmas truce ends\n\n“The Russians are preparing a new massive strike: they are stockpiling missiles for the final days of this year”, he said on social media, citing Ukrainian intelligence.\n\n“There could be a massive attack a few days before New Year’s. And this calls for a response,” he later posted on X.\n\nRussia’s Ministry of Defence said it hit a combined heat and power plant in Kyiv overnight, claiming it supplied the Ukrainian military.\n\nThe attacks on the capital killed one person and left 13 others needing hospital treatment, Ukraine’s emergency services said. The raids also cut off water supplies on the left bank of the Dnipro River and in parts of the right bank, according to Mayor Vitali Klitschko.\n\nIn his evening video address, Zelenskyy accused Russia of deliberately undermining US diplomatic efforts.\n\n“Putin has no intention of letting people in Ukraine catch their breath and giving them a real respite from the hardships of war,” he said.\n\nBoxing Day strikes continue\n\nRussian attacks continued across Ukraine on Boxing Day.\n\nAerial bombs killed two people in the eastern city of Sloviansk, where Mayor Vadym Lyakh said others were feared trapped under rubble.\n\nIn the southern city of Zaporizhzhia, a nine-storey apartment building was hit, killing one man and wounding at least four other people, the head of the regional military administration said.\n\nHomes were also damaged in Ternopil and Vinnytsia, local officials said.\n\nIn Russian-occupied Luhansk, a Ukrainian drone killed a civilian truck driver, the region’s Kremlin-installed head said.\n\nRussia’s Ministry of Defence claimed on Telegram that forces had “intercepted and destroyed 172 Ukrainian drones over Russian regions, Crimea and the Black Sea within 12 hours”. In Russia’s Bryansk region, a seven-year-old boy was wounded by an explosive dropped from a Ukrainian drone, the governor said.\n\nBoth sides trade ceasefire blame\n\nMoscow and Kyiv have accused each other of numerous violations of the US-backed ceasefire, although Russia’s defence ministry said that “overall, the ceasefire was observed”.\n\nTwo more 48-hour pauses are planned for New Year and Orthodox Christmas, starting at 11.01pm Kyiv time (21:01 GMT) on December 30 and January 5, respectively.\n\nNorth Korean weapons in Ukraine\n\nIn a post on X, Zelenskyy said “today, the Russians used ballistic missiles from North Korea against a power plant in Kyiv”.\n\n“The Russians have no problems getting ballistic missiles from their partners. While, unfortunately, we in Ukraine still have problems with supplies of anti-ballistic interceptors,” he wrote.\n\nThe accusation comes a month after Ukraine’s military intelligence agency said Pyongyang had paused some of its military cooperation with Moscow, including shipments of KN-23 ballistic missiles.\n\nZelenskyy had previously accused Russia of using KN-23s against a Ukrainian energy site on November 7.\n\nUN monitors concluded in 2024 that a missile that struck the Ukrainian city of Kharkiv was North Korean.\n\nPyongyang has also sent troops. South Korea’s intelligence agency estimates 15,000 North Koreans were sent to fight in Russia’s Kursk region and about 2,000 died.\n\nNeither Russia nor North Korea has released its own numbers."
+  },
+  {
+   "id": "news:28c784b0fdbae4eb",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T18:27:47Z",
+   "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:a2c63a5590a1aa25",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "published": "2026-12-26T18:25:12Z",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:790d90b4c4bb2def",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "published": "2026-12-26T17:54:47Z",
+   "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51063954",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "published": "2026-12-26T17:35:31Z",
+   "summary": "",
+   "meta": {
+    "points": 105,
+    "comments": 31,
+    "domain": "stepsecurity.io",
+    "hn": "https://news.ycombinator.com/item?id=51063954",
+    "truncated": true
+   },
+   "content": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host\n\nspiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.\n\nOn December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE and noVNC consoles of Proxmox VE. This post covers CVE-2026-157312 , an integer overflow in spiceterm , the terminal emulator that the host starts for a SPICE console. spiceterm runs as root on the host. A user who can open the console of a single container can send it an oversized screen size, corrupt its memory, and run commands as root on the host.\n\nJohn Jean of Wargan found the flaw and reported it to Proxmox on December 17. The advisory describes running a command as root on two Proxmox VE 9.3 hosts, from an account limited to the console of one container. The researcher has not published the exploit. We compiled the spiceterm source from before and after the fix, reproduced the memory corruption, and confirmed that the fix stops it. We did not attempt code execution.\n\nCVE: CVE-2026-157312, one of five fixed by Proxmox advisory PSA-2026-00144-1\n\nSeverity: CVSS 3.1 9.9, Critical (CVSS 4.0: 9.4, Critical). Both scores come from VulnCheck, which assigned the CVE. Proxmox's advisory gives no score.\n\nComponent: spiceterm , which serves the SPICE console of containers and of the node shell\n\nImpact: code execution as root on the Proxmox VE host, from an account that can open one container's console\n\nAffected: spiceterm before 3.4.3\n\nFixed: spiceterm 3.4.3, for Proxmox VE 9. Proxmox VE 8 reached end of support in August 2026, and we found no fixed package for it in the pve-no-subscription repository as of December 24, 2026.\n\nWhat the attacker needs: an account with VM.Console on a container, a shell in that container, and network access to the Proxmox VE API (port 8006) and the SPICE proxy (port 3128)\n\nExploited in the wild: We found no reports as of December 25, 2026. CVE-2026-157312 is not in CISA's Known Exploited Vulnerabilities catalog.\n\nContainers and the node shell have no graphical screen. When a user opens one of them over SPICE, the host starts spiceterm to draw the terminal, with one root process per console.\n\nA SPICE client tells the server how large its window is with a VD_AGENT_MONITORS_CONFIG message. spiceterm passes the width and height from that message to spiceterm_resize() without checking them. That function rounds the values and hands them to two places:\n\nvoid spiceterm_resize(spiceTerm *vt, uint32_t width, uint32_t height) { width = (width / 8) * 8; height = (height / 16) * 16; ... spice_screen_resize(vt->screen, width, height); init_spiceterm(vt, width, height);\n\nThe screen code limits the size to 2560 by 1440 pixels. The terminal code, init_spiceterm() , does not. It converts pixels to character cells, keeps 20 screens of scrollback, and allocates a buffer for all of it:\n\nvt->width = width / 8; vt->height = height / 16; vt->total_height = vt->height * 20; ... vt->cells = (TextCell *)calloc(sizeof(TextCell), vt->width * vt->total_height);\n\nvt->width and vt->total_height are 32-bit integers, so a large enough size makes their product wrap around. The advisory's example is 563714472 by 1024 pixels:\n\nThe terminal becomes 70,464,309 columns wide and 1,280 lines long.\n\nThat is 90,194,315,520 cells, a number that needs 37 bits. Cut to 32 bits, it becomes 2,304.\n\ncalloc() allocates 2,304 cells, but the terminal still believes it has 70 million columns.\n\nEvery later bounds check compares against those huge dimensions, so it passes. Text printed to the console is then written past the end of the buffer. The attacker controls that text, because it comes from a shell in their own container.\n\nWhat the attacker needs\n\nConsole access to one container. The VM.Console privilege is…"
+  },
   {
    "id": "news:96f184f4eb2fbd8f",
    "type": "news",
@@ -79,19 +297,6 @@
    }
   },
   {
-   "id": "news:f4910aba37770643",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "published": "2026-12-26T16:55:29Z",
-   "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:8880e91fd7ac62ae",
    "type": "news",
    "source": "BBC World",
@@ -105,19 +310,6 @@
    }
   },
   {
-   "id": "news:d53dcc51c7852740",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-   "published": "2026-12-26T16:39:26Z",
-   "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51062875",
    "type": "story",
    "source": "Hacker News",
@@ -126,8 +318,8 @@
    "published": "2026-12-26T16:19:19Z",
    "summary": "",
    "meta": {
-    "points": 162,
-    "comments": 68,
+    "points": 581,
+    "comments": 238,
     "domain": "epoch.ai",
     "hn": "https://news.ycombinator.com/item?id=51062875",
     "truncated": true
@@ -144,10 +336,8 @@
    "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "By Mizanur Khan and Qadir Kallol , Reporting from Bangladesh\n\nThousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.\n\nActivists from her Awami League party, which is banned in Bangladesh, erected barricades on roads in the central Faridpur district, a stronghold of the former prime minister.\n\nMore than 20 districts in the south and south-west of the country have been cut off from the capital as a result.\n\nSheikh Hasina, 79, was ousted following a student-led mass uprising in 2024 and went into exile in India. She was later sentenced to death in absentia over the violent crackdown on the protests.\n\nThe UN has estimated that up to 1,400 may have been killed during the violence.\n\nWhile living in exile in India, Hasina has repeatedly vowed to return to Bangladesh.\n\nOn Saturday, she sounded a defiant note, saying in a statement that \"a death warrant does not frighten me\".\n\n\"No force has ever been able to keep me apart from my people,\" the Reuters news agency quoted her as saying.\n\nTensions have escalated in the Benapole area, which is on the border with India, following an announcement on Friday that she planned to return via the crossing point there.\n\nBorder Guard Bangladesh (BGB) has increased routine patrols, installed high power lights and erected wired fences along key points.\n\nBenapole Port police say they have set up 43 checkpoints along the highway leading to the town, in expectation that Awami League activists may try to gather here.\n\nPolice have also ordered all the hotels to vacate, to prevent outsiders apart from journalists from staying there.\n\nAll import and export activities through the land port have been suspended for the next two days.\n\nThe BGB said three of its vehicles had been set on fire in Faridpur and police said two people suffered gunshot wounds during the violence, although it did not clarify how this happened. Several others were also injured.\n\nIt has also been reported that a local office of the ruling Bangladesh Nationalist Party (BNP) was vandalised, and a residence of a local leader set on fire.\n\nAccording to police and local journalists, Awami League activists and supporters arrived in the Bhanga area - about 130km (80 miles) from Benapole - and took up positions at a roundabout and surrounding highways. Police said the protesters threw petrol bombs and set fire to piles of tyres.\n\nAdditional reporting by Nagib Bahar in Benapole\n\nWhy Sheikh Hasina's vow to return is dividing Bangladesh\n\nSheikh Hasina's planned return puts Bangladesh on edge - and India in a bind"
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "news:66f30a4bb19ff841",
@@ -163,89 +353,18 @@
    }
   },
   {
-   "id": "news:5792256eb2caf853",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-   "published": "2026-12-26T15:46:05Z",
-   "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau\n\nPakistan’s government has shut down Al Jazeera’s office in Islamabad over terminology used by the network with which the government disagrees. Al Jazeera English Director of News Ibrahim Helal responds to the decision.\n\nPublished On 26 Dec 2026 26 Dec 2026"
-  },
-  {
-   "id": "news:fb7b996c2c0679aa",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-   "published": "2026-12-26T15:43:43Z",
-   "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:fbea6dfb41802ef6",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters block Beirut airport road as protests resume",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-   "published": "2026-12-26T15:42:01Z",
-   "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51062162",
    "type": "story",
    "source": "Hacker News",
-   "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
    "published": "2026-12-26T15:33:02Z",
    "summary": "",
    "meta": {
-    "points": 221,
-    "comments": 70,
+    "points": 435,
+    "comments": 206,
     "domain": "reddit.com",
     "hn": "https://news.ycombinator.com/item?id=51062162"
-   }
-  },
-  {
-   "id": "story:51062125",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-   "url": "https://github.com/CyberTofue/Superintelligence-1",
-   "published": "2026-12-26T15:29:30Z",
-   "summary": "",
-   "meta": {
-    "points": 126,
-    "comments": 88,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51062125",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\n72.9M SOTA frontier reasoning language model.\n\nSuperintelligence 1 is a 72.9M-parameter frontier reasoning language model trained on just 20B tokens . It sets the SOTA sub-100M reasoning frontier, outperforming billion-parameter models up to 2,400x larger (including GPT-3 175B , LaMDA 137B , LLaMA-1 13B , Llama-2 13B , Gemma 1 2B , BLOOM 1.7B , and Pythia 1B ) across math and science reasoning while using 100x to 300x fewer training tokens than modern small models.\n\nSuperintelligence 1 ( v1.1.0 , 72.9M params, 20B tokens) beats every major open model under 400M on GSM8K math reasoning alongside Gemma 1 2B , TinyLlama 1.1B , Qwen1.5 0.5B , Falcon 7B , Llama-2 7B , LLaMA-1 13B , LaMDA 137B , and GPT-3 175B , while also beating Llama-2 13B on single-try competition math ( MATH-500 ) and BLOOM 1.7B / Pythia 1B on ARC-Challenge . Single-answer scores are shown below; 8-try voting reaches 23.58% on GSM8K and 7.20% on MATH-500 ( 19.00% pass@8).\n\nSuperintelligence 1 (72.9M)\n\nNotable Larger & Peer Models Beaten\n\n18.95% (23.58% with 8-try voting)\n\nLLaMA-1 13B (17.8%, 178x), Gemma 1 2B (17.7%, 27x), MobileLLM-R1 140M (16.3%, 210x data), GPT-3 175B (15.6%, 2,400x), Llama-2 7B (14.6%, 96x), LaMDA 137B (14.3%, 1,879x), Qwen1.5 0.5B (12.2%, 7x), LLaMA-1 7B (11.0%), SmolLM2 360M (7.4%, 200x data), Falcon 7B (6.8%), TinyLlama 1.1B (1.4%, 150x data), Gemma 3 270M (1.4%, 300x data), SmolLM2 135M (1.4%)\n\n4.00% (7.20% maj@8 · 19.00% pass@8)\n\nSingle-try beats Llama-2 13B (3.9%, 178x), LLaMA-1 13B (3.9%), LLaMA-1 7B (2.9%), Llama-2 7B (2.5%), PaLM 8B (1.5%); 8-try voting also beats GPT-3 175B (5.2%) & MobileLLM-R1 140M Base (4.6%)\n\nBLOOM 1.7B (26.9%, 23x), Pythia 1B (26.5%, 14x), BLOOM 1.1B (25.7%, 15x), Pythia 410M (24.3%), BLOOM 560M (24.1%), OPT-350M (23.9%), Pythia 160M (23.3%), OPT-125M (22.8%), GPT-2 124M (22.7%), Pythia 70M (22.1%)\n\nOPT-125M (75.1%), OPT-350M (74.8%, 4.8x), Pythia 160M (74.1%), Pythia 70M (60.1%), GPT-Neo 125M (55.0%)\n\nOPT-350M (44.0%, 4.8x), GPT-2 124M (43.8%), Pythia 160M (43.5%), OPT-125M (43.5%), GPT-Neo 125M (38.5%), Pythia 70M (37.4%)\n\nBLOOM 560M (50.4%, 7.7x), OPT-125M (50.3%), GPT-Neo 125M (49.1%), GPT-2 124M (48.5%)\n\nOPT-125M (31.3%), GPT-2 124M (31.1%), Pythia 160M (30.2%), Pythia 70M (27.3%)\n\nReproduce Benchmarks\n\npip install lm-eval accelerate lm_eval --model hf \\ --model_args pretrained=plasmova/Superintelligence-1,trust_remote_code=True,dtype=bfloat16 \\ --tasks arc_easy,arc_challenge,hellaswag,piqa,winogrande,sciq \\ --batch_size 64\n\n72.9M parameter deep-and-thin decoder-only transformer (20 layers, d_model 512, 8Q/2KV GQA, 2048 context)\n\nBlock Attention Residuals (Block AttnRes across 5 depth blocks) replacing fixed residual addition with learned depth-wise softmax attention\n\nSandwich RMSNorm (pre- and post-sublayer), SwiGLU (d_ff 1408), and tied embeddings\n\nDual-base shared RoPE (theta 10k local / 100k global)\n\nGrouped-query attention with QK normalization, Value Residual connections, and head-specific Gated Attention\n\nHybrid sliding-window (1024) and global attention (every 4th layer, including final layer) with fused intra-document FlexAttention masking\n\nNative KV-cache support for fast generation and RL rollouts\n\nFinal logit soft-capping (30.0)\n\nNorMuon (neuron-wise normalized) with Polar Switch (PS2-55) orthogonalization and Cautious Weight Decay + fused AdamW, 1-sqrt WSD schedule, and native multi-GPU DDP ( torchrun ) support\n\nPretraining : 20B tokens across a 70/30 two-phase curriculum of general, educational, raw code, math, and reasoning data with local data/ caching, intra-document attention and boundary loss masking, background prefetching, DDP scaling, and instant resume.\n\nSupervised Fine-Tuning : concise-CoT and multi-turn chat distillation (OpenMathInstruct-2, MetaMathQA, GSM8K, Hendrycks MATH, SciQ, OpenCodeReasoning, AI2 ARC, plus Llama-Nemotron Chat and SmolTalk2) supporting native <think>...</think> reasoning effort levels ( none , low…"
-  },
-  {
-   "id": "news:dc27523586121c82",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Ukrainian war widow joins border guards after husband’s death",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-   "published": "2026-12-26T15:27:40Z",
-   "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -264,44 +383,16 @@
    "content": "By Hafsa Khalil and Makuochi Okafor , BBC Africa\n\n26 December 2026, 08:34 GMT\n\nBoko Haram has killed 56 Chadian soldiers and injured 145 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.\n\nMore than 200 Boko Haram members were killed, including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.\n\nChadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.\n\nFrance, of which Chad was once a colony, has condemned the attack and pledged solidarity with its people.\n\n\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.\n\nHe wished a \"speedy recovery to the wounded\", who included the area commander.\n\nAcheikha's statement on state television came the day after the attack, which he said occurred on Thursday.\n\nAn earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.\n\nChad's President Mahamat Idriss Déby vowed to continue military operations against Boko Haram after the attack.\n\nSpeaking to journalists during a visit to wounded soldiers in hospital on Saturday, Déby said the military was pursuing the fighters, who he said had fled towards neighbouring Niger.\n\nFor more than a decade, the Lake Chad region has been a stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.\n\nIn May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.\n\nBoko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.\n\nThe Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.\n\nNiger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.\n\nAfrican Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.\n\n\"Terrorism strikes Chad once again,\" French President Emmanuel Macron said on Friday, as he condemned the attack. \"[France] stands with the Chadian people.\"\n\nDiplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.\n\nEarlier this month, French forces took part in military exercises in the West African nation.\n\n'They sent a letter asking to preach. Then they massacred us' - Nigerians on jihadist attack\n\n'Peace is a gradual thing': How land, cattle and identity fuel a deadly Nigerian conflict\n\nThe kidnap gangs, jihadists and separatists wreaking havoc in Nigeria"
   },
   {
-   "id": "news:75ad73475198c7b6",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-   "published": "2026-12-26T15:13:38Z",
-   "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:99a62b64b2bddaa0",
-   "type": "news",
-   "source": "BBC World",
-   "title": "US storm continues to disrupt holiday travel",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T15:12:08Z",
-   "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "By Hafsa Khalil and Madeline Halpert\n\nParts of the US will see calmer weather into the weekend after a Christmas storm brought gusty winds, snow and rain, leading to cancelled and delayed flights\n\nAt one point on Christmas Day, some 200,000 customers, mainly on the East Coast, were without power, according to tracker PowerOutage. On Saturday, outages were concentrated mostly in Washington state.\n\nMore than 1,800 flights to or from the US had been delayed as of Saturday morning and some 685 were cancelled, according to flight tracker FlightAware.\n\nThe National Weather Service (NWS) on Saturday said the Great Lakes and eastern US would continue to be affected by cold air following the storms.\n\nAt midday on Friday, more than 100,000 customers in Maine were without power, along with 22,000 in Connecticut and 11,000 in New York.\n\nOn Christmas Eve, power companies Con Edison and PSEG said they brought in extra crews to respond to outages across New York and New Jersey.\n\nThe NWS said on Saturday that a fast-moving low-pressure system is expected to bring a period of showers and thunderstorms to southern states over the weekend.\n\nThe system could intensify on Sunday night, bringing heavy rain and high winds along the East Coast, and wintry precipitation to parts of the Northeast.\n\nTravel plans have been disrupted in what was set to be the busiest holiday season for US airlines in 20 years, according to the Federal Aviation Administration (FAA). More than 305,000 flights were expected between 21 and 27 December.\n\nEarlier this month, some 121 million Americans were forecast to be travelling at least 50 miles (80km) from their home around the festive period, according to the American Automobile Association (AAA).\n\nThe NWS has also issued various flood warnings. New Jersey has a flood warning in place until Saturday evening, while coastal flood warnings are in place for areas of California's Northern Coastal Humboldt region throughout the weekend.\n\nWeather alerts also extended north into Canada, where heavy snow has hit parts of the country.\n\nIn the Atlantic province of New Brunswick, some 6,000 customers were without power on Saturday morning after a windstorm in the region. Meanwhile, parts of British Columbia, on Canada's west coast, were under coastal flood alerts.\n\nSouthern Quebec is expecting significant snowfall in the coming days.\n\nChristmas Eve storms bring flight chaos and flood warnings to US"
-  },
-  {
    "id": "story:51061881",
    "type": "story",
    "source": "Hacker News",
-   "title": "Everyone is building something and no one is using anything",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
    "url": "https://news.ycombinator.com/item?id=51061881",
    "published": "2026-12-26T15:10:46Z",
    "summary": "",
    "meta": {
-    "points": 386,
-    "comments": 285,
+    "points": 1005,
+    "comments": 735,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51061881"
    }
@@ -320,19 +411,6 @@
    }
   },
   {
-   "id": "news:f2ce0a3613f1ff7e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-   "published": "2026-12-26T15:05:29Z",
-   "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:36ebc8e99fdd8e9b",
    "type": "news",
    "source": "TechCrunch",
@@ -346,34 +424,36 @@
    }
   },
   {
-   "id": "story:51061295",
+   "id": "story:51061657",
    "type": "story",
    "source": "Hacker News",
-   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-   "published": "2026-12-26T14:19:02Z",
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "published": "2026-12-26T14:51:39Z",
    "summary": "",
    "meta": {
-    "points": 99,
-    "comments": 42,
-    "domain": "tomshardware.com",
-    "hn": "https://news.ycombinator.com/item?id=51061295"
+    "points": 179,
+    "comments": 228,
+    "domain": "aaronfeller.substack.com",
+    "hn": "https://news.ycombinator.com/item?id=51061657"
    }
   },
   {
-   "id": "story:51061126",
+   "id": "story:51061402",
    "type": "story",
    "source": "Hacker News",
-   "title": "Ask HN: Why are phone networks not compromised yet?",
-   "url": "https://news.ycombinator.com/item?id=51061126",
-   "published": "2026-12-26T14:04:54Z",
+   "title": "We are investigating a security incident affecting the Gem platform",
+   "url": "https://status.gem.com",
+   "published": "2026-12-26T14:28:07Z",
    "summary": "",
    "meta": {
-    "points": 90,
-    "comments": 88,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51061126"
-   }
+    "points": 102,
+    "comments": 64,
+    "domain": "status.gem.com",
+    "hn": "https://news.ycombinator.com/item?id=51061402",
+    "truncated": false
+   },
+   "content": "Get email notifications whenever Gem creates , updates or resolves an incident.\n\nGet text message notifications whenever Gem creates or resolves an incident.\n\nGet incident updates and maintenance status messages in Slack.\n\nBy subscribing you agree to the Atlassian Cloud Terms of Service and acknowledge Atlassian's Privacy Policy .\n\nGet the Atom Feed or RSS Feed .\n\nSecurity incident affecting Gem Subscribe\n\nUpdate - We are investigating a security incident affecting the Gem platform. As a precaution, we have taken Gem offline, ended all active sessions, and revoked API and integration credentials. Integrations with ATS, Slack, and other connected tools are currently interrupted. We will contact affected customers directly with details and any actions they need to take. We will post the next update here by 8:00 PM PT. Dec 24 , 2026 - 14:40 PST\n\nInvestigating - We are currently investigating an issue affecting Gem services. Our team is actively working on it, and features and integrations are unavailable in the meantime. We will share an update as soon as we have more information. Dec 24 , 2026 - 09:22 PST\n\nUptime over the past 90 days. View historical uptime.\n\nGem Web Application Major Outage\n\nGem Integrations Major Outage\n\nGem Extension Major Outage\n\nGem Scheduling Major Outage\n\nGem API Major Outage\n\nGem Homepage Major Outage\n\nDegraded Performance\n\nNo downtime recorded on this day.\n\nNo data exists for this day.\n\nhad a partial outage.\n\nNo incidents or maintenance related to this downtime.\n\nNo incidents reported today.\n\nNo incidents reported.\n\nUnresolved incident: Security incident affecting Gem.\n\nNo incidents reported.\n\n← Incident History Powered by Atlassian Statuspage"
   },
   {
    "id": "story:51060641",
@@ -384,22 +464,22 @@
    "published": "2026-12-26T13:08:10Z",
    "summary": "",
    "meta": {
-    "points": 205,
-    "comments": 105,
+    "points": 285,
+    "comments": 140,
     "domain": "namios.dev",
     "hn": "https://news.ycombinator.com/item?id=51060641",
     "truncated": true
    },
-   "content": "~/.config/nami/user.nami The nami language\n\n// Your apps, on any Linux\n\nfrom nixpkgs import firefox\n\nfrom aur import spotify\n\nThe declarative package system environment dotfile manager for Linux and macOS.\n\nPackages, dotfiles, environment and services, declared in one file.\n\nHow does nami relate to Nix? nami is its own package manager, written in Rust, with its own language for your files. nixpkgs is one of its sources , next to Flathub, Homebrew, the AUR and language registries. nami installs nixpkgs’ ready-built packages and doesn’t depend on Nix or the Nix language.\n\nInstall Search packages Docs\n\nAll nixpkgs Homebrew Flathub Community AUR\n\nApp Store Mac apps Registries PyPI, npm… Releases On GitHub Downloads .deb, .rpm…\n\nRuns on All Linux macOS\n\nPrebuilt binaries with isolated dependencies.\n\n$ nami install firefox ✓ Installed firefox 160.0 · in your user.nami · opens from the launcher $ nami install python3@3.12 # newest 3.12.x\n\nfrom nixpkgs import ripgrep from flathub import com.spotify.Client from cask import visual-studio-code from formula import yt-dlp from appstore import xcode from github.com/ada/tools import lint from aur import google-chrome from pypi import ruff from ./packages import zed …\n\nnixpkgs 154,875 packages\n\nHomebrew Formulae and 7,111 Mac apps\n\nApp Store Mac Your App Store apps\n\nCommunity Tested on every change\n\nAUR Linux 131,544 packages\n\nRegistries PyPI, npm, crates.io and more\n\nGitHub releases Linux Always the newest\n\nDownloads .deb, .rpm, AppImage\n\nPlays well with both humans and agents.\n\nfrom nixpkgs import { firefox ripgrep } user ada { packages { firefox You ripgrep Claude } }\n\nCasks, formulae, App Store\n\nmacOS 14 and later, Apple silicon and Intel.\n\nLearn about Mac apps\n\n~/.config/nami/user.nami\n\n// on a Mac from nixpkgs import ripgrep from cask import visual-studio-code from formula import blueutil from appstore import xcode user ada { packages { ripgrep visual-studio-code blueutil xcode } }\n\nOne declarative file\n\nPackages, aliases, environment and desktop settings. Plain text, versioned in git.\n\nSee the nami language\n\n~/.config/nami/user.nami\n\n// your setup, on every computer from nixpkgs import helix from aur import google-chrome user ada { packages { helix google-chrome } aliases { ll \"ls -l\" } environment { EDITOR \"hx\" } settings { org.gnome.desktop.interface { color-scheme \"prefer-dark\" } } }\n\nFiles in home/ are symlinked to the same path in your home directory.\n\nLearn about dotfiles\n\n├── user.nami # your apps └── home/ # linked into place ├── .gitconfig ├── .zshrc └── .config/ ├── helix/config.toml └── zed/settings.json\n\n$ nami home adopt ~/.gitconfig ~/.config/helix ✓ 2 files in your setup now\n\nEach change creates a generation. Rollback switches a symlink.\n\n$ nami history ● 4 just now + vlc · in use 3 yesterday + gimp 2 last week + firefox, ripgrep $ nami undo − vlc 3.0.24 ✓ Back at change 3 · user.nami and nami.lock restored\n\nProject environments\n\nTools, tasks and services per directory, pinned in nami.lock.\n\n~/code/shop/project.nami\n\n// project.nami, in the project's folder from nixpkgs import nodejs from ./services import postgres project shop { packages { nodejs 22 } tasks { test \"npm test\" dev \"npm run dev\" } services { postgres } }\n\n$ cd shop && nami shell $ nami run test\n\nSingle-file executables\n\nIncludes all dependencies, down to glibc. Signed delta updates.\n\nLearn about nami bundle\n\nproject: Rust (Cargo.toml)\n\nname myapp (Cargo.toml)\n\nversion 1.2.0 (Cargo.toml)\n\ndesktop assets/myapp.desktop (in the repo)\n\nicon assets/myapp.svg (in the repo)\n\n✓ myapp-x86_64 · 25 MB · runs on any Linux distribution (x86_64, glibc)\n\n101 MB unpacked · 38 parts · hash badc59ad9c245cb4…\n\nConfiguration replicated through a git repository.\n\nlaptop Ubuntu + blender\n\ngithub:ada/nami-config\n\ndesktop Fedora + blender\n\nLinux and macOS. Edits the same files.\n\nPackage management apt, dnf, pacman, Flatpak, Homebrew nami install\n\nVersion pinning PPAs, building it yourself firefox 150\n\nToolchains nvm, pyenv…"
+   "content": "~/.config/nami/user.nami The nami language\n\n// Your apps, on any Linux\n\nfrom nixpkgs import firefox\n\nfrom aur import spotify\n\nThe declarative package system environment dotfile manager for Linux and macOS.\n\nPackages, dotfiles, environment and services, declared in one file.\n\nHow does nami relate to Nix? nami is its own package manager, written in Rust, with its own language for your files. nixpkgs is one of its sources , next to Flathub, Homebrew, the AUR and language registries. nami installs nixpkgs’ ready-built packages and doesn’t depend on Nix or the Nix language.\n\nInstall Search packages Docs\n\nAll nixpkgs Homebrew Flathub Community AUR\n\nApp Store Mac apps Registries PyPI, npm… Releases On GitHub Downloads .deb, .rpm…\n\nRuns on All Linux macOS\n\nPrebuilt binaries with isolated dependencies.\n\n$ nami install firefox ✓ Installed firefox 160.0 · in your user.nami · opens from the launcher $ nami install python3@3.12 # newest 3.12.x\n\nfrom nixpkgs import ripgrep from flathub import com.spotify.Client from cask import visual-studio-code from formula import yt-dlp from appstore import xcode from github.com/ada/tools import lint from aur import google-chrome from pypi import ruff from ./packages import zed …\n\nnixpkgs 153,230 packages\n\nHomebrew Formulae and 7,114 Mac apps\n\nApp Store Mac Your App Store apps\n\nCommunity Tested on every change\n\nAUR Linux 131,726 packages\n\nRegistries PyPI, npm, crates.io and more\n\nGitHub releases Linux Always the newest\n\nDownloads .deb, .rpm, AppImage\n\nPlays well with both humans and agents.\n\nfrom nixpkgs import { firefox ripgrep } user ada { packages { firefox You ripgrep Claude } }\n\nCasks, formulae, App Store\n\nmacOS 14 and later, Apple silicon and Intel.\n\nLearn about Mac apps\n\n~/.config/nami/user.nami\n\n// on a Mac from nixpkgs import ripgrep from cask import visual-studio-code from formula import blueutil from appstore import xcode user ada { packages { ripgrep visual-studio-code blueutil xcode } }\n\nOne declarative file\n\nPackages, aliases, environment and desktop settings. Plain text, versioned in git.\n\nSee the nami language\n\n~/.config/nami/user.nami\n\n// your setup, on every computer from nixpkgs import helix from aur import google-chrome user ada { packages { helix google-chrome } aliases { ll \"ls -l\" } environment { EDITOR \"hx\" } settings { org.gnome.desktop.interface { color-scheme \"prefer-dark\" } } }\n\nFiles in home/ are symlinked to the same path in your home directory.\n\nLearn about dotfiles\n\n├── user.nami # your apps └── home/ # linked into place ├── .gitconfig ├── .zshrc └── .config/ ├── helix/config.toml └── zed/settings.json\n\n$ nami home adopt ~/.gitconfig ~/.config/helix ✓ 2 files in your setup now\n\nEach change creates a generation. Rollback switches a symlink.\n\n$ nami history ● 4 just now + vlc · in use 3 yesterday + gimp 2 last week + firefox, ripgrep $ nami undo − vlc 3.0.24 ✓ Back at change 3 · user.nami and nami.lock restored\n\nProject environments\n\nTools, tasks and services per directory, pinned in nami.lock.\n\n~/code/shop/project.nami\n\n// project.nami, in the project's folder from nixpkgs import nodejs from ./services import postgres project shop { packages { nodejs 22 } tasks { test \"npm test\" dev \"npm run dev\" } services { postgres } }\n\n$ cd shop && nami shell $ nami run test\n\nSingle-file executables\n\nIncludes all dependencies, down to glibc. Signed delta updates.\n\nLearn about nami bundle\n\nproject: Rust (Cargo.toml)\n\nname myapp (Cargo.toml)\n\nversion 1.2.0 (Cargo.toml)\n\ndesktop assets/myapp.desktop (in the repo)\n\nicon assets/myapp.svg (in the repo)\n\n✓ myapp-x86_64 · 25 MB · runs on any Linux distribution (x86_64, glibc)\n\n101 MB unpacked · 38 parts · hash badc59ad9c245cb4…\n\nConfiguration replicated through a git repository.\n\nlaptop Ubuntu + blender\n\ngithub:ada/nami-config\n\ndesktop Fedora + blender\n\nLinux and macOS. Edits the same files.\n\nPackage management apt, dnf, pacman, Flatpak, Homebrew nami install\n\nVersion pinning PPAs, building it yourself firefox 150\n\nToolchains nvm, pyenv…"
   },
   {
    "id": "news:d641aa3fbebdb68b",
    "type": "news",
    "source": "BBC World",
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T13:05:14Z",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -624,26 +704,13 @@
    "published": "2026-12-26T10:26:18Z",
    "summary": "",
    "meta": {
-    "points": 180,
-    "comments": 51,
+    "points": 212,
+    "comments": 62,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=51059526",
     "truncated": true
    },
    "content": "Open more actions menu\n\nchips/ indicator-rp2040\n\n.clang-format-ignore\n\n.git-blame-ignore-revs\n\ncalibration.example.yaml\n\nsecrets.yaml.example\n\nRepository files navigation\n\nI have a day job that pays the bills, and it comes first. Tessera keeps getting bigger, and I simply don't have the time it needs. To keep it alive, I need funding: so I can give it the time it deserves, or hire someone to help. Help now with a donation, or mail me an offer or an idea.\n\nSponsor on GitHub · Buy me a coffee · Mail an offer or idea\n\nMax, maker of Tessera\n\nTouch screens for Home Assistant. A screen for every room, one simple editor.\n\nWebsite · Quick start · Supported screens · Community · My screen works\n\nTessera is not in the standard App store. This button adds its repository to your Home Assistant. After that, Tessera Screen Manager is in the store like any other app.\n\nTessera is the new name for ESP Screens. In Home Assistant the app is called Tessera Screen Manager and its panel Tessera (app 0.3.18); the repository, the add-on and your screens stay exactly as they are.\n\nLooking for e-ink? Tessera is for colour LCD touch screens. For calm dashboards on e-ink panels, have a look at Tesserae (tesserae.ink) , a separate open-source project for Home Assistant with a similar name.\n\nThank you! I work on this project with a lot of love, and every bit of support helps. I truly love the Home Assistant community.\n\nI lead Tessera's development and maintenance, with contributions from the community. Your support gives me more time to build, review and test improvements. A small monthly contribution or a one-time coffee is welcome.\n\nJoin our brand-new Discord\n\nor buy me a coffee once\n\nA touch screen for every room that you lay out yourself, and manage from Home Assistant. Incredibly easy to set up and to use.\n\nWhy. Your phone is in the other room and a tablet on the wall is expensive. A small ESP32 touch panel costs a fraction of that, sits on a table or in a wall box, and is always at hand for the lights, the heating or the vacuum.\n\nWhat. Firmware for affordable panels, five of them today, from the 2.8-inch CYD to the 10.1-inch Guition, with tiles over up to eight pages, or more on the boards with the memory for them, as many per page as the glass holds: lights, climate, humidifiers, blinds and curtains, the vacuum, media, the weather, history graphs, the energy of your house live, clocks and timers, your alarm with its keypad, and your cameras and a map of where everyone is on every screen with room for pictures. A tile can take the whole page, one big switch you push without looking, and a tile can go to another page. An automation can put an alert on every screen when someone rings the bell, and a screen with room for pictures shows who is there with the doorbell camera's picture. A tap can run any action Home Assistant has for a tile, and Dark mode suits a screen beside the bed.\n\nHow. Tessera Screen Manager is an app inside Home Assistant. It flashes a new screen over USB, updates it over Wi-Fi and sends it your tiles. Changing a screen is pick, drag and Save & send : no reflash, no YAML to write, no blueprint, MQTT or token. Brightness, night hours and Dark mode can also be changed on the screen or by an automation, and your own YAML for one screen survives every update.\n\nInstall it · The manual · Pages · Screen settings · Troubleshooting · What's new\n\nThe manual is on the Tessera website : from the quick start to every tile, every screen setting, every supported screen and troubleshooting, with search. Anyone with a GitHub account can improve a page with Edit this page . This README is the overview; the files under docs/ are the reference for contributors.\n\nRequests, questions and bugs\n\nGitHub Issues are for bugs only. Feature requests, improvements and new board requests posted on GitHub will not be reviewed. Submit and discuss them on the Tessera wishlist . Questions and general discussions are handled in Community , not GitHub…"
-  },
-  {
-   "id": "news:5e005bd659eed29e",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Ahead of 2028, Vance navigates the VP trap",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-   "published": "2026-12-26T10:00:00Z",
-   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
   },
   {
    "id": "news:8272f37d8060fabb",
@@ -653,6 +720,19 @@
    "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
    "published": "2026-12-26T10:00:00Z",
    "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:5e005bd659eed29e",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Ahead of 2028, Vance navigates the VP trap",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "published": "2026-12-26T10:00:00Z",
+   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -763,32 +843,36 @@
    }
   },
   {
-   "id": "news:3118295a8b86a1c0",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Al Jazeera network banned from operating in Pakistan",
-   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T07:05:51Z",
-   "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "id": "story:51058031",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "published": "2026-12-26T06:21:09Z",
+   "summary": "",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
+    "points": 155,
+    "comments": 176,
+    "domain": "science.org",
+    "hn": "https://news.ycombinator.com/item?id=51058031"
    }
   },
   {
-   "id": "story:51058181",
+   "id": "story:51057952",
    "type": "story",
    "source": "Hacker News",
-   "title": "Happy Eyeballs v3 in Firefox",
-   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-   "published": "2026-12-26T06:49:32Z",
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "published": "2026-12-26T06:07:48Z",
    "summary": "",
    "meta": {
-    "points": 148,
-    "comments": 85,
-    "domain": "datatracker.ietf.org",
-    "hn": "https://news.ycombinator.com/item?id=51058181"
-   }
+    "points": 113,
+    "comments": 16,
+    "domain": "archaeologymag.com",
+    "hn": "https://news.ycombinator.com/item?id=51057952",
+    "truncated": false
+   },
+   "content": "1,500-year-old stone tombs found beneath volcanic pumice in Japan\n\n6,000-year-old Neolithic village in Switzerland uncovered on dry land\n\n750-year-old Persian lime found in Judean Desert cave reveals medieval trade links\n\nPainted owl and heron bone tube offer clues to birds’ role in Serbia over 2,200 years ago\n\nCoffins of Pharaoh Ramses II’s son and wife found in Saqqara, Egypt\n\nMoche Burial Ceremony: how a male warrior became a priestess on ancient Peruvian pots"
   },
   {
    "id": "news:8a2f18fbdbb1c722",
@@ -817,6 +901,21 @@
    }
   },
   {
+   "id": "story:51055663",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "published": "2026-12-26T00:31:37Z",
+   "summary": "",
+   "meta": {
+    "points": 181,
+    "comments": 35,
+    "domain": "michiganmedicine.org",
+    "hn": "https://news.ycombinator.com/item?id=51055663"
+   }
+  },
+  {
    "id": "news:c19c8191276f9658",
    "type": "news",
    "source": "BBC Tech",
@@ -824,19 +923,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T00:15:05Z",
    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:571d8911876f2b87",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-   "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T00:02:20Z",
-   "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -882,48 +968,18 @@
    }
   },
   {
-   "id": "story:51054158",
+   "id": "story:51053815",
    "type": "story",
    "source": "Hacker News",
-   "title": "End of an Era",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "published": "2026-12-25T21:29:57Z",
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "url": "https://roughlyhere.com/",
+   "published": "2026-12-25T20:55:43Z",
    "summary": "",
    "meta": {
-    "points": 824,
-    "comments": 694,
-    "domain": "highcaffeinecontent.com",
-    "hn": "https://news.ycombinator.com/item?id=51054158",
-    "truncated": true
-   },
-   "content": "Home Mastodon | Patreon | Blog | Archive\n\nTraditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year. Usually it's a time to relax, get in some Farming Simulator, take a gander at the Game Awards winners du jour.\n\nThis year, however, I'm mourning the end of software as we know it.\n\nAll throughout the year I've been watching agent-driven-development grow from a nice-to-have accelerator to an unstoppable force. I wrote about my first real experiences with Codex back in March , in a blog post that now seems quaint, using it for traditional apps and a little bit of porting work. Every month it was getting better, and tasks that it struggled with one month were trivial only weeks later.\n\nTowards the end of September we got a new wave of model releases from Anthropic and OpenAI, including the GPT-6 family of models. Just another cycle, so I thought.\n\nBut then, software started to break.\n\nWe started to see it with a sudden rise of game decompiles/recompiles — porting large titles to platforms they weren't written for. Suddenly you could play native versions of Nintendo Switch games, like Tears of the Kingdom, on Macs and iPads. A Grand Theft Auto V port for iPad. Classic games were being resurrected with modern features, unofficially. People were playing the brand-new Switch-2-exclusive Ocarina of Time on Mac on launch day .\n\nThen, we started to see the same start to happen with operating systems and emulators. iOS was booted on a custom kernel, and then the floodgates opened to running modern and legacy versions of iOS on non-Apple hardware like Android phones, and even Nintendo devices like the Switch and 3DS. macOS on Android tablets, and then on Raspberry Pi. At first, these ports were slow and broken. Rapidly they started getting fixes and features, accelerated graphics drivers, and more.\n\nEncryption started to fall; FairPlay, the cornerstone of the App Store's encryption model, was suddenly trivial to defeat. Once something that required a jailbroken iOS device, now it's a thing you can just do right on your desktop in seconds.\n\nThese results were reflected throughout the industry, in every field. It seemed clear that very little, software-wise, was now impossible to the current generation of models, given enough time.\n\nAfter getting Broadcasts 4 and all my other apps out the door for iOS 27 and iPhone Duo, all still majority-hand-written apps, it gave me much-needed breathing room to reflect and experiment. I moved from GPT-6 Astra to GPT-6.1 Sol as my daily workhorse model, as it went a long way with the usage quotas on the lower end of OpenAI's subscription pricing, and I wanted to experiment with some gnarly projects.\n\nI set about a full from-scratch qemu-ios (did you know you could emulate a bunch of early iOS versions now? I didn't!) emulation of iPhone 5. If anything could be emulated now, why not make some progress with iOS? Within a day, I had an iPhone 5 emulation core that could install and boot iOS 6 from the original firmware files, reusing qemu-ios's accelerated 3D graphics support. Day by day, I added more OSes, all the way up to iOS 10.3.4, the maximum supported by the iPhone 5. These are the kinds of projects that traditionally would have taken an incredible developer years of intense reverse-engineering effort, well beyond my skill level. Codex was handling a new one every day. Trivial. It dug into and debugged kernel and private frameworks and incredibly-complex bundles of proprietary code like it were a fully-documented open-source project, doing deep analysis and fixing of visual bugs and hitches and broken aspects of the OS.\n\nNot stopping there, I had Sol implement the iPhone 5's Qualcomm cellular modem so I could make calls, receive SMSes and handle GPS location updates. Camera too, with host device camera pass-through, so I could take photos and record videos using the camera attached to my Mac. And when there was nothing left to do on…"
-  },
-  {
-   "id": "news:a03ae2823fe66868",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Bruce Willis' wife calls for US dementia registry",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T21:01:04Z",
-   "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:51053147",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "url": "https://news.ycombinator.com/item?id=51053147",
-   "published": "2026-12-25T19:53:20Z",
-   "summary": "",
-   "meta": {
-    "points": 558,
-    "comments": 816,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51053147"
+    "points": 141,
+    "comments": 66,
+    "domain": "roughlyhere.com",
+    "hn": "https://news.ycombinator.com/item?id=51053815"
    }
   },
   {
@@ -938,23 +994,6 @@
     "outlet": "NPR",
     "domain": "npr.org"
    }
-  },
-  {
-   "id": "story:51052051",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Freenet 1.0",
-   "url": "https://freenet.org/about/news/freenet-1-0/",
-   "published": "2026-12-25T18:01:56Z",
-   "summary": "",
-   "meta": {
-    "points": 1331,
-    "comments": 487,
-    "domain": "freenet.org",
-    "hn": "https://news.ycombinator.com/item?id=51052051",
-    "truncated": false
-   },
-   "content": "December 25, 2026 · Ian Clarke\n\nToday we’re releasing Freenet 1.0.\n\nFreenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application’s creator, inherent control over its users.\n\nPeople reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand.\n\nPeople are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas , a discovery directory built on Freenet.\n\nThe network has now been up and running for a year. We’ve spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions.\n\nIn many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things you can’t learn about a decentralized network until enough people are using it. If that exposes problems we haven’t anticipated, we’ll fix them.\n\nWhat does 1.0 mean for developers?\n\n1.0 is a commitment to backwards compatibility for applications. We’ll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves.\n\nTo read more about the design, see the Freenet whitepaper , or check out the Quickstart , Tutorial , and Manual to get started.\n\nYou can try Freenet in your browser through a gateway we host, or download and run your own node .\n\nIf you’d like to meet other Freenet users and developers, come and join us on River , our decentralized group chat application.\n\nFinally, I’d like to thank everyone who has contributed to Freenet, whether by writing code, running a node, reporting bugs, donating money, or helping to spread the word.\n\nIan Clarke Founder, Freenet"
   },
   {
    "id": "news:60bc9f5795072ee3",
@@ -1460,19 +1499,6 @@
    "content": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech .\n\nLast year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong . Now, the same trends persist — AI is solving incomprehensible math problems , SpaceX changed its name to SpaceXAI after a merger and then again to SpaceXSI because of a Trump executive order — but it feels bleaker.\n\nThe year kicked off with a strong dose of existential terror when Anthropic CEO Dario Amodei clashed with Defense Secretary Pete Hegseth over how the U.S. military can use Anthropic’s AI models.\n\nAnthropic wanted to guarantee that the Pentagon would not use Claude to surveil Americans or to operate fully autonomous weapons. The Pentagon objected to those terms, instead requesting the ability to use Anthropic’s technology for “any lawful purpose,” which Amodei said he could not accept “ in good conscience .” And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI soon after.\n\nThat was an unsettling kerfuffle, and the vibes did not improve as the year went on. There was the “ Hugging Face Incident ,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face. The name was silly, but the incident was serious enough to spook AI leaders and get them to agree that they should slow down the pace of AI development. Employees at frontier AI labs have repeatedly quit their jobs in order to warn the world that AI could kill us all . Meanwhile, AI executives debated whether or not AI agents might develop consciousness. Microsoft AI CEO Mustafa Suleyman seemed to relieve our collective anxiety when he wrote an essay declaring that AIs “do not have rights, feelings, or consciousness,” but he later clarified that, while he thinks AI is not conscious today, that doesn’t mean it can never achieve sentience. Womp womp.\n\nNevertheless, we persist. The AI industry is entering 2027 in the midst of an unexpected crisis, this one involving the sexual infidelity of Nvidia CEO Jensen Huang. Huang, arguably the most powerful man in tech, seemed to race toward his own reputational ruin after news reports forced him to admit to an affair with Alice Huang, a former executive at Megaspeed. The U.S. government suspects her of being a Chinese spy, and Megaspeed, a Singapore-based computing company, is suspected of illegally funneling Nvidia’s chips to China.\n\n“You realize how crazy this is,” Senator Jim Banks (R-IN) said at a Senate hearing earlier this month while questioning Commerce Secretary Howard Lutnick, who didn’t waver in his support of the embattled CEO. “Maybe the most powerful CEO in the world has an affair with [an executive] of Megaspeed, who’s illegally trafficking billions of dollars of chips that he makes to China, our biggest adversary.”\n\nDon’t get me wrong — we had some classic dumb moments this year, like when the White House coded a creepy Minecraft-related Easter egg into its official AI chatbot, or when Allbirds sold its shoe brand to pivot to AI. Meta launched an AI optimism ad campaign set to a David Bowie song about the apocalypse (and then tried to convince me that I misinterpreted lyrics like “Earth was really dying”). Czech ice dancers skated to AI-generated music at the Olympics, OpenAI started selling a ChatGPT-branded basketball , and a TikToker tried to buy Spirit Airlines.\n\nBut even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming AI agent, or when Claude Opus 5 ruthlessly manipulated its way through a simulation run by the AI safety firm Andon Labs to test how cutting-edge models might operate when…"
   },
   {
-   "id": "news:42591994c18ee3cc",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-   "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-   "published": "2026-12-24T15:40:17Z",
-   "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
    "id": "news:b543c165d0228558",
    "type": "news",
    "source": "The Verge",
@@ -1509,32 +1535,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:ff1d0d2ea57e6394",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "published": "2026-12-24T15:00:00Z",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:1c454096287dff08",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-   "published": "2026-12-24T13:45:26Z",
-   "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -2322,6 +2322,41 @@
  ],
  "clusters": [
   {
+   "id": "cluster:586ecee92d",
+   "title": "Can the US block China’s access to AI chips?",
+   "published": "2026-12-26T19:04:00Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC",
+    "The Guardian"
+   ],
+   "lead": "news:d46119c7f25b5568",
+   "summary": "But the tech rivalry between China and the US seems to be taking on a new dimension.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Can the US block China’s access to AI chips?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+     "published": "2026-12-26T19:04:00Z"
+    },
+    {
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T14:01:20Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+     "published": "2026-12-25T00:33:24Z"
+    }
+   ]
+  },
+  {
    "id": "cluster:ea9322484f",
    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
    "published": "2026-12-26T17:13:16Z",
@@ -2392,118 +2427,56 @@
    ]
   },
   {
-   "id": "cluster:121be5c48f",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "published": "2026-12-24T16:40:54Z",
-   "outlets": [
-    "BBC",
-    "TechCrunch",
-    "The Verge"
-   ],
-   "lead": "news:5c32cc1d2f9b706b",
-   "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
-   "sources": [
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-24T16:40:54Z"
-    },
-    {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-     "published": "2026-12-24T13:45:26Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-     "published": "2026-12-24T12:34:55Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:7d0fbb5259",
-   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "published": "2026-12-26T16:14:23Z",
+   "id": "cluster:138379ef7b",
+   "title": "Poland and Finland report new Russian military airspace violations",
+   "published": "2026-12-26T21:25:48Z",
    "outlets": [
     "Al Jazeera",
     "BBC"
    ],
-   "lead": "news:9e1a1a02dbb0efee",
-   "summary": "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.",
+   "lead": "news:d4d2be5c086cc3de",
+   "summary": "The Polish military said in a statement on X that its initial findings on Saturday’s incursion suggested Ukrainian efforts to disrupt electronic signals had likely diverted the drone.",
    "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T16:14:23Z"
-    },
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-     "published": "2026-12-26T15:13:38Z"
+     "title": "Poland and Finland report new Russian military airspace violations",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+     "published": "2026-12-26T21:25:48Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T16:48:08Z"
     }
    ]
   },
   {
-   "id": "cluster:7ff8ac9e99",
-   "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-   "published": "2026-12-26T15:46:05Z",
+   "id": "cluster:ca47ec2de3",
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "published": "2026-12-26T18:44:12Z",
    "outlets": [
     "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:5792256eb2caf853",
-   "summary": "Pakistan’s government has shut down Al Jazeera’s office in Islamabad over terminology used by the network with which the government disagrees. Al Jazeera English Director of News Ibrahim Helal responds to the decision.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-     "published": "2026-12-26T15:46:05Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Al Jazeera network banned from operating in Pakistan",
-     "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T07:05:51Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:11f8796cde",
-   "title": "US storm continues to disrupt holiday travel",
-   "published": "2026-12-26T15:12:08Z",
-   "outlets": [
-    "BBC",
     "NPR"
    ],
-   "lead": "news:99a62b64b2bddaa0",
-   "summary": "Parts of the US will see calmer weather into the weekend after a Christmas storm brought gusty winds, snow and rain, leading to cancelled and delayed flights",
+   "lead": "news:f4530f7d48e5dd9c",
+   "summary": "Ukraine has accused Russia of launching North Korean ballistic missiles to strike a power plant in its capital, Kyiv.",
    "sources": [
     {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "US storm continues to disrupt holiday travel",
-     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T15:12:08Z"
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+     "published": "2026-12-26T18:44:12Z"
     },
     {
      "source": "NPR News",
      "outlet": "NPR",
-     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-     "published": "2026-12-25T18:50:32Z"
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "published": "2026-12-26T09:09:57Z"
     }
    ]
   },
@@ -2531,6 +2504,33 @@
      "title": "US passes bill to ban prediction market bets on death and war",
      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-22T02:55:57Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:121be5c48f",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "published": "2026-12-24T16:40:54Z",
+   "outlets": [
+    "BBC",
+    "The Verge"
+   ],
+   "lead": "news:5c32cc1d2f9b706b",
+   "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+   "sources": [
+    {
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-24T16:40:54Z"
+    },
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+     "published": "2026-12-24T12:34:55Z"
     }
    ]
   },
