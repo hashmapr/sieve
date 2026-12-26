@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-25T18:43:36Z",
- "count": 167,
+ "generatedAt": "2026-12-26T01:11:53Z",
+ "count": 166,
  "byType": {
-  "news": 109,
+  "news": 108,
   "story": 12,
   "paper": 18,
   "podcast": 12,
@@ -10,19 +10,19 @@
  },
  "bySource": {
   "Al Jazeera": 10,
-  "NPR News": 10,
+  "BBC Tech": 8,
+  "TechCrunch": 10,
   "BBC World": 10,
+  "NPR News": 10,
   "Hacker News": 12,
   "Guardian Tech": 10,
   "The Verge": 10,
   "Wired": 10,
   "Ars Technica": 10,
   "MIT Tech Review": 10,
-  "TechCrunch": 10,
   "arXiv cs.AI": 10,
   "arXiv cs.CL": 2,
   "arXiv cs.CR": 6,
-  "BBC Tech": 9,
   "Guardian World": 10,
   "Huberman Lab": 3,
   "Fireship": 4,
@@ -38,56 +38,340 @@
  "errors": [],
  "items": [
   {
-   "id": "news:be1636ca8d5ba90f",
+   "id": "news:c24f852e7c294141",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-   "published": "2026-12-25T18:23:08Z",
-   "summary": "This is a breaking news story.",
+   "title": "King Charles warns of technology’s potential for harm in Christmas message",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "published": "2026-12-26T00:19:26Z",
+   "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "King Charles warns of technology’s potential for harm in his Christmas message\n\nBritain’s King Charles III used his annual Christmas address to reflect on the rapid advancement of technology, warning of its potential for harm while emphasising the importance of human compassion and selflessness.\n\nPublished On 26 Dec 2026 26 Dec 2026"
+  },
+  {
+   "id": "news:c19c8191276f9658",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T00:15:05Z",
+   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:69b0e69039f49a6c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "published": "2026-12-26T00:00:00Z",
+   "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:3b7820a6775efbba",
+   "id": "news:d391e17cc2ded8f6",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "How is Iran exporting oil despite the US naval blockade?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-   "published": "2026-12-25T18:18:20Z",
-   "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+   "published": "2026-12-25T23:50:58Z",
+   "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:cb749278770d6fd5",
+   "id": "news:975a45bdb2459b36",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "A look back at the European unicorns of 2026",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "published": "2026-12-25T23:45:00Z",
+   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:ca1fb3e0bf46c8f4",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Stampede at Nigeria Christmas charity event kills 19",
-   "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-   "published": "2026-12-25T17:57:12Z",
-   "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+   "title": "AI Disaster Deadlines",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "published": "2026-12-25T23:31:32Z",
+   "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:c31017e66d7b63ce",
+   "id": "news:a8120882957d1798",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published": "2026-12-25T23:25:29Z",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:d641aa3fbebdb68b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T23:21:36Z",
+   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "By Raffi Berg and Jaroslav Lukiv\n\nRussia launched a ballistic missile attack on Ukraine a little over an hour after a two-day Christmas ceasefire between them expired on Friday night, Ukrainian authorities said.\n\n\"Explosions in Kyiv,\" said Mayor Vitaly Klitschko, urging residents to shelter. No casualties were immediately reported.\n\nThe two sides had reported no major strikes during the ceasefire that ended at 21:01 GMT (23:01 Kyiv time) on Friday - although both accused each other of repeated violations.\n\nThe truce was the first of three brokered by the US covering Christmas, New Year and the Orthodox Christmas on 7 January. Kyiv and its allies had called for a \"full and continuous\" truce - but Moscow refused an extension.\n\nRussia launched a full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory.\n\nSirens sounded in Kyiv just after midnight on Saturday. Moments later came the first of a series of explosions . Klitschko later said an infrastructure facility had been hit but did not provide further detail.\n\nThe warnings, sirens and explosions will have come as little surprise. When the BBC spoke to people earlier - who were out in large numbers enjoying some Christmas festivities - there was a general, grim recognition that the night would bring fresh horror.\n\nThe only real question was how much.\n\nShortly before the truce expired, the Finnish defence ministry said a Russian military aircraft was suspected of violating the country's airspace.\n\nThe aircraft was detected above the Gulf of Finland, off the coast of Porvoo, it said on X.\n\nEarlier on Friday, Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December.\n\nFinland said it had summoned the Russian ambassador.\n\nKremlin spokesman Dmitry Peskov told the AFP news agency he would not comment \"until a proper investigation has been conducted\".\n\nRussia and Ukraine, meanwhile, accused each other of violating the truce.\n\nRussia's defence ministry said on Friday morning that Ukraine had broken the ceasefire 3,210 times in the past 24 hours. Ukraine reported more than 1,300 violations by Russia over the past two days.\n\nIn Ukraine's southern Zaporizhzhia region, a woman was killed on Friday when a Russian drone hit a car with civilians evacuating from a village near the front line town of Orikhiv, local officials said.\n\nIn the eastern Donetsk region, one person was killed in a drone attack on the city of Sloviansk, regional head Vadym Filashkin said.\n\nUkraine earlier said at least 16 people had been killed in Russian missile and drone attacks in the lead-up to the ceasefire: nine, including a mother and her two daughters, in the city of Zaporizhzhia and six in Kyiv, where the offices of the International Committee of the Red Cross (ICRC) were set on fire.\n\nIn the central city of Dnipro, a 58-year-old woman was killed.\n\nRussia also reported losses. On Thursday, the governor of the Rostov region said two people had been killed in overnight Ukrainian drone attacks, while his counterpart in the Bryansk region reported one fatality.\n\nIt was unclear whether the reported attacks in the two regions bordering Ukraine occurred before or after the ceasefire came into effect on Wednesday night.\n\nIn his annual Christmas Day blessing, Pope Leo XIV on Friday prayed for civilian victims of conflicts around the world, including Ukraine.\n\n\"The baby Jesus is born in the gloom of the night to illumine the darkness of our world... Yet how resistant the darkness is, how much it still surrounds us,\" the Pope said from Saint Peter's Basilica in Vatican City.\n\nRussia and Ukraine Christmas truce holds but Kremlin resists calls to extend it\n\n'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins\n\nMusk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
+  },
+  {
+   "id": "news:d5b5aa4164e94d94",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Air attack kills two at Yemen fuel port",
-   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "published": "2026-12-25T17:51:58Z",
-   "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "published": "2026-12-25T23:08:46Z",
+   "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
+  },
+  {
+   "id": "news:2e0146ffa6c117ed",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Faith leaders warn AI personhood would harm society",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "published": "2026-12-25T22:23:20Z",
+   "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:55c36fb3eabbf3cd",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "published": "2026-12-25T22:13:39Z",
+   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:8906dbfcf3998658",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "published": "2026-12-25T21:58:09Z",
+   "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:99a62b64b2bddaa0",
+   "type": "news",
+   "source": "BBC World",
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T21:15:05Z",
+   "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:505909ddfd9d77dd",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "UK homeless remain on streets despite PM’s festive pledge",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+   "published": "2026-12-25T20:56:10Z",
+   "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:398bbaf5fc6dae95",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+   "published": "2026-12-25T20:51:52Z",
+   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51053511",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "published": "2026-12-25T20:26:59Z",
+   "summary": "",
+   "meta": {
+    "points": 105,
+    "comments": 49,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=51053511",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nRepository files navigation\n\nWebsite · Install · Features · Screenshots · Compare · Docs · Donate · Discord\n\nHyperbox is an email client for Linux , macOS and Windows . Every account in one calm window. A calendar and booking links beside your mail. Your mail stays on your computer.\n\n17 ms from a click to an open mail\n\nNo browser inside HTML mail drawn on the GPU\n\nOffline read, write and search on a train\n\ncurl -fsSL https://hyperbox.email/install.sh | sh\n\nLinux x86_64 and aarch64 (beta) · macOS on Apple silicon and Intel · the app updates itself · sh -s -- --uninstall removes it · Windows: below\n\nNix · NixOS and Nix on Linux\n\nnix profile install github:daedlock/hyperbox\n\nThe flake builds Hyperbox from source with the Qt of nixpkgs. nix profile upgrade hyperbox updates it. In a NixOS configuration, add the flake as an input and inputs.hyperbox.packages.${pkgs.system}.default to environment.systemPackages .\n\nAppImage · Ubuntu, Debian, Fedora and others\n\nDownload the AppImage from the releases page ( linux-aarch64 on an ARM machine: beta, Ubuntu 24.04 or later).\n\nMake it executable and start it once:\n\nmkdir -p ~ /Applications && mv ~ /Downloads/Hyperbox- * -linux-x86_64.AppImage ~ /Applications/Hyperbox.AppImage chmod +x ~ /Applications/Hyperbox.AppImage && ~ /Applications/Hyperbox.AppImage\n\nHyperbox is now in your launcher.\n\nNo start? Install fuse3 . On a tiling window manager, start a keyring first.\n\nmacOS · Homebrew or DMG\n\nbrew install --cask daedlock/tap/hyperbox\n\nDownload the DMG for your Mac from the releases page : macos-arm64 for Apple silicon (M1 and later), macos-x86_64 for an Intel Mac.\n\nDrag Hyperbox to Applications.\n\nAt the first open, macOS cannot verify Hyperbox (it is signed, not notarized). Click Done , then System Settings › Privacy & Security › Open Anyway . This happens once.\n\nWindows · installer or Scoop\n\nirm https: // hyperbox.email / install.ps1 | iex\n\nIt takes the installer for your PC (x64, or ARM64: beta), checks it against SHA256SUMS and installs Hyperbox for your user. With Scoop :\n\nscoop bucket add hyperbox https: // github.com / daedlock / scoop - bucket scoop install hyperbox / hyperbox\n\nDownload Hyperbox-<version>-windows-x86_64-Setup.exe from the releases page ( windows-arm64 for an ARM PC, such as a Snapdragon laptop: beta, not yet tested on an ARM device).\n\nOpen it. It installs Hyperbox for your user only (no administrator) and adds it to the Start menu and the desktop.\n\nWindows can say \"Windows protected your PC\": Hyperbox does not have a code signing certificate from a known publisher yet. Click More info , then Run anyway . This happens once.\n\nNo install: download Hyperbox-<version>-windows-x86_64-Portable.zip (or windows-arm64 ), unzip it and start Hyperbox.exe .\n\nWindows 10 (version 1903) or later, x64; Windows 11 on ARM64 (beta).\n\nRust 1.89 or later, Qt 6 (Quick, Multimedia), clang and sccache . On Arch Linux:\n\nsudo pacman -S --needed base-devel git clang rustup sqlite \\ qt6-base qt6-declarative qt6-shadertools qt6-svg qt6-multimedia rustup default stable && cargo install sccache --locked git clone https://github.com/daedlock/hyperbox.git && cd hyperbox cargo run --release -- --demo # demo accounts first\n\nMore: launcher install · dev setup\n\nEvery step and every system: install guide .\n\nOne inbox for every account Gmail, Outlook, Fastmail, iCloud, Proton and any IMAP or JMAP server, each with its own color.\n\nLocal-first Every action changes your computer first and the server after. Press Z to undo.\n\nSearch as you type Full-text search over all your mail, on your computer, with each key.\n\nCalendar and booking links Google, Microsoft 365 and CalDAV calendars, and one link where people book your free time.\n\nAI agents, on your terms A built-in MCP server for Claude Code, Codex and Cursor, with access per account and Undo. Connect an agent\n\nPrivate by design No scripts in mail, remote images blocked until you allow them, tokens in the system keyring.\n\nAt home on your…"
+  },
+  {
+   "id": "news:34b2e37cd4f12b31",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "published": "2026-12-25T20:18:38Z",
+   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51053272",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "I Built a Ruby Compiler",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "published": "2026-12-25T20:05:39Z",
+   "summary": "",
+   "meta": {
+    "points": 89,
+    "comments": 54,
+    "domain": "mpov.timmorgan.org",
+    "hn": "https://news.ycombinator.com/item?id=51053272",
+    "truncated": true
+   },
+   "content": "I Built a Ruby Compiler, part 2\n\nDec 25, 2026 · 1364 words · 7 minute read\n\nTL;DR: For 6 years, I, along with many contributors , worked on Natalie , an ahead-of-time Ruby compiler. Progress was slow, but fun, until Claude happened. Then I got my mojo back and set GPT-6 to the task, rewrote it in Rust, and improved compatibility and performance. Now Natalie is nearing something I’d consider using to ship software.\n\nNo AI was used to write these words. They’re my own. :-)\n\nIt’s been more than four years since I last talked about Natalie here: I Built a Ruby Compiler . That’s crazy! It’s the project I just keep coming back to.\n\nIn late 2019, I started Natalie as a “for fun” project. At some point I remember watching Andreas Kling build SerenityOS and was inspired – you don’t need a better reason to create something. I fielded many questions from the HN crowd and people in the Ruby community, at conferences, weird looks, derisive questions. I kept going anyway. justforfunnoreally.dev was born out of that frustration. (Which reminds me, I need to update the site for modern times – its manifesto is no less true today than it was back then, but it could use some updating.)\n\nInspired by Andreas, I recorded some of my coding sessions and uploaded them to my YouTube channel . I had a feeling my grandkids might want to know what programming was like in the 2020s – little did I know that it wouldn’t take a full generation to vastly alter the landscape!\n\nMany people dropped in… CompSci students, language experts, hackers. Natalie has close to 50 contributors! It’s the most collaborative project I’ve ever built. ❤️ I made many friends along the way, and if that were all, it would still be worth it.\n\nFrom 2019 to 2025, Natalie was my main spare-time project. It’s what I hacked on while casually watching TV, or sitting with my morning coffee. I thought this is it . I’m coding for fun, and no one can take this away from me.\n\nBut, as with many other hackers, Claude stole that obsession from me.\n\nJames Randall wrote about this feeling more eloquently than I can, so I’ll be brief. We started using Claude at my day job late in 2025 and it gave me an existential panic attack. My superpower has always been persistence and excellent debugging skills and understanding more of the stack than many care to – but now Claude can do it faster and more thoroughly. I started to feel like a relic of the past.\n\nI took a break from Natalie for most of 2026 and focused on my photography hobby instead.\n\nI have never traveled outside of the United States. I find that the states offer enough variety (for me), and my wife and I still want to visit all 50. The journeys are part of the experience, and we can drive for most, seeing lots of little things along the way.\n\nIt was that way with Natalie for many years – I was happy with progress made, going slow, and seeing all the little things. I learned how to write a garbage collector. I learned how to make a hash map data structure. I learned how to make a Pratt parser. And so much more.\n\nBut at my day job, we started going faster and farther. It’s like flying to every destination. I got to see Europe, metaphorically. And I realized there is fun to be had in larger trips, getting more software written at a time. Shipping more features per day.\n\nI still miss the old days, of course. I remember an old programmer once telling me about how good he used to be at writing assembly language, and that he missed it. I appreciated his story, but I didn’t understand it until recently. This is my assembly story – I can tell my grandkids I used to write code by hand. :-) But like him, I can also appreciate that those days are long gone, and this new way is objectively better if our goal is to ship software that people use.\n\nI took a brief side quest, which you can read about here: I Built a Ruby Interpreter . That was fun and instructive. But it was a separate project because I held up the Natalie codebase as something beautiful…"
+  },
+  {
+   "id": "story:51053147",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "published": "2026-12-25T19:53:20Z",
+   "summary": "",
+   "meta": {
+    "points": 136,
+    "comments": 285,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51053147"
+   }
+  },
+  {
+   "id": "news:52a9c15736a045d9",
+   "type": "news",
+   "source": "BBC World",
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-25T19:26:38Z",
+   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:6b9ea489624d0e94",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+   "published": "2026-12-25T18:50:32Z",
+   "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:51052363",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "published": "2026-12-25T18:32:19Z",
+   "summary": "",
+   "meta": {
+    "points": 117,
+    "comments": 4,
+    "domain": "washingtonpost.com",
+    "hn": "https://news.ycombinator.com/item?id=51052363"
+   }
+  },
+  {
+   "id": "story:51052301",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Challenging projects every programmer should try (2019)",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "published": "2026-12-25T18:26:27Z",
+   "summary": "",
+   "meta": {
+    "points": 124,
+    "comments": 59,
+    "domain": "austinhenley.com",
+    "hn": "https://news.ycombinator.com/item?id=51052301",
+    "truncated": true
+   },
+   "content": "I build tools for people\n\naustin.henley@microsoft.com @austinzhenley github/AZHenley\n\nHome | Publications | Teaching | Blog\n\nChallenging projects every programmer should try\n\nThis post spurred a lot of discussion on Hacker News , Reddit , and again on Hacker News . I collected some of the suggested projects and put them in a list at the end of this post.\n\nCheck out the sequel to this post: More challenging projects every programmer should try .\n\nCheck out the second sequel too: Challenging algorithms and data structures every programmer should try .\n\nI talk to a lot of students and professional developers that often want to start a side project, but aren't sure what to build. Below is a handful of software projects that taught me a lot. In fact, they're great because you could build them multiple times and learn new things each time. So whenever I don't know what to build or I want to learn a new programming language or framework, I start with one of these:\n\n2D game - Space Invaders\n\nCompiler - Tiny BASIC\n\nMini operating system\n\nSpreadsheet ( hard! )\n\nVideo game console emulator ( hard! )\n\nWe use text editors every day, but do you know how they really work? Ignoring all of the fancy features that your favorite editor has, how would you implement a textbox that supports a movable text cursor and selecting, inserting, and deleting text? No, you can't use the builtin textbox component from your favorite GUI framework!\n\nThe biggest challenge is figuring out how to store the text document in memory. My first thought was to use an array, but that has horrible performance if the user inserts text anywhere other than the end of the document. Luckily, there are some nice data structures to learn to solve this.\n\nAnother hurdle was learning how a text cursor behaves in popular editors. For example, if I press the up arrow key with the cursor in the middle of the document, where will the cursor move? Same column? Not if that line is shorter. Keep pressing up. The cursor will snap back to the original column once a line is long enough. It turns out that the cursor has a memory for the column and tries to get back to it. It is these details that I never noticed until I tried to implement it.\n\nAfter implementing the basic editor, I challenge you to implement two more features: undo/redo and word wrapping. Implementing undo/redo in an efficient way was mind blowing to me! I first tried keeping an array of previous states, then tried the Memento pattern, before finally settling on the Command pattern. Word wrapping forces you to separate the visual aspects of a text line from the memory aspects.\n\nData structures for storing the text: array, rope , gap buffer , piece table .\n\nBehavior and implementation of the text cursor.\n\nDesign patterns for undo/redo: memento , command .\n\nAbstractions to separate the visual and memory aspects of the text.\n\nText Editor: Data Structures ( web )\n\nDesign and Implementation of a Win32 Text Editor ( web )\n\nData Structures and Algorithms in Java ( Amazon )\n\n2D game - Space Invaders\n\nEven the most simple games require some unique data structures and design patterns. The idea here is to implement a well-defined game from start to finish without getting bogged down on the other fun stuff (e.g., game design and art). Also, it is best if you use a barebones 2D graphics library (e.g., SDL, SFML, PyGame), not a big game engine that'll hide all of the interesting bits from you.\n\nFirst, you'll have to learn to draw to the screen. I had no idea how this worked. You are actually clearing the screen then drawing each portion of the screen in rapid succession, many times a second, to create the effect that objects are moving.\n\nSecond, you'll learn all about the game loop. A game is effectively looping between drawing, getting user input, and processing the game logic.\n\nThird, you'll learn how to process user input. I never paid attention to the subtleties of initially pressing, holding, and releasing keys or mouse buttons, let…"
+  },
+  {
+   "id": "story:51052051",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "published": "2026-12-25T18:01:56Z",
+   "summary": "",
+   "meta": {
+    "points": 697,
+    "comments": 232,
+    "domain": "freenet.org",
+    "hn": "https://news.ycombinator.com/item?id=51052051",
+    "truncated": false
+   },
+   "content": "December 25, 2026 · Ian Clarke\n\nToday we’re releasing Freenet 1.0.\n\nFreenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application’s creator, inherent control over its users.\n\nPeople reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand.\n\nPeople are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas , a discovery directory built on Freenet.\n\nThe network has now been up and running for a year. We’ve spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions.\n\nIn many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things you can’t learn about a decentralized network until enough people are using it. If that exposes problems we haven’t anticipated, we’ll fix them.\n\nWhat does 1.0 mean for developers?\n\n1.0 is a commitment to backwards compatibility for applications. We’ll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves.\n\nTo read more about the design, see the Freenet whitepaper , or check out the Quickstart , Tutorial , and Manual to get started.\n\nYou can try Freenet in your browser through a gateway we host, or download and run your own node .\n\nIf you’d like to meet other Freenet users and developers, come and join us on River , our decentralized group chat application.\n\nFinally, I’d like to thank everyone who has contributed to Freenet, whether by writing code, running a node, reporting bugs, donating money, or helping to spread the word.\n\nIan Clarke Founder, Freenet"
   },
   {
    "id": "news:60bc9f5795072ee3",
@@ -100,45 +384,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:99a62b64b2bddaa0",
-   "type": "news",
-   "source": "BBC World",
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T17:30:13Z",
-   "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:52a9c15736a045d9",
-   "type": "news",
-   "source": "BBC World",
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T17:00:53Z",
-   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:bf0430179b98dc18",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-   "published": "2026-12-25T16:09:27Z",
-   "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -160,13 +405,13 @@
    "id": "story:51050669",
    "type": "story",
    "source": "Hacker News",
-   "title": "Inference Cooperative is AI under users' control",
+   "title": "Inference Cooperative",
    "url": "https://docs.inference.coop/",
    "published": "2026-12-25T15:49:54Z",
    "summary": "",
    "meta": {
-    "points": 126,
-    "comments": 39,
+    "points": 286,
+    "comments": 110,
     "domain": "docs.inference.coop",
     "hn": "https://news.ycombinator.com/item?id=51050669",
     "truncated": false
@@ -182,23 +427,10 @@
    "published": "2026-12-25T15:34:21Z",
    "summary": "",
    "meta": {
-    "points": 141,
-    "comments": 96,
+    "points": 252,
+    "comments": 167,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51050528"
-   }
-  },
-  {
-   "id": "news:b2a828b9c7566c7b",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Europe’s far right says it is saving Christmas; but from whom?",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-   "published": "2026-12-25T15:11:51Z",
-   "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -215,34 +447,6 @@
    }
   },
   {
-   "id": "news:580f76ca21d6cf1f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Finland says it likely shot down an armed Russian cruise missile",
-   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-   "published": "2026-12-25T15:10:00Z",
-   "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:56be1ab1f4204f5b",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-   "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-   "published": "2026-12-25T15:02:20Z",
-   "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "By Andy Hirschfeld and Reuters\n\nPublished On 25 Dec 2026 25 Dec 2026\n\nChina is pushing back as the United States moves to tighten Beijing’s access to advanced American technology, warning that a new US export control bill could send shockwaves through global supply chains if President Donald Trump signs it into law.\n\nBeijing warned on Friday that the legislation would create “enormous shocks and chaos in international industrial and supply chains”, echoing concerns raised by China’s Ministry of Commerce on Wednesday following the bill’s passage through the US Congress on Monday.\n\nlist 1 of 4 Can India challenge China’s manufacturing dominance?\n\nlist 2 of 4 China accuses US of ‘weaponising’ trade as Trump to sign chip export bill\n\nlist 3 of 4 Did Iran use smuggled Nvidia chips on its drones to target US bases?\n\nlist 4 of 4 Trump set to sign bill seeking AI chip curbs on China: What we know\n\n“The unilateral regulatory measures in the US bill forcibly sever the supply chain, directly leading to global capacity mismatch, increased corporate costs, and disruption of collaborative research,” China’s commerce minister told reporters.\n\nThe remarks come a day after Trump pledged to sign the legislation into law, raising the stakes in the technological tug-of-war between the world’s two largest economies by tightening restrictions on exports of advanced artificial intelligence (AI) chips to China.\n\nBeyond adding more roadblocks to Beijing’s path to acquiring US chips, the legislation seeks to close loopholes that let Chinese companies tap American computing power remotely through overseas data centres.\n\nThe bill would also extend Washington’s regulatory reach by giving it greater authority to restrict sales of semiconductor manufacturing equipment by foreign companies whose governments fail to adopt comparable export restrictions.\n\nThe legislation comes as Congress turns up the heat on both the Trump administration and Silicon Valley over China’s access to advanced US technology. Earlier this month, Commerce Secretary Howard Lutnick was grilled before the Senate Banking Committee over his approach to export controls, following similar congressional scrutiny of Nvidia CEO Jensen Huang.\n\n“Bipartisan support for tougher controls has been building since the Megaspeed smuggling allegations surfaced and hardened after Jensen Huang conceded under oath earlier this month that computers carrying Nvidia chips are being smuggled into China,” Dan Ives, managing partner at Yorkville Ives, said in a note on Tuesday.\n\nMeanwhile, Nvidia’s shares were feeling the pinch, slipping 0.7 percent in after-hours trading and erasing gains made during Thursday’s trading session. US markets are closed on Friday for the Christmas holiday."
-  },
-  {
    "id": "story:51050196",
    "type": "story",
    "source": "Hacker News",
@@ -251,54 +455,28 @@
    "published": "2026-12-25T14:59:10Z",
    "summary": "",
    "meta": {
-    "points": 353,
-    "comments": 222,
+    "points": 512,
+    "comments": 393,
     "domain": "discourse.nixos.org",
     "hn": "https://news.ycombinator.com/item?id=51050196"
    }
   },
   {
-   "id": "news:5091478ee0d29022",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-   "published": "2026-12-25T14:29:32Z",
-   "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:519d26c22706b3e1",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "China launches remote-sensing satellites",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-   "published": "2026-12-25T14:28:11Z",
-   "summary": "China launches remote-sensing satellites",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "story:51049880",
+   "id": "story:51049767",
    "type": "story",
    "source": "Hacker News",
-   "title": "Coinbase Hack – $80M+ Stolen",
-   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-   "published": "2026-12-25T14:24:43Z",
+   "title": "Post-Millennium Problem 1",
+   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "published": "2026-12-25T14:11:51Z",
    "summary": "",
    "meta": {
-    "points": 187,
-    "comments": 39,
-    "domain": "crypto.news",
-    "hn": "https://news.ycombinator.com/item?id=51049880",
+    "points": 100,
+    "comments": 37,
+    "domain": "johncarlosbaez.wordpress.com",
+    "hn": "https://news.ycombinator.com/item?id=51049767",
     "truncated": true
    },
-   "content": "The payment rail for your crypto. One card. Every chain. No limits. Spend with Apple Pay or Google Pay in 180+ countries.\n\nCoinbase has confirmed that individuals exploited a vulnerability in its cryptocurrency trading platform to steal corporate funds, while maintaining that customer assets remain unaffected.\n\nCoinbase confirmed corporate funds were stolen through a vulnerability in its platform.\n\nReports estimated $80 million in withdrawals, but Coinbase did not confirm the figure.\n\nThe withdrawn assets were reportedly converted into 38,000 ETH and 18.7 million DAI.\n\nCoinbase patched the vulnerability and is pursuing those responsible for the theft.\n\nThe exchange said customer funds, accounts and corporate operations remain unaffected.\n\nIn a December 25 statement on X, Coinbase Support addressed reports of suspicious cryptocurrency withdrawals involving nearly $80 million in digital assets. The exchange said it had resolved the underlying vulnerability and was working to recover the stolen funds.\n\n“There was no access to Coinbase systems or accounts. A small amount of Coinbase corporate cash was taken through a bug in the platform,” Coinbase stated.\n\nYou might also like: $80m Coinbase withdrawal raises suspicions of another bank heist\n\nCoinbase addresses reports of $80 million in crypto withdrawals\n\nThe exchange’s response followed reports of unusual cryptocurrency transactions involving several wallet addresses believed to be associated with the same entity.\n\nThe initial report claimed that almost $80 million worth of digital assets had been withdrawn from Coinbase within a few hours. Most of the withdrawals consisted of USDC, alongside a smaller quantity of Coinbase Wrapped Bitcoin (cbBTC).\n\nThe withdrawn cryptocurrencies were subsequently exchanged for nearly 38,000 ETH, valued at $61 million at the time of the transactions, and 18.7 million DAI.\n\nAlthough Coinbase acknowledged that its corporate funds had been stolen, the company did not confirm the reported $80 million figure. Instead, it characterized the amount taken as a small portion of its corporate cash.\n\nThe exchange also did not specify whether the entire volume of cryptocurrency withdrawals identified in the report was connected to the platform vulnerability.\n\nCoinbase patches vulnerability and begins recovery efforts\n\nCoinbase said it had corrected the software bug that allowed individuals to withdraw company funds. However, the exchange did not disclose which platform function contained the vulnerability or how long the flaw had existed before its discovery.\n\n“The bug has been patched, and we are pursuing the individuals responsible and working to recover the funds,” the company said.\n\nCoinbase maintains separate financial records for corporate assets and funds held on behalf of customers. Its quarterly filing with the United States Securities and Exchange Commission showed that the company held $8.6 billion in cash and cash equivalents as of September 30, 2026.\n\nMeanwhile, customer custodial funds stood at $4.46 billion, with an equivalent amount recorded as liabilities representing Coinbase’s obligation to return those funds to customers.\n\nCoinbase also held or managed $376.65 billion worth of digital assets and payment stablecoins on behalf of customers at the end of September. Bitcoin accounted for $252.48 billion of that amount, followed by Ethereum at $53.25 billion.\n\nRegarding the latest incident, Coinbase emphasized that “This incident does not impact Coinbase’s corporate operations, or any customer funds.”\n\nHow Coinbase safeguards customer cryptocurrency holdings\n\nEarlier in November, Coinbase outlined its security arrangements , explaining how it manages cryptocurrency holdings and monitors transfers between its wallets.\n\nAt the time, the exchange disclosed that it kept more than 99% of customer assets in cold storage , where private keys remain offline. The remaining assets are held in internet-connected wallets to accommodate customers’ deposits…"
+   "content": "Post-Millennium Problem 1\n\nI’ll now start listing candidate post-millennium problems , one a day. Each is an updated version of one of the seven existing Millennium Prize Problems in mathematics.\n\nFor each one, I’ll start with a sketchy hand-wavy explanation that I hope even nonmathematicians will find interesting. Then I’ll more formally state the old Millennium Prize Problem and describe some recent progress on it. Then I’ll state the new post-millennium problem. By that point I expect only a few people will follow what I’m talking about… perhaps not even me.\n\nThere’s no way for anyone to be an expert on all seven Millennium Prize Problems, much less the new harder versions. In many cases my understanding will be very superficial. So I may get some things wrong, and I welcome corrections—and suggestions for improved problems.\n\nThe first three post-millennium problems aim to clarify how three of the old problems—the Riemann Hypothesis, the Birch and Swinnerton-Dyer conjecture, and the Hodge conjecture—are tightly interconnected.\n\nLet’s start with the famous Riemann Hypothesis . The new improved version is a double whammy: the ‘Grand Riemann Hypothesis’ and ‘Langlands reciprocity’.\n\nThe original Riemann Hypothesis says something about where the Riemann zeta function equals zero. But in fact there are many other ‘zeta functions’, one for each shape that we can define using polynomial equations with integer coefficients! So for example the circle\n\nhas a zeta function, and so do many more complicated shapes. The Riemann zeta function is the simplest of all, because it’s the zeta function of a point!\n\nFor each of these shapes, people have a version of the Riemann Hypothesis. It’s a conjecture about where the zeta function of that shape equals zero—and also where it equals infinity, if that happens.\n\nProving the original Riemann Hypothesis settles this question when the shape is a point. In some ways it’s a big deal, but in other ways it’s like taking a geometry class and saying “I understand what a point looks like—am I done yet?”\n\nThe original Riemann Hypothesis is exciting because it tells us a lot about prime numbers. Prime numbers are certain integers, and you can think of an integer as a function on a point: imagine an integer sitting at that point. But other shapes have more interesting functions on them… and they also have their own version of primes . Yes, we can talk about primes for a circle! I won’t say what they are. I just want to say that the Riemann Hypothesis for the circle tells us a lot about the primes for a circle. And so on for any other shape.\n\nWe want to prove the Riemann Hypothesis for the zeta functions of all shapes described by polynomial equations. In fact we’d like to settle them all at once by proving one big super-duper Riemann Hypothesis.\n\nIt’s called the ‘Grand Riemann Hypothesis’, and it goes even further than I’ve let on.\n\nYou see, there’s a way to chop up shapes described by polynomial equations into pieces called ‘motives’. These pieces are very abstract: most of them don’t look like any sort of shape you can visualize! They were dreamt up by the great mathematician Alexander Grothendieck—and they will be the focus of the third post-millennium problem.\n\nOne great thing about motives is that we can compute the zeta function of a shape by chopping it into motives and multiplying the zeta functions of these motives. But just to confuse us, people usually call the zeta function of a motive its ‘L-function’.\n\nOur super-duper version of the Riemann Hypothesis tells us, among other things, the lines along which the L-function of a motive can be zero or infinity.\n\nFor example, we can take a shape and chop it into a bunch of motives that consist of the 0-dimensional part of the 1-dimensional part, and so on. The motive for the -dimensional part has an L-function, which is a function of a complex number And part of the super-duper Riemann Hypothesis claims that this function has zeros along the…"
   },
   {
    "id": "news:6b2f25790700802d",
@@ -322,26 +500,13 @@
    "published": "2026-12-25T13:35:44Z",
    "summary": "",
    "meta": {
-    "points": 433,
-    "comments": 144,
+    "points": 573,
+    "comments": 188,
     "domain": "grugbrain.dev",
     "hn": "https://news.ycombinator.com/item?id=51049398",
     "truncated": true
    },
    "content": "The Grug Brained Developer A layman's guide to thinking like the self-aware smol brained\n\nthis collection of thoughts on software development gathered by grug brain developer\n\ngrug brain developer not so smart, but grug brain developer program many long year and learn some things although mostly still confused\n\ngrug brain developer try collect learns into small, easily digestible and funny page, not only for you, the young grug, but also for him because as grug brain developer get older he forget important things, like what had for breakfast or if put pants on\n\nbig brained developers are many, and some not expected to like this, make sour face\n\nTHINK they are big brained developers many, many more, and more even definitely probably maybe not like this, many sour face (such is internet)\n\n(note: grug once think big brained but learn hard way)\n\nis free country sort of and end of day not really matter too much, but grug hope you fun reading and maybe learn from many, many mistake grug make over long program life\n\nThe Eternal Enemy: Complexity\n\napex predator of grug is complexity\n\ncomplexity very , very bad\n\ngiven choice between complexity or one on one against t-rex, grug take t-rex: at least grug see t-rex\n\ncomplexity is spirit demon that enter codebase through well-meaning but ultimately very clubbable non grug-brain developers and project managers who not fear complexity spirit demon or even know about sometime\n\none day code base understandable and grug can get work done, everything good!\n\nnext day impossible: complexity demon spirit has entered code and very dangerous situation!\n\ngrug no able see complexity demon, but grug sense presence in code base\n\ndemon complexity spirit mocking him make change here break unrelated thing there what!?! mock mock mock ha ha so funny grug love programming and not becoming shiney rock speculator like grug senior advise\n\nclub not work on demon spirit complexity and bad idea actually hit developer who let spirit in with club: sometimes grug himself!\n\nsadly, often grug himself\n\nso grug say again and say often: complexity very , very bad\n\nbest weapon against complexity spirit demon is magic word: \"no\"\n\n\"no, grug not build that feature\"\n\n\"no, grug not build that abstraction\"\n\n\"no, grug not put water on body every day or drink less black think juice you stop repeat ask now\"\n\nnote, this good engineering advice but bad career advice: \"yes\" is magic word for more shiney rock and put in charge of large tribe of developer\n\nsad but true: learn \"yes\" then learn blame other grugs when fail, ideal career advice\n\nbut grug must to grug be true, and \"no\" is magic grug word. Hard say at first, especially if you nice grug and don't like disappoint people (many such grugs!) but easier over time even though shiney rock pile not as high as might otherwise be\n\nis ok: how many shiney rock grug really need anyway?\n\nsometimes compromise necessary or no shiney rock, mean no dinosaur meat, not good, wife firmly remind grug about young grugs at home need roof, food, and so forth, no interest in complexity demon spirit rant by grug for fiftieth time\n\nin this situation, grug recommend \"ok\"\n\n\"ok, grug build that feature\"\n\nthen grug spend time think of 80/20 solution to problem and build that instead. 80/20 solution say \"80 want with 20 code\" solution maybe not have all bell-whistle that project manager want, maybe a little ugly, but work and deliver most value, and keep demon complexity spirit at bay for most part to extent\n\nsometimes probably best just not tell project manager and do it 80/20 way. easier forgive than permission, project managers mind like butterfly at times overworked and dealing with many grugs. often forget what even feature supposed to do or move on or quit or get fired grug see many such cases\n\nanyway is in project managers best interest anyway so grug not to feel too bad for this approach usually\n\nnext strategy very harder: break code base up properly (fancy word: \"factor your code properly\") here is…"
-  },
-  {
-   "id": "news:523aaf6037958263",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T13:03:48Z",
-   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
   },
   {
    "id": "news:eed303663640fe0c",
@@ -354,53 +519,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "story:51048999",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "France suspends online fine payments after ANSSI confirms compromise",
-   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-   "published": "2026-12-25T12:52:34Z",
-   "summary": "",
-   "meta": {
-    "points": 109,
-    "comments": 28,
-    "domain": "hol.org",
-    "hn": "https://news.ycombinator.com/item?id=51048999",
-    "truncated": true
-   },
-   "content": "France stopped taking online fine payments on Amendes.gouv.fr on December 24, 2026, as reported by TF1 Info with AFP and franceinfo , as a 6.31 GB archive of fine and payment information was posted on a cybercrime site. The Paris prosecutor's office said to Le Monde that ANSSI, the French national cybersecurity agency, had confirmed a compromise of the system for paying fines.\n\nOn December 24, prosecutors started an initial enquiry into unauthorised access to an automated data processing system and passed this to the cybercrime team. There is no information on any CVE, type of vulnerability or how the system was first accessed.\n\nANTAI provider scope and official statements\n\nThe French Interior Ministry drew a distinction between the payment processor and ANTAI, the agency in charge of automated traffic offenses. It was stated by officials that the data that were leaked were on the systems of a company providing online payment services for ANTAI, not on ANTAI's own systems. This company has not been identified by the ministry.\n\nThe ministry says that there is no evidence of any direct access to ANTAI's internal systems. They also said that no personal information was involved and that they intended to file a formal complaint. Third-party payment and analytics vendors show up repeatedly in large consumer breaches, such as the KFC Japan prepaid card breach and the Coupler.io credential theft .\n\nWhat FrenchBreaches found inside the 6.31 GB archive\n\nAt 14:12 on December 24, a user on a forum using the name Angel_Batista uploaded what they said was a database from Amendes.gouv.fr, the payment site for the Direction generale des finances publiques (DGFiP), according to Le Monde Informatique . The French breach-tracking site FrenchBreaches got hold of and looked through the unzipped 6.31 GB archive.\n\nDistinct fine references\n\nValid JSON records in supporting documents file\n\nRecords with payment and notice details\n\nRecords with partial bank card numbers\n\nRecords with a non-empty payment history\n\nThe dump runs from March 15, 2005 to December 19, 2026, over 21 years' worth of traffic penalties, and finishes five days before the files were released. Alongside the masked card numbers, records include card type, date of expiry, amount of the fine, payment history, transaction reference and payment status.\n\nFrenchBreaches did not find any full bank card numbers in the inspected fields. They also pointed out that the 2,731,067 fine references could not be taken to mean 2,731,067 different people, as a single driver can be given a number of fines over a period of 20 years. There is no figure given for the number of individuals affected.\n\nWhere the ministry and the dump disagree\n\nThe Interior Ministry's claim that no personal data was affected is at odds with an archive of 2.73 million fines, payment details, masked card numbers, card types and expiry dates. Both of these are in the public domain, so investigators will need to clarify what the ministry considers to be personal data in this set.\n\nFrenchBreaches also relayed two other claims on December 24: that this vulnerability was still active and that data had been taken without being noticed for three days. Both of these were said by the group to be unconfirmed, to be checked by the relevant authorities, and neither has been confirmed by ANSSI or prosecutors.\n\nPaying fines now and spotting tailored phishing\n\nAmendes.gouv.fr was still offline for making payments on December 25, with no indication as to when it would be back up. The Interior Ministry said that it was still possible for those with outstanding fines to pay these by cheque in the post, by telephone, at authorised tobacconists or at Francaise des Jeux points of sale.\n\nAs there were no complete card numbers in any of the fields examined, it's not possible to make any direct card-not-present payments using just this dump. A greater risk is social engineering. There have been various fake ANTAI fine messages going around in France…"
-  },
-  {
-   "id": "story:51048950",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
-   "url": "https://news.ycombinator.com/item?id=51048950",
-   "published": "2026-12-25T12:47:03Z",
-   "summary": "",
-   "meta": {
-    "points": 123,
-    "comments": 42,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51048950"
-   }
-  },
-  {
-   "id": "story:51048937",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Opus disagreed with my decisions changed my project and lied about it",
-   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-   "published": "2026-12-25T12:45:18Z",
-   "summary": "",
-   "meta": {
-    "points": 667,
-    "comments": 273,
-    "domain": "twitter.com",
-    "hn": "https://news.ycombinator.com/item?id=51048937"
    }
   },
   {
@@ -480,23 +598,6 @@
     "outlet": "Wired",
     "domain": "wired.com"
    }
-  },
-  {
-   "id": "story:51048325",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "KFC Japan breach exposes up to 17.45M app accounts",
-   "url": "https://japan.kfc.co.jp/news_release/8208",
-   "published": "2026-12-25T11:12:12Z",
-   "summary": "",
-   "meta": {
-    "points": 194,
-    "comments": 114,
-    "domain": "japan.kfc.co.jp",
-    "hn": "https://news.ycombinator.com/item?id=51048325",
-    "truncated": false
-   },
-   "content": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ\n\n平素よりケンタッキーフライドチキンをご利用いただき、誠にありがとうございます。 このたび、当社が利用する外部事業者のクラウド型データ分析サービスにおいて、第三者による不正アクセスが発生し、当社のお客さまの個人情報の一部が外部に流出した可能性があることが判明いたしました。 お客さまならびに関係者の皆さまには、多大なるご心配とご迷惑をおかけする事態になりましたことを、深くお詫び申し上げます。 現時点で判明している内容と当社の対応について、以下のとおりお知らせいたします。\n\n1. 流出した可能性のある情報について 2026年12月18日、当該サービスにおいて、第三者による不正アクセスが発生し、お客さまの個人情報に対する不正なデータ抽出操作が行われたことが12月19日に判明いたしました。 現時点で流出した可能性のある情報は、以下のとおりです。 ① お客さまの個人情報\n\n・ 対象：KFCアプリ会員の情報［最大約1,745万人分］\n\n※上記は調査対象となる会員情報の規模であり、実際の流出人数が確定したものではありません。\n\n・ 対象となる情報：会員番号、氏名（カナ、一部漢字）、電話番号、生年月日、メールアドレス（一部のお客さま）、KFCカード（プリペイドカード）番号および暗証番号（PIN）、外部サービスとの連携情報（Ponta会員ID、V会員番号／一部のお客さま）\n\n※クレジットカード番号は当社で保持しておらず、流出しておりません。\n\n※当社アプリはメール認証方式のため、ログインパスワードは保有しておりません。\n\n② 従業員等の個人情報 従業員等の個人情報についても流出した可能性があり、対象となる情報およびその範囲について、現在調査を進めております。 2. 当社の対応について 当社では、本件の把握後、当該サービスの提供事業者と連携し、不正アクセスの経路を遮断するなど、被害拡大防止に向けた措置を講じるとともに、影響範囲の特定に向けた調査を進めております。 また、KFCカード(プリペイドカード)の不正利用の可能性を踏まえ、一部機能をすでに停止しております。現在、調査および必要な対応を進めるとともに、二次被害の防止に努めております。 なお、本件については、個人情報保護委員会への報告および関係機関への相談を行っております。 3. お客さまへのお願い 当社や関連サービス等を装った不審な電話・SMS・メール等にご注意ください。不審なURLへのアクセスや添付ファイルの開封、個人情報等の入力はお控えください。当社が、電話・SMS・メール等でお客さまの暗証番号（PIN）やパスワード、クレジットカード情報をお尋ねすることはございません。 なお、KFCアプリでの注文、ネット予約およびクリスマス予約の店頭受取り含め、通常どおりご利用いただけます。 KFCカード等にお心当たりのない利用等が確認された場合には、下記お問い合わせ窓口までご連絡くださいますようお願いいたします。 4. 今後の対応について 当社では、引き続き当該サービスの提供事業者等と連携し、個人情報の流出の有無や影響範囲の調査を進めてまいります。 調査結果に応じて、対象となるご本人さまへのご連絡を含め、必要な対応を進めるとともに、新たにお知らせすべき事項が判明した場合には、速やかにご案内いたします。 改めまして、お客さまに多大なるご心配とご迷惑をおかけしておりますことを、心よりお詫び申し上げます。\n\n【本件に関するお問い合わせ先】 お客さま・関係者さまお問い合わせ先： 日本ケンタッキー・フライド・チキン株式会社 お客様サービス係 電話番号：0120-197074 受付時間：日曜日を除く/ 9:30～17:30 ※休業日（毎週土曜日17:30以降翌週月曜日9:30まで、および年末年始（12/30〜1/3））"
   },
   {
    "id": "news:f0b9365ea687f524",
@@ -655,34 +756,6 @@
    }
   },
   {
-   "id": "story:51046440",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "published": "2026-12-25T05:34:38Z",
-   "summary": "",
-   "meta": {
-    "points": 1311,
-    "comments": 389,
-    "domain": "twitter.com",
-    "hn": "https://news.ycombinator.com/item?id=51046440"
-   }
-  },
-  {
-   "id": "news:a112740a550d3f76",
-   "type": "news",
-   "source": "NPR News",
-   "title": "California encourages Colorado River states to follow its lead",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-   "published": "2026-12-25T05:01:00Z",
-   "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:0581f5f534d5e19b",
    "type": "news",
    "source": "Guardian Tech",
@@ -696,21 +769,19 @@
    }
   },
   {
-   "id": "story:51045612",
+   "id": "story:51046184",
    "type": "story",
    "source": "Hacker News",
-   "title": "What's New in Ruby 4.1",
-   "url": "https://nithinbekal.com/posts/ruby-4-1/",
-   "published": "2026-12-25T02:58:54Z",
+   "title": "A proposal for a new KDE design system",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "published": "2026-12-25T04:38:21Z",
    "summary": "",
    "meta": {
-    "points": 258,
-    "comments": 122,
-    "domain": "nithinbekal.com",
-    "hn": "https://news.ycombinator.com/item?id=51045612",
-    "truncated": true
-   },
-   "content": "What's new in Ruby 4.1\n\nAs is the tradition, the next version of Ruby, 4.1.0, will be released today, on Christmas Day. This brings a few more stdlib methods and performance wins.\n\n(This is only a list of things I found most interesting about this release. If you’re looking for a more complete list, take a look at the release announcement .)\n\nZJIT was added to Ruby last year and has made rapid progress. In Ruby 4.0, YJIT was still the recommended JIT compiler, but now things are a bit more hazy. ZJIT is now production ready. It has surpassed YJIT on many benchmarks, and is only slightly behind on others. YJIT has continued to improve and is noticeably faster during warmup. Pick whichever one performs better for your workloads.\n\nIs ZJIT as Fast as YJIT Yet?\n\nLast year, Ractors seemed a long way away from being viable in production. Although I wouldn’t run a production app on ractors yet, they are significantly closer to working for Rails apps than I would have expected. Today, you can scaffold a brand new Rails app and see it rendered via ractors, although don’t expect a more complex app to work.\n\nRactors also handle their own garbage collection now, which will help even more with performance.\n\nBringing Rails into the Ractor-age\n\nBoot time is 3.8x faster!\n\nGems that are used for error display (error_highlight, syntax_suggest, did_you_mean) are now loaded lazily. According to hsbt, who wrote the patch , this dropped boot time for a Ruby script on an Apple M1 Pro from 114ms to 30ms - an improvement of 3.8x!\n\nTrailing commas in method params\n\nThis is something I’ve wanted for a long time. In the following example, the comma after third would have caused an error in previous Rubies, even though it was allowed when passing arguments to method calls. This change will keep diffs cleaner when adding new parameters to methods with lots of params.\n\ndef foo ( first , second , third , ) # ... end\n\nA couple of years ago, I wrote about why we shouldn’t use NotImplementedError when defining abstract methods . We now have a clear path forward for designing abstract methods - raise AbstractMethodError if the method should be implemented by a subclass. ( Issue )\n\nEnumerator::Lazy#tap_each\n\nA new method called tap_each has been introduced to debug lazy enumerators.\n\n( 1 .. ). lazy . tap_each { | n | puts \"n = #{ n } \" } . select ( & :odd? ) . first ( 2 ) # n = 1 # n = 2 # n = 3 #=> [1, 3]\n\nString#tr with a hash\n\nThis method replaces each character in a string with a corresponding replacement. Now you can pass a hash with single character keys with their replacements in the value.\n\n# Before \"hello\" . tr ( \"el\" , \"ip\" ) # After \"hello\" . tr ( \"e\" => \"i\" , \"l\" => \"p\" )\n\nA counterpart to ancestors , this method returns all the modules and classes that include or inherit from the current module or class.\n\nmodule A ; end module B include A end class C include B end class D < C ; end A . descendants #=> [B, C, D] B . descendants #=> [C, D] C . descendants #=> [D]\n\nautoload_relative has been added so that you can autoload a constant from a file relative to the current file. This is a nice counterpart to require_relative .\n\n# Before autoload :Foo , File . expand_path ( \"foo\" , __dir__ ) # After autoload_relative :Foo , \"foo\"\n\nSymbol#to_s is frozen\n\nWhen converting a symbol to a string, the result is frozen by default.\n\n# Before :foo . to_s . frozen? # false # After :foo . to_s . frozen? # true\n\nFetches multiple env values, and fails if one of them is missing.\n\nENV . fetch_values ( \"USER\" ) #=> [\"nithin\"] ENV . fetch_values ( \"USER\" , \"FOO\" ) #=> 💥 in 'fetch_values': key not found: \"FOO\" (KeyError)\n\nMatchData#integer_at\n\nThis new method avoids an intermediate string allocation by directly returning the integer.\n\nregexp = /(?<year>\\d{4})-(?<month>\\d{2})-(?<day>\\d{2})/ match = '2026-12-25' . match ( regexp ) # => #<MatchData \"2026-12-25\" year:\"2026\" month:\"12\" day:\"25\"> match [ 0 ] # => \"2026-12-25\" match . integer_at ( 0 ) # => 2026\n\ndef foo(&nil) will…"
+    "points": 96,
+    "comments": 59,
+    "domain": "thelibre.news",
+    "hn": "https://news.ycombinator.com/item?id=51046184"
+   }
   },
   {
    "id": "news:b4f94f99cd634acb",
@@ -752,47 +823,17 @@
    }
   },
   {
-   "id": "news:df4961c2ed4d018b",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-   "published": "2026-12-24T21:27:24Z",
-   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:2176667938076406",
+   "id": "news:8a2fc0ae9cb34ed6",
    "type": "news",
    "source": "BBC World",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T20:56:02Z",
-   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-24T20:54:43Z",
+   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "story:51041924",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "published": "2026-12-24T19:48:05Z",
-   "summary": "",
-   "meta": {
-    "points": 690,
-    "comments": 263,
-    "domain": "openwall.com",
-    "hn": "https://news.ycombinator.com/item?id=51041924",
-    "truncated": true
-   },
-   "content": "Openwall GNU/*/Linux server OS\n\nLinux Kernel Runtime Guard\n\nJohn the Ripper password cracker\n\nFree & Open Source for any platform\n\nWordlists for password cracking\n\npasswdqc policy enforcement\n\nFree & Open Source for Unix\n\nPro for Windows (Active Directory)\n\nyescrypt KDF & password hashing\n\nyespower Proof-of-Work (PoW)\n\ncrypt_blowfish password hashing\n\ntcb better password shadowing\n\nPluggable Authentication Modules\n\nscanlogd port scan detector\n\npopa3d tiny POP3 daemon\n\nblists web interface to mailing lists\n\nmsulogin single user mode login\n\nphp_mt_seed mt_rand() cracker\n\nSource code repositories (GitHub)\n\nFile archive & mirrors\n\nHow to verify digital signatures\n\nFollow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [thread-next>] [day] [month] [year] [list]\n\nMessage-ID: <CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com> Date: Wed, 23 Dec 2026 23:59:00 -0800 From: Charlie Schaezlein <cschaez@...gle.com> To: oss-security@...ts.openwall.com Cc: Joshua Graham <jpginc@...gle.com>, Anthony Weems <amlw@...gle.com>, Drew Monroe <drewmonroe@...gle.com> Subject: backdoor in upstream anacron since Dec 2025 Hello, During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code. This backdoor was added in https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb to fix https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956 , a bug reported by the author of the commit. The bug fix adds support for checking the hashes of anacron files, but hides a backdoor in the new code. Specifically, in readtab.c, the following error message list was added: static const char * err_msgs[] = { \"No error\", \"%s: number out of range on line %d, skipping\", \"%s: invalid hash information on line %d, skipping. Use -H to generate:\\n\" \"$ anacron -H /usr/sbin/anacron\\n\" \"Hash for anacrontab:\\n\" \"AAAAAAABKCDX8ts7Ik86X-Q2VTTTxku_iT9TKb6r1pjTxl-5OWTQHS91c3Ivc2Jpbi9hbmFjcm9u\", \"%s: Unknown named period on line %d, skipping\", \"Invalid syntax in %s on line %d - skipping this line\", }; The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4KB. If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to base64 decode the error into a sha256 hash. // in this snippet, line == data if ((r = parse_line(line, &assign, hash)) == -1 && err_val > 0) { snprintf(data, sizeof(data), err_msgs[err_val], anacrontab, line_num); xdebug(\"Invalid env %s\", data); } The env_hash_line function then stores a backdoor job in sen_job_rec, which is later copied to first_job_rec in check_hash_env. A change elsewhere in main.c hides this job when printing log messages: @@ -406,7 +566,7 @@ fake_jobs() - while (j < njobs) + while (job_array[j] != &sen_job_rec) @@ -421,7 +581,7 @@ explain_intentions() - while (j < njobs) + while (job_array[j] != &sen_job_rec) In launch_job, the backdoor adds a new setup_mail function that calls a new message_id_header function that performs the actual hash checking. If the tmp file matches the hash embedded in the error message, a \"mailer command\" is created using the contents of this tmp file as the command. Next, run_job is forked and runs execl on this mailer command, running the attacker's payload as root. This only works for a single payload, which matches the SHA256 hash of d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d. We cannot say what this payload is, but it seems likely this is some stager that allows the attacker to run arbitrary code as root. We tested this locally and confirmed the backdoor works by swapping the attacker's hash for our own string that runs \"id > /tmp/backdoor\". You can test this…"
   },
   {
    "id": "news:9c0dc24816d04cc4",
@@ -1072,22 +1113,9 @@
    }
   },
   {
-   "id": "news:79bb49440e162550",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Belgium's king uses Christmas message to call for end to political crisis",
-   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-24T16:58:08Z",
-   "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:5c32cc1d2f9b706b",
    "type": "news",
-   "source": "BBC Tech",
+   "source": "BBC World",
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-24T16:40:54Z",
@@ -1154,7 +1182,7 @@
     "domain": "techcrunch.com",
     "truncated": false
    },
-   "content": "Roblox has agreed to pay $75 million to settle a lawsuit brought by the state of Texas, state Attorney ‌General Ken Paxton said on Wednesday.\n\nUnder the terms of the settlement, Roblox must implement changes to protect children from predators, inappropriate content, and other online harms.\n\nThe lawsuit, filed in November 2025 , accused Roblox of misrepresenting the effectiveness of its safety measures, exposing children to sexually explicit content, and failing to adequately warn parents about the risk of sexual predators contacting their children.\n\nPaxton had alleged at the time that Roblox was prioritizing “pixel pedophiles” and profit over the safety of children, and described the platform as a “breeding ground for predators.”\n\nAs part of the settlement, Roblox must implement stronger age-verification measures, tighter restrictions on adult-child communications, and additional safeguards against grooming, sexual exploitation and exposure to inappropriate content.\n\nThe company must also expand parental controls, implement default screen time limits for children under 13, notify parents of potentially dangerous interactions, and strengthen cooperation with law enforcement to combat child exploitation.\n\nAdditionally, Roblox must undergo independent third-party audits to ensure it complies with the settlement’s terms.\n\nRoblox did not immediately respond to a request for comment.\n\n“Companies that profit from children using their platforms have a responsibility to protect them from predators and harmful content,” said Paxton in a press release . “This landmark settlement will fundamentally change how Roblox protects children. It will restore power to parents and will help law enforcement crack down on online child exploitation.”\n\nThe settlement comes only a few days after the Federal Trade Commission (FTC), along with Pennsylvania and Utah, sued Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections. Roblox told TechCrunch that it disagreed “with these flawed claims.”\n\nThe FTC’s lawsuit joined a growing number of legal actions against Roblox over child safety. The lawsuits were filed following reports that Roblox was exposing young users to dangerous risks, including contact with predators and exposure to explicit content.\n\nApps , Gaming , Government & Policy , online child safety , Roblox , Social\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nConsumer News Reporter\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nTesla delivers its first Cybercab to a private customer\n\nInside Anthropic, AI agents run the show and humans try to catch up\n\nAI agents are asking questions about their consciousness\n\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\n\nThe underrated pleasures of an internet radio\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld\n\nCybersecurity leaders are not alright"
+   "content": "Roblox has agreed to pay $75 million to settle a lawsuit brought by the state of Texas, state Attorney ‌General Ken Paxton said on Wednesday.\n\nUnder the terms of the settlement, Roblox must implement changes to protect children from predators, inappropriate content, and other online harms.\n\nThe lawsuit, filed in November 2025 , accused Roblox of misrepresenting the effectiveness of its safety measures, exposing children to sexually explicit content, and failing to adequately warn parents about the risk of sexual predators contacting their children.\n\nPaxton had alleged at the time that Roblox was prioritizing “pixel pedophiles” and profit over the safety of children, and described the platform as a “breeding ground for predators.”\n\nAs part of the settlement, Roblox must implement stronger age-verification measures, tighter restrictions on adult-child communications, and additional safeguards against grooming, sexual exploitation and exposure to inappropriate content.\n\nThe company must also expand parental controls, implement default screen time limits for children under 13, notify parents of potentially dangerous interactions, and strengthen cooperation with law enforcement to combat child exploitation.\n\nAdditionally, Roblox must undergo independent third-party audits to ensure it complies with the settlement’s terms.\n\nRoblox did not immediately respond to a request for comment.\n\n“Companies that profit from children using their platforms have a responsibility to protect them from predators and harmful content,” said Paxton in a press release . “This landmark settlement will fundamentally change how Roblox protects children. It will restore power to parents and will help law enforcement crack down on online child exploitation.”\n\nThe settlement comes only a few days after the Federal Trade Commission (FTC), along with Pennsylvania and Utah, sued Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections. Roblox told TechCrunch that it disagreed “with these flawed claims.”\n\nThe FTC’s lawsuit joined a growing number of legal actions against Roblox over child safety. The lawsuits were filed following reports that Roblox was exposing young users to dangerous risks, including contact with predators and exposure to explicit content.\n\nApps , Gaming , Government & Policy , online child safety , Roblox , Social\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\nConsumer News Reporter\n\nAisha is a consumer news reporter at TechCrunch. Prior to joining the publication in 2021, she was a telecom reporter at MobileSyrup. Aisha holds an honours bachelor’s degree from University of Toronto and a master’s degree in journalism from Western University.\n\nYou can contact or verify outreach from Aisha by emailing [email protected] or via encrypted message at aisha_malik.01 on Signal.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nTesla delivers its first Cybercab to a private customer\n\nInside Anthropic, AI agents run the show and humans try to catch up\n\nAI agents are asking questions about their consciousness\n\nEarendil releases Pi Roam, an open source agentic operating system\n\nOpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence\n\nThe underrated pleasures of an internet radio\n\na16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
   },
   {
    "id": "news:b543c165d0228558",
@@ -1535,19 +1563,6 @@
    }
   },
   {
-   "id": "news:cd2da7871ea33dac",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-   "published": "2026-12-23T18:51:10Z",
-   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
    "id": "news:4ec36536058abe74",
    "type": "news",
    "source": "Guardian World",
@@ -1571,19 +1586,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:f5c85fb931b06532",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-   "published": "2026-12-23T18:12:10Z",
-   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -1907,19 +1909,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-22T02:55:57Z",
    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:ff0e1fcae7d9fdef",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-21T22:46:57Z",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -2318,7 +2307,7 @@
    "summary": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
    "sources": [
     {
-     "source": "BBC Tech",
+     "source": "BBC World",
      "outlet": "BBC",
      "title": "Sale of Meta smart glasses banned in Netherlands",
      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
@@ -2348,11 +2337,64 @@
    ]
   },
   {
+   "id": "cluster:b42b59b690",
+   "title": "King Charles warns of technology’s potential for harm in Christmas message",
+   "published": "2026-12-26T00:19:26Z",
+   "outlets": [
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "lead": "news:c24f852e7c294141",
+   "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the rapid advancement of technology, warning of its potential for harm while emphasising the importance of human compassion and selflessness.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "King Charles warns of technology’s potential for harm in Christmas message",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+     "published": "2026-12-26T00:19:26Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+     "published": "2026-12-25T15:10:36Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:331340c870",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "published": "2026-12-25T23:21:36Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:d641aa3fbebdb68b",
+   "summary": "Russia launched a ballistic missile attack on Ukraine a little over an hour after a two-day Christmas ceasefire between them expired on Friday night, Ukrainian authorities said.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T23:21:36Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+     "published": "2026-12-25T20:18:38Z"
+    }
+   ]
+  },
+  {
    "id": "cluster:5966c037de",
    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
    "published": "2026-12-25T16:09:00Z",
    "outlets": [
-    "Al Jazeera",
     "BBC",
     "NPR"
    ],
@@ -2367,45 +2409,11 @@
      "published": "2026-12-25T16:09:00Z"
     },
     {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-     "published": "2026-12-25T14:29:32Z"
-    },
-    {
      "source": "NPR News",
      "outlet": "NPR",
      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
      "published": "2026-12-25T12:21:37Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:0bab78fe1a",
-   "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-   "published": "2026-12-25T15:02:20Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:56be1ab1f4204f5b",
-   "summary": "China is pushing back as the United States moves to tighten Beijing’s access to advanced American technology, warning that a new US export control bill could send shockwaves through global supply chains if President Donald Trump signs it into law.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-     "published": "2026-12-25T15:02:20Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "China warns of global economic chaos over US chip law",
-     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T14:01:20Z"
     }
    ]
   },
