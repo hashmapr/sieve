@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:16:46Z",
+ "generatedAt": "2026-12-27T19:46:53Z",
  "count": 168,
  "byType": {
   "news": 110,
@@ -9,14 +9,14 @@
   "video": 16
  },
  "bySource": {
-  "BBC World": 10,
+  "TechCrunch": 10,
   "Al Jazeera": 10,
   "NPR News": 10,
+  "BBC World": 10,
+  "Hacker News": 12,
+  "Guardian World": 10,
   "The Verge": 10,
   "Wired": 10,
-  "Guardian World": 10,
-  "Hacker News": 12,
-  "TechCrunch": 10,
   "Guardian Tech": 10,
   "BBC Tech": 10,
   "Ars Technica": 10,
@@ -38,12 +38,157 @@
  "errors": [],
  "items": [
   {
+   "id": "news:8e170930ce66db74",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "published": "2026-12-27T19:32:22Z",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:d1b3adbdc8a85a98",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+   "published": "2026-12-27T19:27:35Z",
+   "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:bd916d41f1d43a60",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+   "published": "2026-12-27T19:20:39Z",
+   "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:5a3b93d83b4f430a",
+   "type": "news",
+   "source": "NPR News",
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+   "published": "2026-12-27T19:07:38Z",
+   "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org",
+    "truncated": false
+   },
+   "content": "The number of confirmed Ebola cases in Congo tops 14,000, government says On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.\n\nThe number of confirmed Ebola cases in Congo tops 14,000, government says\n\nDecember 27, 2026 2:07 PM ET\n\nThe Associated Press\n\nA doctor collects an participant's to test during clinical trials attempting to stop the rare Bundibugyo virus, amidst a deadly Ebola outbreak, in Rwampara Hospital in Ituri, Congo, Oct. 1, 2026. Dieudonne Dirole/AP hide caption\n\nBENI, Congo — The number of confirmed cases in Congo's Ebola outbreak has exceeded 14,000, government data showed Sunday. The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.\n\nEfforts to contain the virus have been hampered by violence in the country's mineral-rich east, where government forces have been fighting rebel groups, and civilians and health workers have come under attack. Mistrust and resistance within communities also have obstructed efforts.\n\nEbola tops 11,000 cases in Congo's deadliest outbreak\n\nOn Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Eight of the country's 26 provinces have been affected.\n\nThe northeastern province of Ituri remains the epicenter, with more than 8,800 confirmed cases and a 48% fatality rate. Fewer cases have been recorded in North Kivu province, almost reaching 4,400, although it has a fatality rate of 57%, above the national average of 50%.\n\nThe World Health Organization said last week that insecurity — particularly in Ituri and North Kivu — was hindering response efforts. More than 130 attacks on health facilities have been reported since May.\n\nCongolese state news agency ACP reported on Saturday that seven young people were arrested for attempting to torch the Sainte Joséphine Batika medical center in Beni, a city in North Kivu province, and destroying medical equipment.\n\nSalama Masali, one of the nurses, said she greeted some people who had come to the health center, thinking they were patients.\n\n\"As soon as they arrived, they poured gasoline on me, asking, 'Have you ever seen a healthcare worker get burned?' When I looked at my body, I saw that it was covered in gasoline,\" she told The Associated Press on Saturday.\n\n\"One of them then took out a box of matches and tried to set me on fire,\" she said. \"When I saw him take out a match to light it, I immediately ran outside.\"\n\nThe outbreak is the second-deadliest on record. The deadliest killed more than 11,000 people out of the more than 28,000 cases across West Africa between 2014 and 2016.\n\nNPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
+  },
+  {
+   "id": "news:49b13420c3931230",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+   "published": "2026-12-27T19:04:23Z",
+   "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:13c9f7bb0efccb25",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "published": "2026-12-27T18:46:51Z",
+   "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d34ef0e5210c3ae2",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T18:18:37Z",
+   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:549a3151e6889afa",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+   "published": "2026-12-27T18:04:36Z",
+   "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:75e6f727af444510",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+   "published": "2026-12-27T18:01:45Z",
+   "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:142cdee590782b17",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Helicopter crash in Nepal kills all four on board",
+   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+   "published": "2026-12-27T17:59:10Z",
+   "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:96709f96b6a1e58e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+   "published": "2026-12-27T17:54:48Z",
+   "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
    "id": "news:e0673e17422fc860",
    "type": "news",
    "source": "BBC World",
-   "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T12:53:59Z",
+   "published": "2026-12-27T17:51:10Z",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "meta": {
     "outlet": "BBC",
@@ -51,29 +196,261 @@
    }
   },
   {
-   "id": "news:1e8c4ed6a2fd35aa",
+   "id": "news:740459231b1672dc",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+   "published": "2026-12-27T17:18:49Z",
+   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:c2ed9973a1873ac1",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-   "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-   "published": "2026-12-27T12:35:57Z",
-   "summary": "Foreign Minister Amir Khan Muttaqi welcomes mediation in Afghanistan-Pakistan conflict, seeks better US ties.",
+   "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+   "published": "2026-12-27T17:00:00Z",
+   "summary": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:d9f405bed87963eb",
+   "id": "news:27efa4f483e1f51d",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "published": "2026-12-27T17:00:00Z",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "story:51075712",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "published": "2026-12-27T16:51:00Z",
+   "summary": "",
+   "meta": {
+    "points": 216,
+    "comments": 49,
+    "domain": "chunkofcoal.com",
+    "hn": "https://news.ycombinator.com/item?id=51075712",
+    "truncated": true
+   },
+   "content": "JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans\n\nDecember 27, 2026 readers\n\nEditor's note. I've received quite a few requests for benchmarks against simdjson. The motivation behind this series is to share the underlying algorithm for parsing JSON on the GPU and, admittedly, show off pleasant a little.\n\nI've been working locally on getting this parser to outperform simdjson in both raw throughput and energy efficiency. And it's very promising (I swear). To guide the optimizations, I'm using graph.profile() to see how much GPU time each stage of the computation graph takes.\n\nMy plan is to dedicate a post to each stage of the algorithm, followed by a series of posts documenting the optimizations, profiling results, and benchmarks against simdjson.\n\nIn the meantime, I'd love for you to give pleasant a spin and let me know what you think!\n\nGPUs can achieve enormous computational throughput not quite my tempo on problems that can be parallelized , meaning the work can be divided into smaller tasks that run simultaneously. Originally designed for computer graphics, GPUs now accelerate everything from matrix ??? multiplication to neural network training.\n\nBut what about problems like parsing? Consider the following JSON document:\n\n[\"hello , world\" , 28]\n\nThere are 2 commas in this document, but only the second separates values. Imagine assigning a GPU thread to each comma. Both threads see exactly the same byte, and yet each needs to know what came before it to determine whether it’s inside a string.\n\nThe name of the game is figuring out how to express seemingly sequential problems like this in terms of parallel operations. The GOAT himself, Raph Levien raphlinus.github.io , calls these problems Raph Levien: I want a good parallel computer - UCSC Colloquium . Me personally, I’d call them blushingly parallel on account of how excited I get when I discover parallelism where I least expect it.\n\nIn this series, I’ll show how we can parse JSON entirely on the GPU by reducing the problem to a handful of parallel primitives . Along the way, we’ll implement each step using pleasant , a Rust library I’ve been building that brings the ergonomics of Rust iterators to GPU programming.\n\nIn this first post, we’ll outline the algorithm, cover some background on GPU programming, and parallelize a finite state machine to identify strings in JSON.\n\nOur goal is to transform a sequence of bytes into a tape , a flat array of JSON tokens that captures the structure of the original document.\n\nA token is the smallest meaningful unit of JSON. Things like strings, numbers, literals true , false , null , and punctuation { , } , [ , ] , : , , are all tokens.\n\nWe build the tape in 6 steps. Initially, each thread works on 1 byte. Once we’ve identified the tokens, each thread works on 1 token.\n\ndetermine whether the byte falls within a string\n\nidentify the beginning and end of each token by inspecting neighboring bytes\n\ncompute the nesting depth of each token\n\nuse each token’s nesting depth to locate the opening bracket or brace of its enclosing array or object\n\nverify that the token is well formed and its relationship with neighboring tokens and its parent conforms to the JSON grammar defined in RFC 8259\n\nBefore diving into the first step, it’s worth taking a moment to understand how GPUs execute parallel programs and the primitives we’ll be using throughout this series.\n\nBackground: GPU programming is SIMT\n\nGPUs follow a parallelism model called SIMT (single instruction, multiple threads ). You write a shader (code that runs on the GPU) from the perspective of 1 thread, and thousands of threads execute that same shader on different pieces of data.\n\nTo a chunk of coal like me, SIMT is intuitive for problems like converting an image to grayscale woof . Each thread takes a pixel and computes a weighted sum of its red, green, and blue components. We call problems like this embarrassingly parallel because each thread can work…"
+  },
+  {
+   "id": "news:328164314b7aefce",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "published": "2026-12-27T16:48:23Z",
+   "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com",
+    "truncated": false
+   },
+   "content": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola\n\nThousands tried to pass through small entrances at venue in Yaoundé\n\nAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.\n\nWitnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night.\n\n“There ​were even people clinging ‌to the walls,” ‌said Talles Ndongo, a 21-year-old witness.\n\nVideo from Cameroon’s state TV showed belongings including handbags, high-heeled shoes ​and sunglasses strewn across the ground, along with clothes and trainers.\n\n“They were checking tickets one by one to let people in,” said Ndemé Erwan, a 19-year-old witness. “People started to lose patience, so those at the back ⁠started pushing, and those at the front were pushing ​back.”\n\nCameroon’s minister of territorial administration, ‌Paul Atanga Nji, initially said there had been “some casualties” but gave no figures and said an investigation was under way.\n\nIn a statement released on Sunday afternoon, Tiakola’s representatives said their first thoughts were with the victims and their loved ones, adding that they had decided to cancel the rest of the African tour.\n\n“Tiakola and his entire team are deeply shaken,” the statement said. “The safety and wellbeing of our audiences across the world are our priorities. We are in contact with the organisers and others involved in order to understand the exact circumstances behind what happened. No one should lose their life when they attend a concert. Out of respect for the victims and their loved ones, we have decided to cancel the rest of the African tour.”\n\nA statement issued by the prime minister’s office on Sunday confirmed that 21 people had died and 31 had been injured. It added that the toll was ​provisional and that more details would be released soon. ⁠The statement also expressed condolences ​to families ​and well-wishes ​to survivors, ​and ‌appealed for ​calm.\n\nThe statement said: “The ​government … calls on everyone to remain calm, exercise restraint and show sound judgment when confronted with narratives currently circulating on digital platforms.”\n\nDr Mogue Bopda Tidianie Nalbert, a forensic pathologist and bodily injury expert at Yaoundé Central hospital, told the Associated Press on Sunday that the hospital had received 11 bodies so far.\n\nTiakola’s concert last week in Abidjan, Côte d’Ivoire, faced what organisers described as “disruptions”. They apologised to fans on social media but did not specify the cause.\n\nHowever, the country’s culture minister, Françoise Remarck, referred to what had happened as a “stampede” and expressed sympathy for those affected in a statement that did not say how many people had been injured. No deaths were reported.\n\nTiakola, whose birth name is William Mundala, was born in Bondy, France, to Congolese parents. He is known for blending melodic singing, rap, gospel and African influences, a style often associated with the “mélo” subgenre of French rap. He first rose to fame as a member of the music group 4Keus before launching a successful solo career in 2019.\n\nHe had been due to perform at the Ngoa-Ekelle military stadium in Yaoundé as part of an African tour to promote his latest album.\n\nThis is not the first time Cameroon has experienced such a tragedy. In 2022, at least eight people died in a crush at the Olembe Stadium in Yaoundé during the last-16 knockout game between Cameroon and Comoros in the Africa Cup of Nations.\n\nReuters and the Associated Press contributed to this report\n\nExplore more on these topics"
+  },
+  {
+   "id": "news:8feb3889268d3f2a",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-   "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-   "published": "2026-12-27T12:13:07Z",
-   "summary": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "published": "2026-12-27T16:36:01Z",
+   "summary": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:38bd4ba95278036c",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T16:09:39Z",
+   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:4a7cab9a2cbcf6cc",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-27T16:00:00Z",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:ceb6a2011b988bef",
+   "type": "news",
+   "source": "BBC World",
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T15:37:15Z",
+   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51074580",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "published": "2026-12-27T15:05:27Z",
+   "summary": "",
+   "meta": {
+    "points": 124,
+    "comments": 67,
+    "domain": "events.ccc.de",
+    "hn": "https://news.ycombinator.com/item?id=51074580",
+    "truncated": false
+   },
+   "content": "The info pages are the main source for all information around Congress. Official info and announcements can be found here.\n\nAnnouncements about Congress and our other events.\n\nc3nav, the constantly updated digital map of the Congress venue.\n\nvisit talks & events\n\nSchedule of all curated events on stages during Congress.\n\nAggregated schedule of all events and parties: curated and community-made during Congress\n\nSelf-Organized Sessions\n\nFind events and gatherings created by our community. Contribute your own.\n\nYour five minutes of fame!\n\nWatch talks in our media archive.\n\nRegister as a volunteer and help us make Congress happen.\n\nGet in touch with the organising teams and other attendees.\n\nAssemblies, Events, Projects, Wiki and Exchanges.\n\nMake calls using your DECT phone, SIP client or even a SIM card.\n\nDetailed info on accessibility at 40C3 and points of contact.\n\nHow to be excellent and welcoming to all creatures of the universe.\n\nWhen you are in need of medical aid, social support or have experienced discrimination."
+  },
+  {
+   "id": "story:51074546",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "published": "2026-12-27T15:02:38Z",
+   "summary": "",
+   "meta": {
+    "points": 326,
+    "comments": 147,
+    "domain": "joshstrange.com",
+    "hn": "https://news.ycombinator.com/item?id=51074546",
+    "truncated": true
+   },
+   "content": "Technology, to me at least, has always been a sort of equalizer. I’ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny Facebook clone back in high school just to see how it worked and I remember a friend asking me “how do you know how to do this?” and I told them “I don’t, but Facebook is doing it so it’s possible”. While larger companies have more resources, we all used about the same technology to create on. The CPUs their engineers were using and the CPUs I was using weren’t all that different, albeit with a massive difference in scale and size. Perhaps it was naive of me to think this allowed a path to competition, but that’s what I did and largely still do think.\n\nI believe that AI (aka LLMs) is one of the most transformational technologies we have ever invented. Their ability to handle squishy human input, understand it, and complete long complicated tasks is nothing short of magical. Yes, I know models are a box of numbers, I understand they don’t understand anything really, I get all of that. But unless you’ve had your head buried in the ground, you’ve seen the amazing things that can be accomplished with agents. You’ve also seen some of the horrible things.\n\nThe Darios and Sams of the world have decided that they will be the arbiters of what is allowed, what you can use models for. Already we’ve seen models serving their companies’ interests over the user’s. Things like Anthropic blocking agent access to Amazon with zero explanation or even acknowledgment. Things like preventing a model from helping create an LLM or anything related to creating one. Or the infuriating “safeguards” that prevent you from finding or even fixing bugs in your own code.\n\nWith Anthropic’s and OpenAI’s newest announcements the writing is on the wall. They are pulling up the ladder behind them. Under the guise of safety they won’t let you use their models to create competition . I’m not trying to dismiss the safety argument out of hand, but I have very little trust in a handful of private companies or the government being the right people to decide what is acceptable. They want to treat knowledge as dangerous. In reality, knowledge is power and they want to keep it all for themselves. Today that means banning “pre-training”, tomorrow is it any agentic tool? That would be like Intel detecting when someone was doing chip design and shutting down the CPU. You might, if you were particularly stupid, be willing to forgive these labs for that.\n\nBut we don’t have to speculate on where this is headed, we have examples, cybersecurity being top of mind. Both Anthropic and OpenAI have special programs to access the non/less-safeguarded versions of the models us plebs have. And those are no comparison to what they have internally . Now, I’m sure some or all of this is driven by profit, meaning they want to lock certain abilities behind a larger paywall so that only “trusted” partners have access.\n\nI fully expected this rug pull but honestly I thought it was going to be price related. In a way I guess it is, but the model training restriction galls even more. It’s incredibly anti-competitive and a functional government would stop it. Too bad it’s more likely our government will be complicit in regulatory capture instead.\n\nAll this means is that in the future there will be an even larger divide between the haves and the have-nots. This has almost always been the case. Large companies have always had more resources and abilities to do things individuals or smaller groups could not. LLMs felt so leveling, giving superpowers to people using them, but now we will lose some abilities and deal with ever-increasing restrictions on what we are allowed to do with them.\n\nI can’t help wondering if the best models from the frontier are behind us. If future models will be so limited that they lose much of their effectiveness. Does reverse-engineering get trained out of the version available to…"
+  },
+  {
+   "id": "news:acc866fd1788ce6b",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "published": "2026-12-27T15:00:00Z",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:8e38cba3fd595576",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+   "published": "2026-12-27T14:56:47Z",
+   "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:7c3859b2ebca341d",
+   "type": "news",
+   "source": "The Verge",
+   "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+   "published": "2026-12-27T14:00:00Z",
+   "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:51073734",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "published": "2026-12-27T13:45:12Z",
+   "summary": "",
+   "meta": {
+    "points": 224,
+    "comments": 32,
+    "domain": "tinyapps.org",
+    "hn": "https://news.ycombinator.com/item?id=51073734",
+    "truncated": false
+   },
+   "content": "Welcome to tinyapps.org, an aging catalog of tiny, well-made software primarily for Windows. Categories include:\n\nThe site, which now serves mainly as an irregular tech blog and document vault , can be explored via search . If this is your first visit, please read the FAQ ."
+  },
+  {
+   "id": "news:ce042d7334763478",
+   "type": "news",
+   "source": "BBC World",
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T13:34:38Z",
+   "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51073598",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "published": "2026-12-27T13:29:24Z",
+   "summary": "",
+   "meta": {
+    "points": 251,
+    "comments": 173,
+    "domain": "epoch.ai",
+    "hn": "https://news.ycombinator.com/item?id=51073598",
+    "truncated": true
+   },
+   "content": "Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through an EUV machine to have a layer of circuitry printed on it.\n\nWe used our AI Chip Sales data and our estimates of the exposures each chip requires to estimate that making Nvidia’s AI chips took about 0.7 million exposures in 2023 and 13 million in 2026. About 60% of this increase came from the chips’ high-bandwidth memory (HBM), both because newer chips carry more of it and because HBM is increasingly being made with EUV. In comparison, the world’s EUV capacity roughly doubled, according to estimates we made using ASML’s shipment figures as compiled by AI 2040 and the Center for Technology & Statecraft . Growth in Nvidia chips’ EUV use has slowed each year, from more than 4× in 2024 to an estimated 1.7× in 2026, but remains well ahead of the growth in the world’s EUV capacity (1.25× in 2026).\n\nEpoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.\n\nLearn more about this graph\n\nThe chart shows the estimated share of the world’s EUV lithography capacity that was needed to make Nvidia’s flagship AI chips, by the quarter in which their wafers were exposed, from 2023 to mid-2027, split into the chips’ logic dies and their high-bandwidth memory (HBM). Each bar is our mean estimate of the exposures for Nvidia’s chips in that quarter, divided by the midpoint of our low and high estimates of world EUV capacity. The brackets show the 5th to 95th percentile of the share and combine the uncertainty in the exposures with the uncertainty in world capacity. Our assumption is that these exposures take place two quarters before the chips are sold — this means that exposures from the second quarter of 2026 onward are based partially or wholly on forecasts of Nvidia’s chip sales. One exposure is a single wafer passing through an EUV scanner one time. Exposures from defective dies or chips are also included in the totals, and so are exposures that need to be repeated.\n\nWe multiply the estimated exposures per chip by the number of each chip sold, as estimated in our AI Chip Sales database . Specifically, we use median estimates of chips sold each quarter and Nvidia guidance to estimate sales for the rest of Q4 2026. The H100 and H200, which are reported together in the AI Chip Sales database, are split using reported shipment shares.\n\nThe sales forecast for 2027 is based on Nvidia’s guidance of about 75% revenue growth for FY2028. We use an uncertainty range of 70–100% and convert the guidance for FY2028 to CY2027. We assume that Nvidia’s compute revenue in 2027 will be accounted for by the B300 and Rubin, that Rubin makes up 50–82% of units sold, and that Nvidia raises chip prices by 4–17% from February 2027 onward. The sales forecast for CY2027 is spread across its quarters in a straight line, as we found no data to refine this forecast by quarter.\n\nThe per-chip inputs describe each chip’s dies and memory (die areas, memory per chip, and memory suppliers) and how they are made (EUV exposures per wafer for each logic and memory process, defect densities, memory and packaging yields, the share of exposures that are repeated, and the share of dies with defects that are still sold). They come from company statements and presentations, die measurements, analyst estimates, trade press, and our AI Chip Components data. Each input has a low and a high value, and a central value where sources allow. The full list, with sources and quotes, is available here .\n\nWorld EUV capacity…"
+  },
+  {
+   "id": "story:51073273",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
+   "published": "2026-12-27T12:48:39Z",
+   "summary": "",
+   "meta": {
+    "points": 256,
+    "comments": 274,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51073273"
    }
   },
   {
@@ -129,32 +506,6 @@
    }
   },
   {
-   "id": "news:8329cb36bade500e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-   "published": "2026-12-27T11:35:26Z",
-   "summary": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:15a78316b5dd6126",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-   "published": "2026-12-27T11:34:26Z",
-   "summary": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:d9e1b96df4f78162",
    "type": "news",
    "source": "Wired",
@@ -165,19 +516,6 @@
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:a77afa109e20aee9",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
-   "published": "2026-12-27T11:29:28Z",
-   "summary": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -194,73 +532,21 @@
    }
   },
   {
-   "id": "news:fa4dbe2f8765dbe8",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-   "published": "2026-12-27T11:24:35Z",
-   "summary": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:5898bcb03c3fa9c9",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-   "published": "2026-12-27T11:16:44Z",
-   "summary": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:ab06fd60b75249ce",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-   "published": "2026-12-27T11:11:06Z",
-   "summary": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51072633",
    "type": "story",
    "source": "Hacker News",
-   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "title": "New Collision Attacks on SHA-512",
    "url": "https://eprint.iacr.org/2026/3595",
    "published": "2026-12-27T11:10:56Z",
    "summary": "",
    "meta": {
-    "points": 133,
-    "comments": 34,
+    "points": 434,
+    "comments": 145,
     "domain": "eprint.iacr.org",
     "hn": "https://news.ycombinator.com/item?id=51072633",
     "truncated": false
    },
    "content": "New Collision Attacks on SHA-512\n\nSitong Yuan , Tsinghua University\n\nHongbo Yu , Tsinghua University\n\nSHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at $2^{75.2}$, $2^{99.0}$, and about $2^{101}$ compressions. In this paper, we present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, together with an improved theoretical collision attack on 39-step SHA-512. First, for 37 and 38 steps, we construct new message-difference structures that end one step earlier than previous work. We pair them with a SAT-based characteristic search that fixes early $A$-word differences to zero and controls the step-12--17 conditions at 38 steps. Second, we design dedicated message-modification and table-matching algorithms for both step counts: fast early-abort filtering on $CV[0]$ at 37 steps, and cache-grouped window-bitmap matching at 38 steps. These methods reduce the collision search complexity to $2^{52.39}$ compressions ($99.29\\text{ MiB}$) at 37 steps and $2^{53.58}$ compressions ($7.06\\text{ GiB}$) at 38 steps, verified by concrete colliding message pairs. Finally, for 39-step SHA-512, we extend two-word ($W_{16}, W_{17}$) pinning to 64-bit words by pairing a targeted SAT characteristic search with a free $A_3$ choice and a bucketed bit-by-bit search, reducing the collision complexity to $2^{93.01}$ compressions ($40\\text{ MiB}$, zero precomputation), verified by a concrete 39-step semi-free-start collision matching the exact fixed intermediate state of our attack.\n\nAttacks and cryptanalysis\n\nSHA-512 Collision Attack Differential Characteristic Search SAT Message Modification Time-Memory Tradeoff\n\nyuanst23 @ mails tsinghua edu cn yuhongbo @ mail tsinghua edu cn\n\n2026-12-25: approved\n\n2026-12-23: received\n\nhttps://ia.cr/2026/3595\n\n@misc{cryptoeprint:2026/3595, author = {Sitong Yuan and Hongbo Yu}, title = {New Collision Attacks on {SHA}-512}, howpublished = {Cryptology {ePrint} Archive, Paper 2026/3595}, year = {2026}, url = {https://eprint.iacr.org/2026/3595} }"
-  },
-  {
-   "id": "news:7a6168b7b515992c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-   "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-   "published": "2026-12-27T11:09:07Z",
-   "summary": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "news:7d15ce77023a913e",
@@ -302,19 +588,21 @@
    }
   },
   {
-   "id": "news:d5cf792c8e73ca62",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-   "published": "2026-12-27T10:33:45Z",
-   "summary": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+   "id": "story:51072509",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "He was one of the world’s most wanted men, so he bought a west African country",
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "published": "2026-12-27T10:48:46Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
+    "points": 213,
+    "comments": 100,
+    "domain": "pulitzercenter.org",
+    "hn": "https://news.ycombinator.com/item?id=51072509",
+    "truncated": true
    },
-   "content": "Fire engulfs retirement home in Brazil, killing more than a dozen residents\n\nA fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people. President Luiz Inacio Lula da Silva has called for nationwide inspections of elderly care facilities, as authorities investigate the cause of the blaze.\n\nPublished On 27 Dec 2026 27 Dec 2026"
+   "content": "Translate page with Google\n\nStory September 18, 2026\n\nHe Was One of the World’s Most Wanted Men. So He Bought a West African Country\n\nAlexander Clapp Grantee\n\nShare this page on Facebook Share this page on Twitter Email this page Print this page\n\nThe World’s New Cocaine Highway\n\nOver the last decade, West Africa has emerged as a major new cocaine conduit from Latin America into...\n\nAlexander Clapp Grantee\n\nREAD MORE ABOUT THIS PROJECT - The World’s New Cocaine Highway\n\nHow Jos Leijdekkers turned Sierra Leone into a drug-dealer’s paradise\n\nAccording to the rumour, the man was a Turkish investor called Omar Sheriff. He looked young, with the flabby cheeks of a teenager, but was soon asserting his authority around Freetown, the capital of Sierra Leone . From the tiers of slums south of the city his black G-Wagon was seen cruising up and down the Atlantic coast. At weekends he could be spotted ordering bottles of Jack Daniel’s at Sky Bar, rubbing shoulders with the Chinese card-sharks at the Grand Leone Casino across the street, or receiving government ministers in his waterfront suite at the 2 Seasons Resort, where they were sometimes observed by road-workers departing with flowers or envelopes tucked under their arms. He astounded local fishermen in the villages near Freetown with handouts of cash—sometimes $300 or more—and bags of rice distributed from a fleet of Land Cruisers.\n\nFour months after his arrival, an unfortunate incident tarnished his good name. In the early hours of New Year’s Day 2023, one of his bodyguards discharged seven bullets into the kneecap of a young playboy named Hussein Fawaz at a Freetown nightclub called Scarlet. The Lebanese commercial elite of Sierra Leone—exporters of diamonds, importers of Toyotas, financiers of Hizbullah —were forced to confront the strange new threat to what they thought was their patch. “We tried to punish the man but couldn’t,” Hajj Fawaz, the victim’s uncle and one of Sierra Leone’s biggest construction tycoons, told me. “By the time we reached his house he had been moved away.”\n\nAs a nonprofit journalism organization, we depend on your support to fund more than 170 reporting projects every year on critical global and local issues. Donate any amount today to become a Pulitzer Center Champion and receive exclusive benefits!\n\nExactly two years after the shooting, the Turkish investor re-emerged in the jungle interior of Sierra Leone. On New Year’s Day 2025, he was momentarily captured on video at an intimate mass held at St Joseph’s Catholic church in the village of Tihun, seated two pews behind Julius Maada Bio , Sierra Leone’s president, and listening intently to the sermon. A source sent the recording to Dutch reporters, who made a startling identification. The man was Jos Leijdekkers, known as Chubby Jos, one of Europe’s most wanted criminals. “It was like, ‘Wow!’” Yelle Tieleman, an investigative journalist who helped break the story for the Dutch daily Algemeen Dagblad , told me. “This can’t be true. Jos Leijdekkers has been there this whole time? Hiding in plain sight?”\n\nLeijdekkers’s career is a marvel. Less than a decade ago he was a hitman stalking the streets of Antwerp\n\nIn the shadowy world of international narco-trafficking, Jos Leijdekkers is a gangster of flair. Over the past five years, bricks of cocaine stamped with his underworld moniker—“Holly”, short for Hollywood—have been found everywhere from the Ecuadorian banana port of Guayaquil to the North Sea. In his native Netherlands, his exploits have spawned biographies, podcasts, comedy skits, battalions of YouTube sleuths and, this February, a portrait of his unsmiling face and a seven-foot knife blade, spraypainted on a railway carriage in the somnolent city of Eindhoven. For criminologists, Leijdekkers’s career is a marvel. Less than a decade ago he was a hitman stalking the streets of Antwerp. He has since created a trafficking network spanning Latin America, Europe and the Middle East that brings in more…"
   },
   {
    "id": "news:0542afac22c42d4f",
@@ -351,8 +639,8 @@
    "published": "2026-12-27T10:13:54Z",
    "summary": "",
    "meta": {
-    "points": 117,
-    "comments": 57,
+    "points": 361,
+    "comments": 149,
     "domain": "asahilinux.org",
     "hn": "https://news.ycombinator.com/item?id=51072336",
     "truncated": true
@@ -425,23 +713,6 @@
    }
   },
   {
-   "id": "story:51072023",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "published": "2026-12-27T09:16:39Z",
-   "summary": "",
-   "meta": {
-    "points": 188,
-    "comments": 119,
-    "domain": "nippon.com",
-    "hn": "https://news.ycombinator.com/item?id=51072023",
-    "truncated": true
-   },
-   "content": "CULTURE This Year in Japanese\n\nOutsmarted by AI? “Gyurareru” Selected as One of Japan’s Words of 2026\n\nAuthor: Nippon.com Staff + Published: Dec 17, 2026\n\nAmid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.\n\nEditors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside by the “singularity” of advancing AI.\n\nThe verb gyurareru combines the gyu sound from the second syllable of “singularity,” the theoretical point where AI surpasses all human intelligence, with the Japanese passive verb suffix - rareru , which implies being on the receiving end of an (often unwanted) action. The term recently gained traction as internet slang.\n\nAI’s rapid improvement has increased its presence in people’s daily lives. Search for something online, and it anticipates users’ needs, offering up more information than they asked for. Tasked with crunching data or putting together a presentation, go the promises, it can get the job done faster and more efficiently than a human ever could.\n\nThe dictionary editors offered the following example sentences:\n\n( Sonnan ja, AI ni mata gyurareru zo. )\n\nKeep working like that, and AI is going to show you up again.\n\nいくらプログラミングを学んで手に職を付けたとしても詰まるところギュられるだけだ\n\n( Ikura puroguramingu o manande te ni shoku o tsuketa to shite mo, tsumaru tokoro gyurareru dake da .)\n\nNo matter how much programming you learn to build a marketable skill, AI’s still going to make you obsolete.\n\nThis is not some far-off future, but a fast-approaching reality. Because AI can effortlessly absorb massive amounts of usage examples, it poses a threat even to dictionary editors. The selection committee reportedly even discussed the pressing question of whether lexicographers could be next to be replaced.\n\nRepresentatives from Sanseidō announce the dictionary publisher’s words of the year on December 1, 2026. (© Nippon.com )\n\nSelection committee member Ono Masahiro, a veteran dictionary editor, recalled a moment from his twenties when he was asked to write an entry for rōsai (literally “old wife”), a traditional term by which a male speaker refers to his aging spouse. Instead of a dry, straightforward gloss, Ono defined it as “a wife who has grown old alongside [the speaker].” Calling someone else’s spouse “old” would be an insult, yet the word is not merely about age. To Ono, it carries the unspoken affection of having spent a lifetime together.\n\n“Could today’s AI really weigh all those nuances and capture them in a short phrase?” Ono asked with a confident smile.\n\nAnother judge added, “As long as definitions still reflect the individual voices of their writers, we’ll be fine. And if AI ever starts writing like that, I’ll just push myself to write something even more original.”\n\nBy crowning gyurareru as the word of the year, these dictionary editors sent a clear message of pride and resolve: they have no intention of being overtaken by AI.\n\nMeanwhile, rival dictionary publisher Shōgakukan chose the suffix – zukare , or “fatigue,” as its word of 2026. It can be combined with all kinds of wearying aspects of life today, including social media, scrolling, and, inevitably, AI.\n\nSanseidō’s Top 10 New Words of the Year for 2026\n\nギュられる — Gyurareru [Winner]. Derived from shingyuraritī (“singularity”) combined with the passive verb ending - rareru , this internet slang verb means to be outdone, replaced, or rendered obsolete by advancing artificial intelligence.\n\nドパる — Doparu . This verb, based on “dopamine,” describes getting thrilled by and totally absorbed in something, such as a great new song.\n\nフレネミー — Furenemī . This is based on the English word “frenemy,” which blends “friend” and “enemy” to describe someone who fits in both categories, such as a supposed friend who is sometimes hostile or talks…"
-  },
-  {
    "id": "news:84320a422a521193",
    "type": "news",
    "source": "BBC World",
@@ -481,19 +752,6 @@
    }
   },
   {
-   "id": "news:ceb6a2011b988bef",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T07:26:19Z",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:51071146",
    "type": "story",
    "source": "Hacker News",
@@ -502,30 +760,13 @@
    "published": "2026-12-27T06:48:48Z",
    "summary": "",
    "meta": {
-    "points": 173,
-    "comments": 37,
+    "points": 238,
+    "comments": 46,
     "domain": "jbkempf.com",
     "hn": "https://news.ycombinator.com/item?id=51071146",
     "truncated": true
    },
    "content": "26 Dec 26 VideoLAN 6 min read\n\ndav1d 1.6.0 Concorde\n\nFaster than Sonic, Concorde\n\nWe just released dav1d 1.6.0 , the first release of the Concorde series.\n\nFor those who don’t know, dav1d is the AV1 decoder of the VideoLAN community: small, fast, portable and correct. It is used in VLC , FFmpeg , the browsers, and in a lot of phones.\n\nYes, the series is named after the plane. After Road Runner and Sonic , we could not find a faster animal. :D\n\nLess than a month ago, 1.5.5 was mostly about assembly. This one is mostly about C, and notably about threading : 137 commits , from 8 contributors, and more than 100 of those are from Henrik Gramner .\n\nToo many threads, not enough work\n\nA bit of history first. At the beginning, dav1d had 3 different ways of using threads: on the frames, on the tiles and on the filters, and you had to tune them yourself. In 1.0, we merged all that in one single pool: every frame is cut in a lot of small tasks, and the threads take the next one that is ready. You give the number of threads, and that’s all.\n\nThis works very well, except for one thing.\n\nIn 1.5.5, every time a thread took a task, it woke up another thread. That one took the lock, looked at the queue, found nothing to do most of the time, and went back to sleep.\n\nWith 4 threads, nobody cares. With 64, the threads spend a lot of their time fighting for the same lock.\n\nIn 1.6.0, Henrik reworked the scheduler to be mostly lock-free . We only wake up a thread when there is some work for it, the pending tasks are in a lock-free stack, the mutex per frame is gone, and the memory ordering is explicit everywhere.\n\nWith 64 threads, this gives 20 times fewer context switches.\n\nAnd is it faster? This is the decoding speed on a 1080p clip, before and after the new scheduler:\n\nDecoding speed by number of threads, before and after the new scheduler.\n\nBefore, the speed almost stopped growing after 12 threads, and went down after 32. Now, it keeps growing, and it never goes down.\n\nWith 32 threads, this is about 12% faster . With 64, about 40% faster . And if you only have 4 or 8 threads, you still get 2 to 3%, for free.\n\nVictorien Le Couviour--Tuffet, who wrote the thread pool of 1.0 with Ronald, also simplified the way the frames are tracked, and fixed the order in which they are scheduled.\n\nWe also moved some work around.\n\nWith frame threading, a frame is decoded in two passes. The first one is the entropy decoding : reading the bits, to know what is in every block. The second one is the reconstruction : creating the pixels.\n\nThe second pass can run on many frames at the same time. But the first one needs the result of the previous frame, so it is almost serial, and this is the bottleneck. And this is where we were creating the masks of the loop filter, for no good reason. In 1.6.0, they are created in the second pass:\n\nThe loop filter masks move from the first pass to the second one.\n\nThe next frame can start earlier. This is a small change in the code, but the more cores you have, the more it matters.\n\nWe also fixed a few rare bugs in the scheduling, that could stall or deadlock the decoder. Those were not fun to find.\n\nWith frame threading, we need to keep the information of every block between the two passes. Until now, we kept one full structure for every 4x4 block, even when one block was covering a large part of the picture. Not very smart.\n\nNow, the blocks are packed one after the other, in 8, 16 or 24 bytes, and this buffer is 4 times smaller . The palettes, the loop filter levels and the CDFs also got their diet.\n\nMost of the memory is still the pictures themselves, so don’t expect miracles. But Henrik measured between 6% and 17% less memory in 1080p:\n\nPeak memory saved with frame threading, by resolution.\n\nAnd less memory means fewer cache misses, so this is also 2 to 3% faster, on a Ryzen 7950X.\n\nOf course, some assembly\n\nOn x86 , Ronald S. Bultje removed the gathers from the AVX2 film grain. They are slow on many CPUs, so slow that our AVX2…"
-  },
-  {
-   "id": "story:51070392",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-   "published": "2026-12-27T04:36:46Z",
-   "summary": "",
-   "meta": {
-    "points": 88,
-    "comments": 8,
-    "domain": "tianxingwu.github.io",
-    "hn": "https://news.ycombinator.com/item?id=51070392",
-    "truncated": true
-   },
-   "content": "States Before Pixels\n\nLarge-scale Text-to-Video Generation in Representation Space\n\nTianxing Wu 1,2, Yuanzheng Ci 2 Kaixin Ding 2,3 Xin Tao 2, Pengfei Wan 2 Ziwei Liu 1,\n\n1 Nanyang Technological University 2 KlingAI Research 3 The University of Hong Kong\n\nGiven a text prompt, WorldFlow generates world states in native V-JEPA 2.1 representation space that capture scene structure and motion. A second model then renders the appearance of this state in VAE latent space .\n\nVideo representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges.\n\nIn this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction.\n\nTo enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with v-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.\n\nOpen-domain video generation\n\nExplore generated videos. Switch to PCA to see a projection of each video’s underlying representations.\n\n768 × 448 · 24 fps · 5 seconds\n\nTrained on over 4 million videos, WorldFlow achieves the highest semantic score among the seven models we evaluated.\n\nVFM features focus on object-level semantics, while VAE latents focus on color and texture.\n\nCosine similarity Low High\n\nCompare the query with\n\nIn V-JEPA space, a patch of the white cat’s fur matches the black cat more closely than the white blanket. In VAE space, the blanket is the closer match. Compressing V-JEPA features for reconstruction makes the similarity map look more like the VAE’s.\n\nWorldFlow architecture\n\nTo preserve V-JEPA’s semantic structure, the state generator models its final-layer tokens without extra pooling or compression. A second flow model adds color and texture to the generated scene.\n\nTraining in native representation space\n\nA five-second clip yields over 5,000 V-JEPA tokens with 1,664 channels each. We study how flow geometry and the prediction target affect training in this high-dimensional space.\n\nAfter layer normalization, V-JEPA tokens lie on a hypersphere. Euclidean flow matching connects noise and data with a straight line that cuts through the sphere. Riemannian flow matching follows its surface.\n\nPredicting the clean token ( x ) improves Euclidean flow matching. Riemannian flow matching with velocity prediction ( v ) achieves the lowest FVD at every checkpoint.\n\nSame prompt, 50k training steps\n\nBoth models use velocity prediction.\n\nToy experiment A 2D spiral in 16 to 1,024 dimensions\n\nWe embed the same spiral on a hypersphere in D dimensions…"
   },
   {
    "id": "news:9dbf3fa7f6987f09",
@@ -541,45 +782,13 @@
    }
   },
   {
-   "id": "story:51070142",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Dither is a programming language for creative coding",
-   "url": "https://dither-lang.netlify.app/",
-   "published": "2026-12-27T03:57:34Z",
-   "summary": "",
-   "meta": {
-    "points": 119,
-    "comments": 26,
-    "domain": "dither-lang.netlify.app",
-    "hn": "https://news.ycombinator.com/item?id=51070142"
-   }
-  },
-  {
-   "id": "story:51070087",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-   "published": "2026-12-27T03:47:52Z",
-   "summary": "",
-   "meta": {
-    "points": 124,
-    "comments": 179,
-    "domain": "bsos.umd.edu",
-    "hn": "https://news.ycombinator.com/item?id=51070087",
-    "truncated": true
-   },
-   "content": "Largest Ever Meta-Review Identifies What Works and What Doesn’t, to Reduce Crime and Violence\n\nEleven strategies, ranging from early intervention to policing, have strong evidence of effectiveness. Punishment alone tends to fail.\n\nAn extensive analysis of 169 systematic reviews, synthesizing thousands of studies, has identified that 11 strategies have strong evidence of reducing crime, violence, or both. This groundbreaking meta-review, “ Reducing Community Violence: A Meta-Review of What Works ,” was published in Campbell Systematic Reviews. It was conducted by David Wilson, Catherine Kimbrell, and William Johnson at George Mason University’s Center for Evidence-Based Crime Policy (CEBCP) and Thomas Abt from the University of Maryland’s Center for the Study and Practice of Violence Reduction (VRC).\n\nThe study updates a 2016 meta-review, led by Thomas Abt and Christopher Winship, that covered 43 systematic reviews. The new study covers nearly four times as many reviews, published between 1990 and 2023. The authors sorted the evidence into 58 categories of interventions and rated each one using a new grading system called GEAR (Grading Evidence Across Reviews). GEAR scores two things: how strong the evidence is and the pattern of effects on reducing crime.\n\nEleven intervention categories earned the top rating, referred to as “high-positive,” meaning strong evidence and positive results for reducing crime, violence, or both. The list includes both law enforcement and non-law-enforcement strategies:\n\n• Cognitive behavioral interventions • Disorder policing and pedestrian stops • Diversion programs • Drug and alcohol treatment • Early prevention programs • Family therapy • Hot spots policing • Mental health treatment • Multisystemic therapy • Problem-oriented policing • Restorative justice programs\n\nIt should be noted that one of these interventions, pedestrian stops, warrants caution. Authors of the underlying review found harms to those stopped, including more negative attitudes toward police, and concluded those harms make the strategy hard to recommend over less damaging approaches. Other categories, including focused deterrence, drug courts, and reentry programs, were rated “moderate-positive.” The authors call these promising candidates for investment that should be paired with careful evaluation.\n\nNo category had strong evidence of harm, but four had moderate evidence of no effect or harm. These include custodial sanctions, correctional boot camps, community policing, and shall-issue concealed-carry laws and stand-your-ground laws. Custodial sanctions, compared with community sanctions, were associated with more reoffending. Correctional boot camps did no better than prison. Community policing did not measurably reduce crime, though it improved public satisfaction with police. Finally, shall-issue concealed-carry laws and stand-your-ground laws were found to increase firearm homicides.\n\nWhat makes for an effective intervention\n\nAcross all categories evaluated, the authors identified six “themes of effectiveness.” Strategies aimed at the people and places at highest risk tend to work better. Proactive problem-solving tends to work. Punishment without treatment or support tends not to. Diversion from formal systems, when appropriate, tends to reduce reoffending. Implementation matters: effective programs depend on training, supervision, and fidelity to the model. Finally, there are no silver bullets – a balanced, a multi-factored approach appears best.\n\n“As noted in the review, the key challenge here is not discovery but disciplined application,” said Thomas Abt, founding director of the VRC and a co-author of the study. “To stop violence and save lives, policymakers should take a straightforward approach, prioritizing what works, avoiding what doesn’t, and building the infrastructure necessary to apply what we know effectively and equitably.”\n\nLead author, David B. Wilson of George Mason University, notes “This meta-review…"
-  },
-  {
    "id": "news:b04daa3f6b5e8ebb",
    "type": "news",
    "source": "NPR News",
    "title": "Nor'easter could disrupt travel as millions head home after Christmas",
    "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
    "published": "2026-12-26T23:30:51Z",
-   "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+   "summary": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -625,53 +834,6 @@
    }
   },
   {
-   "id": "story:51066416",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "UK Pirate Radio – Archive of British pirate radio stations",
-   "url": "https://ukpirateradio.co.uk/",
-   "published": "2026-12-26T20:44:20Z",
-   "summary": "",
-   "meta": {
-    "points": 206,
-    "comments": 64,
-    "domain": "ukpirateradio.co.uk",
-    "hn": "https://news.ycombinator.com/item?id=51066416",
-    "truncated": true
-   },
-   "content": "Independent archive 1,409 stations\n\nFrom the ships to the tower blocks. Find the station you grew up with or hear what was on the other side of the dial.\n\nSearch the tapes Radio cuttings By region\n\nJoin free to save tapes across devices and reply on the forum.\n\n14 August 1967. Big L signs off. Caroline stays on. Hear both →\n\nThe game / London, 1985\n\nA record shop’s got one copy of a rare soul cut. Send a cab for it or put the shop on air?\n\nThe quiz / Ten rounds\n\nThe ship was the Galaxy. The chart was the Fab 40. Which station was it?\n\n01 / Offshore Where did you turn after Big L? Three recordings from 14 August 1967\n\n02 / Merseyside Spot a gig in Rick Dane’s show Radio Jackie North · labelled 30 July 1978\n\n03 / Nottingham Who’s on your Rave FM tape? Compare Sy, Trade and Law on 101.7\n\n04 / London Babyface Ragga, Brockie and MC Five O Kool FM · labelled 6 November 1993\n\nThree tapes at a time. Start with a date, a city or a sound.\n\n01 Offshore radio on 14 August 1967 14 August 1967\n\n02 Rave FM Nottingham · Sy, Trade and Law Nottingham · 101.7 FM\n\n03 Samantha Dubois on Radio Caroline Mi Amigo · September 1978\n\n04 Bristol on three tapes Bristol · 1989–95\n\n05 Soul and reggae across the dial London · Leeds · Birmingham\n\n06 From rave to jungle on London FM London · 1990–97\n\n07 From garage crews to grime London · 2001–08\n\n08 Andy Clockwork’s tape box London · 1991–2003\n\nBrowse the tape archive\n\nA new one at midnight, UK time. Talk about it on the forum .\n\nRemember the first voice you heard on a pirate station? Send a memory .\n\n88 90 92 94 96 98 100 102 104 106 108 Centreforce 88.3 Sunrise FM 88.75 London Underground FM 89.4 Station FM 89.8 Point Blank FM 90.2 Lightning FM 90.8 Genesis Radio 91.6 City Side Radio 91.9 Deja Vu FM 92.3 Solar Radio 93 DBC 93.9 Horizon Radio 94.5 Origin FM 95.1 Function FM 95.4 Upfront FM 96.1 Heat FM 96.6 JBC 97 Chillin' FM 97.6 Fantasy FM 98.1 Select UK 99.3 Image Radio 99.7 Rinse FM 100.3 Friends FM 100.7 Eruption FM 101.3 Freek FM 101.8 Galaxy Radio 102.5 Delight FM 103 Flex FM 103.6 London Greek Radio 104 Pozitif Radio 104.7 Itch FM 105.1 Classic FM 105.5 Dance FM 106 Force FM 106.4 Girls FM 106.8 Dream FM 107.5 Pulse London 108\n\nSpin the dial: 37 London pirates where they used to sit on FM. Scroll sideways. 88–108 MHz\n\n1960s The ships Caroline, Radio London and the forts · 39 stations 1970s Soul on the roof Invicta and the first land pirates · 68 stations 1980s Soul, reggae, house JFM, Horizon, LWR, Kiss, then acid house · 359 stations 1990s Rave to jungle to garage Centreforce, Kool, Rush, Freek, Ice · 565 stations 2000s Garage to grime Rinse, Deja Vu, Freeze and the MC sets · 213 stations 2010s Licences and laptops Rinse gets a licence, more stations go online · 39 stations\n\nOr by sound: soul and reggae · acid house and rave · jungle · UK garage · grime\n\nLiverpool & Merseyside\n\nBirmingham & the West Midlands\n\nBristol & the South West\n\nEssex, Kent & East Anglia\n\nOffshore: ships and forts\n\nNew to all this? What was pirate radio? Start here , or look up a word in the glossary .\n\nFrom 1964's Radio Caroline to stations still dropping in and out on FM today. Some survive on hundreds of tapes. For others we have little more than a name and a note in a listener’s log.\n\nSouth & Home Counties 121\n\nBristol & South West 65\n\nSouth East & East Anglia 35\n\nInside the y2kpirates forum\n\nFor a few years in the early 2000s y2kpirates.co.uk was where the scene talked: rigs, raids, who was on where, who got ripped off the roof. The site went offline, but the Wayback Machine kept hundreds of pages. Look up a board and a month, then follow the links to the surviving conversations.\n\nPeople taped everything off the radio. Thousands of those sets are now online. We point you to them by station and year.\n\nHow a pirate actually got on air: the transmitter, the link, the aerial on the lift housing, and the cat-and-mouse with the DTI and Ofcom.\n\nWere you a DJ, an MC, a rig man, a raver taping it on a Saturday night? Send us your…"
-  },
-  {
-   "id": "story:51065904",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "published": "2026-12-26T20:01:22Z",
-   "summary": "",
-   "meta": {
-    "points": 391,
-    "comments": 30,
-    "domain": "media.mit.edu",
-    "hn": "https://news.ycombinator.com/item?id=51065904",
-    "truncated": true
-   },
-   "content": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns\n\nPresenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.\n\nIt seems that the aesthetics of our current time often favors minimalism. There also seems to be a time where everything (or at least, the nice ones) is filled with ornate decorative patterns: from furniture to fabric, from weapons to wares, from medieval manuscripts to Chinese ceramics...\n\nWhile there exist countless distinctive styles and associated motifs, perhaps a few features are commonly shared between such artworks of decorative nature: high spatial frequency (elements are evenly distributed avoiding large clumps or voids), planarity (major elements appear laid out on a 2D surface with minimal overlapping), and plasticity (patterns may be used to fill arbitrarily-shaped areas according to need).\n\nThese features, while more likely natural instinct rather than actual constraint for human artists, provide interesting challenges for procedural generation programs. Here I present a program that solves these challenges. While it focuses on floral and foliage-based patterns of somewhat specific styles, I believe the core ideas can be generalized to ornamental patterns of most kinds.\n\nFirst, generate a relatively even distribution of random points, which will serve as \"anchors\" for ornamental elements (such as leaves and flowers), using Poisson disk sampling (Mitchel's best candidate algorithm). Compute the Voronoi diagram of these points, which tells us the boundary of each ornamental element, if overlap is not to occur.\n\nThe first major problem arises when considering the necessity of connecting leaves and flowers with vines or stems (as is in nature and the majority of depictions thereof). If the vines are to connect the Voronoi sites directly, then they will overlap with the leaves and flowers that reside in the cells. In other words, the vines must go around the Voronoi cells without cutting through them.\n\nAlternative solutions are possible, to name one: use Delaunay triangulation instead of Voronoi, its dual, and place the leaves and flowers in the triangles whilst the vines walk along the triangle edges.\n\nHowever, I went with the idea of walking around the contour of the Voronoi cells, as the final result looks more natural. The subsequent problem with this approach is that the vertices on the contours of the Voronoi cells (henceforth referred to as \"Voronoi corners\") are spaced unevenly, for unlike the sites which can be deliberately placed, they're more of a complication produced by the former. This unevenness will likely produce kinks and unnatural tension on the vines (and perhaps other difficulties when attaching leaves and flowers to the vines). Therefore, yet another Voronoi diagram is computed with the (unique) Vornoi corners as sites -- a Voronoi of Voronoi. Then, a few iterations of Lloyd relaxation are applied to the new Voronoi to space out the former cell vertices more evenly. The former Voronoi diagram now becomes a Voronoi-resembling diagram where each cell is equilateral-polygon-resembling.\n\nNext, a spanning forest is created out of the Voronoi corners, with the edges selected from the (unique, undirected) edges of the cells of the former Voronoi diagram. The strategy I employed was based on depth-first search, yet at each node, I look at all available edges and pick one which will introduce the least abrupt turn. Optionally, bias toward one turn direction to create more whirly, winding, brain-coral-like patterns. When a path can no longer be continued, or not without introducing turns sharper than a certain threshold, I simply start a new path, preferably branching off from a previously visited node with unvisited neighbor(s), or otherwise completely anew from an unvisited node.\n\nThese rules can of course be set according to the look desired. One of the many…"
-  },
-  {
-   "id": "news:6f31c0b8c4379143",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T19:03:59Z",
-   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:a2c63a5590a1aa25",
    "type": "news",
    "source": "TechCrunch",
@@ -698,49 +860,6 @@
    }
   },
   {
-   "id": "news:8880e91fd7ac62ae",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T16:48:08Z",
-   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:51062875",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "published": "2026-12-26T16:19:19Z",
-   "summary": "",
-   "meta": {
-    "points": 1090,
-    "comments": 426,
-    "domain": "epoch.ai",
-    "hn": "https://news.ycombinator.com/item?id=51062875",
-    "truncated": true
-   },
-   "content": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider. We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use.\n\nWe see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Small open models are closer to the frontier in agentic coding and STEM reasoning, but are farther behind in offline world knowledge. Meanwhile, open-weight providers have made local workflows more practical through multi-token prediction , weight compression , and memory-efficient architectures . If this trend holds, we could see capabilities matching Claude Fable 5 in a laptop-sized open model around the middle of 2027 (90% confidence interval (CI): May to November 2027).\n\nEpoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.\n\nLearn more about this graph\n\nOpen-weight models small enough to run on a 48GB Mac, such as a $3,299 MacBook Pro, are on track to reach Claude Fable 5–level performance around mid-2027. Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026).\n\nSince January 2024, record-setting open-weight models under 40 billion parameters have improved at an annual rate below that of the overall frontier (about 13.5 ECI points per year, against 17.2 for the frontier, as of the December 21, 2026 ECI refit), reaching the frontier trend’s level an average of 11.2 months later (90% CI: 9.8 to 12.2 months), but they still trend reliably upward.\n\nWhile ECI captures overall capability, individual benchmarks diverge sharply from this trend. Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified).\n\nSince January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines’ Inkling Mini, and Meta’s Muse Glimmer have topped the under-40-billion category on the ECI. To verify that these models are practical to run, we coded with the three top-scoring ones on a 48GB MacBook Pro with room for at least a 256,000-token context window.\n\nSeveral architectural and training innovations have driven this progress:\n\nMulti-token prediction: Predicting multiple tokens at once to speed up text generation\n\nOffloaded n-gram lookup tables: Offloading lookup tables for common token sequences to SSD or system RAM, leaving VRAM for weights and context\n\nSparse and linear attention: Lowering memory and compute costs for long prompts, making 256,000-token context windows practical on a laptop\n\nLayer looping: Reusing layers to scale inference-time compute without requiring more memory\n\nMixture-of-experts (MoE): Activating only a fraction of parameters per token to cut compute requirements\n\nOur analysis uses benchmark data from the Epoch Capabilities Index (ECI) as of December 21, 2026. (ECI scores are re-estimated as new results are added, so the scores and points-per-year rates reported here are as of that refit and are not directly comparable with figures from earlier ECI snapshots.) We compare the overall frontier across all evaluated models against Epoch-tested open-weight models with fewer than 40 billion parameters (excluding privately hosted variants such as “Qwen Flash” models). The frontier includes limited-access models, such…"
-  },
-  {
-   "id": "news:9e1a1a02dbb0efee",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T16:14:23Z",
-   "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:66f30a4bb19ff841",
    "type": "news",
    "source": "TechCrunch",
@@ -751,19 +870,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:1963134254e9073c",
-   "type": "news",
-   "source": "NPR News",
-   "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-   "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-   "published": "2026-12-26T15:10:21Z",
-   "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -790,19 +896,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:56340134cd82cbab",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Perspective: Another year, another chat with the man in the big red suit",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-   "published": "2026-12-26T13:00:00Z",
-   "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -962,21 +1055,6 @@
    }
   },
   {
-   "id": "story:51055663",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "published": "2026-12-26T00:31:37Z",
-   "summary": "",
-   "meta": {
-    "points": 331,
-    "comments": 78,
-    "domain": "michiganmedicine.org",
-    "hn": "https://news.ycombinator.com/item?id=51055663"
-   }
-  },
-  {
    "id": "news:c19c8191276f9658",
    "type": "news",
    "source": "BBC Tech",
@@ -987,32 +1065,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:975a45bdb2459b36",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "A look back at the European unicorns of 2026",
-   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-   "published": "2026-12-25T23:45:00Z",
-   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:a8120882957d1798",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "published": "2026-12-25T23:25:29Z",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -1156,19 +1208,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:c556a47a1de8ae24",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "published": "2026-12-24T22:32:42Z",
-   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -1449,19 +1488,6 @@
    }
   },
   {
-   "id": "news:82d1d3a3f3648562",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-   "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-   "published": "2026-12-24T16:38:02Z",
-   "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
    "id": "paper:2612.41225",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -1474,21 +1500,6 @@
     "pdf": "https://arxiv.org/pdf/2612.41225v1",
     "arxiv": "2612.41225v1"
    }
-  },
-  {
-   "id": "news:221d5fba85d45453",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Why tech made us feel insane this year",
-   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "published": "2026-12-24T16:01:28Z",
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com",
-    "truncated": true
-   },
-   "content": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech .\n\nLast year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong . Now, the same trends persist — AI is solving incomprehensible math problems , SpaceX changed its name to SpaceXAI after a merger and then again to SpaceXSI because of a Trump executive order — but it feels bleaker.\n\nThe year kicked off with a strong dose of existential terror when Anthropic CEO Dario Amodei clashed with Defense Secretary Pete Hegseth over how the U.S. military can use Anthropic’s AI models.\n\nAnthropic wanted to guarantee that the Pentagon would not use Claude to surveil Americans or to operate fully autonomous weapons. The Pentagon objected to those terms, instead requesting the ability to use Anthropic’s technology for “any lawful purpose,” which Amodei said he could not accept “ in good conscience .” And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI soon after.\n\nThat was an unsettling kerfuffle, and the vibes did not improve as the year went on. There was the “ Hugging Face Incident ,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face. The name was silly, but the incident was serious enough to spook AI leaders and get them to agree that they should slow down the pace of AI development. Employees at frontier AI labs have repeatedly quit their jobs in order to warn the world that AI could kill us all . Meanwhile, AI executives debated whether or not AI agents might develop consciousness. Microsoft AI CEO Mustafa Suleyman seemed to relieve our collective anxiety when he wrote an essay declaring that AIs “do not have rights, feelings, or consciousness,” but he later clarified that, while he thinks AI is not conscious today, that doesn’t mean it can never achieve sentience. Womp womp.\n\nNevertheless, we persist. The AI industry is entering 2027 in the midst of an unexpected crisis, this one involving the sexual infidelity of Nvidia CEO Jensen Huang. Huang, arguably the most powerful man in tech, seemed to race toward his own reputational ruin after news reports forced him to admit to an affair with Alice Huang, a former executive at Megaspeed. The U.S. government suspects her of being a Chinese spy, and Megaspeed, a Singapore-based computing company, is suspected of illegally funneling Nvidia’s chips to China.\n\n“You realize how crazy this is,” Senator Jim Banks (R-IN) said at a Senate hearing earlier this month while questioning Commerce Secretary Howard Lutnick, who didn’t waver in his support of the embattled CEO. “Maybe the most powerful CEO in the world has an affair with [an executive] of Megaspeed, who’s illegally trafficking billions of dollars of chips that he makes to China, our biggest adversary.”\n\nDon’t get me wrong — we had some classic dumb moments this year, like when the White House coded a creepy Minecraft-related Easter egg into its official AI chatbot, or when Allbirds sold its shoe brand to pivot to AI. Meta launched an AI optimism ad campaign set to a David Bowie song about the apocalypse (and then tried to convince me that I misinterpreted lyrics like “Earth was really dying”). Czech ice dancers skated to AI-generated music at the Olympics, OpenAI started selling a ChatGPT-branded basketball , and a TikToker tried to buy Spirit Airlines.\n\nBut even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming AI agent, or when Claude Opus 5 ruthlessly manipulated its way through a simulation run by the AI safety firm Andon Labs to test how cutting-edge models might operate when…"
   },
   {
    "id": "news:b543c165d0228558",
@@ -1556,19 +1567,6 @@
    }
   },
   {
-   "id": "news:cb7abed354f4bdb0",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-   "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-   "published": "2026-12-24T13:00:00Z",
-   "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:23e42147f32dc931",
    "type": "news",
    "source": "BBC Tech",
@@ -1580,6 +1578,23 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
+  },
+  {
+   "id": "story:51036693",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "published": "2026-12-24T12:27:54Z",
+   "summary": "",
+   "meta": {
+    "points": 81,
+    "comments": 29,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=51036693",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\nTHIRD_PARTY_LICENSES.md\n\nRepository files navigation\n\nThe fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux) over Tailscale & LAN.\n\nNative Apps: iPad, Android, Desktop & Steam Deck (via Steam) · Join TestFlight →\n\nWebsite · Docs · #1 Benchmark · Mac Benchmark · Support\n\nEnglish · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Français · Español · Português\n\nEvery modern browser already decodes hardware HEVC over WebRTC. Your devices already share an encrypted WireGuard tunnel. Yet remote desktop software still demands 100 MB Electron clients, cloud accounts, and third-party relays.\n\nTailRemote is the missing 0.5 MB native host. Install it on macOS, Windows, or Linux (Wayland), open a link or scan a QR code on any desktop, iPad, or phone, and your screen is right there - at up to 120fps, peer-to-peer.\n\nReal-World Benchmark\n\n▶ 4K60 Video · Full Report · Mac Benchmark · Benchmark Repo\n\nAsk your agent to install it:\n\nRead https://tailremote.com/SKILL.md and install TailRemote on this machine\n\nOr, if you prefer the traditional way:\n\nmacOS · 14.0+ (Apple Silicon)\n\nTailRemote-arm64.dmg (0.51 MB) · R2 Mirror\n\nWindows · 10 / 11 (x64)\n\nTailRemote-windows-x64-setup.exe (0.53 MB) · Portable .zip · R2 Mirror\n\nLinux · Wayland ( Support Matrix )\n\nArch .pkg.tar.zst & Ubuntu/Debian .deb (~0.33 MB)\n\nInstall the host on the machine you want to control - on macOS, drag TailRemote.app to /Applications and grant Screen Recording & Accessibility ; on Windows, run the single-file installer (see windows/README.md ); on Linux (Wayland), install the .pkg.tar.zst or .deb package and enable tailremote-host.service (see linux/README.md for the full support matrix).\n\nEnable HTTPS Certificates in your Tailscale Admin Console - or switch TailRemote to LAN / VPN mode for local networks, Headscale, NetBird, ZeroTier, or custom WireGuard.\n\nConnect by opening https://<your-machine>.ts.net:7443 in any browser or scanning the QR code in TailRemote - no TailRemote viewer app needed (in Tailscale mode, your viewing device needs tailnet access; in LAN / VPN mode, open directly).\n\nRestrictive Tailscale grants / firewalls: the web UI uses tcp:7443 , while WebRTC media uses ephemeral peer-to-peer UDP ( udp:* ). Allow both from viewer to host so ICE does not stall at checking .\n\nView full text comparison table\n\nMoonlight + Sunshine\n\nBrowser viewer (no viewer app)\n\nChromium (Windows hosts)\n\n~0.5 MB (macOS / Win / Linux)\n\n50–120 MB installed (3–5 MB downloader)\n\nNo account / paywall\n\n120fps hardware HEVC\n\nVirtual display + Match\n\nYes (macOS / Win / Linux)\n\nWindows (extras paid)\n\nRemote unlock (Lock / UAC)\n\nYes (CLI + SKILL.md )\n\nYes (Wayland · matrix )\n\nAd-hoc support (no VPN)\n\nCustom pure-C WebRTC engine ( TailRTC ) - Replaces Google's multi-megabyte libwebrtc with a small C11 stack ( tailrtc/ ) supporting hardware HEVC/H.264 video ( VideoToolbox , NVENC, AMF, QuickSync, VA-API), Opus audio (Apple AudioToolbox on macOS, in-tree TailOpus on Windows & Linux), congestion control, and data channels. Brings the signed macOS .dmg down to 0.51 MB .\n\nZero-framework native hosts - Written directly against OS APIs: pure AppKit and Network.framework on macOS, pure Win32/Direct2D and Winsock2 on Windows ( 0.53 MB installer), and pure C11 Wayland Hub UI, PipeWire audio, Wayland/portal capture & input, clipboard, automatic display wake & sleep inhibit, and Wake-on-LAN on Linux ( linux/README.md ). No WebView, no FFmpeg, and no bundled runtime DLLs.\n\nBuilt for desktop and touch - Opens as a frameless desktop app window on macOS and Windows, or a native Wayland Hub UI on Linux; on phones and tablets, adds a smooth local cursor, floating touch controls with one-handed hold-and-slide drag, OS-aware modifier keys ( ⌘ ⌃ ⌥ ⇧ / Ctrl Win Alt ), Maxxing / Data Saver stream modes, and drag-and-drop file transfer ( Downloads , Desktop , Clipboard ).\n\nVirtual displays & remote unlock - Creates native HiDPI virtual displays on headless Macs, offers a 1-click signed…"
   },
   {
    "id": "news:8d51db9254f96579",
@@ -1595,6 +1610,23 @@
    }
   },
   {
+   "id": "story:51035710",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "I spent 4 days trying to fake a human mouse",
+   "url": "https://sylvestre.dev/blog/human-mouse-movement",
+   "published": "2026-12-24T10:27:21Z",
+   "summary": "",
+   "meta": {
+    "points": 272,
+    "comments": 74,
+    "domain": "sylvestre.dev",
+    "hn": "https://news.ycombinator.com/item?id=51035710",
+    "truncated": true
+   },
+   "content": "I spent 4 days trying to fake a human mouse\n\n2026-12-23 anti-bot web-security automation playwright\n\nI'm currently working on automating a site. Nothing too complicated: open a page, go to a button, click. Except the site managed to block me.\n\nSo I did a small test:\n\nI open the browser with my code, and I click on the button myself: it works\n\nI open the browser with my code, and my code clicks on the button: blocked\n\nSame browser, same page, same button. The only thing that changes is who is clicking. So the issue was probably around the mouse, no?\n\nI wanted to know for sure. I spent 4 days on it :)\n\nI started with the shape of the movement, then the speed, then I read the code of a library that does it better than me, and I ended up digging into what the browser really sends to the page. And that's where it gets interesting.\n\nI'll go through everything in order, with the code and some diagrams. You don't need to know anything about bots to follow. And if you want to try it, do it on a page of your own.\n\n1. What a page actually sees\n\nBefore faking a mouse, I need to know what the site sees. It doesn't see my hand, and it doesn't see the cursor move like in a video either. It just receives events.\n\nEvery time the mouse moves, the browser sends a mousemove to the page with the position. To record everything, this is enough:\n\nconst points = []; addEventListener ( \"mousemove\" , ( e ) => { points. push ({ t: e.timeStamp, x: e.clientX, y: e.clientY }); });\n\nHere is a piece of what it gives with a real human movement:\n\nt (ms) x y 97 397 256 113 470 277 129 560 307 146 655 351 163 743 400\n\nThat's all. A time, an x, a y. On a 60 Hz screen we get about 60 lines per second, so a 600 ms movement is a bit less than 40 lines.\n\nIf we put these lines on a graph, we get the full movement back:\n\nIt doesn't look like much, but we can already get two things from it.\n\nThe first one is the shape: where the mouse went.\n\nThe second one is the speed. Between the line at 113 ms and the one at 129 ms, the mouse did 95 pixels in 16 ms, so it was going at almost 6,000 pixels per second. At the end of the movement, it does 1 pixel in the same time. The site doesn't need us to give the speed, it can calculate it alone.\n\nAt first I only thought about the shape. Big mistake.\n\n2. The straight line\n\nI start with the simplest thing: I use Playwright and call page.mouse.move(x, y) .\n\nResult: the mouse teleports. The page receives a single event, directly on the button. For a site, that's a bit suspicious…\n\nPlaywright has an option for this, steps . With steps=25 , it sends 25 points between the start and the end. In Python, it's the same as doing this:\n\nimport math import random def straight (a, b, ms = 700 , hz = 60 ): n = round (ms * hz / 1000 ) return [(i * ms / n, a[ 0 ] + (b[ 0 ] - a[ 0 ]) * i / n, a[ 1 ] + (b[ 1 ] - a[ 1 ]) * i / n) for i in range (n + 1 )]\n\nIt's better, we finally have a movement. But look:\n\nThere are two problems.\n\nFirst, it's a perfectly straight line. When we move a mouse, the hand turns around the wrist and the elbow, so we always make a small arc.\n\nThen there is the graph on the right. It shows how many pixels there are between two events. With steps , it's always exactly 38 pixels, from start to end. For the human, it goes up to more than 100, then drops to almost zero.\n\nAny site that checks a minimum can see this with three lines of code.\n\nWhen you search \"human mouse movement\" on the internet, you quickly find Bézier curves. The idea is quite simple.\n\nWe keep the start point and the end point, and we add two control points. The curve doesn't go through these points, but it is attracted by them. So if I put both on the same side, my straight line becomes an arc.\n\nBy picking the side and the strength at random, we get a different curve each time:\n\ndef bezier_point (a, c1, c2, b, u): v = 1 - u return tuple (v ** 3 * a[k] + 3 * v ** 2 * u * c1[k] + 3 * v * u ** 2 * c2[k] + u ** 3 * b[k] for k in ( 0 , 1 )) def bezier (a, b, ms = 700…"
+  },
+  {
    "id": "news:28332c26199ef9fd",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1606,23 +1638,6 @@
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
    }
-  },
-  {
-   "id": "story:51035138",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-   "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-   "published": "2026-12-24T09:07:27Z",
-   "summary": "",
-   "meta": {
-    "points": 87,
-    "comments": 32,
-    "domain": "saasmag.com",
-    "hn": "https://news.ycombinator.com/item?id=51035138",
-    "truncated": false
-   },
-   "content": "Revenue Is Vanity. Margin Is the Business: An Interview with Tom Hunt, Founder and CEO of Fame\n\nBusiness , SaaS Founders , SaaS Growth Hacks , SaaS Spotlight\n\nFame founder Tom Hunt on why revenue is vanity and margin is the business, what his Cash Machines teardowns reveal, and why he would now start with trust.\n\nWe Charge Those With the Means and Use That to Help Subsidise the Masses: An Interview with Troy Hunt, Founder of Have I Been Pwned\n\nCEO Insights , SaaS Spotlight , Technology\n\nTroy Hunt is the founder and CEO of Have I Been Pwned, the breach-notification service that lets...\n\nThis Assumes They Read It: An Interview with Brian A. Hall, Managing Partner at Traverse Legal\n\nBusiness , Industry , SaaS Spotlight\n\nBrian A. Hall is Managing Partner at Traverse Legal, PLC, an intellectual property, technology and...\n\nNow It Understands Even More Than It Should: An Interview with Fernando Paiva, General Director of Mobile Time\n\nIndustry , SaaS Spotlight , Technology\n\nFernando Paiva is general director of Mobile Time, a Brazilian content platform covering the...\n\nLoyalty Isn’t a Silver Bullet: An Interview with Kris James, Co-Founder, Mage Loyalty\n\nBusiness , Marketing , SaaS Spotlight\n\nMage Loyalty works on customer loyalty and retention for ecommerce brands, with a particular focus...\n\n“I’ve stopped attending its funerals”: An Interview with Astrid Kramer, Strategic SEO, GEO & UX Consultant | Founder of BADDAZZ\n\nMarketing , SaaS Spotlight , Technology\n\nAstrid Kramer has advised on search since 2011. She runs Astrid Kramer Consulting from Marbella,..."
   },
   {
    "id": "podcast:aa38ee4e3236db74",
@@ -1828,19 +1843,6 @@
    "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
    "published": "2026-12-23T06:00:25Z",
    "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:fa77109590d54284",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "US homeland security orders Somali refugees to leave country or be deported",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-   "published": "2026-12-23T00:55:17Z",
-   "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -2318,56 +2320,56 @@
  ],
  "clusters": [
   {
-   "id": "cluster:a3d85d301a",
-   "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-   "published": "2026-12-27T10:33:45Z",
+   "id": "cluster:8df0ef738d",
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "published": "2026-12-27T19:07:38Z",
    "outlets": [
     "Al Jazeera",
-    "The Guardian"
+    "NPR"
    ],
-   "lead": "news:d5cf792c8e73ca62",
-   "summary": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people. President Luiz Inacio Lula da Silva has called for nationwide inspections of elderly care facilities, as authorities investigate the cause of the blaze.",
+   "lead": "news:5a3b93d83b4f430a",
+   "summary": "The number of confirmed Ebola cases in Congo tops 14,000, government says On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
    "sources": [
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "published": "2026-12-27T19:07:38Z"
+    },
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
-     "published": "2026-12-27T10:33:45Z"
-    },
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "At least 14 die in retirement home fire in Brazil",
-     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-     "published": "2026-12-26T05:27:33Z"
+     "title": "Ebola cases soar to 14,000 in DR Congo",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+     "published": "2026-12-27T18:01:45Z"
     }
    ]
   },
   {
-   "id": "cluster:815e263b52",
-   "title": "Why tech made us feel insane this year",
-   "published": "2026-12-24T16:01:28Z",
+   "id": "cluster:209864ffc3",
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "published": "2026-12-27T16:48:23Z",
    "outlets": [
-    "MIT Technology Review",
-    "TechCrunch"
+    "BBC",
+    "The Guardian"
    ],
-   "lead": "news:221d5fba85d45453",
-   "summary": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech .",
+   "lead": "news:328164314b7aefce",
+   "summary": "At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.",
    "sources": [
     {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "Why tech made us feel insane this year",
-     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-     "published": "2026-12-24T16:01:28Z"
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+     "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+     "published": "2026-12-27T16:48:23Z"
     },
     {
-     "source": "MIT Tech Review",
-     "outlet": "MIT Technology Review",
-     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-     "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-     "published": "2026-12-22T13:10:00Z"
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T15:37:15Z"
     }
    ]
   }
