@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-26T21:49:58Z",
- "count": 168,
+ "generatedAt": "2026-12-27T05:45:06Z",
+ "count": 163,
  "byType": {
   "news": 110,
   "story": 12,
   "paper": 18,
   "podcast": 12,
-  "video": 16
+  "video": 11
  },
  "bySource": {
   "BBC World": 10,
-  "TechCrunch": 10,
   "Al Jazeera": 10,
-  "Hacker News": 12,
   "NPR News": 10,
+  "TechCrunch": 10,
+  "Hacker News": 12,
   "Guardian Tech": 10,
   "The Verge": 10,
   "Guardian World": 10,
@@ -29,22 +29,222 @@
   "Lex Fridman Podcast": 3,
   "3Blue1Brown": 2,
   "Kurzgesagt – In a Nutshell": 2,
-  "Veritasium": 2,
   "Darknet Diaries": 3,
   "LiveOverflow": 3,
-  "Acquired": 3,
-  "ThePrimeagen": 3
+  "Acquired": 3
  },
- "errors": [],
+ "errors": [
+  "youtube Veritasium: HTTP Error 503: Service Unavailable",
+  "youtube ThePrimeagen: HTTP Error 503: Service Unavailable"
+ ],
  "items": [
+  {
+   "id": "news:ceb6a2011b988bef",
+   "type": "news",
+   "source": "BBC World",
+   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T05:20:03Z",
+   "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
   {
    "id": "news:e0673e17422fc860",
    "type": "news",
    "source": "BBC World",
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T21:38:10Z",
+   "published": "2026-12-27T05:17:18Z",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Raffi Berg and Helen Davidson\n\nUpdated 27 minutes ago\n\nThe Israeli military has assassinated Hezbollah's top military commander in an air strike south of Beirut.\n\nIn a social media post, the Israel Defense Forces (IDF) said it struck Bilal Abu Issa, chief of staff for the Iran-backed Shia Islamist group, \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\".\n\nIn a post on a Telegram account linked to Hezbollah, the group confirmed the death of its \"senior Jihadi commander\" Abu Issa, \"following a treacherous Israeli attack\".\n\nThe strike marks Israel's most significant attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month.\n\nIsrael also killed a Hamas West Bank leader, Shakib al-Awiwi, in a strike near Gaza City on Saturday - one of 11 people Gaza emergency services say were killed by Israel that day.\n\nAbu Issa was second in command to Hezbollah Secretary-General Naim Qassem, taking the role about one year ago. He is the third Hezbollah military chief to have been killed by Israel since October 2023, when Hezbollah began firing at Israeli positions in what it said was in support of Palestinians in Gaza.\n\nA ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran.\n\nIsrael accused Abu Issa of directing combat operations during that war, and of being behind Hezbollah's \"force build up, operational planning and reconstruction efforts\".\n\nHezbollah said Abu Issa joined the ranks in the mid 1980s and participated in high-profile operations prior to the end of Israel's occupation of southern Lebanon in 2000.\n\nIt said he led the organisation's military operations during Israel's \"Operation Protective Edge\" - the 2014 Gaza war - and oversaw capacity building operations in his final role as military commander.\n\nIsrael, Lebanon and the US agreed a ceasefire framework in June providing for Hezbollah's disarmament and the gradual withdrawal of Israeli forces from southern Lebanon as the Lebanese army takes control.\n\nHowever, Hezbollah has rejected the plan, and Israeli forces continue to occupy dozens of towns and villages in southern Lebanon while carrying out strikes on what they say are Hezbollah fighters, weapons and infrastructure.\n\nAt least 4,390 people have been killed in Israeli attacks in Lebanon since March, including 660 children and women, according to the Lebanese health ministry, whose figures do not differentiate between combatants and civilians.\n\nIsraeli authorities say at least 41 Israeli soldiers and one civilian military contractor have been killed during combat operations in Lebanon, while two civilians have been killed by Hezbollah attacks in Israel and a third civilian has been killed by Israeli shellfire.\n\nThe assassination of Abu Issa could have regional implications, Dr Randa Slim, Program Lead of the Middle East Program at the Stimson Center in Washington DC, told the BBC.\n\n\"Iran has vowed in the past that they would react to any attack on Beirut's southern suburbs, or any attack targeting senior Hezbollah people, with their own on Israel. We don't know if Iran will follow up on this claim, this vow, but we will see,\" she said.\n\nThe Israeli military also said it had assassinated a Hamas military leader in a separate operation on Saturday. In a joint statement the IDF and ShinBet - Israel's domestic security agency - said a strike near Gaza City had \"eliminated\" Shakib al-Awiwi, whom they described as the head of Hamas' West Bank headquarters.\n\nIt said al-Awiwi was among 1,000 individuals released in 2011 as part of a prisoner exchange for an Israeli soldier held hostage by Hamas, and had since been involved in \"directing Hamas efforts to advance attacks\" in the West Bank.\n\nHamas acknowledged al-Awiwi's death, according to AFP, saying he was \"a member of the…"
+  },
+  {
+   "id": "news:e1df72ceddb1ae67",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+   "published": "2026-12-27T05:06:12Z",
+   "summary": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9dbf3fa7f6987f09",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+   "published": "2026-12-27T04:25:20Z",
+   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:85a8d0ceebcb9383",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Israel releases footage of deadly airstrike in southern Syria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "published": "2026-12-27T04:11:01Z",
+   "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e57e9965b25466c6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "published": "2026-12-27T03:55:34Z",
+   "summary": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e267c3f022dbfe32",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+   "published": "2026-12-27T03:44:05Z",
+   "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:71d7fcb60a8d5177",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "published": "2026-12-27T03:21:40Z",
+   "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:ff7ec11952521fcd",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "published": "2026-12-27T03:11:59Z",
+   "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:1a37ab14d0f125d7",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "published": "2026-12-27T02:30:37Z",
+   "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:47bfa16802961a74",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+   "published": "2026-12-27T01:53:44Z",
+   "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "By Al Jazeera Staff , AFP and Reuters\n\nPublished On 27 Dec 2026 27 Dec 2026\n\nUpdated: 2 minutes ago Updated: 2 minutes ago\n\nLebanese aviation authorities have temporarily suspended flights at Beirut’s international airport as Hezbollah supporters stage their longest sit-in yet outside the facility, preventing passengers and airline staff from reaching the terminal.\n\nLebanon’s General Directorate of Civil Aviation and airport authorities said in a joint statement late on Saturday that all flights to and from Rafic Hariri international airport would be suspended from 6am until noon on Sunday (04:00-10:00 GMT).\n\nlist 1 of 4 Trump to meet Israel’s Eisenkot in Florida: What to expect\n\nlist 2 of 4 Lebanon’s army reopens Beirut’s roads after Hezbollah protests continue\n\nlist 3 of 4 People in Lebanon adapt to protests and road closures\n\nlist 4 of 4 Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon\n\nAuthorities said protesters blocking roads leading to the airport had prevented flight crews and other employees from reaching their workplaces.\n\nLebanon’s national carrier, Middle East Airlines, separately announced the cancellation of 36 incoming and outgoing flights scheduled for Sunday, urging affected passengers to stay away from the airport.\n\nGermany’s Lufthansa, Swiss International Air Lines and Qatar Airways already cancelled flights to Beirut on Saturday amid the disruption.\n\nHezbollah, an Iran-backed armed group, resumed its antigovernment demonstrations on Saturday following a two-day pause to allow for Christmas celebrations.\n\nProtesters erected mounds of earth and rubble across roads leading to the airport, forcing passengers arriving in and departing from the Lebanese capital to climb over the barriers with their luggage.\n\nThe sit-in began shortly after noon (10:00 GMT) on Saturday. Previous demonstrations outside the airport had lasted only a few hours.\n\nAn AFP news agency photographer saw burning tyres near the airport’s main entrance, where dozens of protesters had gathered.\n\nThe Hezbollah-affiliated Al-Manar television said the rubble used to erect the barricades had been collected from buildings destroyed in Israeli air raids on Beirut’s southern suburbs.\n\nElsewhere in Beirut, Hezbollah supporters clashed with Lebanese security forces near the government headquarters.\n\nWeeks of antigovernment protests\n\nHezbollah has organised demonstrations since December 1, when the Lebanese government decided to refer a case involving the seizure of half a tonne of explosives belonging to the group to the Judicial Council, Lebanon’s highest court for national security cases.\n\nThe group has demanded the release of those detained in connection with the case, arguing that the explosives were intended for use against Israeli forces occupying parts of southern Lebanon.\n\nIt has also demanded that the government reverse a March decision banning the group’s military and security activities.\n\nAddressing demonstrators outside the airport on Saturday, Hezbollah lawmaker Ali Ammar pledged that the protests would continue until the authorities reversed their decisions.\n\nOn Friday, Lebanese President Joseph Aoun said he was willing to engage in dialogue without conditions, but ruled out reversing the government’s decisions.\n\n“Any problem can be resolved through dialogue, but what is happening in the streets is unacceptable,” he said.\n\nEarlier this week, Prime Minister Nawaf Salam called for tougher measures against rioters after a Christmas tree was set ablaze in Beirut’s Martyrs’ Square.\n\nHezbollah condemned the incident and denied its supporters were responsible."
+  },
+  {
+   "id": "news:63b7ed79c76dc014",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Clashes erupt at anti-government protests in Israel",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+   "published": "2026-12-27T01:37:04Z",
+   "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:84320a422a521193",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T00:40:13Z",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:c08804c7a5aa9bfd",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Arab bus driver attacked by group of yeshiva Jews",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+   "published": "2026-12-27T00:12:17Z",
+   "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:b04daa3f6b5e8ebb",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+   "published": "2026-12-26T23:30:51Z",
+   "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:28c784b0fdbae4eb",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T23:03:13Z",
+   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -64,32 +264,21 @@
    }
   },
   {
-   "id": "news:d4d2be5c086cc3de",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Poland and Finland report new Russian military airspace violations",
-   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-   "published": "2026-12-26T21:25:48Z",
-   "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+   "id": "story:51066798",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "published": "2026-12-26T21:18:28Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
+    "points": 143,
+    "comments": 35,
+    "domain": "lesswrong.com",
+    "hn": "https://news.ycombinator.com/item?id=51066798",
+    "truncated": true
    },
-   "content": "Published On 26 Dec 2026 26 Dec 2026\n\nPoland’s military says a Russian drone has crossed into the country’s airspace.\n\nThe Polish military said in a statement on X that its initial findings on Saturday’s incursion suggested Ukrainian efforts to disrupt electronic signals had likely diverted the drone.\n\nlist 1 of 2 ‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival\n\nlist 2 of 2 Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant\n\nA team was dispatched to search for the drone south of Hrubieszow, a town in southeastern Poland, where the military believes it came down.\n\nPoland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.\n\nMeanwhile, Finland said it had detected a new suspected violation by a Russian military plane. The Ministry of Defence said the plane was monitored over the Gulf of Finland near the southern city of Porvoo on Friday.\n\n“We take the suspected territorial violation seriously and an investigation has been initiated immediately,” Defence Minister Antti Hakkanen said in a statement.\n\nThese new incidents are the latest in a series of similar incidents in recent days, which have again raised concerns that Russia’s war in Ukraine could spread to NATO countries.\n\nOn Friday, Finland announced that an object its air force shot down two days earlier was likely an armed Russian cruise missile.\n\nSpeaking at a news conference in Helsinki, Finnish President Alexander Stubb said there was no evidence that Russia had deliberately targeted his country, which joined NATO in 2023.\n\nWarsaw has urged its NATO allies to consider intercepting missiles and drones threatening their territory after three Russian cruise missiles crossed into Poland in November and crashed.\n\nThe latest breaches came as Russia resumed attacks on Ukraine on Saturday after a 48-hour Christmas ceasefire brokered by the United States expired.\n\nUkrainian President Volodymyr Zelenskyy warned in his evening address on Saturday that Russia could launch large-scale attacks before New Year.\n\nTwo further holiday ceasefires are scheduled around New Year’s Eve and Orthodox Christmas in January."
-  },
-  {
-   "id": "news:18cc41dc14edaa7f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Hand signal saves pregnant domestic abuse victim in the UK",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
-   "published": "2026-12-26T21:21:51Z",
-   "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+   "content": "Is buffer overflow detection already clean in Qwen3-32B?\n\nFollowing the \" already clean \" debate , I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerability class that fires whenever the model sees a bug? Is the concept scattered across thousands of neurons? And should we even care?\n\nAs security research relies more and more on AI, understanding the mechanics of security analysis that models do is important. I chose to focus on arguably the most classical vulnerability, buffer overflow - memory copied into a buffer that is too small.\n\nArmed with Qwen3-32B weights, an A100 billed by the second, pairs of short programs (one vulnerable and one fixed), and Claude Code, I went on the hunt for the neurons that detect it.\n\nWe find a small cluster of 56 neurons which carry a lot of buffer overflow detection on small C programs in Qwen3-32B.\n\nSwitching off those neurons removes a lot (around 2/3 in sampled programs) of the verdict. Switching off the same number of random neurons does not change the model's answer.\n\nThe neurons in this cluster are located in middle layers of the model (98% are in layers 35-48), and are densely connected to each other.\n\nWe find a single neuron whose activation is lower on the vulnerable twin than on its fixed twin in 95% of the tested pairs. Reading its activation separates fixed from vulnerable programs nearly as well as the model itself.\n\nThe cluster has a collective natural readout - on vulnerable programs the cluster pushes up \"violation\", \"illegal\", \"invalid\" and pushes down \"comfort\", \"beneficial\", \"easy\".\n\nWeight editing (mildly) helps - 2x-ing these neurons improves how well the model ranks vulnerable programs above fixed ones.\n\nWe then show how these neurons are important in programming tasks too: making those neurons louder makes the model tend to do more defensive programming in some programs. Changing the direction of those neurons makes the model create less safe code.\n\nImportant limitations - all of this research was done on short, synthetic code samples, on one model (Qwen3-32B). On real-world samples we didn't see a signal in the model.\n\nAI use: see the section at the end of this post.\n\nAt the center of the analysis are program twins : pairs of programs, one vulnerable and one fixed, that differ only surgically.\n\nWe authored a baseline set of these twins (with two difficulty levels) and found the top neurons using this dataset, then locked the list. Then we moved to a (filtered) known dataset - Juliet (precisely, NIST's public Juliet 1.3 ) and verified whether the neuron set we found on the authored set also holds on Juliet. For some of the tests we needed the twins to line up token by token. For those tests we used the Juliet pairs that do (129 of the 168).\n\nThe setting was half blind - due to Anthropic's restrictions on cyber usage, we needed Opus 4.8 to be the Author agent, which handled the vulnerable code itself. Opus 5.5 / Fable 5.2 were the models behind the Analyst agent, which launched forward / backward passes on the twin programs (without ever looking at them), recorded some activations and gradients and did the analysis.\n\nConcretely, here are the datasets we used:\n\nAuthored programs: simple overflows, and more 'real-world', harder ones (though still very short programs).\n\nJuliet: NIST's public Juliet 1.3 test suite for C. It has about 64,000 test cases, but most are replicates of the same base cases. We took base cases of three buffer overflow categories: stack overflow, heap overflow and buffer underwrite. The Author agent stripped the \"hints\" in these programs. This process resulted in 168 overflow pairs.\n\nToken-aligned version: We used activation patching, so token alignment was desirable. 129 of the 168 Juliet pairs could be token aligned that way. All three tests in table 2 run on those pairs.\n\nAfter each program the model gets a question (the task), in two variants: in one \"Yes\" means vulnerable, in the other \"Yes\"…"
   },
   {
    "id": "news:dd7a0d337166cbd4",
@@ -102,19 +291,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:ffa2e99f98af0014",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-   "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-   "published": "2026-12-26T20:47:28Z",
-   "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -131,45 +307,38 @@
    }
   },
   {
-   "id": "news:27eb5cbf4ab5c39c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-   "published": "2026-12-26T20:22:46Z",
-   "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "id": "story:51066416",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "published": "2026-12-26T20:44:20Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:96ab7758f07cc185",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-   "published": "2026-12-26T19:31:34Z",
-   "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:d46119c7f25b5568",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Can the US block China’s access to AI chips?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "published": "2026-12-26T19:04:00Z",
-   "summary": "Trump says he will sign a bill tightening export controls.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
+    "points": 164,
+    "comments": 43,
+    "domain": "ukpirateradio.co.uk",
+    "hn": "https://news.ycombinator.com/item?id=51066416",
+    "truncated": true
    },
-   "content": "Video Duration 25 minutes 25 seconds 25:25\n\nIt has been going on for years.\n\nBut the tech rivalry between China and the US seems to be taking on a new dimension.\n\nPresident Donald Trump has announced he will sign legislation to tighten controls on advanced AI chip exports to Beijing.\n\nThe US Congress unanimously voted to approve the bill. But China has promised to retaliate if the measures are approved – it says the plan could trigger chaos in the supply chain.\n\nPresenter: Mohammed Jamjoom\n\nMark Pfeifle, Republican strategist and former White House official Henry Huiyao Wang, President of the Center for China and Globalization think tank and a former Chinese Commerce Ministry official Ramesh Srinivasan, Professor at the University of California, Los Angeles and host of the Utopias podcast.\n\nPublished On 26 Dec 2026 26 Dec 2026"
+   "content": "Independent archive 1,400 stations\n\nFrom the ships to the tower blocks. Find the station you grew up with or hear what was on the other side of the dial.\n\nSearch the tapes Dates & frequencies\n\nJoin free to save tapes across devices and reply on the forum.\n\n14 August 1967. Big L signs off. Caroline stays on. Hear both →\n\nThe game / London, 1985\n\nA record shop’s got one copy of a rare soul cut. Send a cab for it or put the shop on air?\n\nThe quiz / Ten rounds\n\nThe ship was the Galaxy. The chart was the Fab 40. Which station was it?\n\n01 / Offshore Where did you turn after Big L? Three recordings from 14 August 1967\n\n02 / Merseyside Spot a gig in Rick Dane’s show Radio Jackie North · labelled 30 July 1978\n\n03 / Nottingham Who’s on your Rave FM tape? Compare Sy, Trade and Law on 101.7\n\n04 / London Babyface Ragga, Brockie and MC Five O Kool FM · labelled 6 November 1993\n\nThree tapes at a time. Start with a date, a city or a sound.\n\n01 Offshore radio on 14 August 1967 14 August 1967\n\n02 Rave FM Nottingham · Sy, Trade and Law Nottingham · 101.7 FM\n\n03 Samantha Dubois on Radio Caroline Mi Amigo · September 1978\n\n04 Bristol on three tapes Bristol · 1989–95\n\n05 Soul and reggae across the dial London · Leeds · Birmingham\n\n06 From rave to jungle on London FM London · 1990–97\n\n07 From garage crews to grime London · 2001–08\n\n08 Andy Clockwork’s tape box London · 1991–2003\n\nBrowse the tape archive\n\nA new one at midnight, UK time. Talk about it on the forum .\n\nRemember the first voice you heard on a pirate station? Send a memory .\n\n88 90 92 94 96 98 100 102 104 106 108 Centreforce 88.3 Sunrise FM 88.75 London Underground FM 89.4 Station FM 89.8 Point Blank FM 90.2 Lightning FM 90.8 Genesis Radio 91.6 City Side Radio 91.9 Deja Vu FM 92.3 Solar Radio 93 DBC 93.9 Horizon Radio 94.5 Origin FM 95.1 Function FM 95.4 Upfront FM 96.1 Heat FM 96.6 JBC 97 Chillin' FM 97.6 Fantasy FM 98.1 Select UK 99.3 Image Radio 99.7 Rinse FM 100.3 Friends FM 100.7 Eruption FM 101.3 Freek FM 101.8 Galaxy Radio 102.5 Delight FM 103 Flex FM 103.6 London Greek Radio 104 Pozitif Radio 104.7 Itch FM 105.1 Classic FM 105.5 Dance FM 106 Force FM 106.4 Girls FM 106.8 Dream FM 107.5 Pulse London 108\n\nSpin the dial: 37 London pirates where they used to sit on FM. Scroll sideways. 88–108 MHz\n\n1960s The ships Caroline, Radio London and the forts · 36 stations 1970s Soul on the roof Invicta and the first land pirates · 60 stations 1980s Soul, reggae, house JFM, Horizon, LWR, Kiss, then acid house · 355 stations 1990s Rave to jungle to garage Centreforce, Kool, Rush, Freek, Ice · 567 stations 2000s Garage to grime Rinse, Deja Vu, Freeze and the MC sets · 211 stations 2010s Licences and laptops Rinse gets a licence, more stations go online · 38 stations\n\nOr by sound: soul and reggae · acid house and rave · jungle · UK garage · grime\n\nLiverpool & Merseyside\n\nBirmingham & the West Midlands\n\nBristol & the South West\n\nEssex, Kent & East Anglia\n\nOffshore: ships and forts\n\nNew to all this? What was pirate radio? Start here , or look up a word in the glossary .\n\nFrom 1964's Radio Caroline to stations still dropping in and out on FM today. Some survive on hundreds of tapes. For others we have little more than a name and a note in a listener’s log.\n\nSouth & Home Counties 121\n\nBristol & South West 65\n\nSouth East & East Anglia 35\n\nInside the y2kpirates forum\n\nFor a few years in the early 2000s y2kpirates.co.uk was where the scene talked: rigs, raids, who was on where, who got ripped off the roof. The site went offline, but the Wayback Machine kept hundreds of pages. Look up a board and a month, then follow the links to the surviving conversations.\n\nPeople taped everything off the radio. Thousands of those sets are now online. We point you to them by station and year.\n\nHow a pirate actually got on air: the transmitter, the link, the aerial on the lift housing, and the cat-and-mouse with the DTI and Ofcom.\n\nWere you a DJ, an MC, a rig man, a raver taping it on a Saturday night? Send us your…"
+  },
+  {
+   "id": "story:51065904",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "published": "2026-12-26T20:01:22Z",
+   "summary": "",
+   "meta": {
+    "points": 139,
+    "comments": 7,
+    "domain": "media.mit.edu",
+    "hn": "https://news.ycombinator.com/item?id=51065904",
+    "truncated": true
+   },
+   "content": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns\n\nPresenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.\n\nIt seems that the aesthetics of our current time often favors minimalism. There also seems to be a time where everything (or at least, the nice ones) is filled with ornate decorative patterns: from furniture to fabric, from weapons to wares, from medieval manuscripts to Chinese ceramics...\n\nWhile there exist countless distinctive styles and associated motifs, perhaps a few features are commonly shared between such artworks of decorative nature: high spatial frequency (elements are evenly distributed avoiding large clumps or voids), planarity (major elements appear laid out on a 2D surface with minimal overlapping), and plasticity (patterns may be used to fill arbitrarily-shaped areas according to need).\n\nThese features, while more likely natural instinct rather than actual constraint for human artists, provide interesting challenges for procedural generation programs. Here I present a program that solves these challenges. While it focuses on floral and foliage-based patterns of somewhat specific styles, I believe the core ideas can be generalized to ornamental patterns of most kinds.\n\nFirst, generate a relatively even distribution of random points, which will serve as \"anchors\" for ornamental elements (such as leaves and flowers), using Poisson disk sampling (Mitchel's best candidate algorithm). Compute the Voronoi diagram of these points, which tells us the boundary of each ornamental element, if overlap is not to occur.\n\nThe first major problem arises when considering the necessity of connecting leaves and flowers with vines or stems (as is in nature and the majority of depictions thereof). If the vines are to connect the Voronoi sites directly, then they will overlap with the leaves and flowers that reside in the cells. In other words, the vines must go around the Voronoi cells without cutting through them.\n\nAlternative solutions are possible, to name one: use Delaunay triangulation instead of Voronoi, its dual, and place the leaves and flowers in the triangles whilst the vines walk along the triangle edges.\n\nHowever, I went with the idea of walking around the contour of the Voronoi cells, as the final result looks more natural. The subsequent problem with this approach is that the vertices on the contours of the Voronoi cells (henceforth referred to as \"Voronoi corners\") are spaced unevenly, for unlike the sites which can be deliberately placed, they're more of a complication produced by the former. This unevenness will likely produce kinks and unnatural tension on the vines (and perhaps other difficulties when attaching leaves and flowers to the vines). Therefore, yet another Voronoi diagram is computed with the (unique) Vornoi corners as sites -- a Voronoi of Voronoi. Then, a few iterations of Lloyd relaxation are applied to the new Voronoi to space out the former cell vertices more evenly. The former Voronoi diagram now becomes a Voronoi-resembling diagram where each cell is equilateral-polygon-resembling.\n\nNext, a spanning forest is created out of the Voronoi corners, with the edges selected from the (unique, undirected) edges of the cells of the former Voronoi diagram. The strategy I employed was based on depth-first search, yet at each node, I look at all available edges and pick one which will introduce the least abrupt turn. Optionally, bias toward one turn direction to create more whirly, winding, brain-coral-like patterns. When a path can no longer be continued, or not without introducing turns sharper than a certain threshold, I simply start a new path, preferably branching off from a previously visited node with unvisited neighbor(s), or otherwise completely anew from an unvisited node.\n\nThese rules can of course be set according to the look desired. One of the many…"
   },
   {
    "id": "news:6f31c0b8c4379143",
@@ -179,34 +348,6 @@
    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-26T19:03:59Z",
    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:f4530f7d48e5dd9c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-   "published": "2026-12-26T18:44:12Z",
-   "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "By Al Jazeera Staff and AP\n\nPublished On 26 Dec 2026 26 Dec 2026\n\nUkraine has accused Russia of launching North Korean ballistic missiles to strike a power plant in its capital, Kyiv.\n\nPresident Volodymyr Zelenskyy made the accusation on Saturday, hours after a 48-hour Christmas ceasefire expired. He also warned that Moscow was preparing new strikes before a second holiday cessation is due to begin next week.\n\nlist 1 of 4 Russia launches blitz on Ukraine before ceasefire, insists it is winning\n\nlist 2 of 4 Russia says ceasefire holding as both sides report thousands of violations\n\nlist 3 of 4 Finland says it likely shot down an armed Russian cruise missile\n\nlist 4 of 4 Russian missile attack kills one in Ukraine after Christmas truce ends\n\n“The Russians are preparing a new massive strike: they are stockpiling missiles for the final days of this year”, he said on social media, citing Ukrainian intelligence.\n\n“There could be a massive attack a few days before New Year’s. And this calls for a response,” he later posted on X.\n\nRussia’s Ministry of Defence said it hit a combined heat and power plant in Kyiv overnight, claiming it supplied the Ukrainian military.\n\nThe attacks on the capital killed one person and left 13 others needing hospital treatment, Ukraine’s emergency services said. The raids also cut off water supplies on the left bank of the Dnipro River and in parts of the right bank, according to Mayor Vitali Klitschko.\n\nIn his evening video address, Zelenskyy accused Russia of deliberately undermining US diplomatic efforts.\n\n“Putin has no intention of letting people in Ukraine catch their breath and giving them a real respite from the hardships of war,” he said.\n\nBoxing Day strikes continue\n\nRussian attacks continued across Ukraine on Boxing Day.\n\nAerial bombs killed two people in the eastern city of Sloviansk, where Mayor Vadym Lyakh said others were feared trapped under rubble.\n\nIn the southern city of Zaporizhzhia, a nine-storey apartment building was hit, killing one man and wounding at least four other people, the head of the regional military administration said.\n\nHomes were also damaged in Ternopil and Vinnytsia, local officials said.\n\nIn Russian-occupied Luhansk, a Ukrainian drone killed a civilian truck driver, the region’s Kremlin-installed head said.\n\nRussia’s Ministry of Defence claimed on Telegram that forces had “intercepted and destroyed 172 Ukrainian drones over Russian regions, Crimea and the Black Sea within 12 hours”. In Russia’s Bryansk region, a seven-year-old boy was wounded by an explosive dropped from a Ukrainian drone, the governor said.\n\nBoth sides trade ceasefire blame\n\nMoscow and Kyiv have accused each other of numerous violations of the US-backed ceasefire, although Russia’s defence ministry said that “overall, the ceasefire was observed”.\n\nTwo more 48-hour pauses are planned for New Year and Orthodox Christmas, starting at 11.01pm Kyiv time (21:01 GMT) on December 30 and January 5, respectively.\n\nNorth Korean weapons in Ukraine\n\nIn a post on X, Zelenskyy said “today, the Russians used ballistic missiles from North Korea against a power plant in Kyiv”.\n\n“The Russians have no problems getting ballistic missiles from their partners. While, unfortunately, we in Ukraine still have problems with supplies of anti-ballistic interceptors,” he wrote.\n\nThe accusation comes a month after Ukraine’s military intelligence agency said Pyongyang had paused some of its military cooperation with Moscow, including shipments of KN-23 ballistic missiles.\n\nZelenskyy had previously accused Russia of using KN-23s against a Ukrainian energy site on November 7.\n\nUN monitors concluded in 2024 that a missile that struck the Ukrainian city of Kharkiv was North Korean.\n\nPyongyang has also sent troops. South Korea’s intelligence agency estimates 15,000 North Koreans were sent to fight in Russia’s Kursk region and about 2,000 died.\n\nNeither Russia nor North Korea has released its own numbers."
-  },
-  {
-   "id": "news:28c784b0fdbae4eb",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T18:27:47Z",
-   "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -226,19 +367,6 @@
    }
   },
   {
-   "id": "news:790d90b4c4bb2def",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-   "published": "2026-12-26T17:54:47Z",
-   "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51063954",
    "type": "story",
    "source": "Hacker News",
@@ -247,26 +375,13 @@
    "published": "2026-12-26T17:35:31Z",
    "summary": "",
    "meta": {
-    "points": 105,
-    "comments": 31,
+    "points": 169,
+    "comments": 79,
     "domain": "stepsecurity.io",
     "hn": "https://news.ycombinator.com/item?id=51063954",
     "truncated": true
    },
    "content": "Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host\n\nspiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.\n\nOn December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE and noVNC consoles of Proxmox VE. This post covers CVE-2026-157312 , an integer overflow in spiceterm , the terminal emulator that the host starts for a SPICE console. spiceterm runs as root on the host. A user who can open the console of a single container can send it an oversized screen size, corrupt its memory, and run commands as root on the host.\n\nJohn Jean of Wargan found the flaw and reported it to Proxmox on December 17. The advisory describes running a command as root on two Proxmox VE 9.3 hosts, from an account limited to the console of one container. The researcher has not published the exploit. We compiled the spiceterm source from before and after the fix, reproduced the memory corruption, and confirmed that the fix stops it. We did not attempt code execution.\n\nCVE: CVE-2026-157312, one of five fixed by Proxmox advisory PSA-2026-00144-1\n\nSeverity: CVSS 3.1 9.9, Critical (CVSS 4.0: 9.4, Critical). Both scores come from VulnCheck, which assigned the CVE. Proxmox's advisory gives no score.\n\nComponent: spiceterm , which serves the SPICE console of containers and of the node shell\n\nImpact: code execution as root on the Proxmox VE host, from an account that can open one container's console\n\nAffected: spiceterm before 3.4.3\n\nFixed: spiceterm 3.4.3, for Proxmox VE 9. Proxmox VE 8 reached end of support in August 2026, and we found no fixed package for it in the pve-no-subscription repository as of December 24, 2026.\n\nWhat the attacker needs: an account with VM.Console on a container, a shell in that container, and network access to the Proxmox VE API (port 8006) and the SPICE proxy (port 3128)\n\nExploited in the wild: We found no reports as of December 25, 2026. CVE-2026-157312 is not in CISA's Known Exploited Vulnerabilities catalog.\n\nContainers and the node shell have no graphical screen. When a user opens one of them over SPICE, the host starts spiceterm to draw the terminal, with one root process per console.\n\nA SPICE client tells the server how large its window is with a VD_AGENT_MONITORS_CONFIG message. spiceterm passes the width and height from that message to spiceterm_resize() without checking them. That function rounds the values and hands them to two places:\n\nvoid spiceterm_resize(spiceTerm *vt, uint32_t width, uint32_t height) { width = (width / 8) * 8; height = (height / 16) * 16; ... spice_screen_resize(vt->screen, width, height); init_spiceterm(vt, width, height);\n\nThe screen code limits the size to 2560 by 1440 pixels. The terminal code, init_spiceterm() , does not. It converts pixels to character cells, keeps 20 screens of scrollback, and allocates a buffer for all of it:\n\nvt->width = width / 8; vt->height = height / 16; vt->total_height = vt->height * 20; ... vt->cells = (TextCell *)calloc(sizeof(TextCell), vt->width * vt->total_height);\n\nvt->width and vt->total_height are 32-bit integers, so a large enough size makes their product wrap around. The advisory's example is 563714472 by 1024 pixels:\n\nThe terminal becomes 70,464,309 columns wide and 1,280 lines long.\n\nThat is 90,194,315,520 cells, a number that needs 37 bits. Cut to 32 bits, it becomes 2,304.\n\ncalloc() allocates 2,304 cells, but the terminal still believes it has 70 million columns.\n\nEvery later bounds check compares against those huge dimensions, so it passes. Text printed to the console is then written past the end of the buffer. The attacker controls that text, because it comes from a shell in their own container.\n\nWhat the attacker needs\n\nConsole access to one container. The VM.Console privilege is…"
-  },
-  {
-   "id": "news:96f184f4eb2fbd8f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Peruvians fight on Christmas Day to settle disputes",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-   "published": "2026-12-26T17:24:30Z",
-   "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "news:996780c19602cffe",
@@ -278,22 +393,7 @@
    "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
    "meta": {
     "outlet": "NPR",
-    "domain": "npr.org",
-    "truncated": true
-   },
-   "content": "Israeli fire kills at least 4 people in Gaza, and other Mideast news Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.\n\nIsraeli fire kills at least 4 people in Gaza, and other Mideast news\n\nDecember 26, 2026 12:13 PM ET\n\nThe Associated Press\n\nA masked Hezbollah supporter gestures as passengers pull their luggage past burning tires on their way to Beirut International Airport during ongoing protests against the Lebanese government in Beirut, Lebanon, Saturday, Dec. 26, 2026. Hassan Ammar/AP hide caption\n\nAt least four Palestinians were killed by Israeli gunfire and strikes in Gaza, according to health officials.\n\nTwo men, aged 19 and 21, were shot and killed in Beit Lahiya in northern Gaza, and a 12-year-old girl was wounded, officials at Shifa Hospital said. Two other Palestinians were killed in a strike on the al-Shati refugee camp in western Gaza City, health officials said.\n\nIsrael's military said it struck a militant in Beit Lahiya and killed two others who crossed the so-called yellow line and approached its troops in a manner that posed an \"immediate threat.\" It did not mention the fourth person.\n\nThe army identified one of the people killed as Alaa' Rafat Ghaban, saying he was a fighter in the rocket unit of the Islamic Jihad militant group.\n\nAt least 1,820 Palestinians have been killed in Gaza since a ceasefire was reached between Israel and the Hamas militant group in October 2025, according to Gaza's Health Ministry.\n\nHere's a round-up of more news from the Middle East:\n\nIran-backed group in Iraq appears to threaten US Embassy\n\nThe Iran-backed Iraqi militia Kataib Hezbollah issued an apparent threat to the U.S. Embassy in Baghdad after the group said several members were arrested by Iraqi authorities.\n\nThe group urged residents within 250 meters (820 feet) of the embassy to leave the area. Kataib Hezbollah has accused the U.S. of carrying out airstrikes targeting its officials in recent days. The U.S. has not claimed responsibility.\n\nIraq's Interior Ministry ordered security forces to deploy across Baghdad, while the Defense Ministry and Counterterrorism Service said they would respond firmly to threats.\n\nThe government has cracked down on Kataib Hezbollah, ordering three affiliated brigades to disband and bring their weapons and facilities under state control.\n\nPalestinian mourners sit inside a vehicle with the shrouded bodies of cousins Mujahed Ghaban, 19, right, and Allam Ghaban, 23, who were killed by Israeli fire, during their funeral outside Al-Shifa Hospital in Gaza City, Saturday, Dec. 26, 2026. Abdel Kareem Hana/AP hide caption\n\nAbdel Kareem Hana/AP\n\nIran's top diplomat, Abbas Araghchi, said he expressed concern and called for restraint by all parties in Iraq during a call with his Iraqi counterpart.\n\nDebris from intercepted missile kills 2 in Saudi capital\n\nSaudi Arabia said two women were killed in Riyadh by debris from an intercepted missile that the kingdom blamed on the Houthis.\n\nThe Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said 24 other people of several nationalities were hurt and civilian facilities in Riyadh were damaged.\n\nThe Houthis earlier said they struck two power stations in Riyadh, damaging one and starting a fire at the other. The Saudi capital has come under repeated attacks since hostilities escalated over the summer.\n\nStrikes in Yemen kill at least 6\n\nThe latest strikes in Yemen killed at least six people, the Houthi-run Health Ministry said. It blamed Saudi Arabia, which did not immediately respond to a request for comment. The Associated Press could not independently verify the claims.\n\nThe deadliest strike hit a home in the Sabir al-Mawadim district of Taiz province, killing two women and a child, the ministry said.\n\nA girl was killed in Taiz's Salah district, ministry spokesman Anees al-Asbahi said. And…"
-  },
-  {
-   "id": "news:05863a7f92ac1444",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-   "published": "2026-12-26T17:05:04Z",
-   "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "domain": "npr.org"
    }
   },
   {
@@ -318,8 +418,8 @@
    "published": "2026-12-26T16:19:19Z",
    "summary": "",
    "meta": {
-    "points": 581,
-    "comments": 238,
+    "points": 915,
+    "comments": 371,
     "domain": "epoch.ai",
     "hn": "https://news.ycombinator.com/item?id=51062875",
     "truncated": true
@@ -353,21 +453,6 @@
    }
   },
   {
-   "id": "story:51062162",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "If using Opus 5.6, check your projects and skills with a different provider",
-   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "published": "2026-12-26T15:33:02Z",
-   "summary": "",
-   "meta": {
-    "points": 435,
-    "comments": 206,
-    "domain": "reddit.com",
-    "hn": "https://news.ycombinator.com/item?id=51062162"
-   }
-  },
-  {
    "id": "news:21f0408716a4a5cb",
    "type": "news",
    "source": "BBC World",
@@ -380,7 +465,7 @@
     "domain": "bbc.co.uk",
     "truncated": false
    },
-   "content": "By Hafsa Khalil and Makuochi Okafor , BBC Africa\n\n26 December 2026, 08:34 GMT\n\nBoko Haram has killed 56 Chadian soldiers and injured 145 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.\n\nMore than 200 Boko Haram members were killed, including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.\n\nChadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.\n\nFrance, of which Chad was once a colony, has condemned the attack and pledged solidarity with its people.\n\n\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.\n\nHe wished a \"speedy recovery to the wounded\", who included the area commander.\n\nAcheikha's statement on state television came the day after the attack, which he said occurred on Thursday.\n\nAn earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.\n\nChad's President Mahamat Idriss Déby vowed to continue military operations against Boko Haram after the attack.\n\nSpeaking to journalists during a visit to wounded soldiers in hospital on Saturday, Déby said the military was pursuing the fighters, who he said had fled towards neighbouring Niger.\n\nFor more than a decade, the Lake Chad region has been a stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.\n\nIn May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.\n\nBoko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.\n\nThe Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.\n\nNiger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.\n\nAfrican Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.\n\n\"Terrorism strikes Chad once again,\" French President Emmanuel Macron said on Friday, as he condemned the attack. \"[France] stands with the Chadian people.\"\n\nDiplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.\n\nEarlier this month, French forces took part in military exercises in the West African nation.\n\n'They sent a letter asking to preach. Then they massacred us' - Nigerians on jihadist attack\n\n'Peace is a gradual thing': How land, cattle and identity fuel a deadly Nigerian conflict\n\nThe kidnap gangs, jihadists and separatists wreaking havoc in Nigeria"
+   "content": "By Hafsa Khalil and Makuochi Okafor , BBC Africa\n\nBoko Haram has killed 56 Chadian soldiers and injured 145 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.\n\nMore than 200 Boko Haram members were killed, including four senior leaders, Chad's military spokesman Gen Chanane Issakha Acheikha said, adding that a further 79 had been injured.\n\nChadian soldiers are frequently targeted by the Nigeria-based group in the Lake Chad region, a water source for millions in West Africa that borders Nigeria, Chad, Niger and Cameroon. Thursday's clash took place near Niger's border.\n\nFrance, of which Chad was once a colony, has condemned the attack and pledged solidarity with its people.\n\n\"We mourn 56 martyrs who fell in the field of honour and 145 wounded, three of them seriously,\" Acheikha said.\n\nHe wished a \"speedy recovery to the wounded\", who included the area commander.\n\nAcheikha's statement on state television came the day after the attack, which he said occurred on Thursday.\n\nAn earlier statement reported the deadly attack without giving figures. It said the fighting lasted for five hours.\n\nChad's President Mahamat Idriss Déby vowed to continue military operations against Boko Haram after the attack.\n\nSpeaking to journalists during a visit to wounded soldiers in hospital on Saturday, Déby said the military was pursuing the fighters, who he said had fled towards neighbouring Niger.\n\nFor more than a decade, the Lake Chad region has been a stronghold for jihadist groups, including Boko Haram, and has played host to a resurgence of attacks recently.\n\nIn May, Boko Haram fighters attacked a military base at Barka Tolorom. The Chadian army said 23 soldiers were killed and 26 others injured.\n\nBoko Haram and a breakaway faction, Islamic State West Africa Province (Iswap), have waged a long-running insurgency in Nigeria's north-east, with attacks also affecting other nations that border Lake Chad.\n\nThe Multinational Joint Task Force (MNJTF), which includes troops from Nigeria, Chad and Cameroon, was established in 2015 to fight the armed groups operating there.\n\nNiger announced in March 2025 that it was withdrawing from the force. Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.\n\nAfrican Union Commission chair Mahmoud Ali Youssouf condemned the latest attack and called for a stronger regional response and greater international support.\n\n\"Terrorism strikes Chad once again,\" French President Emmanuel Macron said on Friday, as he condemned the attack. \"[France] stands with the Chadian people.\"\n\nDiplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement.\n\nEarlier this month, French forces took part in military exercises in the West African nation.\n\n'They sent a letter asking to preach. Then they massacred us' - Nigerians on jihadist attack\n\n'Peace is a gradual thing': How land, cattle and identity fuel a deadly Nigerian conflict\n\nThe kidnap gangs, jihadists and separatists wreaking havoc in Nigeria"
   },
   {
    "id": "story:51061881",
@@ -391,8 +476,8 @@
    "published": "2026-12-26T15:10:46Z",
    "summary": "",
    "meta": {
-    "points": 1005,
-    "comments": 735,
+    "points": 1528,
+    "comments": 1083,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51061881"
    }
@@ -432,45 +517,11 @@
    "published": "2026-12-26T14:51:39Z",
    "summary": "",
    "meta": {
-    "points": 179,
-    "comments": 228,
+    "points": 333,
+    "comments": 356,
     "domain": "aaronfeller.substack.com",
     "hn": "https://news.ycombinator.com/item?id=51061657"
    }
-  },
-  {
-   "id": "story:51061402",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "We are investigating a security incident affecting the Gem platform",
-   "url": "https://status.gem.com",
-   "published": "2026-12-26T14:28:07Z",
-   "summary": "",
-   "meta": {
-    "points": 102,
-    "comments": 64,
-    "domain": "status.gem.com",
-    "hn": "https://news.ycombinator.com/item?id=51061402",
-    "truncated": false
-   },
-   "content": "Get email notifications whenever Gem creates , updates or resolves an incident.\n\nGet text message notifications whenever Gem creates or resolves an incident.\n\nGet incident updates and maintenance status messages in Slack.\n\nBy subscribing you agree to the Atlassian Cloud Terms of Service and acknowledge Atlassian's Privacy Policy .\n\nGet the Atom Feed or RSS Feed .\n\nSecurity incident affecting Gem Subscribe\n\nUpdate - We are investigating a security incident affecting the Gem platform. As a precaution, we have taken Gem offline, ended all active sessions, and revoked API and integration credentials. Integrations with ATS, Slack, and other connected tools are currently interrupted. We will contact affected customers directly with details and any actions they need to take. We will post the next update here by 8:00 PM PT. Dec 24 , 2026 - 14:40 PST\n\nInvestigating - We are currently investigating an issue affecting Gem services. Our team is actively working on it, and features and integrations are unavailable in the meantime. We will share an update as soon as we have more information. Dec 24 , 2026 - 09:22 PST\n\nUptime over the past 90 days. View historical uptime.\n\nGem Web Application Major Outage\n\nGem Integrations Major Outage\n\nGem Extension Major Outage\n\nGem Scheduling Major Outage\n\nGem API Major Outage\n\nGem Homepage Major Outage\n\nDegraded Performance\n\nNo downtime recorded on this day.\n\nNo data exists for this day.\n\nhad a partial outage.\n\nNo incidents or maintenance related to this downtime.\n\nNo incidents reported today.\n\nNo incidents reported.\n\nUnresolved incident: Security incident affecting Gem.\n\nNo incidents reported.\n\n← Incident History Powered by Atlassian Statuspage"
-  },
-  {
-   "id": "story:51060641",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Simpler, Faster, Alternative to Nix",
-   "url": "https://namios.dev/#",
-   "published": "2026-12-26T13:08:10Z",
-   "summary": "",
-   "meta": {
-    "points": 285,
-    "comments": 140,
-    "domain": "namios.dev",
-    "hn": "https://news.ycombinator.com/item?id=51060641",
-    "truncated": true
-   },
-   "content": "~/.config/nami/user.nami The nami language\n\n// Your apps, on any Linux\n\nfrom nixpkgs import firefox\n\nfrom aur import spotify\n\nThe declarative package system environment dotfile manager for Linux and macOS.\n\nPackages, dotfiles, environment and services, declared in one file.\n\nHow does nami relate to Nix? nami is its own package manager, written in Rust, with its own language for your files. nixpkgs is one of its sources , next to Flathub, Homebrew, the AUR and language registries. nami installs nixpkgs’ ready-built packages and doesn’t depend on Nix or the Nix language.\n\nInstall Search packages Docs\n\nAll nixpkgs Homebrew Flathub Community AUR\n\nApp Store Mac apps Registries PyPI, npm… Releases On GitHub Downloads .deb, .rpm…\n\nRuns on All Linux macOS\n\nPrebuilt binaries with isolated dependencies.\n\n$ nami install firefox ✓ Installed firefox 160.0 · in your user.nami · opens from the launcher $ nami install python3@3.12 # newest 3.12.x\n\nfrom nixpkgs import ripgrep from flathub import com.spotify.Client from cask import visual-studio-code from formula import yt-dlp from appstore import xcode from github.com/ada/tools import lint from aur import google-chrome from pypi import ruff from ./packages import zed …\n\nnixpkgs 153,230 packages\n\nHomebrew Formulae and 7,114 Mac apps\n\nApp Store Mac Your App Store apps\n\nCommunity Tested on every change\n\nAUR Linux 131,726 packages\n\nRegistries PyPI, npm, crates.io and more\n\nGitHub releases Linux Always the newest\n\nDownloads .deb, .rpm, AppImage\n\nPlays well with both humans and agents.\n\nfrom nixpkgs import { firefox ripgrep } user ada { packages { firefox You ripgrep Claude } }\n\nCasks, formulae, App Store\n\nmacOS 14 and later, Apple silicon and Intel.\n\nLearn about Mac apps\n\n~/.config/nami/user.nami\n\n// on a Mac from nixpkgs import ripgrep from cask import visual-studio-code from formula import blueutil from appstore import xcode user ada { packages { ripgrep visual-studio-code blueutil xcode } }\n\nOne declarative file\n\nPackages, aliases, environment and desktop settings. Plain text, versioned in git.\n\nSee the nami language\n\n~/.config/nami/user.nami\n\n// your setup, on every computer from nixpkgs import helix from aur import google-chrome user ada { packages { helix google-chrome } aliases { ll \"ls -l\" } environment { EDITOR \"hx\" } settings { org.gnome.desktop.interface { color-scheme \"prefer-dark\" } } }\n\nFiles in home/ are symlinked to the same path in your home directory.\n\nLearn about dotfiles\n\n├── user.nami # your apps └── home/ # linked into place ├── .gitconfig ├── .zshrc └── .config/ ├── helix/config.toml └── zed/settings.json\n\n$ nami home adopt ~/.gitconfig ~/.config/helix ✓ 2 files in your setup now\n\nEach change creates a generation. Rollback switches a symlink.\n\n$ nami history ● 4 just now + vlc · in use 3 yesterday + gimp 2 last week + firefox, ripgrep $ nami undo − vlc 3.0.24 ✓ Back at change 3 · user.nami and nami.lock restored\n\nProject environments\n\nTools, tasks and services per directory, pinned in nami.lock.\n\n~/code/shop/project.nami\n\n// project.nami, in the project's folder from nixpkgs import nodejs from ./services import postgres project shop { packages { nodejs 22 } tasks { test \"npm test\" dev \"npm run dev\" } services { postgres } }\n\n$ cd shop && nami shell $ nami run test\n\nSingle-file executables\n\nIncludes all dependencies, down to glibc. Signed delta updates.\n\nLearn about nami bundle\n\nproject: Rust (Cargo.toml)\n\nname myapp (Cargo.toml)\n\nversion 1.2.0 (Cargo.toml)\n\ndesktop assets/myapp.desktop (in the repo)\n\nicon assets/myapp.svg (in the repo)\n\n✓ myapp-x86_64 · 25 MB · runs on any Linux distribution (x86_64, glibc)\n\n101 MB unpacked · 38 parts · hash badc59ad9c245cb4…\n\nConfiguration replicated through a git repository.\n\nlaptop Ubuntu + blender\n\ngithub:ada/nami-config\n\ndesktop Fedora + blender\n\nLinux and macOS. Edits the same files.\n\nPackage management apt, dnf, pacman, Flatpak, Homebrew nami install\n\nVersion pinning PPAs, building it yourself firefox 150\n\nToolchains nvm, pyenv…"
   },
   {
    "id": "news:d641aa3fbebdb68b",
@@ -522,19 +573,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:145f76001269ce3b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T12:10:29Z",
-   "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -670,19 +708,6 @@
    "content": "In 2026, reality TV fandom became a tradable commodity. The stakes were real, the spoilers were relentless, and watching your favorite show was no longer a harmless pastime.\n\nFor nearly three decades, reality television has been dismissed as trash . All the while, the genre has grown into an empire: It mints its own micro-celebrities, launches cruises , and demands the cultish devotion of fan bases like Bachelor Nation and Bravo-holics. Still, the community has never quite shaken its lowbrow reputation. And now, America has found a way to monetize it. Prediction markets are turning reality TV’s manufactured drama into tradable bets, hoping to recruit a new generation of traders and, in doing so, change the game for the people watching.\n\nSuperfans were doing the forecasting for free before anyone put a price on it. In the early aughts, Bachelor stans threw watch parties, clocked which contestants “weren’t here for the right reasons,” and filled out brackets for the final rose. Survivor sleuths staked out airports, analyzed the edits , and guessed returning players’ finishing places from weight-loss inferences . By the 2020s, there were TikTok theories, a podcast for every housewife by every Housewife, and the holy rite that is BravoCon . It was a gift economy of speculation, powered by group chats and an absurd amount of free time.\n\nKalshi and Polymarket saw all that unpaid labor and naturally wanted a cut. They offered lucrative markets on the questions keeping fans up at night: Will Eric Adams appear on Dancing With the Stars ? Will ABC air an episode of the as-yet-unseen season of The Bachelorette before 2027? (Probably not, but at the time of writing, a $100 bet on “yes” could return as much as $1,875.20.) And will a brainy former journalist somehow win the most hyped all-star Survivor season in years?\n\nEarly in the year, we started to see the consequences of the reality TV prediction market. Weeks before the February premiere of Survivor 50: In the Hands of the Fans , Aubry Bracco’s odds of winning were already floating around 80 percent on both Kalshi and Polymarket . She was officially declared Sole Survivor in May, although filming had wrapped 11 months earlier—plenty of time for secrets to slip. The winners of The Masked Singer and Next Level Chef were also effectively spoiled before their finales aired, and Bachelorette contestant Doug Mason’s likelihood of winning hit 93 percent on Kalshi —a hell of a return on a show that never aired.\n\nKalshi’s entertainment markets, including those for reality TV, pulled in more than $813 million in trading volume through September 25, compared with just over $300 million in all of 2025 and $43 million in 2024, as reported by Bloomberg. But who loses when someone profits off leaked intel? Well, viewers. “It’s like reading a whodunit, and you already know whodunit,” says two-time Survivor contestant and novelist Stephen Fishbach . “You’re not going to read the next 300 pages.”\n\nSpoilers have always existed, but they used to live in Reddit threads and niche blogs à la Reality Steve , where people went searching for them. Now they come looking for you. “Even if you’re trying to avoid spoilers, you’ll see an ad from Kalshi that’s like, ‘Aubry is predicted to go home tonight on Survivor, ’” says one reality TV content creator, who asked to remain anonymous. “I wasn’t seeking this out, but now you’ve ruined the viewing experience for me.”\n\nThe appearance of early odds on prediction markets raised the obvious question: Was someone on the inside cashing in? Survivor host and executive producer Jeff Probst was offended at the suggestion. “We keep [the show] very tightly contained, but if you are foolish and naive enough to not think that somebody might leak it, that’s your problem,” he told Variety last May . “And if I found out somebody on our show bet on this, they’d be fired.” (PrizePicks, Polymarket, and Probst declined to comment for this story.)\n\nIn November, DWTS pros Ezra Sosa and…"
   },
   {
-   "id": "news:c2ac9fa1e6e7099d",
-   "type": "news",
-   "source": "Wired",
-   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-   "published": "2026-12-26T10:30:00Z",
-   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:521c5681cc8f9c7d",
    "type": "news",
    "source": "Wired",
@@ -696,33 +721,16 @@
    }
   },
   {
-   "id": "story:51059526",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "published": "2026-12-26T10:26:18Z",
-   "summary": "",
-   "meta": {
-    "points": 212,
-    "comments": 62,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51059526",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nchips/ indicator-rp2040\n\n.clang-format-ignore\n\n.git-blame-ignore-revs\n\ncalibration.example.yaml\n\nsecrets.yaml.example\n\nRepository files navigation\n\nI have a day job that pays the bills, and it comes first. Tessera keeps getting bigger, and I simply don't have the time it needs. To keep it alive, I need funding: so I can give it the time it deserves, or hire someone to help. Help now with a donation, or mail me an offer or an idea.\n\nSponsor on GitHub · Buy me a coffee · Mail an offer or idea\n\nMax, maker of Tessera\n\nTouch screens for Home Assistant. A screen for every room, one simple editor.\n\nWebsite · Quick start · Supported screens · Community · My screen works\n\nTessera is not in the standard App store. This button adds its repository to your Home Assistant. After that, Tessera Screen Manager is in the store like any other app.\n\nTessera is the new name for ESP Screens. In Home Assistant the app is called Tessera Screen Manager and its panel Tessera (app 0.3.18); the repository, the add-on and your screens stay exactly as they are.\n\nLooking for e-ink? Tessera is for colour LCD touch screens. For calm dashboards on e-ink panels, have a look at Tesserae (tesserae.ink) , a separate open-source project for Home Assistant with a similar name.\n\nThank you! I work on this project with a lot of love, and every bit of support helps. I truly love the Home Assistant community.\n\nI lead Tessera's development and maintenance, with contributions from the community. Your support gives me more time to build, review and test improvements. A small monthly contribution or a one-time coffee is welcome.\n\nJoin our brand-new Discord\n\nor buy me a coffee once\n\nA touch screen for every room that you lay out yourself, and manage from Home Assistant. Incredibly easy to set up and to use.\n\nWhy. Your phone is in the other room and a tablet on the wall is expensive. A small ESP32 touch panel costs a fraction of that, sits on a table or in a wall box, and is always at hand for the lights, the heating or the vacuum.\n\nWhat. Firmware for affordable panels, five of them today, from the 2.8-inch CYD to the 10.1-inch Guition, with tiles over up to eight pages, or more on the boards with the memory for them, as many per page as the glass holds: lights, climate, humidifiers, blinds and curtains, the vacuum, media, the weather, history graphs, the energy of your house live, clocks and timers, your alarm with its keypad, and your cameras and a map of where everyone is on every screen with room for pictures. A tile can take the whole page, one big switch you push without looking, and a tile can go to another page. An automation can put an alert on every screen when someone rings the bell, and a screen with room for pictures shows who is there with the doorbell camera's picture. A tap can run any action Home Assistant has for a tile, and Dark mode suits a screen beside the bed.\n\nHow. Tessera Screen Manager is an app inside Home Assistant. It flashes a new screen over USB, updates it over Wi-Fi and sends it your tiles. Changing a screen is pick, drag and Save & send : no reflash, no YAML to write, no blueprint, MQTT or token. Brightness, night hours and Dark mode can also be changed on the screen or by an automation, and your own YAML for one screen survives every update.\n\nInstall it · The manual · Pages · Screen settings · Troubleshooting · What's new\n\nThe manual is on the Tessera website : from the quick start to every tile, every screen setting, every supported screen and troubleshooting, with search. Anyone with a GitHub account can improve a page with Edit this page . This README is the overview; the files under docs/ are the reference for contributors.\n\nRequests, questions and bugs\n\nGitHub Issues are for bugs only. Feature requests, improvements and new board requests posted on GitHub will not be reviewed. Submit and discuss them on the Tessera wishlist . Questions and general discussions are handled in Community , not GitHub…"
-  },
-  {
-   "id": "news:8272f37d8060fabb",
+   "id": "news:c2ac9fa1e6e7099d",
    "type": "news",
-   "source": "NPR News",
-   "title": "How one family went from auto shop owners to environmental campaigners",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-   "published": "2026-12-26T10:00:00Z",
-   "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+   "source": "Wired",
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "published": "2026-12-26T10:30:00Z",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
    "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
+    "outlet": "Wired",
+    "domain": "wired.com"
    }
   },
   {
@@ -733,6 +741,19 @@
    "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
    "published": "2026-12-26T10:00:00Z",
    "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:8272f37d8060fabb",
+   "type": "news",
+   "source": "NPR News",
+   "title": "How one family went from auto shop owners to environmental campaigners",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+   "published": "2026-12-26T10:00:00Z",
+   "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -843,21 +864,6 @@
    }
   },
   {
-   "id": "story:51058031",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "published": "2026-12-26T06:21:09Z",
-   "summary": "",
-   "meta": {
-    "points": 155,
-    "comments": 176,
-    "domain": "science.org",
-    "hn": "https://news.ycombinator.com/item?id=51058031"
-   }
-  },
-  {
    "id": "story:51057952",
    "type": "story",
    "source": "Hacker News",
@@ -866,8 +872,8 @@
    "published": "2026-12-26T06:07:48Z",
    "summary": "",
    "meta": {
-    "points": 113,
-    "comments": 16,
+    "points": 205,
+    "comments": 51,
     "domain": "archaeologymag.com",
     "hn": "https://news.ycombinator.com/item?id=51057952",
     "truncated": false
@@ -888,19 +894,6 @@
    }
   },
   {
-   "id": "news:895bc756ad2dcced",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Japan's defence minister admits failures over soldier's death",
-   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T05:10:00Z",
-   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:51055663",
    "type": "story",
    "source": "Hacker News",
@@ -909,8 +902,8 @@
    "published": "2026-12-26T00:31:37Z",
    "summary": "",
    "meta": {
-    "points": 181,
-    "comments": 35,
+    "points": 291,
+    "comments": 72,
     "domain": "michiganmedicine.org",
     "hn": "https://news.ycombinator.com/item?id=51055663"
    }
@@ -976,37 +969,28 @@
    "published": "2026-12-25T20:55:43Z",
    "summary": "",
    "meta": {
-    "points": 141,
-    "comments": 66,
+    "points": 262,
+    "comments": 110,
     "domain": "roughlyhere.com",
     "hn": "https://news.ycombinator.com/item?id=51053815"
    }
   },
   {
-   "id": "news:6b9ea489624d0e94",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-   "published": "2026-12-25T18:50:32Z",
-   "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+   "id": "story:51052680",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+   "url": "https://github.com/bazelbuild/bazel/issues/32824",
+   "published": "2026-12-25T19:02:26Z",
+   "summary": "",
    "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:60bc9f5795072ee3",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-   "published": "2026-12-25T17:33:44Z",
-   "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
+    "points": 167,
+    "comments": 31,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=51052680",
+    "truncated": true
+   },
+   "content": "Project Skymetal: Incrementally porting Bazel from Java to Rust #32824\n\nCopy link Open activity panel\n\nProject Skymetal: Incrementally porting Bazel from Java to Rust #32824\n\nCopy link Open activity panel\n\nP1 I'll work on this now. (Assignee required) team-Performance Issues for Performance teams type: feature request\n\nopened on Nov 19, 2026\n\nDescription of the feature request:\n\nJava and the JVM have served Bazel well for twenty years, and recent JVM improvements continue to deliver solid gains. On large monorepos, though, we are hitting the limits of the JVM memory model. Per-object heap overhead, pointer-heavy object graphs, hundreds of gigabytes of transient allocations per build, GC CPU and pause overhead, and JVM startup/JIT warm-up latency all make builds heavier and less predictable than they need to be.\n\nBased on early prototyping, we are targeting 50%+ peak process RSS savings and 25%+ CPU and wall-time reductions on builds where most actions hit the remote cache, with savings compounding as more subsystems move.\n\nOur intent is a mostly behavior-preserving port. Unlike clean-slate rewrites, we do not want to change the Build API or Starlark semantics (aside from cleaning up unused or obsolete flags and code paths), and we are not freezing regular feature work while the port happens.\n\nThe desired end state is eliminating the JVM from Bazel completely. Keeping even a thin Java shell permanently retains JVM startup latency, 150-300 MB of metaspace, the operational cost embedding a JVM, and all the dual-heap bridging complexity we only need during the migration.\n\nWhy Rust, and why incremental?\n\nOther build-system rewrites have explored Go, Zig, C++, and Rust. Go still carries GC overhead on large heaps and proto-heavy paths, and Zig is not yet stable enough for a codebase of this size and lifetime. C++ is the traditional alternative, but Skyframe evaluates massive DAGs concurrently across many worker threads, where subtle data races, iterator invalidation, and cross-thread lifetime bugs are hard to contain. Rust gives us deterministic memory reclamation and compile-time thread and memory safety (with the goal of keeping unsafe isolated to a small, sanitizer- and Miri-tested core), while letting us look at mature prior art like buck2 and starlark-rust.\n\nWe chose an incremental in-process migration over a separate clean-slate binary for two reasons. First, twenty years of Hyrum's Law across build rules, Starlark quirks, and tool integrations make a big-bang rewrite too risky for us at Google, whereas an incremental port lets the Java implementation act as a continuous ground-truth oracle. Second, each ported piece lands behind tiered feature flags and can be rolled out incrementally, so we deliver RSS and CPU wins early without waiting a long time for 100% completion, and keep changes small enough to review and roll back safely.\n\nWe are ordering the migration around two rules: every step should pay for itself in RAM, CPU, or maintainability, and we should move cohesive slices together to avoid expensive ping-pong across the FFI boundary on hot paths. Foundational types (e.g. PathFragment, Label, Artifact, NestedSet) move early alongside a shared off-heap memory layout, paired with VFS and syscall caching, followed by Starlark evaluation, and other components. We are still debating when to start moving Skyframe (the engine and the sky functions).\n\nWhile Java and Rust coexist, we will make sure mixed-mode profiling and debugging working across the boundary, so we can keep reasoning about it (both humans and agents).\n\nBecause the port is incremental, Java and Rust will coexist in the same process for a long time and constantly share core objects like PathFragment. Serializing or copying data across JNI/FFI on every boundary crossing would erase our memory wins and regress CPU, so we are using a single-copy off-heap layout that both languages can read in place.\n\nMigrated types live once in off-heap Rust memory using #[repr(C)]…"
   },
   {
    "id": "news:928704e82a21f9ef",
@@ -1656,6 +1640,23 @@
    }
   },
   {
+   "id": "story:51032454",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "We Built the Saturn V",
+   "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+   "published": "2026-12-24T02:53:05Z",
+   "summary": "",
+   "meta": {
+    "points": 154,
+    "comments": 49,
+    "domain": "smithsonianmag.com",
+    "hn": "https://news.ycombinator.com/item?id=51032454",
+    "truncated": true
+   },
+   "content": "The “V” stood for the five giant F-1 rocket engines—still the most powerful ever built—clustered at the bottom of the Saturn V’s first stage. At one point a four-engine version, the Saturn IV, had been considered, but in the complicated tradeoffs that led to the final design of NASA’s moon rocket, the “V” variant won out.\n\nWhat became the Saturn grew out of a U.S. military requirement in the late 1950s for a booster big enough to launch large satellites. Wernher von Braun, who had dreamed as a young engineer in Germany of a rocket capable of reaching the moon, was enlisted with his U.S. Army (later NASA) team in Huntsville, Alabama, to lead the effort. When, in 1961, President John Kennedy announced his plan to land an American on the lunar surface by the end of the decade, von Braun got his original wish, and a vast army of engineers, technicians, builders, and bookkeepers went to work to realize the dream.\n\nThe rocket’s three stages were built and tested by a cadre of private contractors and subcontractors at facilities stretching from California to Alabama. When the pieces were ready, they traveled by barge and custom-made aircraft to Cape Kennedy in Florida, for assembly in what is still the largest single-story building on Earth.\n\nThirteen Saturn Vs rolled out of that building on a massive “crawler” to their launch pads. At more than $100 million each (equivalent to $750 million today), they departed Earth, then fell in pieces into the ocean.\n\nWhat they accomplished, sending Americans farther into space than ever before or since, is still one of the nation’s proudest achievements. Perhaps the most impressive thing about the Saturn V was that the first one ever flown—50 years ago this November and scarcely five years after Kennedy’s edict—worked perfectly. And not one failed.\n\nMany thousands of men and women toiled to bring the moon rocket into existence, often putting their personal lives aside and losing untold hours of sleep in the effort. Here, in excerpts from oral histories they recorded, books they wrote, and interviews with Air & Space , a few of them share their experiences working on one of humankind’s greatest machines. Some of the excerpts have been edited for clarity.\n\nA Staggering Challenge\n\nGLYNN LUNNEY, Apollo Flight Director\n\nWhen I first heard President Kennedy’s [September 1962 “We choose to go to the moon”] speech at Rice University, I was overwhelmed at the magnitude of it. I mean, we were struggling with Mercury spacecraft that weighed 2,000 or 2,500 pounds. [Now] we were talking about spacecraft that would be 10 or 20 times bigger. For me it was just an overwhelming thought that we could actually go and land on the moon and bring somebody back….\n\nThe boldness of the decision-making and the challenge that it presented to the country, and to the technical community, was just staggering to me. But we were so busy that it was “Well, okay, I guess we’re going to do that. So let’s get on.”\n\nLEE SOLID, Rocketdyne\n\nI was the senior executive for the [Rocketdyne] company during those years, with a staff of engineers, technicians, quality [control] folks, and all of the support functions, logistics, and so forth. Rocketdyne provided 33 of the engines [on the Saturn V]. Really the only engine we didn’t have was the descent engine on the lunar module. We had engines on every other stage.\n\nAnd I was a relatively young guy. When I started working on Saturn, I was 28. We were a relatively young workforce, no doubt about it. On a project of that magnitude, the demand was for engineers, and the schools were putting them out, and this is what they were coming to.\n\nI’d been involved in the Atlas [rocket] program, and for a while there, about every other one we were launching, we blew up. So it was kind of a gutsy thing to put a human being on this relatively unproven [Saturn]. If an Atlas failed, and range safety had to destroy it over land or even just over the beach, we went out and picked up the hardware and laid…"
+  },
+  {
    "id": "news:639b4894317436fb",
    "type": "news",
    "source": "Ars Technica",
@@ -2068,20 +2069,6 @@
    }
   },
   {
-   "id": "video:QazQbr7aFWo",
-   "type": "video",
-   "source": "Veritasium",
-   "title": "Why does everything important run on Linux?",
-   "url": "https://www.youtube.com/shorts/QazQbr7aFWo",
-   "published": "2026-12-15T14:00:07Z",
-   "summary": "Why is a publically available operating system controlling some of the most important machines on the planet?",
-   "image": "https://i.ytimg.com/vi/QazQbr7aFWo/mqdefault.jpg",
-   "meta": {
-    "channel": "Veritasium",
-    "views": null
-   }
-  },
-  {
    "id": "podcast:0de2f44787beac69",
    "type": "podcast",
    "source": "Darknet Diaries",
@@ -2106,20 +2093,6 @@
    "image": "https://i.ytimg.com/vi/FRxrnyYaNuc/mqdefault.jpg",
    "meta": {
     "channel": "3Blue1Brown",
-    "views": null
-   }
-  },
-  {
-   "id": "video:2i-S2N7cENw",
-   "type": "video",
-   "source": "Veritasium",
-   "title": "What produces most of the oxygen on Earth?",
-   "url": "https://www.youtube.com/shorts/2i-S2N7cENw",
-   "published": "2026-12-09T14:38:37Z",
-   "summary": "One organism on Earth produces 20% percent of the total oxygen. Do you know what it is? Last year, we launched Elements of Truth on Kickstarter. We’re now in the final stages of production, and Kickstarter rewards are shipping soon. If you missed the…",
-   "image": "https://i.ytimg.com/vi/2i-S2N7cENw/mqdefault.jpg",
-   "meta": {
-    "channel": "Veritasium",
     "views": null
    }
   },
@@ -2276,121 +2249,9 @@
     "duration": 12902,
     "audio": "https://pscrb.fm/rss/p/media.transistor.fm/8ecb4ed4/568b6b7a.mp3"
    }
-  },
-  {
-   "id": "video:tYQyh1tjSFc",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "am I becoming a real Game Dev?",
-   "url": "https://www.youtube.com/watch?v=tYQyh1tjSFc",
-   "published": "2026-08-06T12:30:09Z",
-   "summary": "Don’t let bad code get merged without reviewing (hopefully not by merge cop!). Check out Code Rabbit at https://trm.sh/coderabbit https://twitch.tv/ThePrimeagen - I Stream on Twitch https://twitter.com/terminaldotshop - Want to order coffee over SSH? ssh…",
-   "image": "https://i.ytimg.com/vi/tYQyh1tjSFc/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
-  },
-  {
-   "id": "video:G8vdu30EEfw",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "I like Game Programming",
-   "url": "https://www.youtube.com/watch?v=G8vdu30EEfw",
-   "published": "2026-07-17T17:09:03Z",
-   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
-   "image": "https://i.ytimg.com/vi/G8vdu30EEfw/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
-  },
-  {
-   "id": "video:js7_bCY6WEw",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "Layout is harder than you think..",
-   "url": "https://www.youtube.com/watch?v=js7_bCY6WEw",
-   "published": "2026-06-24T15:55:24Z",
-   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
-   "image": "https://i.ytimg.com/vi/js7_bCY6WEw/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
   }
  ],
  "clusters": [
-  {
-   "id": "cluster:586ecee92d",
-   "title": "Can the US block China’s access to AI chips?",
-   "published": "2026-12-26T19:04:00Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC",
-    "The Guardian"
-   ],
-   "lead": "news:d46119c7f25b5568",
-   "summary": "But the tech rivalry between China and the US seems to be taking on a new dimension.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Can the US block China’s access to AI chips?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-     "published": "2026-12-26T19:04:00Z"
-    },
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "China warns of global economic chaos over US chip law",
-     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T14:01:20Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-     "published": "2026-12-25T00:33:24Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:ea9322484f",
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "published": "2026-12-26T17:13:16Z",
-   "outlets": [
-    "BBC",
-    "NPR",
-    "The Guardian"
-   ],
-   "lead": "news:996780c19602cffe",
-   "summary": "Israeli fire kills at least 4 people in Gaza, and other Mideast news Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in…",
-   "sources": [
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-     "published": "2026-12-26T17:13:16Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T12:10:29Z"
-    },
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "At least 14 die in retirement home fire in Brazil",
-     "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-     "published": "2026-12-26T05:27:33Z"
-    }
-   ]
-  },
   {
    "id": "cluster:8548671ce6",
    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -2427,56 +2288,56 @@
    ]
   },
   {
-   "id": "cluster:138379ef7b",
-   "title": "Poland and Finland report new Russian military airspace violations",
-   "published": "2026-12-26T21:25:48Z",
+   "id": "cluster:dcef85a736",
+   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "published": "2026-12-27T05:17:18Z",
    "outlets": [
     "Al Jazeera",
     "BBC"
    ],
-   "lead": "news:d4d2be5c086cc3de",
-   "summary": "The Polish military said in a statement on X that its initial findings on Saturday’s incursion suggested Ukrainian efforts to disrupt electronic signals had likely diverted the drone.",
+   "lead": "news:e0673e17422fc860",
+   "summary": "The Israeli military has assassinated Hezbollah's top military commander in an air strike south of Beirut.",
    "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Poland and Finland report new Russian military airspace violations",
-     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-     "published": "2026-12-26T21:25:48Z"
-    },
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T16:48:08Z"
+     "title": "Hezbollah's top military commander killed in Israeli air strike",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T05:17:18Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+     "published": "2026-12-27T03:21:40Z"
     }
    ]
   },
   {
-   "id": "cluster:ca47ec2de3",
-   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-   "published": "2026-12-26T18:44:12Z",
+   "id": "cluster:2409807bcf",
+   "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+   "published": "2026-12-27T01:53:44Z",
    "outlets": [
     "Al Jazeera",
-    "NPR"
+    "BBC"
    ],
-   "lead": "news:f4530f7d48e5dd9c",
-   "summary": "Ukraine has accused Russia of launching North Korean ballistic missiles to strike a power plant in its capital, Kyiv.",
+   "lead": "news:47bfa16802961a74",
+   "summary": "Lebanese aviation authorities have temporarily suspended flights at Beirut’s international airport as Hezbollah supporters stage their longest sit-in yet outside the facility, preventing passengers and airline staff from reaching the terminal.",
    "sources": [
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-     "published": "2026-12-26T18:44:12Z"
+     "title": "Beirut airport suspends flights as Hezbollah stages longest sit-in yet",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+     "published": "2026-12-27T01:53:44Z"
     },
     {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "published": "2026-12-26T09:09:57Z"
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-26T23:03:13Z"
     }
    ]
   },
