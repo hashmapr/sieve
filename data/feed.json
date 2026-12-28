@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:46:53Z",
+ "generatedAt": "2026-12-28T01:06:09Z",
  "count": 168,
  "byType": {
   "news": 110,
@@ -9,16 +9,16 @@
   "video": 16
  },
  "bySource": {
-  "TechCrunch": 10,
   "Al Jazeera": 10,
-  "NPR News": 10,
+  "BBC Tech": 10,
   "BBC World": 10,
-  "Hacker News": 12,
+  "TechCrunch": 10,
   "Guardian World": 10,
+  "NPR News": 10,
+  "Hacker News": 12,
   "The Verge": 10,
   "Wired": 10,
   "Guardian Tech": 10,
-  "BBC Tech": 10,
   "Ars Technica": 10,
   "MIT Tech Review": 10,
   "arXiv cs.AI": 10,
@@ -38,6 +38,259 @@
  "errors": [],
  "items": [
   {
+   "id": "news:bfb808b7dafdd5ec",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Serbia’s Saicic set to win presidential vote",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+   "published": "2026-12-28T00:37:14Z",
+   "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Serbia’s Saicic set to win presidential vote\n\nRadomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory in the presidential election. The result would extend the movement’s political gains after it ended 14 years of rule by Vucic’s Serbian Progressive Party in October.\n\nPublished On 28 Dec 2026 28 Dec 2026"
+  },
+  {
+   "id": "news:902e322328724b08",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "After France, who will shape the Sahel?",
+   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+   "published": "2026-12-28T00:33:07Z",
+   "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:054034d381fd0258",
+   "type": "news",
+   "source": "BBC Tech",
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T00:20:31Z",
+   "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:1345c1d7b356ec58",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+   "published": "2026-12-28T00:17:14Z",
+   "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:488d09b66d1b8f8a",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+   "published": "2026-12-28T00:09:28Z",
+   "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9c04a3c26516e143",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "published": "2026-12-28T00:00:00Z",
+   "summary": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f04d63d4d1394592",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+   "published": "2026-12-27T23:30:10Z",
+   "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:95879fe6a7a5fbe6",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+   "published": "2026-12-27T23:11:19Z",
+   "summary": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:3415f630ba14dbb8",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+   "published": "2026-12-27T23:03:37Z",
+   "summary": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:c07cdea0a9d4c1a1",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+   "published": "2026-12-27T22:41:07Z",
+   "summary": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d34ef0e5210c3ae2",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T22:37:54Z",
+   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:9c96e181c4914d1d",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "published": "2026-12-27T22:15:00Z",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com",
+    "truncated": false
+   },
+   "content": "2:15 PM PST · December 27, 2026\n\nTrump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\n\nA message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios .\n\nThe message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. Following Trump’s statement, China said it would respond with “resolute countermeasures.”\n\nTrump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.”\n\nHe also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”\n\nWith China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls ; both votes were unanimous. The bill will become law unless Trump vetoes it before the end of the year.\n\nAI , Donald Trump , Government & Policy\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nSubscribe for the industry’s biggest tech news\n\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography\n\nAsia-Pacific ends 2026 on high cyber alert\n\nStudy finds AI chatbots abandon safe medical advice when users push back\n\nLatest in Government & Policy\n\nTrump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\n\n2026 was the year AI pace-quitting became a thing\n\nRoblox to pay $75M to settle Texas child safety lawsuit"
+  },
+  {
+   "id": "news:a7b8f479dab71fa4",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Tired of doomscrolling? Try these apps instead",
+   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+   "published": "2026-12-27T22:00:00Z",
+   "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:ceb6a2011b988bef",
+   "type": "news",
+   "source": "BBC World",
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T21:55:31Z",
+   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "By Jaroslav Lukiv and Hafsa Khalil\n\nAt least 21 people have died in a crowd crush before a concert at a stadium in Cameroon, officials say.\n\nThe incident happened on Saturday night at the Ngoa-Ekelle military stadium in the capital, Yaoundé, where French rapper Tiakola was due to perform as part of his tour.\n\nA further 31 people were injured. A statement from the prime minister's office said none of these people were in a life-threatening condition and some had been discharged from hospital.\n\nTiakola's record label, M3LO World, said in a statement it was cancelling the rest of his Africa tour \"out of respect for the victims and their families\".\n\n\"Tiakola and the entire team are deeply shaken. The safety and well-being of our fans around the world are our top priorities,\" the statement reads.\n\nThe Yaoundé concert was supposed to be the fifth of an eight-city sold-out Africa tour to promote his latest album.\n\nMost of the victims from Saturday's crush are reported to be young women. Photos from the scene published by Cameroonian broadcaster CRTV showed pieces of clothing and shoes scattered on the ground.\n\nA crisis meeting chaired by a government minister was held early on Sunday.\n\nCameroon's Minister of Territorial Administration Paul Atanga Nji told a news conference that the \"tragic events\" were caused by a \"crush at the entrance\" of the stadium, CRTV reported.\n\nAround 15,000 people were originally expected to attend the concert, but more turned up to see Tiakola perform, news agency AFP reported, citing an unnamed member of staff at the event.\n\nWitnesses say people ignored instructions to form a line at the entrance to the venue at around 19:00 (18:00 GMT) and started pushing each other to get in.\n\nOne concertgoer described the scene at the stadium as the tragedy unfolded.\n\n\"When we started entering the stadium around 7 pm, there was a crush - people were shoving and pushing each other,\" Kendra Medong, 18, told AFP.\n\n\"Girls with asthma were fainting everywhere - some were suffocating.\"\n\nWhile some parents rushed to the venue to search for their children, others headed to a hospital morgue to identify bodies.\n\nAline Fadimatou, the mother of a missing concertgoer, told AFP that she had gone to the venue to find her daughter after getting a call saying that there had been deaths.\n\n\"I don't even know where she is - her phone isn't going through,\" she said.\n\nThe father of a 19-year-old woman who was trampled to death, said they were all in \"shock\" over what had happened.\n\nTiakola, whose real name is William Mundala, is a 27-year-old French rapper and singer, who was formerly part of the rap group 4Keus.\n\nHe has released several highly successful records in France and has a growing international following.\n\nThe incident comes days after Tiakola's concert in Ivory Coast was interrupted after a crowd surge caused several spectators to faint.\n\nWere you at the concert? If it is safe, you can get in touch by using this link or the form below.\n\nWere you in the area? Did you witness the incident? If it is safe to do so, please get in touch."
+  },
+  {
+   "id": "news:9fce2e3392d8cbe9",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+   "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "published": "2026-12-27T21:47:29Z",
+   "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:f3660c7f3d11e30d",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "published": "2026-12-27T21:12:10Z",
+   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:b6e9c58fef6658d4",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T21:08:48Z",
+   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:7afb0df55ae4c195",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Serbia’s student-backed Saicic declares victory in presidential election",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+   "published": "2026-12-27T20:50:19Z",
+   "summary": "Sunday's victory cements gains by Student List movement, which won a parliamentary majority in October elections.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:1bb9f4b8416ca7ba",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Elizabeth Holmes has a new legal team",
+   "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+   "published": "2026-12-27T20:46:37Z",
+   "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
    "id": "news:8e170930ce66db74",
    "type": "news",
    "source": "TechCrunch",
@@ -51,29 +304,18 @@
    }
   },
   {
-   "id": "news:d1b3adbdc8a85a98",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-   "published": "2026-12-27T19:27:35Z",
-   "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+   "id": "story:51077249",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "published": "2026-12-27T19:28:49Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:bd916d41f1d43a60",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-   "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-   "published": "2026-12-27T19:20:39Z",
-   "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "points": 172,
+    "comments": 98,
+    "domain": "ft.com",
+    "hn": "https://news.ycombinator.com/item?id=51077249"
    }
   },
   {
@@ -86,101 +328,25 @@
    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
    "meta": {
     "outlet": "NPR",
-    "domain": "npr.org",
-    "truncated": false
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:51076855",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "published": "2026-12-27T18:46:34Z",
+   "summary": "",
+   "meta": {
+    "points": 258,
+    "comments": 93,
+    "domain": "sciencedaily.com",
+    "hn": "https://news.ycombinator.com/item?id=51076855",
+    "truncated": true
    },
-   "content": "The number of confirmed Ebola cases in Congo tops 14,000, government says On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.\n\nThe number of confirmed Ebola cases in Congo tops 14,000, government says\n\nDecember 27, 2026 2:07 PM ET\n\nThe Associated Press\n\nA doctor collects an participant's to test during clinical trials attempting to stop the rare Bundibugyo virus, amidst a deadly Ebola outbreak, in Rwampara Hospital in Ituri, Congo, Oct. 1, 2026. Dieudonne Dirole/AP hide caption\n\nBENI, Congo — The number of confirmed cases in Congo's Ebola outbreak has exceeded 14,000, government data showed Sunday. The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.\n\nEfforts to contain the virus have been hampered by violence in the country's mineral-rich east, where government forces have been fighting rebel groups, and civilians and health workers have come under attack. Mistrust and resistance within communities also have obstructed efforts.\n\nEbola tops 11,000 cases in Congo's deadliest outbreak\n\nOn Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Eight of the country's 26 provinces have been affected.\n\nThe northeastern province of Ituri remains the epicenter, with more than 8,800 confirmed cases and a 48% fatality rate. Fewer cases have been recorded in North Kivu province, almost reaching 4,400, although it has a fatality rate of 57%, above the national average of 50%.\n\nThe World Health Organization said last week that insecurity — particularly in Ituri and North Kivu — was hindering response efforts. More than 130 attacks on health facilities have been reported since May.\n\nCongolese state news agency ACP reported on Saturday that seven young people were arrested for attempting to torch the Sainte Joséphine Batika medical center in Beni, a city in North Kivu province, and destroying medical equipment.\n\nSalama Masali, one of the nurses, said she greeted some people who had come to the health center, thinking they were patients.\n\n\"As soon as they arrived, they poured gasoline on me, asking, 'Have you ever seen a healthcare worker get burned?' When I looked at my body, I saw that it was covered in gasoline,\" she told The Associated Press on Saturday.\n\n\"One of them then took out a box of matches and tried to set me on fire,\" she said. \"When I saw him take out a match to light it, I immediately ran outside.\"\n\nThe outbreak is the second-deadliest on record. The deadliest killed more than 11,000 people out of the more than 28,000 cases across West Africa between 2014 and 2016.\n\nNPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
-  },
-  {
-   "id": "news:49b13420c3931230",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-   "published": "2026-12-27T19:04:23Z",
-   "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:13c9f7bb0efccb25",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-   "published": "2026-12-27T18:46:51Z",
-   "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:d34ef0e5210c3ae2",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T18:18:37Z",
-   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:549a3151e6889afa",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-   "published": "2026-12-27T18:04:36Z",
-   "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:75e6f727af444510",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Ebola cases soar to 14,000 in DR Congo",
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-   "published": "2026-12-27T18:01:45Z",
-   "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:142cdee590782b17",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Helicopter crash in Nepal kills all four on board",
-   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-   "published": "2026-12-27T17:59:10Z",
-   "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:96709f96b6a1e58e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-   "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-   "published": "2026-12-27T17:54:48Z",
-   "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+   "content": "from research organizations\n\nNo colonoscopy needed? New stool test detects 90% of colorectal cancer cases\n\nUniversité de Genève\n\nScientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.\n\nFacebook Twitter Pinterest LinkedIN Email\n\nA simple stool sample could offer a new way to detect colorectal cancer almost as effectively as a colonoscopy. Researchers at the University of Geneva (UNIGE) have used machine learning to create an unprecedentedly detailed catalog of human gut bacteria, revealing subtle differences between microbial subgroups that could help identify cancer.\n\nColorectal cancer, which develops in the colon or rectum, is the second leading cause of cancer death worldwide. Although treatment can be highly effective when the disease is caught early, the expense and discomfort associated with colonoscopy can discourage screening and delay diagnosis.\n\nBy analyzing the bacteria found in stool samples, researchers hope to make cancer screening more affordable, accessible, and less invasive. Their approach could also help detect other forms of cancer and deepen our understanding of how the trillions of microorganisms living in the gut influence human health. The findings were published in Cell Host & Microbe .\n\nHidden Signs of Cancer in Gut Bacteria\n\nColorectal cancer is frequently discovered after it has reached an advanced stage, when fewer treatment options are available. The need for more accessible screening methods has become increasingly urgent as cases continue to rise among young adults for reasons that remain poorly understood.\n\nScientists have long recognized a connection between the gut microbiota, the community of microorganisms inhabiting the digestive tract, and colorectal cancer. However, turning that knowledge into a reliable diagnostic tool has proven difficult. Even bacteria belonging to the same species can behave very differently. Some may contribute to cancer development, while others may have no such effect.\n\nTo overcome this problem, the Geneva researchers focused on bacterial subspecies. These are distinct groups within a species that can share important biological characteristics while remaining genetically and functionally different from other members of the same species.\n\n\"Instead of relying on the analysis of the various species composing the microbiota, which does not capture all meaningful differences, or of bacterial strains, which vary greatly from one individual to another, we focused on an intermediate level of the microbiota, the subspecies,\" explains Mirko Trajkovski, full professor in the Department of Cell Physiology and Metabolism and in the Diabetes Centre at the UNIGE Faculty of Medicine, who led this research. \"The subspecies resolution is specific and can capture the differences in how bacteria function and contribute to diseases including cancer, while remaining general enough to detect these changes among different groups of individuals, populations, or countries.\"\n\nMachine Learning Detects 90% of Cancer Cases\n\nCreating a detailed inventory of human gut bacteria required the researchers to process enormous quantities of biological data. To accomplish this, they turned to machine learning, a branch of artificial intelligence that can recognize complex patterns in large datasets.\n\n\"As a bioinformatician, the challenge was to come up with an innovative approach for mass data analysis,\" recalls Matija Trickovic, PhD student in the laboratory of Mirko Trajkovski and first author of this study. \"We successfully developed the first comprehensive catalogue of human gut microbiota subspecies, together with a precise and efficient method to use it both for research and in the clinic.\"\n\nThe researchers then combined their bacterial catalog with existing…"
   },
   {
    "id": "news:e0673e17422fc860",
@@ -209,19 +375,6 @@
    }
   },
   {
-   "id": "news:c2ed9973a1873ac1",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
-   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
-   "published": "2026-12-27T17:00:00Z",
-   "summary": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:27efa4f483e1f51d",
    "type": "news",
    "source": "TechCrunch",
@@ -243,8 +396,8 @@
    "published": "2026-12-27T16:51:00Z",
    "summary": "",
    "meta": {
-    "points": 216,
-    "comments": 49,
+    "points": 448,
+    "comments": 86,
     "domain": "chunkofcoal.com",
     "hn": "https://news.ycombinator.com/item?id=51075712",
     "truncated": true
@@ -261,22 +414,7 @@
    "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of…",
    "meta": {
     "outlet": "The Guardian",
-    "domain": "theguardian.com",
-    "truncated": false
-   },
-   "content": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola\n\nThousands tried to pass through small entrances at venue in Yaoundé\n\nAt ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.\n\nWitnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturday night.\n\n“There ​were even people clinging ‌to the walls,” ‌said Talles Ndongo, a 21-year-old witness.\n\nVideo from Cameroon’s state TV showed belongings including handbags, high-heeled shoes ​and sunglasses strewn across the ground, along with clothes and trainers.\n\n“They were checking tickets one by one to let people in,” said Ndemé Erwan, a 19-year-old witness. “People started to lose patience, so those at the back ⁠started pushing, and those at the front were pushing ​back.”\n\nCameroon’s minister of territorial administration, ‌Paul Atanga Nji, initially said there had been “some casualties” but gave no figures and said an investigation was under way.\n\nIn a statement released on Sunday afternoon, Tiakola’s representatives said their first thoughts were with the victims and their loved ones, adding that they had decided to cancel the rest of the African tour.\n\n“Tiakola and his entire team are deeply shaken,” the statement said. “The safety and wellbeing of our audiences across the world are our priorities. We are in contact with the organisers and others involved in order to understand the exact circumstances behind what happened. No one should lose their life when they attend a concert. Out of respect for the victims and their loved ones, we have decided to cancel the rest of the African tour.”\n\nA statement issued by the prime minister’s office on Sunday confirmed that 21 people had died and 31 had been injured. It added that the toll was ​provisional and that more details would be released soon. ⁠The statement also expressed condolences ​to families ​and well-wishes ​to survivors, ​and ‌appealed for ​calm.\n\nThe statement said: “The ​government … calls on everyone to remain calm, exercise restraint and show sound judgment when confronted with narratives currently circulating on digital platforms.”\n\nDr Mogue Bopda Tidianie Nalbert, a forensic pathologist and bodily injury expert at Yaoundé Central hospital, told the Associated Press on Sunday that the hospital had received 11 bodies so far.\n\nTiakola’s concert last week in Abidjan, Côte d’Ivoire, faced what organisers described as “disruptions”. They apologised to fans on social media but did not specify the cause.\n\nHowever, the country’s culture minister, Françoise Remarck, referred to what had happened as a “stampede” and expressed sympathy for those affected in a statement that did not say how many people had been injured. No deaths were reported.\n\nTiakola, whose birth name is William Mundala, was born in Bondy, France, to Congolese parents. He is known for blending melodic singing, rap, gospel and African influences, a style often associated with the “mélo” subgenre of French rap. He first rose to fame as a member of the music group 4Keus before launching a successful solo career in 2019.\n\nHe had been due to perform at the Ngoa-Ekelle military stadium in Yaoundé as part of an African tour to promote his latest album.\n\nThis is not the first time Cameroon has experienced such a tragedy. In 2022, at least eight people died in a crush at the Olembe Stadium in Yaoundé during the last-16 knockout game between Cameroon and Comoros in the Africa Cup of Nations.\n\nReuters and the Associated Press contributed to this report\n\nExplore more on these topics"
-  },
-  {
-   "id": "news:8feb3889268d3f2a",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
-   "published": "2026-12-27T16:36:01Z",
-   "summary": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "domain": "theguardian.com"
    }
   },
   {
@@ -306,19 +444,6 @@
    }
   },
   {
-   "id": "news:ceb6a2011b988bef",
-   "type": "news",
-   "source": "BBC World",
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T15:37:15Z",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:51074580",
    "type": "story",
    "source": "Hacker News",
@@ -327,8 +452,8 @@
    "published": "2026-12-27T15:05:27Z",
    "summary": "",
    "meta": {
-    "points": 124,
-    "comments": 67,
+    "points": 221,
+    "comments": 98,
     "domain": "events.ccc.de",
     "hn": "https://news.ycombinator.com/item?id=51074580",
     "truncated": false
@@ -344,8 +469,8 @@
    "published": "2026-12-27T15:02:38Z",
    "summary": "",
    "meta": {
-    "points": 326,
-    "comments": 147,
+    "points": 982,
+    "comments": 457,
     "domain": "joshstrange.com",
     "hn": "https://news.ycombinator.com/item?id=51074546",
     "truncated": true
@@ -400,8 +525,8 @@
    "published": "2026-12-27T13:45:12Z",
    "summary": "",
    "meta": {
-    "points": 224,
-    "comments": 32,
+    "points": 322,
+    "comments": 65,
     "domain": "tinyapps.org",
     "hn": "https://news.ycombinator.com/item?id=51073734",
     "truncated": false
@@ -430,28 +555,13 @@
    "published": "2026-12-27T13:29:24Z",
    "summary": "",
    "meta": {
-    "points": 251,
-    "comments": 173,
+    "points": 347,
+    "comments": 276,
     "domain": "epoch.ai",
     "hn": "https://news.ycombinator.com/item?id=51073598",
     "truncated": true
    },
    "content": "Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through an EUV machine to have a layer of circuitry printed on it.\n\nWe used our AI Chip Sales data and our estimates of the exposures each chip requires to estimate that making Nvidia’s AI chips took about 0.7 million exposures in 2023 and 13 million in 2026. About 60% of this increase came from the chips’ high-bandwidth memory (HBM), both because newer chips carry more of it and because HBM is increasingly being made with EUV. In comparison, the world’s EUV capacity roughly doubled, according to estimates we made using ASML’s shipment figures as compiled by AI 2040 and the Center for Technology & Statecraft . Growth in Nvidia chips’ EUV use has slowed each year, from more than 4× in 2024 to an estimated 1.7× in 2026, but remains well ahead of the growth in the world’s EUV capacity (1.25× in 2026).\n\nEpoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.\n\nLearn more about this graph\n\nThe chart shows the estimated share of the world’s EUV lithography capacity that was needed to make Nvidia’s flagship AI chips, by the quarter in which their wafers were exposed, from 2023 to mid-2027, split into the chips’ logic dies and their high-bandwidth memory (HBM). Each bar is our mean estimate of the exposures for Nvidia’s chips in that quarter, divided by the midpoint of our low and high estimates of world EUV capacity. The brackets show the 5th to 95th percentile of the share and combine the uncertainty in the exposures with the uncertainty in world capacity. Our assumption is that these exposures take place two quarters before the chips are sold — this means that exposures from the second quarter of 2026 onward are based partially or wholly on forecasts of Nvidia’s chip sales. One exposure is a single wafer passing through an EUV scanner one time. Exposures from defective dies or chips are also included in the totals, and so are exposures that need to be repeated.\n\nWe multiply the estimated exposures per chip by the number of each chip sold, as estimated in our AI Chip Sales database . Specifically, we use median estimates of chips sold each quarter and Nvidia guidance to estimate sales for the rest of Q4 2026. The H100 and H200, which are reported together in the AI Chip Sales database, are split using reported shipment shares.\n\nThe sales forecast for 2027 is based on Nvidia’s guidance of about 75% revenue growth for FY2028. We use an uncertainty range of 70–100% and convert the guidance for FY2028 to CY2027. We assume that Nvidia’s compute revenue in 2027 will be accounted for by the B300 and Rubin, that Rubin makes up 50–82% of units sold, and that Nvidia raises chip prices by 4–17% from February 2027 onward. The sales forecast for CY2027 is spread across its quarters in a straight line, as we found no data to refine this forecast by quarter.\n\nThe per-chip inputs describe each chip’s dies and memory (die areas, memory per chip, and memory suppliers) and how they are made (EUV exposures per wafer for each logic and memory process, defect densities, memory and packaging yields, the share of exposures that are repeated, and the share of dies with defects that are still sold). They come from company statements and presentations, die measurements, analyst estimates, trade press, and our AI Chip Components data. Each input has a low and a high value, and a central value where sources allow. The full list, with sources and quotes, is available here .\n\nWorld EUV capacity…"
-  },
-  {
-   "id": "story:51073273",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-   "url": "https://news.ycombinator.com/item?id=51073273",
-   "published": "2026-12-27T12:48:39Z",
-   "summary": "",
-   "meta": {
-    "points": 256,
-    "comments": 274,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51073273"
-   }
   },
   {
    "id": "news:9daec0d7d723947f",
@@ -540,8 +650,8 @@
    "published": "2026-12-27T11:10:56Z",
    "summary": "",
    "meta": {
-    "points": 434,
-    "comments": 145,
+    "points": 544,
+    "comments": 169,
     "domain": "eprint.iacr.org",
     "hn": "https://news.ycombinator.com/item?id=51072633",
     "truncated": false
@@ -596,8 +706,8 @@
    "published": "2026-12-27T10:48:46Z",
    "summary": "",
    "meta": {
-    "points": 213,
-    "comments": 100,
+    "points": 303,
+    "comments": 152,
     "domain": "pulitzercenter.org",
     "hn": "https://news.ycombinator.com/item?id=51072509",
     "truncated": true
@@ -639,8 +749,8 @@
    "published": "2026-12-27T10:13:54Z",
    "summary": "",
    "meta": {
-    "points": 361,
-    "comments": 149,
+    "points": 449,
+    "comments": 179,
     "domain": "asahilinux.org",
     "hn": "https://news.ycombinator.com/item?id=51072336",
     "truncated": true
@@ -752,23 +862,6 @@
    }
   },
   {
-   "id": "story:51071146",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Dav1d 1.6.0 Concorde",
-   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-   "published": "2026-12-27T06:48:48Z",
-   "summary": "",
-   "meta": {
-    "points": 238,
-    "comments": 46,
-    "domain": "jbkempf.com",
-    "hn": "https://news.ycombinator.com/item?id=51071146",
-    "truncated": true
-   },
-   "content": "26 Dec 26 VideoLAN 6 min read\n\ndav1d 1.6.0 Concorde\n\nFaster than Sonic, Concorde\n\nWe just released dav1d 1.6.0 , the first release of the Concorde series.\n\nFor those who don’t know, dav1d is the AV1 decoder of the VideoLAN community: small, fast, portable and correct. It is used in VLC , FFmpeg , the browsers, and in a lot of phones.\n\nYes, the series is named after the plane. After Road Runner and Sonic , we could not find a faster animal. :D\n\nLess than a month ago, 1.5.5 was mostly about assembly. This one is mostly about C, and notably about threading : 137 commits , from 8 contributors, and more than 100 of those are from Henrik Gramner .\n\nToo many threads, not enough work\n\nA bit of history first. At the beginning, dav1d had 3 different ways of using threads: on the frames, on the tiles and on the filters, and you had to tune them yourself. In 1.0, we merged all that in one single pool: every frame is cut in a lot of small tasks, and the threads take the next one that is ready. You give the number of threads, and that’s all.\n\nThis works very well, except for one thing.\n\nIn 1.5.5, every time a thread took a task, it woke up another thread. That one took the lock, looked at the queue, found nothing to do most of the time, and went back to sleep.\n\nWith 4 threads, nobody cares. With 64, the threads spend a lot of their time fighting for the same lock.\n\nIn 1.6.0, Henrik reworked the scheduler to be mostly lock-free . We only wake up a thread when there is some work for it, the pending tasks are in a lock-free stack, the mutex per frame is gone, and the memory ordering is explicit everywhere.\n\nWith 64 threads, this gives 20 times fewer context switches.\n\nAnd is it faster? This is the decoding speed on a 1080p clip, before and after the new scheduler:\n\nDecoding speed by number of threads, before and after the new scheduler.\n\nBefore, the speed almost stopped growing after 12 threads, and went down after 32. Now, it keeps growing, and it never goes down.\n\nWith 32 threads, this is about 12% faster . With 64, about 40% faster . And if you only have 4 or 8 threads, you still get 2 to 3%, for free.\n\nVictorien Le Couviour--Tuffet, who wrote the thread pool of 1.0 with Ronald, also simplified the way the frames are tracked, and fixed the order in which they are scheduled.\n\nWe also moved some work around.\n\nWith frame threading, a frame is decoded in two passes. The first one is the entropy decoding : reading the bits, to know what is in every block. The second one is the reconstruction : creating the pixels.\n\nThe second pass can run on many frames at the same time. But the first one needs the result of the previous frame, so it is almost serial, and this is the bottleneck. And this is where we were creating the masks of the loop filter, for no good reason. In 1.6.0, they are created in the second pass:\n\nThe loop filter masks move from the first pass to the second one.\n\nThe next frame can start earlier. This is a small change in the code, but the more cores you have, the more it matters.\n\nWe also fixed a few rare bugs in the scheduling, that could stall or deadlock the decoder. Those were not fun to find.\n\nWith frame threading, we need to keep the information of every block between the two passes. Until now, we kept one full structure for every 4x4 block, even when one block was covering a large part of the picture. Not very smart.\n\nNow, the blocks are packed one after the other, in 8, 16 or 24 bytes, and this buffer is 4 times smaller . The palettes, the loop filter levels and the CDFs also got their diet.\n\nMost of the memory is still the pictures themselves, so don’t expect miracles. But Henrik measured between 6% and 17% less memory in 1080p:\n\nPeak memory saved with frame threading, by resolution.\n\nAnd less memory means fewer cache misses, so this is also 2 to 3% faster, on a Ryzen 7950X.\n\nOf course, some assembly\n\nOn x86 , Ronald S. Bultje removed the gathers from the AVX2 film grain. They are slow on many CPUs, so slow that our AVX2…"
-  },
-  {
    "id": "news:9dbf3fa7f6987f09",
    "type": "news",
    "source": "NPR News",
@@ -815,71 +908,6 @@
    "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
    "published": "2026-12-26T20:56:38Z",
    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:b58b822137a00210",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-26T20:45:16Z",
-   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:a2c63a5590a1aa25",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "published": "2026-12-26T18:25:12Z",
-   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:996780c19602cffe",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-   "published": "2026-12-26T17:13:16Z",
-   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:66f30a4bb19ff841",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-   "published": "2026-12-26T16:00:00Z",
-   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:36ebc8e99fdd8e9b",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-   "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-   "published": "2026-12-26T15:00:00Z",
-   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
@@ -1195,6 +1223,21 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51045308",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Everything I know about arithmetic tensor geometry",
+   "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+   "published": "2026-12-25T02:05:02Z",
+   "summary": "",
+   "meta": {
+    "points": 115,
+    "comments": 32,
+    "domain": "blog.sigfpe.com",
+    "hn": "https://news.ycombinator.com/item?id=51045308"
    }
   },
   {
@@ -1515,19 +1558,6 @@
    }
   },
   {
-   "id": "news:17b61290fdd94fe9",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "published": "2026-12-24T15:23:55Z",
-   "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:f278851f40e09ed5",
    "type": "news",
    "source": "Ars Technica",
@@ -1580,23 +1610,6 @@
    }
   },
   {
-   "id": "story:51036693",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-   "url": "https://github.com/LewisOrton/tailremote",
-   "published": "2026-12-24T12:27:54Z",
-   "summary": "",
-   "meta": {
-    "points": 81,
-    "comments": 29,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51036693",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nTHIRD_PARTY_LICENSES.md\n\nRepository files navigation\n\nThe fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux) over Tailscale & LAN.\n\nNative Apps: iPad, Android, Desktop & Steam Deck (via Steam) · Join TestFlight →\n\nWebsite · Docs · #1 Benchmark · Mac Benchmark · Support\n\nEnglish · 简体中文 · 繁體中文 · 日本語 · 한국어 · Deutsch · Français · Español · Português\n\nEvery modern browser already decodes hardware HEVC over WebRTC. Your devices already share an encrypted WireGuard tunnel. Yet remote desktop software still demands 100 MB Electron clients, cloud accounts, and third-party relays.\n\nTailRemote is the missing 0.5 MB native host. Install it on macOS, Windows, or Linux (Wayland), open a link or scan a QR code on any desktop, iPad, or phone, and your screen is right there - at up to 120fps, peer-to-peer.\n\nReal-World Benchmark\n\n▶ 4K60 Video · Full Report · Mac Benchmark · Benchmark Repo\n\nAsk your agent to install it:\n\nRead https://tailremote.com/SKILL.md and install TailRemote on this machine\n\nOr, if you prefer the traditional way:\n\nmacOS · 14.0+ (Apple Silicon)\n\nTailRemote-arm64.dmg (0.51 MB) · R2 Mirror\n\nWindows · 10 / 11 (x64)\n\nTailRemote-windows-x64-setup.exe (0.53 MB) · Portable .zip · R2 Mirror\n\nLinux · Wayland ( Support Matrix )\n\nArch .pkg.tar.zst & Ubuntu/Debian .deb (~0.33 MB)\n\nInstall the host on the machine you want to control - on macOS, drag TailRemote.app to /Applications and grant Screen Recording & Accessibility ; on Windows, run the single-file installer (see windows/README.md ); on Linux (Wayland), install the .pkg.tar.zst or .deb package and enable tailremote-host.service (see linux/README.md for the full support matrix).\n\nEnable HTTPS Certificates in your Tailscale Admin Console - or switch TailRemote to LAN / VPN mode for local networks, Headscale, NetBird, ZeroTier, or custom WireGuard.\n\nConnect by opening https://<your-machine>.ts.net:7443 in any browser or scanning the QR code in TailRemote - no TailRemote viewer app needed (in Tailscale mode, your viewing device needs tailnet access; in LAN / VPN mode, open directly).\n\nRestrictive Tailscale grants / firewalls: the web UI uses tcp:7443 , while WebRTC media uses ephemeral peer-to-peer UDP ( udp:* ). Allow both from viewer to host so ICE does not stall at checking .\n\nView full text comparison table\n\nMoonlight + Sunshine\n\nBrowser viewer (no viewer app)\n\nChromium (Windows hosts)\n\n~0.5 MB (macOS / Win / Linux)\n\n50–120 MB installed (3–5 MB downloader)\n\nNo account / paywall\n\n120fps hardware HEVC\n\nVirtual display + Match\n\nYes (macOS / Win / Linux)\n\nWindows (extras paid)\n\nRemote unlock (Lock / UAC)\n\nYes (CLI + SKILL.md )\n\nYes (Wayland · matrix )\n\nAd-hoc support (no VPN)\n\nCustom pure-C WebRTC engine ( TailRTC ) - Replaces Google's multi-megabyte libwebrtc with a small C11 stack ( tailrtc/ ) supporting hardware HEVC/H.264 video ( VideoToolbox , NVENC, AMF, QuickSync, VA-API), Opus audio (Apple AudioToolbox on macOS, in-tree TailOpus on Windows & Linux), congestion control, and data channels. Brings the signed macOS .dmg down to 0.51 MB .\n\nZero-framework native hosts - Written directly against OS APIs: pure AppKit and Network.framework on macOS, pure Win32/Direct2D and Winsock2 on Windows ( 0.53 MB installer), and pure C11 Wayland Hub UI, PipeWire audio, Wayland/portal capture & input, clipboard, automatic display wake & sleep inhibit, and Wake-on-LAN on Linux ( linux/README.md ). No WebView, no FFmpeg, and no bundled runtime DLLs.\n\nBuilt for desktop and touch - Opens as a frameless desktop app window on macOS and Windows, or a native Wayland Hub UI on Linux; on phones and tablets, adds a smooth local cursor, floating touch controls with one-handed hold-and-slide drag, OS-aware modifier keys ( ⌘ ⌃ ⌥ ⇧ / Ctrl Win Alt ), Maxxing / Data Saver stream modes, and drag-and-drop file transfer ( Downloads , Desktop , Clipboard ).\n\nVirtual displays & remote unlock - Creates native HiDPI virtual displays on headless Macs, offers a 1-click signed…"
-  },
-  {
    "id": "news:8d51db9254f96579",
    "type": "news",
    "source": "Ars Technica",
@@ -1618,8 +1631,8 @@
    "published": "2026-12-24T10:27:21Z",
    "summary": "",
    "meta": {
-    "points": 272,
-    "comments": 74,
+    "points": 344,
+    "comments": 97,
     "domain": "sylvestre.dev",
     "hn": "https://news.ycombinator.com/item?id=51035710",
     "truncated": true
@@ -1938,19 +1951,6 @@
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:b09918d89a4d6358",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T02:55:57Z",
-   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -2320,56 +2320,99 @@
  ],
  "clusters": [
   {
-   "id": "cluster:8df0ef738d",
-   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-   "published": "2026-12-27T19:07:38Z",
+   "id": "cluster:3225348a9d",
+   "title": "Serbia’s Saicic set to win presidential vote",
+   "published": "2026-12-28T00:37:14Z",
    "outlets": [
     "Al Jazeera",
+    "BBC",
     "NPR"
    ],
-   "lead": "news:5a3b93d83b4f430a",
-   "summary": "The number of confirmed Ebola cases in Congo tops 14,000, government says On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+   "lead": "news:bfb808b7dafdd5ec",
+   "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory in the presidential election. The result would extend the movement’s political gains after it ended 14 years of rule by Vucic’s Serbian Progressive…",
    "sources": [
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-     "published": "2026-12-27T19:07:38Z"
-    },
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Ebola cases soar to 14,000 in DR Congo",
-     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-     "published": "2026-12-27T18:01:45Z"
+     "title": "Serbia’s Saicic set to win presidential vote",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+     "published": "2026-12-28T00:37:14Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T21:08:48Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "published": "2026-12-27T07:31:29Z"
     }
    ]
   },
   {
-   "id": "cluster:209864ffc3",
-   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-   "published": "2026-12-27T16:48:23Z",
+   "id": "cluster:fc3dd7ac59",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "published": "2026-12-27T22:15:00Z",
+   "outlets": [
+    "NPR",
+    "TechCrunch",
+    "The Guardian"
+   ],
+   "lead": "news:9c96e181c4914d1d",
+   "summary": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "sources": [
+    {
+     "source": "TechCrunch",
+     "outlet": "TechCrunch",
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "published": "2026-12-27T22:15:00Z"
+    },
+    {
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+     "published": "2026-12-27T21:47:29Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "published": "2026-12-27T21:12:10Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:1e61cd40e3",
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "published": "2026-12-27T21:55:31Z",
    "outlets": [
     "BBC",
     "The Guardian"
    ],
-   "lead": "news:328164314b7aefce",
-   "summary": "At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.",
+   "lead": "news:ceb6a2011b988bef",
+   "summary": "At least 21 people have died in a crowd crush before a concert at a stadium in Cameroon, officials say.",
    "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T21:55:31Z"
+    },
     {
      "source": "Guardian World",
      "outlet": "The Guardian",
      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
      "published": "2026-12-27T16:48:23Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T15:37:15Z"
     }
    ]
   }
