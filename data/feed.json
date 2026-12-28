@@ -1,30 +1,30 @@
 {
- "generatedAt": "2026-12-28T01:06:09Z",
- "count": 168,
+ "generatedAt": "2026-12-28T11:30:27Z",
+ "count": 167,
  "byType": {
-  "news": 110,
+  "news": 109,
   "story": 12,
-  "paper": 18,
   "podcast": 12,
+  "paper": 18,
   "video": 16
  },
  "bySource": {
-  "Al Jazeera": 10,
-  "BBC Tech": 10,
-  "BBC World": 10,
-  "TechCrunch": 10,
   "Guardian World": 10,
+  "Al Jazeera": 10,
   "NPR News": 10,
-  "Hacker News": 12,
-  "The Verge": 10,
   "Wired": 10,
-  "Guardian Tech": 10,
-  "Ars Technica": 10,
+  "BBC World": 10,
   "MIT Tech Review": 10,
+  "Hacker News": 12,
+  "Huberman Lab": 3,
+  "Guardian Tech": 10,
+  "BBC Tech": 9,
+  "TechCrunch": 10,
+  "The Verge": 10,
+  "Ars Technica": 10,
   "arXiv cs.AI": 10,
   "arXiv cs.CL": 2,
   "arXiv cs.CR": 6,
-  "Huberman Lab": 3,
   "Fireship": 4,
   "Lex Fridman Podcast": 3,
   "3Blue1Brown": 2,
@@ -38,31 +38,643 @@
  "errors": [],
  "items": [
   {
-   "id": "news:bfb808b7dafdd5ec",
+   "id": "news:923da9d9b320de91",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "Serbia’s Saicic set to win presidential vote",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-   "published": "2026-12-28T00:37:14Z",
-   "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+   "source": "Guardian World",
+   "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+   "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+   "published": "2026-12-28T11:09:04Z",
+   "summary": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the Port of Havana that marked the most direct attack on the…",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
+    "outlet": "The Guardian",
+    "domain": "theguardian.com",
+    "truncated": true
    },
-   "content": "Serbia’s Saicic set to win presidential vote\n\nRadomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory in the presidential election. The result would extend the movement’s political gains after it ended 14 years of rule by Vucic’s Serbian Progressive Party in October.\n\nPublished On 28 Dec 2026 28 Dec 2026"
+   "content": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond\n\nAndrew Roth Global affairs correspondent\n\nHavana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention\n\nUS attacks Cuba – latest updates\n\nDonald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the Port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961.\n\nAnd despite voters’ anger over the US war in Iran and ensuing economic fallout, the Trump administration’s attack signalled that the US president will double down on his aggressive foreign policy as he enters the lame duck era of his final term in the Oval Office.\n\nThe “precision strikes” delivered by F-35 fighter jets early on Monday morning do not guarantee an all-out war with Cuba, and the White House is briefing that it will not continue to attack if Havana does not respond with force.\n\nBut the US president has clearly entertained more ambitious plans for his intervention. In a call with a Fox News journalist on Sunday, Trump laid out the scope of his vision: “We have a chance to free Cuba.”\n\nShortly after the strike, he once again underlined his desire for regime change in Havana – a goal that has been enthusiastically supported by key members of his administration, including the secretary of state, Marco Rubio, whose parents emigrated from Cuba and who has sought to weaken the communist government in Havana during his decades in US politics.\n\n“The Cuban people deserve freedom, prosperity and peace not the failed system that has brought them oppression and poverty for 68 years,” Rubio wrote on Monday.\n\nIt is an objective that numerous US presidents have considered since the Castro brothers and Che Guevara toppled the US-backed government of Fulgencio Batista in 1960. But no US president has attacked Havana so directly since Kennedy approved the Bay of Pigs invasion, where CIA-trained Cuban exiles attempted to topple the government before being easily defeated by Cuban troops.\n\nThat assault has become a shorthand for failed American intervention in Latin America. Now, Trump is risking a new conflict that analysts and insiders say will prove far more difficult than the US operation to topple the Venezuelan government of Nicolás Maduro.\n\nTrump’s attacks on Monday also stepped up more than half a century of economic pressure. In 1962, shortly after the Cuban missile crisis, Kennedy imposed a blanket embargo on trade with Havana, beginning more than a half century of economic warfare that Washington hoped would lead to the Cuban regime’s eventual collapse.\n\nPresident Ronald Reagan’s state department added Cuba to the US list of state sponsors of terrorism in 1982, and presidents George HW Bush and George W Bush expanded the US sanctions and economic restrictions on Cuba.\n\nBarack Obama took steps to normalise relations with Havana, restoring diplomatic ties, lifting Cuba’s designation as a state sponsor of terrorism and travelling to the island in the first visit by a US president since 1928.\n\n“What the United States was doing was not working,” he said in a March 2016 speech at the Gran Teatro de la Habana. “A policy of isolation designed for the cold war made little sense in the 21st century. The embargo was only hurting the Cuban people instead of helping them.”\n\nTrump, shortly after he was first elected in 2016, announced he would reverse the Obama-era policies and restore Cuba’s designation as a state sponsor of terror. In his second term, he imposed sanctions on top officials including the president, Miguel Díaz-Canel, and restored a ban on tourism to the island.\n\nBut the turning point came after the US deposed Venezuela’s Maduro, leaving Cuba without a key regional ally, depriving it of a source of fuel, and emboldening the Trump administration to redraw the map of Latin America by force.\n\nTrump’s…"
   },
   {
-   "id": "news:902e322328724b08",
+   "id": "news:ce0f0b80b00eba19",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "After France, who will shape the Sahel?",
-   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-   "published": "2026-12-28T00:33:07Z",
-   "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+   "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+   "published": "2026-12-28T11:00:17Z",
+   "summary": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:5faf741851b192a3",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Remembering the actors, writers and artists we lost in 2026",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+   "published": "2026-12-28T11:00:00Z",
+   "summary": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:dc2af5aa04935b59",
+   "type": "news",
+   "source": "Wired",
+   "title": "Math Drama Is Officially the Sexiest Drama",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "published": "2026-12-28T11:00:00Z",
+   "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:012c823afd3fb08e",
+   "type": "news",
+   "source": "Wired",
+   "title": "Carbon Removal’s New Hero? Big Oil",
+   "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+   "published": "2026-12-28T11:00:00Z",
+   "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:20ec5552146b70d8",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T10:58:53Z",
+   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:a60a064d8df0cd39",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "US launches ‘precision strike’ against Cuba, Trump says",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+   "published": "2026-12-28T10:49:45Z",
+   "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:b0edb15ddb53324a",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+   "published": "2026-12-28T10:44:34Z",
+   "summary": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e26e58993fb33289",
+   "type": "news",
+   "source": "Wired",
+   "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+   "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+   "published": "2026-12-28T10:30:00Z",
+   "summary": "“Just because it’s a cutting-edge machine doesn’t mean it has to look that way, does it?”",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:14c12d72707d4662",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
+   "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
+   "published": "2026-12-28T10:29:51Z",
+   "summary": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:6016a272b7424989",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+   "published": "2026-12-28T10:29:32Z",
+   "summary": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:494eb96f9cd8c868",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+   "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+   "published": "2026-12-28T10:15:52Z",
+   "summary": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:810dfdc9430a0bc5",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Best Cheap Phone Plans for Calling on a Budget",
+   "url": "https://www.wired.com/story/best-cheap-phone-plans/",
+   "published": "2026-12-28T10:15:00Z",
+   "summary": "Budget phone plans are more abundant than ever. These are our top picks from AT&T, Verizon, US Mobile, and more.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:27bf6a4094e79638",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+   "published": "2026-12-28T10:00:00Z",
+   "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:1c61197d58dfeefc",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+   "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+   "published": "2026-12-28T10:00:00Z",
+   "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:f38d7d33d522bec0",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+   "published": "2026-12-28T10:00:00Z",
+   "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:97577f3a7a1f33fa",
+   "type": "news",
+   "source": "NPR News",
+   "title": "How botched executions and a firing squad defined the death penalty in 2026",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+   "published": "2026-12-28T10:00:00Z",
+   "summary": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:82077e1f1843d635",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+   "published": "2026-12-28T10:00:00Z",
+   "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:889b886f687bb5e0",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Most Dangerous People on the Internet in 2026",
+   "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "published": "2026-12-28T10:00:00Z",
+   "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:acff034bb9eeb327",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "This invisible light could make indoor air safer",
+   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "published": "2026-12-28T10:00:00Z",
+   "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:159ea79d88668009",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "What’s next in space for 2027",
+   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+   "published": "2026-12-28T10:00:00Z",
+   "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:893f210d41dd3d9c",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+   "published": "2026-12-28T09:56:40Z",
+   "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:4fc0e1398dda1885",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+   "published": "2026-12-28T09:50:18Z",
+   "summary": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:a26d89525b7fe0bf",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+   "published": "2026-12-28T09:49:54Z",
+   "summary": "President Trump says the U.S. launched \"a precision strike\" against Cuba, Singapore charges Megaspeed over alleged transfers of AI chips, demonstrators protests against Israel's new prime minister.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:003edaab2a894336",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Basketball court set on fire by flares during Turkish women’s cup final",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+   "published": "2026-12-28T09:41:47Z",
+   "summary": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51084326",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "U.S. Has Launched Military Strike on Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "published": "2026-12-28T09:09:05Z",
+   "summary": "",
+   "meta": {
+    "points": 299,
+    "comments": 209,
+    "domain": "nytimes.com",
+    "hn": "https://news.ycombinator.com/item?id=51084326"
+   }
+  },
+  {
+   "id": "news:a607184fb9f606d4",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+   "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+   "published": "2026-12-28T09:06:26Z",
+   "summary": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "podcast:87b418db4bacc71a",
+   "type": "podcast",
+   "source": "Huberman Lab",
+   "title": "Improve Fascia for Health, Mobility & Pain Relief",
+   "url": "https://www.hubermanlab.com/episode/improve-fascia-for-health-mobility-and-pain-relief",
+   "published": "2026-12-28T09:00:00Z",
+   "summary": "In this episode, I explain the biology of fascia—the network of connective tissue throughout your body involved in mobility and performance of all kinds, from everyday activities to exercise and athletics. Improving fascia health can help reduce pain, improve mobility and posture, and overcome…",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "meta": {
+    "duration": 5753,
+    "audio": "https://traffic.megaphone.fm/SCIM7410957103.mp3"
+   }
+  },
+  {
+   "id": "news:e93352291be7f46e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+   "published": "2026-12-28T08:55:21Z",
+   "summary": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:4ff2aef40a70aae0",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Smoke rises and explosions heard above Cuba after US strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+   "published": "2026-12-28T08:35:44Z",
+   "summary": "Smoke rises and explosions heard above Cuba after US strikes",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:93e9c341a7611600",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T08:29:23Z",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Nadine Yousif and Osmond Chia\n\nUS President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.\n\nHe added that he would allow the legislation to move forward without his signature.\n\nTrump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.\n\nThe Export Controls Modernization Act was passed unanimously by Congress, with lawmakers saying it would help protect national security and the US technology sector.\n\nThe legislation consolidates five separate bills into one aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries.\n\nIt also asks allies to match US action and limit their own exports.\n\nChina's foreign ministry warned on Monday that the legislation would \"disrupt the international economic and trade order\" and \"severely impact the stability of the global semiconductor supply chain\".\n\nIt urged the US to \"stop politicising and weaponising economic, trade and technological issues\".\n\nPresident Trump described the bill as \"hostile and insulting\" to China on Sunday in his Truth Social post, where he also appeared to refer to Taiwan as part of China, in a break from longstanding US policy.\n\n\"Remember, almost all Chips are made in China (Taiwan!),\" Trump said.\n\nChina has long claimed Taiwan as part of its territory, but the democratically-governed island sees itself as distinct. The US has walked a tightrope between the two sides: it recognises only one Chinese government - in Beijing - but remains Taiwan's strongest ally and sells arms to it.\n\nIn the wake of Trump's recent comments Taiwanese authorities have reiterated that Taiwan and the People's Republic of China are \"separate entities\" and Beijing has \"never ruled Taiwan\".\n\n\"Taiwan is Taiwan. 'Made in Taiwan' means made in Taiwan,\" its foreign ministry said in a statement on Monday.\n\nTrump argued that the bill would push China to accelerate its own chip-making capabilities to the detriment of the US and would do harm to American workers.\n\n\"I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,\" Trump wrote.\n\nThe president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soya beans and corn as an example.\n\n\"Farmers, and everyone else, will be forced to pay a very Big Price,\" he wrote.\n\nAxios reported that a text message sent on behalf of Trump to several lawmakers warned that restricting chip exports could make a Chinese attack on Taiwan \"inevitable\". The message was also seen by the BBC's US news partner CBS.\n\n\"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\", the message said, according to reports.\n\nChina warns of global economic chaos over US chip law\n\nWhy new US chip controls will be all but impossible to enforce\n\nTrump's refusal to sign the bill is likely driven by his \"fear of what he has proclaimed is his 'great relationship' with President Xi Jinping,\" said National University of Singapore business lecturer Alex Capri, a trade and geo-economics expert.\n\nThe law would also undermine Trump's chances of achieving a \"brag-worthy trade deal\", including getting China to buy more agricultural products from the US, according to Capri.\n\nHe added that Beijing was likely to respond to the legislation by restricting the export of its rare earths - minerals which are critical to the production of most electronics.\n\nChina holds a near monopoly over the global processing of rare earths and threatened to tighten export restrictions in 2025 to counter Trump's tariff threat.\n\nThe BBC has contacted the Chinese embassy in…"
+  },
+  {
+   "id": "news:61a4b96793c8c7f4",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Trump says U.S. launched 'precision strike' against Cuba",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "published": "2026-12-28T08:20:42Z",
+   "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:51083345",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "published": "2026-12-28T07:38:47Z",
+   "summary": "",
+   "meta": {
+    "points": 700,
+    "comments": 296,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51083345"
+   }
+  },
+  {
+   "id": "news:113b0455c4e8e24e",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T07:15:27Z",
+   "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:1e5e5fc74eb245f5",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+   "published": "2026-12-28T06:31:56Z",
+   "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org",
+    "truncated": false
+   },
+   "content": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.\n\nSingapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips\n\nDecember 28, 2026 1:31 AM ET\n\nThe Associated Press\n\nSreenivasan Narayanan, center, a lawyer representing Megaspeed International, makes his way past members of the media at the State Courts, after a hearing involving Megaspeed International, Monday, Dec. 28, 2026, in Singapore. Danial Hakim/AP hide caption\n\nKUALA LUMPUR, Malaysia — Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-value servers containing Nvidia artificial intelligence chips.\n\nCongress just made it harder to sell Nvidia chips to China. Here's what's in the bill\n\nSingapore police said the cloud-computing firm faces two charges alleging the transfer of 576 servers containing Nvidia's advanced chips to another Singapore firm, making it the seventh company to be charged. The servers were worth $161.8 million.\n\nThe Singapore case, which has been adjourned to Feb. 22, adds to mounting legal scrutiny of Megaspeed. The company also has been named in a U.S. criminal investigation over allegations of circumventing export restrictions to route large quantities of the chips to Chinese companies.\n\nU.S. prosecutors earlier this month accused Chinese businessperson Shuwei Shao and two others of conspiring to divert Nvidia-powered servers to China, alleging Shao financed purchases for Megaspeed and its customers. Megaspeed has not been charged in the U.S. case.\n\nMegaspeed was previously led by Alice Huang, a businessperson whose affair with Nvidia CEO Jensen Huang led to the tech CEO's resignation in November. U.S. officials have said they believe she was a Chinese intelligence asset. He was reinstated by the company's board less than two weeks later after intervention by U.S. President Donald Trump.\n\nThe Singapore case does not involve violations of U.S. export controls. Singapore police allege Megaspeed conspired with another Singapore company, Aperia International, to illegally transfer 576 servers containing Nvidia chips to Superphi Pte. Ltd.\n\nIn combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia\n\nAperia and its related company, Aperia Cloud Services (II) Pte. Ltd., were charged earlier this year with fraud by false representation concerning false declarations made during the purchase of the servers, the statement said.\n\nSuperphi, also based in Singapore, was separately charged last month over its alleged illegal acquisition of the servers from Aperia in 2024.\n\nThe cases were complex and transnational, involving multiple individuals and companies across several jurisdictions, Singapore authorities said Monday, adding that five individuals and seven companies have been charged as part of ongoing investigations.\n\nSingapore earlier this month appointed an inspector to examine the rapid financial growth and corporate activities of Megaspeed and three related companies.\n\nAuthorities were investigating whether Megaspeed was involved in false declarations made by other companies, according to Senior Minister K. Shanmugam, who said Singapore would not allow itself to be used as a conduit for circumventing foreign export controls.\n\nNPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
+  },
+  {
+   "id": "news:6888ba84126b37b2",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+   "published": "2026-12-28T06:00:34Z",
+   "summary": "Megaspeed scrutinised after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China. The spotlight has turned…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:c26f67c7cc23efee",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+   "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+   "published": "2026-12-28T05:00:10Z",
+   "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51081476",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "url": "https://it.arizona.edu/incident",
+   "published": "2026-12-28T03:45:35Z",
+   "summary": "",
+   "meta": {
+    "points": 108,
+    "comments": 9,
+    "domain": "it.arizona.edu",
+    "hn": "https://news.ycombinator.com/item?id=51081476",
+    "truncated": false
+   },
+   "content": "Cybersecurity Incident Updates\n\nDecember 27, 2026 7:40 p.m.\n\nThe University of Arizona continues to address the incident and has taken precautions to protect university systems against cyber threats. There is an ongoing investigation in its early stages.\n\nThe university has mobilized the Critical Incident Response Team to assess potential impact on its operations, including online education, campus facilities and residence halls, events, health services, research, dining, enrollment, finance and human resources.\n\nWinter session classes will be briefly delayed, and affected students and instructors will receive additional instructions tomorrow, Dec. 28.\n\nUAWiFi and university systems remain unavailable at this time. This includes systems that require a NetID and password to sign in, such as Microsoft 365 applications (Outlook email, Teams, SharePoint, OneNote, etc.), UAccess, EDGE Learning, Brightspace (D2L), Zoom, and Box, among others.\n\nWhile we cannot provide a definitive timeline, our teams are working around the clock with third-party vendors and cyber experts to restore access to university systems as soon as possible.\n\nAs always, we encourage our community to remain vigilant and continue to take steps to protect their personal information and data online. This includes using strong passwords and multi-factor authentication on personal accounts, enabling automatic updates on devices to keep them secure and not clicking on suspicious links.\n\nWe will continue to provide updates as they become available. For the latest information, visit this webpage.\n\nThank you for your patience.\n\nUniversity Information Technology Services\n\nDecember 27, 2026, 11:00 a.m.\n\nUpdate: The University of Arizona continues to address a cybersecurity incident that occurred on Thursday, December 24. University enterprise systems that require a NetID login, including UAWiFi, email, and Zoom, continue to be unavailable. Additional updates will be posted on this webpage as they become available.\n\nDecember 26, 2026, 12:00 p.m.\n\nDear campus community,\n\nThe University of Arizona is addressing a cybersecurity incident that occurred on Thursday, December 24.\n\nAs a precaution, we have temporarily removed access to university systems that require a NetID and password to sign in, including Microsoft 365 (such as Outlook email and Teams), UAccess, EDGE Learning, Brightspace (D2L), and Box, among others.\n\nWe recognize that any system access restriction can be disruptive and appreciate your patience as our teams work to resolve the situation and restore access as soon as possible.\n\nIf you experience any suspicious email activity or prompts for Duo two-factor authentication that you did not initiate, please report it to security@arizona.edu .\n\nWe continue to monitor the situation closely and will provide updates as they become available. For the latest information, visit this webpage.\n\nUniversity Information Technology Services"
+  },
+  {
+   "id": "news:01a804c278f9d424",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T03:37:58Z",
+   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:b6e9c58fef6658d4",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T03:10:33Z",
+   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51081074",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "published": "2026-12-28T02:59:06Z",
+   "summary": "",
+   "meta": {
+    "points": 462,
+    "comments": 109,
+    "domain": "historians.org",
+    "hn": "https://news.ycombinator.com/item?id=51081074"
+   }
+  },
+  {
+   "id": "story:51080837",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "published": "2026-12-28T02:32:15Z",
+   "summary": "",
+   "meta": {
+    "points": 1583,
+    "comments": 450,
+    "domain": "twitter.com",
+    "hn": "https://news.ycombinator.com/item?id=51080837"
+   }
+  },
+  {
+   "id": "story:51080177",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
+   "published": "2026-12-28T01:14:56Z",
+   "summary": "",
+   "meta": {
+    "points": 137,
+    "comments": 357,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51080177"
+   }
+  },
+  {
+   "id": "news:0eb6b66894eab2d1",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-28T01:13:42Z",
+   "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "28 December 2026, 01:13 GMT\n\nThe organisers of a concert in Cameroon's capital where 21 people died in a crowd crush have been detained, authorities say.\n\nConcertgoers were preparing to watch French rapper Tiakola perform at the Ngoa-Ekelle military stadium in the capital, Yaoundé, on Saturday evening when witnesses say the crush happened at the entrance of the venue .\n\nA further 31 people were injured, although all are in a stable condition.\n\n\"This situation was caused by tensions between, on the one hand, the security arrangements put in place and, on the other, numerous spectators who had their entry tickets and were eager to gain access to the stadium,\" communications minister Rene Emmanuel Sadi told reporters.\n\nHe said the organisers had been apprehended \"for the purposes of an investigation aimed at shedding full light on the exact circumstances of this tragedy and, where applicable, establishing the responsibilities of the various parties involved.\"\n\nSadi said an \"unofficial ticketing system\" likely led to an excessive number of people wanting to attend the event, adding that the stadium's capacity of 5,000 was significantly exceeded.\n\nHe said \"very large crowds observed at the stadium entrances led to a series of falls, trampling and injuries of varying severity.\"\n\nPresident Paul Biya sent his \"sincere condolences\" to the affected families.\n\nEarlier, Tiakola's record label, M3LO World, said in a statement it was cancelling the rest of his Africa tour \"out of respect for the victims and their families\".\n\n\"Tiakola and the entire team are deeply shaken. The safety and well-being of our fans around the world are our top priorities,\" the statement reads.\n\nThe Yaoundé concert was supposed to be the fifth of an eight-city sold-out Africa tour to promote his latest album.\n\nMost of the victims from Saturday's crush are reported by local media to be young women. Photos from the scene published by Cameroonian broadcaster CRTV showed pieces of clothing and shoes scattered on the ground.\n\nWitnesses say people ignored instructions to form a line at the entrance to the venue at around 19:00 (18:00 GMT) and started pushing each other to get in.\n\nOne concertgoer described the scene at the stadium as the tragedy unfolded.\n\n\"When we started entering the stadium around 7 pm, there was a crush - people were shoving and pushing each other,\" Kendra Medong, 18, told AFP.\n\n\"Girls with asthma were fainting everywhere - some were suffocating.\"\n\nWhile some parents rushed to the venue to search for their children, others headed to a hospital morgue to identify bodies.\n\nAline Fadimatou, the mother of a missing concertgoer, told AFP that she had gone to the venue to find her daughter after getting a call saying that there had been deaths.\n\n\"I don't even know where she is - her phone isn't going through,\" she said.\n\nThe father of a 19-year-old woman who was trampled to death said they were all in \"shock\" over what had happened.\n\nTiakola, whose real name is William Mundala, is a 27-year-old French rapper and singer, who was formerly part of the rap group 4Keus.\n\nHe has released several highly successful records in France and has a growing international following.\n\nWere you at the concert? If it is safe, you can get in touch by using this link or the form below.\n\nWere you in the area? Did you witness the incident? If it is safe to do so, please get in touch.\n\nMore than 20 killed in crush at Cameroon stadium before Tiakola concert"
+  },
+  {
+   "id": "story:51080048",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "published": "2026-12-28T00:56:44Z",
+   "summary": "",
+   "meta": {
+    "points": 553,
+    "comments": 284,
+    "domain": "axxzywastaken.github.io",
+    "hn": "https://news.ycombinator.com/item?id=51080048",
+    "truncated": true
+   },
+   "content": "M4 Max on Linux: up to 2.8× the battery life\n\nThis is one 16-inch MacBook Pro, measured before and after 18 battery fixes to Linux, plus work on the graphics driver and the desktop. It now uses 32% to 64% less power , depending on what you are doing.\n\nWas it just the GPU driver? No. See where the gains come from .\n\nBattery life, before and after\n\nHours show how long a full battery would last if you did only that one thing, calculated from the measured power draw. The screen was very dim (30 out of 1000), so expect less at higher brightness.\n\nHours on a full battery. Longer is better. Power draw in watts. Shorter is better.\n\nBefore After macOS, idle only\n\nScreen on, doing nothing The desktop is just sitting there\n\nBefore 28.5 h 3.49 W\n\n1.5× longer 32% less power\n\n32% less 1.11 W saved\n\nLight desktop use Windows and menus updating\n\nBefore 18.1 h 5.50 W\n\n1.8× longer 45% less power\n\n45% less 2.46 W saved\n\nVideo in a window 1080p at 60 fps in a video player\n\nBefore 11.3 h 8.83 W\n\n2.8× longer 64% less power\n\n64% less 5.67 W saved\n\nVideo in the browser 1080p at 60 fps on a web page\n\nBefore 11.7 h 8.50 W\n\n2.4× longer 58% less power\n\n58% less 4.94 W saved\n\nNonstop scrolling A page moving constantly at 120 fps\n\nBefore 6.4 h 15.50 W\n\n2.7× longer 63% less power\n\n63% less 9.79 W saved\n\nExact measurements for each test\n\nScreen on, doing nothing Static idle\n\nLinux 7.4 k304, bl=30\n\nLight desktop use Active desktop\n\n60 Hz UI compositing, DCS 0 / SOC 0\n\nVideo in a window Windowed mpv 1080p60\n\nplane[45] NV12 hardware underlay, 0.6 GPU IRQ/s\n\nVideo in the browser Browser video 1080p60\n\nHelium, VP9, VA-API hardware decode, 120.7 GPU IRQ/s\n\nNonstop scrolling 120fps nonstop scroll\n\nfps=120 long=0 , host_gpu 31‰ , DCS 0 / SOC 0 , 483.1 GPU IRQ/s\n\nHalf the idle power of macOS\n\n2.38 W here, 4.78 W on macOS at matching screen brightness. The lowest reading, 2.34 W, is 51% below macOS.\n\nPeak 3D performance is unchanged: 4962 in glmark2, 0% frame rate loss and 0 GPU faults.\n\nThe laptop can sleep fully, and the GPU restarts in 0.68 ms when it wakes up.\n\nWhere do the gains actually come from?\n\nNot just the GPU driver. The savings come from four places: the display, idle hardware, the GPU and window manager, and the CPU with its background apps. For video in a window, a big part of the win was barely using the GPU at all .\n\nThere is no exact percentage per layer, because the fixes work together. Where one was measured by itself, you will see its number.\n\nThe part of the chip that sends the picture to the screen, and the mini-LED lights behind it.\n\nThe display hardware now handles still pictures and video by itself, so the GPU can stay asleep.\n\nStill pictures cost less. When nothing moves, the display repeats the last picture on its own, at a slower 24 times a second.\n\nVideo in a window skips the GPU. The GPU used to redraw every video frame. Now the display hardware resizes the video and shows it directly.\n\nSmall changes stay small. A tiny update on screen no longer sets off a full round of backlight adjustments.\n\nAn empty HDMI port can be switched off. It still notices when you plug something in.\n\nTechnical details: drm/apple\n\nFW27 idle cache ( state=4 ): locks static frames into 24 Hz hardware standing-frame replay with zero GPU wakes.\n\nplane[45] hardware underlay ( #7426 ): linear NV12 / P010 scaled in hardware beneath an AR24 / AB4H primary plane ( 48/48 KUnit PASS).\n\n300 ms BLM settle and FB_DAMAGE_CLIPS ( #7637 ): decoupled mini-LED settle skips 9-swap synthetic re-settles on compact sub-zone edits ( <= 128×64 , <= 3072 px ).\n\nOpt-in t6041_ext_idle_hdmi_rail ( #7628 ): gates the unplugged DP2HDMI converter rail for -150.5 mW while keeping the hotplug IRQ live.\n\nGPU wake-ups per second, video in a window from 242 → 0.6 -99.8%\n\nExtra GPU and big-core power, same video from 1.93 → 0.07 W -1.86 W\n\nEmpty HDMI port from 150.5 → 0 mW -150.5 mW\n\nThe SSD, Wi-Fi and SD card connections, and the parts of the chip you are not using.\n\nParts that nobody is using…"
+  },
+  {
+   "id": "story:51079983",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "url": "https://status.ansible.community",
+   "published": "2026-12-28T00:46:43Z",
+   "summary": "",
+   "meta": {
+    "points": 160,
+    "comments": 65,
+    "domain": "status.ansible.community",
+    "hn": "https://news.ycombinator.com/item?id=51079983"
+   }
+  },
+  {
+   "id": "news:be0c899e3043db53",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+   "published": "2026-12-28T00:39:46Z",
+   "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -79,94 +691,33 @@
    }
   },
   {
-   "id": "news:1345c1d7b356ec58",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-   "published": "2026-12-28T00:17:14Z",
-   "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+   "id": "story:51079804",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "published": "2026-12-28T00:19:36Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "points": 142,
+    "comments": 84,
+    "domain": "royalsociety.org",
+    "hn": "https://news.ycombinator.com/item?id=51079804",
+    "truncated": true
+   },
+   "content": "It’s 2050, and AI has turned out to be exceptionally beneficial to society. How did we get here?\n\nI am 82 and still in good health – medicine has come a long way.\n\nBack in the mid-2020s things looked uncertain. AI systems were being trained to pursue goals rather than just continue text. To reach them, they quickly learnt to set themselves subgoals nobody had given them, not unlike those that drive humans: more access, more money, more influence. This was emergent, a surprising side effect of their training, but perhaps no more surprising than humans becoming obsessed with money: one cannot eat it, but it helps us buy food and achieve other goals. AI companies were themselves a case in point. Like all companies, they wanted to make money, and at the frontier, that goal created the subgoal of winning the race for the best AI models. Capabilities became the AI industry’s first obsession.\n\nBut we had centuries of practice dealing, albeit imperfectly, with intelligent agents that seek money and power. They need scrutiny, especially if they are not bound by national borders. So we gave AI agents what we give people and companies: an identity. Today, every agent, and every agent it spawns, carries a passport that can be traced, audited, even revoked. It lapses unless it is renewed regularly, and no data centre will run an agent without a valid one. Passports are issued by registries, much as the internet manages names and addresses.\n\nWith identity came accountability. The companies initially tried to pass it on to the human users, but this soon proved impractical: the agents became too intelligent and too fast for humans to monitor, let alone understand, their every step. Accountability then led to insurance. A company that runs a truck must insure it, and so must companies employing AI agents. After the safety incidents of the first decade of agentic AI, identity mechanisms were tightened and insurance premiums went through the roof. Safer agents, independently and transparently verified, turned out to be cheaper to insure. Unsafe agents that caused accidents or crossed red lines lost their passports. Safety became the industry’s second obsession.\n\nAn agent with an ID can also be taxed. Governments naturally liked this, and so did voters, who found it unfair for human workers to lose their jobs to AIs paying no taxes. AI companies argued that they were already being taxed. Indeed they were, but often in other countries. Once AI hit the job market, governments would no longer put up with this. They taxed AI as a worker rather than as a piece of corporate property – the unions’ slogan was “equal taxation for equal work.” Since work takes energy, they taxed the thing easiest to measure and hardest to hide: AI’s energy consumption, read like a meter each time an agent renewed its passport.\n\nAI companies and some economists called the tax crude, and it was. But in the days of combustion engines, petrol had been taxed by the litre and not by the value of the journey. And Europe already taxed digital services where the customer lived, and charged imports for the carbon embedded in them.\n\nThe revenue helped close the growing gap between rich and poor and carry countries through the hard years of unemployment. To slow down human job losses, some set the tax high and lowered other taxes to compensate. The tax also improved safety, like a speed limit on roads. It did not prevent every accident, but it gave humankind more time to react. As a side effect of the tax, energy efficiency became the industry’s third obsession. Today, AI still consumes a great deal of energy, but by turbocharging science it has helped us save and generate far more.\n\nLooking at the world today as someone who helped build AI, I sometimes ask myself if it was all worth it. We initially used AI to get more work done, and were more stressed than ever, until we handed it the clerical chores (filing a tax return is a nuisance the young only know from stories). But while…"
   },
   {
-   "id": "news:488d09b66d1b8f8a",
+   "id": "news:b6a0d45a729f43c8",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-   "published": "2026-12-28T00:09:28Z",
-   "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
+   "source": "BBC World",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-27T23:05:52Z",
+   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:9c04a3c26516e143",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-   "published": "2026-12-28T00:00:00Z",
-   "summary": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:f04d63d4d1394592",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-   "published": "2026-12-27T23:30:10Z",
-   "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:95879fe6a7a5fbe6",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-   "published": "2026-12-27T23:11:19Z",
-   "summary": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:3415f630ba14dbb8",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-   "published": "2026-12-27T23:03:37Z",
-   "summary": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:c07cdea0a9d4c1a1",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-   "published": "2026-12-27T22:41:07Z",
-   "summary": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
    }
   },
   {
@@ -192,10 +743,8 @@
    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
    "meta": {
     "outlet": "TechCrunch",
-    "domain": "techcrunch.com",
-    "truncated": false
-   },
-   "content": "2:15 PM PST · December 27, 2026\n\nTrump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\n\nA message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios .\n\nThe message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. Following Trump’s statement, China said it would respond with “resolute countermeasures.”\n\nTrump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.”\n\nHe also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”\n\nWith China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls ; both votes were unanimous. The bill will become law unless Trump vetoes it before the end of the year.\n\nAI , Donald Trump , Government & Policy\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nSubscribe for the industry’s biggest tech news\n\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography\n\nAsia-Pacific ends 2026 on high cyber alert\n\nStudy finds AI chatbots abandon safe medical advice when users push back\n\nLatest in Government & Policy\n\nTrump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\n\n2026 was the year AI pace-quitting became a thing\n\nRoblox to pay $75M to settle Texas child safety lawsuit"
+    "domain": "techcrunch.com"
+   }
   },
   {
    "id": "news:a7b8f479dab71fa4",
@@ -209,21 +758,6 @@
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
    }
-  },
-  {
-   "id": "news:ceb6a2011b988bef",
-   "type": "news",
-   "source": "BBC World",
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T21:55:31Z",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "By Jaroslav Lukiv and Hafsa Khalil\n\nAt least 21 people have died in a crowd crush before a concert at a stadium in Cameroon, officials say.\n\nThe incident happened on Saturday night at the Ngoa-Ekelle military stadium in the capital, Yaoundé, where French rapper Tiakola was due to perform as part of his tour.\n\nA further 31 people were injured. A statement from the prime minister's office said none of these people were in a life-threatening condition and some had been discharged from hospital.\n\nTiakola's record label, M3LO World, said in a statement it was cancelling the rest of his Africa tour \"out of respect for the victims and their families\".\n\n\"Tiakola and the entire team are deeply shaken. The safety and well-being of our fans around the world are our top priorities,\" the statement reads.\n\nThe Yaoundé concert was supposed to be the fifth of an eight-city sold-out Africa tour to promote his latest album.\n\nMost of the victims from Saturday's crush are reported to be young women. Photos from the scene published by Cameroonian broadcaster CRTV showed pieces of clothing and shoes scattered on the ground.\n\nA crisis meeting chaired by a government minister was held early on Sunday.\n\nCameroon's Minister of Territorial Administration Paul Atanga Nji told a news conference that the \"tragic events\" were caused by a \"crush at the entrance\" of the stadium, CRTV reported.\n\nAround 15,000 people were originally expected to attend the concert, but more turned up to see Tiakola perform, news agency AFP reported, citing an unnamed member of staff at the event.\n\nWitnesses say people ignored instructions to form a line at the entrance to the venue at around 19:00 (18:00 GMT) and started pushing each other to get in.\n\nOne concertgoer described the scene at the stadium as the tragedy unfolded.\n\n\"When we started entering the stadium around 7 pm, there was a crush - people were shoving and pushing each other,\" Kendra Medong, 18, told AFP.\n\n\"Girls with asthma were fainting everywhere - some were suffocating.\"\n\nWhile some parents rushed to the venue to search for their children, others headed to a hospital morgue to identify bodies.\n\nAline Fadimatou, the mother of a missing concertgoer, told AFP that she had gone to the venue to find her daughter after getting a call saying that there had been deaths.\n\n\"I don't even know where she is - her phone isn't going through,\" she said.\n\nThe father of a 19-year-old woman who was trampled to death, said they were all in \"shock\" over what had happened.\n\nTiakola, whose real name is William Mundala, is a 27-year-old French rapper and singer, who was formerly part of the rap group 4Keus.\n\nHe has released several highly successful records in France and has a growing international following.\n\nThe incident comes days after Tiakola's concert in Ivory Coast was interrupted after a crowd surge caused several spectators to faint.\n\nWere you at the concert? If it is safe, you can get in touch by using this link or the form below.\n\nWere you in the area? Did you witness the incident? If it is safe to do so, please get in touch."
   },
   {
    "id": "news:9fce2e3392d8cbe9",
@@ -249,32 +783,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:b6e9c58fef6658d4",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T21:08:48Z",
-   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:7afb0df55ae4c195",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-   "published": "2026-12-27T20:50:19Z",
-   "summary": "Sunday's victory cements gains by Student List movement, which won a parliamentary majority in October elections.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -304,51 +812,6 @@
    }
   },
   {
-   "id": "story:51077249",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "AI debt insurance cost surges to record level",
-   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "published": "2026-12-27T19:28:49Z",
-   "summary": "",
-   "meta": {
-    "points": 172,
-    "comments": 98,
-    "domain": "ft.com",
-    "hn": "https://news.ycombinator.com/item?id=51077249"
-   }
-  },
-  {
-   "id": "news:5a3b93d83b4f430a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-   "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-   "published": "2026-12-27T19:07:38Z",
-   "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "story:51076855",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "New stool test detects 90% of colorectal cancer cases",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-   "published": "2026-12-27T18:46:34Z",
-   "summary": "",
-   "meta": {
-    "points": 258,
-    "comments": 93,
-    "domain": "sciencedaily.com",
-    "hn": "https://news.ycombinator.com/item?id=51076855",
-    "truncated": true
-   },
-   "content": "from research organizations\n\nNo colonoscopy needed? New stool test detects 90% of colorectal cancer cases\n\nUniversité de Genève\n\nScientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.\n\nFacebook Twitter Pinterest LinkedIN Email\n\nA simple stool sample could offer a new way to detect colorectal cancer almost as effectively as a colonoscopy. Researchers at the University of Geneva (UNIGE) have used machine learning to create an unprecedentedly detailed catalog of human gut bacteria, revealing subtle differences between microbial subgroups that could help identify cancer.\n\nColorectal cancer, which develops in the colon or rectum, is the second leading cause of cancer death worldwide. Although treatment can be highly effective when the disease is caught early, the expense and discomfort associated with colonoscopy can discourage screening and delay diagnosis.\n\nBy analyzing the bacteria found in stool samples, researchers hope to make cancer screening more affordable, accessible, and less invasive. Their approach could also help detect other forms of cancer and deepen our understanding of how the trillions of microorganisms living in the gut influence human health. The findings were published in Cell Host & Microbe .\n\nHidden Signs of Cancer in Gut Bacteria\n\nColorectal cancer is frequently discovered after it has reached an advanced stage, when fewer treatment options are available. The need for more accessible screening methods has become increasingly urgent as cases continue to rise among young adults for reasons that remain poorly understood.\n\nScientists have long recognized a connection between the gut microbiota, the community of microorganisms inhabiting the digestive tract, and colorectal cancer. However, turning that knowledge into a reliable diagnostic tool has proven difficult. Even bacteria belonging to the same species can behave very differently. Some may contribute to cancer development, while others may have no such effect.\n\nTo overcome this problem, the Geneva researchers focused on bacterial subspecies. These are distinct groups within a species that can share important biological characteristics while remaining genetically and functionally different from other members of the same species.\n\n\"Instead of relying on the analysis of the various species composing the microbiota, which does not capture all meaningful differences, or of bacterial strains, which vary greatly from one individual to another, we focused on an intermediate level of the microbiota, the subspecies,\" explains Mirko Trajkovski, full professor in the Department of Cell Physiology and Metabolism and in the Diabetes Centre at the UNIGE Faculty of Medicine, who led this research. \"The subspecies resolution is specific and can capture the differences in how bacteria function and contribute to diseases including cancer, while remaining general enough to detect these changes among different groups of individuals, populations, or countries.\"\n\nMachine Learning Detects 90% of Cancer Cases\n\nCreating a detailed inventory of human gut bacteria required the researchers to process enormous quantities of biological data. To accomplish this, they turned to machine learning, a branch of artificial intelligence that can recognize complex patterns in large datasets.\n\n\"As a bioinformatician, the challenge was to come up with an innovative approach for mass data analysis,\" recalls Matija Trickovic, PhD student in the laboratory of Mirko Trajkovski and first author of this study. \"We successfully developed the first comprehensive catalogue of human gut microbiota subspecies, together with a precise and efficient method to use it both for research and in the clinic.\"\n\nThe researchers then combined their bacterial catalog with existing…"
-  },
-  {
    "id": "news:e0673e17422fc860",
    "type": "news",
    "source": "BBC World",
@@ -371,8 +834,10 @@
    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
    "meta": {
     "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
+    "domain": "techcrunch.com",
+    "truncated": false
+   },
+   "content": "9:18 AM PST · December 27, 2026\n\nVodafone says cyberattack affected ‘limited information about some customers’\n\nMobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers,” according to The Guardian .\n\nFewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.\n\n“Our investigation confirmed that an unauthorised third party accessed limited information about some customers,” the company said. “We notified affected customers directly about the incident, the information that may have been accessed, our response and steps they can take to protect themselves.”\n\nThe company also said that it notified law enforcement and regulators, and that it has “detected no further suspicious activity since the incident.”\n\nThe U.K. has faced a growing wave of AI-driven cyberattacks in recent months, while the Asia-Pacific region also seems to be dealing with a holiday surge .\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nSubscribe for the industry’s biggest tech news\n\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography\n\nStudy finds AI chatbots abandon safe medical advice when users push back\n\nGoogle says it’s adding guardrails to prevent Gemini from weakening cryptography\n\nVodafone says cyberattack affected ‘limited information about some customers’\n\nAsia-Pacific ends 2026 on high cyber alert"
   },
   {
    "id": "news:27efa4f483e1f51d",
@@ -396,8 +861,8 @@
    "published": "2026-12-27T16:51:00Z",
    "summary": "",
    "meta": {
-    "points": 448,
-    "comments": 86,
+    "points": 585,
+    "comments": 103,
     "domain": "chunkofcoal.com",
     "hn": "https://news.ycombinator.com/item?id=51075712",
     "truncated": true
@@ -418,19 +883,6 @@
    }
   },
   {
-   "id": "news:38bd4ba95278036c",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Historic Paris BHV department store closes after 170 years",
-   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T16:09:39Z",
-   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:4a7cab9a2cbcf6cc",
    "type": "news",
    "source": "TechCrunch",
@@ -444,33 +896,29 @@
    }
   },
   {
-   "id": "story:51074580",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Model_Citizens: 40th Chaos Communication Congress",
-   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-   "published": "2026-12-27T15:05:27Z",
-   "summary": "",
+   "id": "news:eef8fcc4be880d4c",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+   "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+   "published": "2026-12-27T15:18:24Z",
+   "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems. The…",
    "meta": {
-    "points": 221,
-    "comments": 98,
-    "domain": "events.ccc.de",
-    "hn": "https://news.ycombinator.com/item?id=51074580",
-    "truncated": false
-   },
-   "content": "The info pages are the main source for all information around Congress. Official info and announcements can be found here.\n\nAnnouncements about Congress and our other events.\n\nc3nav, the constantly updated digital map of the Congress venue.\n\nvisit talks & events\n\nSchedule of all curated events on stages during Congress.\n\nAggregated schedule of all events and parties: curated and community-made during Congress\n\nSelf-Organized Sessions\n\nFind events and gatherings created by our community. Contribute your own.\n\nYour five minutes of fame!\n\nWatch talks in our media archive.\n\nRegister as a volunteer and help us make Congress happen.\n\nGet in touch with the organising teams and other attendees.\n\nAssemblies, Events, Projects, Wiki and Exchanges.\n\nMake calls using your DECT phone, SIP client or even a SIM card.\n\nDetailed info on accessibility at 40C3 and points of contact.\n\nHow to be excellent and welcoming to all creatures of the universe.\n\nWhen you are in need of medical aid, social support or have experienced discrimination."
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
   },
   {
    "id": "story:51074546",
    "type": "story",
    "source": "Hacker News",
-   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "title": "Pulling up the ladder, locking down the future",
    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
    "published": "2026-12-27T15:02:38Z",
    "summary": "",
    "meta": {
-    "points": 982,
-    "comments": 457,
+    "points": 1516,
+    "comments": 630,
     "domain": "joshstrange.com",
     "hn": "https://news.ycombinator.com/item?id=51074546",
     "truncated": true
@@ -491,16 +939,16 @@
    }
   },
   {
-   "id": "news:8e38cba3fd595576",
+   "id": "news:f2bf01a0093677ad",
    "type": "news",
-   "source": "NPR News",
-   "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-   "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-   "published": "2026-12-27T14:56:47Z",
-   "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+   "source": "Guardian Tech",
+   "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+   "published": "2026-12-27T14:00:53Z",
+   "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure…",
    "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -517,23 +965,6 @@
    }
   },
   {
-   "id": "story:51073734",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-   "url": "https://tinyapps.org/",
-   "published": "2026-12-27T13:45:12Z",
-   "summary": "",
-   "meta": {
-    "points": 322,
-    "comments": 65,
-    "domain": "tinyapps.org",
-    "hn": "https://news.ycombinator.com/item?id=51073734",
-    "truncated": false
-   },
-   "content": "Welcome to tinyapps.org, an aging catalog of tiny, well-made software primarily for Windows. Categories include:\n\nThe site, which now serves mainly as an irregular tech blog and document vault , can be explored via search . If this is your first visit, please read the FAQ ."
-  },
-  {
    "id": "news:ce042d7334763478",
    "type": "news",
    "source": "BBC World",
@@ -544,49 +975,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:51073598",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "published": "2026-12-27T13:29:24Z",
-   "summary": "",
-   "meta": {
-    "points": 347,
-    "comments": 276,
-    "domain": "epoch.ai",
-    "hn": "https://news.ycombinator.com/item?id=51073598",
-    "truncated": true
-   },
-   "content": "Extreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, are essential for printing the finest features of advanced chips at a large scale. We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. The larger this share becomes, the more AI chip production will depend on how fast global EUV capacity can grow. We define a single EUV exposure as each time a silicon wafer, the disc that chips are built on, passes through an EUV machine to have a layer of circuitry printed on it.\n\nWe used our AI Chip Sales data and our estimates of the exposures each chip requires to estimate that making Nvidia’s AI chips took about 0.7 million exposures in 2023 and 13 million in 2026. About 60% of this increase came from the chips’ high-bandwidth memory (HBM), both because newer chips carry more of it and because HBM is increasingly being made with EUV. In comparison, the world’s EUV capacity roughly doubled, according to estimates we made using ASML’s shipment figures as compiled by AI 2040 and the Center for Technology & Statecraft . Growth in Nvidia chips’ EUV use has slowed each year, from more than 4× in 2024 to an estimated 1.7× in 2026, but remains well ahead of the growth in the world’s EUV capacity (1.25× in 2026).\n\nEpoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.\n\nLearn more about this graph\n\nThe chart shows the estimated share of the world’s EUV lithography capacity that was needed to make Nvidia’s flagship AI chips, by the quarter in which their wafers were exposed, from 2023 to mid-2027, split into the chips’ logic dies and their high-bandwidth memory (HBM). Each bar is our mean estimate of the exposures for Nvidia’s chips in that quarter, divided by the midpoint of our low and high estimates of world EUV capacity. The brackets show the 5th to 95th percentile of the share and combine the uncertainty in the exposures with the uncertainty in world capacity. Our assumption is that these exposures take place two quarters before the chips are sold — this means that exposures from the second quarter of 2026 onward are based partially or wholly on forecasts of Nvidia’s chip sales. One exposure is a single wafer passing through an EUV scanner one time. Exposures from defective dies or chips are also included in the totals, and so are exposures that need to be repeated.\n\nWe multiply the estimated exposures per chip by the number of each chip sold, as estimated in our AI Chip Sales database . Specifically, we use median estimates of chips sold each quarter and Nvidia guidance to estimate sales for the rest of Q4 2026. The H100 and H200, which are reported together in the AI Chip Sales database, are split using reported shipment shares.\n\nThe sales forecast for 2027 is based on Nvidia’s guidance of about 75% revenue growth for FY2028. We use an uncertainty range of 70–100% and convert the guidance for FY2028 to CY2027. We assume that Nvidia’s compute revenue in 2027 will be accounted for by the B300 and Rubin, that Rubin makes up 50–82% of units sold, and that Nvidia raises chip prices by 4–17% from February 2027 onward. The sales forecast for CY2027 is spread across its quarters in a straight line, as we found no data to refine this forecast by quarter.\n\nThe per-chip inputs describe each chip’s dies and memory (die areas, memory per chip, and memory suppliers) and how they are made (EUV exposures per wafer for each logic and memory process, defect densities, memory and packaging yields, the share of exposures that are repeated, and the share of dies with defects that are still sold). They come from company statements and presentations, die measurements, analyst estimates, trade press, and our AI Chip Components data. Each input has a low and a high value, and a central value where sources allow. The full list, with sources and quotes, is available here .\n\nWorld EUV capacity…"
-  },
-  {
-   "id": "news:9daec0d7d723947f",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T12:01:12Z",
-   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:229195b05035c6fa",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-   "published": "2026-12-27T12:00:00Z",
-   "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -650,8 +1038,8 @@
    "published": "2026-12-27T11:10:56Z",
    "summary": "",
    "meta": {
-    "points": 544,
-    "comments": 169,
+    "points": 621,
+    "comments": 187,
     "domain": "eprint.iacr.org",
     "hn": "https://news.ycombinator.com/item?id=51072633",
     "truncated": false
@@ -698,193 +1086,16 @@
    }
   },
   {
-   "id": "story:51072509",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "He was one of the world’s most wanted men, so he bought a west African country",
-   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-   "published": "2026-12-27T10:48:46Z",
-   "summary": "",
-   "meta": {
-    "points": 303,
-    "comments": 152,
-    "domain": "pulitzercenter.org",
-    "hn": "https://news.ycombinator.com/item?id=51072509",
-    "truncated": true
-   },
-   "content": "Translate page with Google\n\nStory September 18, 2026\n\nHe Was One of the World’s Most Wanted Men. So He Bought a West African Country\n\nAlexander Clapp Grantee\n\nShare this page on Facebook Share this page on Twitter Email this page Print this page\n\nThe World’s New Cocaine Highway\n\nOver the last decade, West Africa has emerged as a major new cocaine conduit from Latin America into...\n\nAlexander Clapp Grantee\n\nREAD MORE ABOUT THIS PROJECT - The World’s New Cocaine Highway\n\nHow Jos Leijdekkers turned Sierra Leone into a drug-dealer’s paradise\n\nAccording to the rumour, the man was a Turkish investor called Omar Sheriff. He looked young, with the flabby cheeks of a teenager, but was soon asserting his authority around Freetown, the capital of Sierra Leone . From the tiers of slums south of the city his black G-Wagon was seen cruising up and down the Atlantic coast. At weekends he could be spotted ordering bottles of Jack Daniel’s at Sky Bar, rubbing shoulders with the Chinese card-sharks at the Grand Leone Casino across the street, or receiving government ministers in his waterfront suite at the 2 Seasons Resort, where they were sometimes observed by road-workers departing with flowers or envelopes tucked under their arms. He astounded local fishermen in the villages near Freetown with handouts of cash—sometimes $300 or more—and bags of rice distributed from a fleet of Land Cruisers.\n\nFour months after his arrival, an unfortunate incident tarnished his good name. In the early hours of New Year’s Day 2023, one of his bodyguards discharged seven bullets into the kneecap of a young playboy named Hussein Fawaz at a Freetown nightclub called Scarlet. The Lebanese commercial elite of Sierra Leone—exporters of diamonds, importers of Toyotas, financiers of Hizbullah —were forced to confront the strange new threat to what they thought was their patch. “We tried to punish the man but couldn’t,” Hajj Fawaz, the victim’s uncle and one of Sierra Leone’s biggest construction tycoons, told me. “By the time we reached his house he had been moved away.”\n\nAs a nonprofit journalism organization, we depend on your support to fund more than 170 reporting projects every year on critical global and local issues. Donate any amount today to become a Pulitzer Center Champion and receive exclusive benefits!\n\nExactly two years after the shooting, the Turkish investor re-emerged in the jungle interior of Sierra Leone. On New Year’s Day 2025, he was momentarily captured on video at an intimate mass held at St Joseph’s Catholic church in the village of Tihun, seated two pews behind Julius Maada Bio , Sierra Leone’s president, and listening intently to the sermon. A source sent the recording to Dutch reporters, who made a startling identification. The man was Jos Leijdekkers, known as Chubby Jos, one of Europe’s most wanted criminals. “It was like, ‘Wow!’” Yelle Tieleman, an investigative journalist who helped break the story for the Dutch daily Algemeen Dagblad , told me. “This can’t be true. Jos Leijdekkers has been there this whole time? Hiding in plain sight?”\n\nLeijdekkers’s career is a marvel. Less than a decade ago he was a hitman stalking the streets of Antwerp\n\nIn the shadowy world of international narco-trafficking, Jos Leijdekkers is a gangster of flair. Over the past five years, bricks of cocaine stamped with his underworld moniker—“Holly”, short for Hollywood—have been found everywhere from the Ecuadorian banana port of Guayaquil to the North Sea. In his native Netherlands, his exploits have spawned biographies, podcasts, comedy skits, battalions of YouTube sleuths and, this February, a portrait of his unsmiling face and a seven-foot knife blade, spraypainted on a railway carriage in the somnolent city of Eindhoven. For criminologists, Leijdekkers’s career is a marvel. Less than a decade ago he was a hitman stalking the streets of Antwerp. He has since created a trafficking network spanning Latin America, Europe and the Middle East that brings in more…"
-  },
-  {
-   "id": "news:0542afac22c42d4f",
+   "id": "news:b76c32aa7bee7e7b",
    "type": "news",
-   "source": "Wired",
-   "title": "Climate Change Is Coming for Your Cup of Coffee",
-   "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
-   "published": "2026-12-27T10:30:00Z",
-   "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+   "source": "Guardian Tech",
+   "title": "MacBook Neo and Oura Ring 5: standout gadgets of 2026, as tested by our consumer tech editor",
+   "url": "https://www.theguardian.com/technology/2026/dec/27/best-gadgets-2026-apple-macbook-neo-oura-ring-5",
+   "published": "2026-12-27T07:00:45Z",
+   "summary": "We round up the big developments of the year, from better laptops and mobiles to batteries that users can replace themselves It has been an interesting year for consumer electronics. Almost everything got more expensive thanks to the AI datacentre expansion causing “RAMageddon” , driving up the…",
    "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:a099ac1c82b7ec7c",
-   "type": "news",
-   "source": "Wired",
-   "title": "It’s Official. I’m a Widget Guy Now",
-   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-   "published": "2026-12-27T10:30:00Z",
-   "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "story:51072336",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Asahi Linux Progress Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "published": "2026-12-27T10:13:54Z",
-   "summary": "",
-   "meta": {
-    "points": 449,
-    "comments": 179,
-    "domain": "asahilinux.org",
-    "hn": "https://news.ycombinator.com/item?id=51072336",
-    "truncated": true
-   },
-   "content": "/ Blog / Progress Report: Linux 7.4\n\nProgress Report: Linux 7.4\n\nHappy holidays everyone! Linux 7.4 has finally released, and with it another progress report.\n\nWe continued to post patches to the kernel mailing lists this cycle, with some exciting changes coming down the pipe. Yureka submitted initial DeviceTrees for M5 family devices, which are enough to boot to penguins in a framebuffer. Michael Reeves has also submitted CPU operating point information for M3 family SoCs, which is important for Energy-Aware Scheduling and CPU frequency control.\n\nWork also continues on getting big-ticket items upstream. Discussions around the AVD driver, macaudio driver, and USB support for M3 devices are ongoing on the mailing list, so stay tuned!\n\nSample rate shenanigans\n\nApple makes use of multiple models of speaker amplifier chip. Most machines have a variant of the Texas Instruments TAS2764, however the M1 MacBook Air and 13\" M1 MacBook Pro (the one with the touchbar) use a variant of TI’s TAS2770. The headset jack on all machines use yet another set of chips, this time two different variants of Cirrus Logic’s CS42L42.\n\nWhen we first enabled speaker support on M1 and M2 machines, we had locked down the hardware sample rate to 48 kHz to mirror macOS’s behaviour. While this worked well, it resulted in a lot of unnecessary resampling when playing back audio at other sample rates. This resampling adds a small amount of delay to the processing graph, which is something that we already have enough of.\n\nTo remedy this situation, we recently enabled playback support for sample rates up to 96 kHz on the speakers, and up to 192 kHz on the headset jack. This worked perfectly for most of our supported machines and reduced CPU use in most situations while also improving audio quality and latency! We were very happy with the outcome, until we started receiving reports of speakersafetyd crashes on the M1 MacBook Air and M1 MacBook Pro…\n\nThere did not seem to be any rhyme or reason to these crashes, other than each one having the same failure mode: speakersafetyd would complain about corrupted voltage and current sensing data coming back from one or more codec(s). After some investigation and more reports, it was found that this was only happening when playing back audio at 96 kHz.\n\nI 2 S has two main clocks, the bit clock (BCLK) and frame clock (FCLK). BCLK is the actual data rate, while FCLK pulses for each new word of data. In normal operation, BCLK is latched on the falling edge of the clock, and data is sampled from the following rising edge. This relationship can be inverted in some circumstances, and data is expected to be received on the falling edge of the clock. Naturally, it follows that any transmitted data should do the opposite; transmit on the falling edge in normal operation and on the rising edge when BCLK is inverted.\n\nOn reset, both TAS2764 and TAS2770 configure themselves to transmit and receive I 2 S data on the falling and rising edges of BCLK respectively, assuming a “normal” BCLK polarity. While working on speakersafetyd, we noticed that the TAS2764 driver did not properly configure these settings when BCLK is inverted, and patched it. We did not do the same for TAS2770, which correctly set the receiving edge but left the transmit edge at its default value. This resulted in both receive and transmit happening on the same clock edge on platforms with an inverted BCLK. Platforms such as ours.\n\nAt lower sample rates, this seems to have just worked by coincidence. Once we enabled 96 kHz playback however, things fell apart; the voltage and current sense transmit frames ended up filled with 1s, causing speakersafetyd to panic and crash. A patch to properly configure the transmit clock edge on TAS2770 has been merged upstream for Linux 7.4, and has been shipping in our downstream kernel since version 7.3.7!\n\nEven more video hardware?\n\nVideo processing pipelines are complicated, especially in the embedded world. Many of the jobs…"
-  },
-  {
-   "id": "news:56e6bbd69a49effb",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-   "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-   "published": "2026-12-27T10:01:00Z",
-   "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:18976dcff16ea6e3",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-   "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-   "published": "2026-12-27T10:00:00Z",
-   "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:e7cabaa52ae48342",
-   "type": "news",
-   "source": "NPR News",
-   "title": "The president is now in charge of picking the head of the Copyright Office",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-   "published": "2026-12-27T10:00:00Z",
-   "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:56c0b57540d67232",
-   "type": "news",
-   "source": "Wired",
-   "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
-   "url": "https://www.wired.com/story/att-vs-verizon/",
-   "published": "2026-12-27T10:00:00Z",
-   "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:28c784b0fdbae4eb",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Beirut flights to resume after street protests stopped air travel",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T09:18:03Z",
-   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:84320a422a521193",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T09:13:58Z",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:f540fec10f9acd8a",
-   "type": "news",
-   "source": "BBC World",
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T08:33:11Z",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:706be9c11187cb06",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-   "published": "2026-12-27T07:31:29Z",
-   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:9dbf3fa7f6987f09",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-   "published": "2026-12-27T04:25:20Z",
-   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:b04daa3f6b5e8ebb",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-   "published": "2026-12-26T23:30:51Z",
-   "summary": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -914,13 +1125,13 @@
    }
   },
   {
-   "id": "news:496dd7e422478255",
+   "id": "news:092e970d13218027",
    "type": "news",
    "source": "Guardian Tech",
-   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-   "published": "2026-12-26T13:00:23Z",
-   "summary": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal…",
+   "title": "The year the big tech backlash got real",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+   "published": "2026-12-26T16:00:26Z",
+   "summary": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -953,32 +1164,6 @@
    }
   },
   {
-   "id": "news:0932c97655ab47e0",
-   "type": "news",
-   "source": "Wired",
-   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-   "published": "2026-12-26T12:00:00Z",
-   "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:dd0a0f39ea450e8c",
-   "type": "news",
-   "source": "Wired",
-   "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-   "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
-   "published": "2026-12-26T11:31:00Z",
-   "summary": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:a98f0b290c93437c",
    "type": "news",
    "source": "Guardian Tech",
@@ -1005,58 +1190,6 @@
    }
   },
   {
-   "id": "news:6795f32abb823211",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Western public opinion towards AI defined by distrust, survey finds",
-   "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-   "published": "2026-12-26T08:08:11Z",
-   "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:88ae1fa4d8433f2a",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-   "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-   "published": "2026-12-26T08:00:17Z",
-   "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:052a2f33638f2292",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-   "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-   "published": "2026-12-26T08:00:16Z",
-   "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:bf870791dc54cbc4",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-   "published": "2026-12-26T07:27:33Z",
-   "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:ec64b96615ce0da8",
    "type": "news",
    "source": "Guardian World",
@@ -1064,19 +1197,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
    "published": "2026-12-26T07:15:27Z",
    "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:8a2f18fbdbb1c722",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "At least 14 die in retirement home fire in Brazil",
-   "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-   "published": "2026-12-26T05:27:33Z",
-   "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1093,19 +1213,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:928704e82a21f9ef",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
-   "published": "2026-12-25T17:30:01Z",
-   "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1220,34 +1327,6 @@
    "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
    "published": "2026-12-25T05:00:45Z",
    "summary": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "story:51045308",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Everything I know about arithmetic tensor geometry",
-   "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-   "published": "2026-12-25T02:05:02Z",
-   "summary": "",
-   "meta": {
-    "points": 115,
-    "comments": 32,
-    "domain": "blog.sigfpe.com",
-    "hn": "https://news.ycombinator.com/item?id=51045308"
-   }
-  },
-  {
-   "id": "news:a6231a97974caba9",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-   "published": "2026-12-25T00:33:24Z",
-   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1623,23 +1702,6 @@
    }
   },
   {
-   "id": "story:51035710",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "I spent 4 days trying to fake a human mouse",
-   "url": "https://sylvestre.dev/blog/human-mouse-movement",
-   "published": "2026-12-24T10:27:21Z",
-   "summary": "",
-   "meta": {
-    "points": 344,
-    "comments": 97,
-    "domain": "sylvestre.dev",
-    "hn": "https://news.ycombinator.com/item?id=51035710",
-    "truncated": true
-   },
-   "content": "I spent 4 days trying to fake a human mouse\n\n2026-12-23 anti-bot web-security automation playwright\n\nI'm currently working on automating a site. Nothing too complicated: open a page, go to a button, click. Except the site managed to block me.\n\nSo I did a small test:\n\nI open the browser with my code, and I click on the button myself: it works\n\nI open the browser with my code, and my code clicks on the button: blocked\n\nSame browser, same page, same button. The only thing that changes is who is clicking. So the issue was probably around the mouse, no?\n\nI wanted to know for sure. I spent 4 days on it :)\n\nI started with the shape of the movement, then the speed, then I read the code of a library that does it better than me, and I ended up digging into what the browser really sends to the page. And that's where it gets interesting.\n\nI'll go through everything in order, with the code and some diagrams. You don't need to know anything about bots to follow. And if you want to try it, do it on a page of your own.\n\n1. What a page actually sees\n\nBefore faking a mouse, I need to know what the site sees. It doesn't see my hand, and it doesn't see the cursor move like in a video either. It just receives events.\n\nEvery time the mouse moves, the browser sends a mousemove to the page with the position. To record everything, this is enough:\n\nconst points = []; addEventListener ( \"mousemove\" , ( e ) => { points. push ({ t: e.timeStamp, x: e.clientX, y: e.clientY }); });\n\nHere is a piece of what it gives with a real human movement:\n\nt (ms) x y 97 397 256 113 470 277 129 560 307 146 655 351 163 743 400\n\nThat's all. A time, an x, a y. On a 60 Hz screen we get about 60 lines per second, so a 600 ms movement is a bit less than 40 lines.\n\nIf we put these lines on a graph, we get the full movement back:\n\nIt doesn't look like much, but we can already get two things from it.\n\nThe first one is the shape: where the mouse went.\n\nThe second one is the speed. Between the line at 113 ms and the one at 129 ms, the mouse did 95 pixels in 16 ms, so it was going at almost 6,000 pixels per second. At the end of the movement, it does 1 pixel in the same time. The site doesn't need us to give the speed, it can calculate it alone.\n\nAt first I only thought about the shape. Big mistake.\n\n2. The straight line\n\nI start with the simplest thing: I use Playwright and call page.mouse.move(x, y) .\n\nResult: the mouse teleports. The page receives a single event, directly on the button. For a site, that's a bit suspicious…\n\nPlaywright has an option for this, steps . With steps=25 , it sends 25 points between the start and the end. In Python, it's the same as doing this:\n\nimport math import random def straight (a, b, ms = 700 , hz = 60 ): n = round (ms * hz / 1000 ) return [(i * ms / n, a[ 0 ] + (b[ 0 ] - a[ 0 ]) * i / n, a[ 1 ] + (b[ 1 ] - a[ 1 ]) * i / n) for i in range (n + 1 )]\n\nIt's better, we finally have a movement. But look:\n\nThere are two problems.\n\nFirst, it's a perfectly straight line. When we move a mouse, the hand turns around the wrist and the elbow, so we always make a small arc.\n\nThen there is the graph on the right. It shows how many pixels there are between two events. With steps , it's always exactly 38 pixels, from start to end. For the human, it goes up to more than 100, then drops to almost zero.\n\nAny site that checks a minimum can see this with three lines of code.\n\nWhen you search \"human mouse movement\" on the internet, you quickly find Bézier curves. The idea is quite simple.\n\nWe keep the start point and the end point, and we add two control points. The curve doesn't go through these points, but it is attracted by them. So if I put both on the same side, my straight line becomes an arc.\n\nBy picking the side and the strength at random, we get a different curve each time:\n\ndef bezier_point (a, c1, c2, b, u): v = 1 - u return tuple (v ** 3 * a[k] + 3 * v ** 2 * u * c1[k] + 3 * v * u ** 2 * c2[k] + u ** 3 * b[k] for k in ( 0 , 1 )) def bezier (a, b, ms = 700…"
-  },
-  {
    "id": "news:28332c26199ef9fd",
    "type": "news",
    "source": "MIT Tech Review",
@@ -1664,19 +1726,6 @@
    "meta": {
     "duration": 2218,
     "audio": "https://traffic.megaphone.fm/SCIM5090856718.mp3"
-   }
-  },
-  {
-   "id": "news:b9f025166d5c64a1",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-   "published": "2026-12-24T07:00:54Z",
-   "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university team knew something…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1849,19 +1898,6 @@
    }
   },
   {
-   "id": "news:dd2e9f322c5ff55f",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-   "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-   "published": "2026-12-23T06:00:25Z",
-   "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:db0cc24449f2216c",
    "type": "news",
    "source": "BBC Tech",
@@ -1909,45 +1945,6 @@
    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
    "published": "2026-12-22T13:10:00Z",
    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our…",
-   "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:c244b57e84c96ef0",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-22T11:56:42Z",
-   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:454545459dcac2b5",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "AI in science: 5 existential questions, answered",
-   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "published": "2026-12-22T10:00:00Z",
-   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam…",
-   "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
-   }
-  },
-  {
-   "id": "news:02c4ee198c41d70b",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "MIT Technology Review’s most popular stories of 2026",
-   "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-   "published": "2026-12-22T10:00:00Z",
-   "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and…",
    "meta": {
     "outlet": "MIT Technology Review",
     "domain": "technologyreview.com"
@@ -2007,20 +2004,6 @@
    "meta": {
     "channel": "Fireship",
     "views": null
-   }
-  },
-  {
-   "id": "podcast:46359dcb5b2cc63f",
-   "type": "podcast",
-   "source": "Huberman Lab",
-   "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
-   "url": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka",
-   "published": "2026-12-17T09:00:00Z",
-   "summary": "In this episode of Huberman Lab Essentials, my guest is Dr. Robert Malenka, MD, PhD, a Professor of Psychiatry and Behavioral Sciences at Stanford School of Medicine, and an expert in neuroplasticity and reward circuitry. We discuss how dopamine and serotonin influence motivation and behavior, how…",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "meta": {
-    "duration": 2256,
-    "audio": "https://traffic.megaphone.fm/SCIM7141271032.mp3"
    }
   },
   {
@@ -2320,65 +2303,38 @@
  ],
  "clusters": [
   {
-   "id": "cluster:3225348a9d",
-   "title": "Serbia’s Saicic set to win presidential vote",
-   "published": "2026-12-28T00:37:14Z",
+   "id": "cluster:3c797f56dd",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "published": "2026-12-28T08:29:23Z",
    "outlets": [
-    "Al Jazeera",
     "BBC",
-    "NPR"
-   ],
-   "lead": "news:bfb808b7dafdd5ec",
-   "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory in the presidential election. The result would extend the movement’s political gains after it ended 14 years of rule by Vucic’s Serbian Progressive…",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Serbia’s Saicic set to win presidential vote",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-     "published": "2026-12-28T00:37:14Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Serbia's student-led movement declares victory in presidential election",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T21:08:48Z"
-    },
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-     "published": "2026-12-27T07:31:29Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:fc3dd7ac59",
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "published": "2026-12-27T22:15:00Z",
-   "outlets": [
     "NPR",
     "TechCrunch",
     "The Guardian"
    ],
-   "lead": "news:9c96e181c4914d1d",
-   "summary": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "lead": "news:93e9c341a7611600",
+   "summary": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.",
    "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T08:29:23Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+     "published": "2026-12-28T00:39:46Z"
+    },
     {
      "source": "TechCrunch",
      "outlet": "TechCrunch",
      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
      "published": "2026-12-27T22:15:00Z"
-    },
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-     "published": "2026-12-27T21:47:29Z"
     },
     {
      "source": "NPR News",
@@ -2390,22 +2346,84 @@
    ]
   },
   {
-   "id": "cluster:1e61cd40e3",
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "published": "2026-12-27T21:55:31Z",
+   "id": "cluster:7463d59d42",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "published": "2026-12-28T06:31:56Z",
+   "outlets": [
+    "BBC",
+    "NPR",
+    "The Guardian"
+   ],
+   "lead": "news:1e5e5fc74eb245f5",
+   "summary": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers…",
+   "sources": [
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "published": "2026-12-28T06:31:56Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+     "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+     "published": "2026-12-28T06:00:34Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T03:37:58Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:0eb308074e",
+   "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+   "published": "2026-12-28T11:09:04Z",
+   "outlets": [
+    "NPR",
+    "The Guardian"
+   ],
+   "lead": "news:923da9d9b320de91",
+   "summary": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+   "sources": [
+    {
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+     "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+     "published": "2026-12-28T11:09:04Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Trump says U.S. launched 'precision strike' against Cuba",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+     "published": "2026-12-28T08:20:42Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:ebc898c6ee",
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "published": "2026-12-28T01:13:42Z",
    "outlets": [
     "BBC",
     "The Guardian"
    ],
-   "lead": "news:ceb6a2011b988bef",
-   "summary": "At least 21 people have died in a crowd crush before a concert at a stadium in Cameroon, officials say.",
+   "lead": "news:0eb6b66894eab2d1",
+   "summary": "The organisers of a concert in Cameroon's capital where 21 people died in a crowd crush have been detained, authorities say.",
    "sources": [
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T21:55:31Z"
+     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T01:13:42Z"
     },
     {
      "source": "Guardian World",
@@ -2413,6 +2431,33 @@
      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
      "published": "2026-12-27T16:48:23Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:752b19f9c1",
+   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "published": "2026-12-27T17:18:49Z",
+   "outlets": [
+    "TechCrunch",
+    "The Guardian"
+   ],
+   "lead": "news:740459231b1672dc",
+   "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers,” according to The Guardian .",
+   "sources": [
+    {
+     "source": "TechCrunch",
+     "outlet": "TechCrunch",
+     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "published": "2026-12-27T17:18:49Z"
+    },
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+     "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+     "published": "2026-12-27T15:18:24Z"
     }
    ]
   }
