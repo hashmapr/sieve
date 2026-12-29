@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-29T17:16:03Z",
- "count": 168,
+ "generatedAt": "2026-12-29T23:38:30Z",
+ "count": 169,
  "byType": {
-  "news": 109,
+  "news": 110,
   "story": 12,
   "paper": 19,
   "podcast": 12,
   "video": 16
  },
  "bySource": {
-  "BBC World": 10,
-  "Guardian Tech": 9,
   "Al Jazeera": 10,
-  "The Verge": 10,
   "TechCrunch": 10,
-  "NPR News": 10,
+  "The Verge": 10,
+  "Guardian Tech": 10,
   "Hacker News": 12,
+  "NPR News": 10,
+  "BBC World": 10,
   "Guardian World": 10,
   "Ars Technica": 10,
   "Wired": 10,
@@ -38,12 +38,107 @@
  "errors": [],
  "items": [
   {
+   "id": "news:1481f0d3b68b0770",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "published": "2026-12-29T23:24:49Z",
+   "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:64ebc72ed8fedc6c",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "published": "2026-12-29T23:23:56Z",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:c0091db1a6817f6a",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "published": "2026-12-29T23:12:08Z",
+   "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f8c877cc7fa48dc0",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "published": "2026-12-29T22:44:41Z",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:a11ff9fa88ede49e",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+   "published": "2026-12-29T22:09:49Z",
+   "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51110905",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Why is everyone making the same game?",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "published": "2026-12-29T22:09:08Z",
+   "summary": "",
+   "meta": {
+    "points": 120,
+    "comments": 37,
+    "domain": "hkattelu.com",
+    "hn": "https://news.ycombinator.com/item?id=51110905",
+    "truncated": true
+   },
+   "content": "These last couple of weeks, I’ve been seeing a flood of posts about people making browser games across my various social feeds at a rate that I had never seen before.\n\nNow, obviously this is to be expected as more and more people are using LLMs to code. But you might be mistaken in thinking that this is due to some increased interest in video games.\n\nEvery single time I would open my app or refresh a feed, I would see a game post from a different person, and I wasn’t even engaging with any of them! So, I started to look a little closer and started to recognize a few patterns.\n\nI think a big part of this boom is the sunk-cost fallacy for AI subscription quota . Since subscription usage expires if you don’t use it and a browser game is an easy thing to spend it on, especially if it’s a personal account and not a business account.\n\nTibo from OpenAI has announced quota resets for the holidays\n\nClaude has been offering 2x usage\n\nDevin, Stanley, and other companies have been doing huge referral bonuses\n\nNow, it turns out most people simply don’t have that much work to do outside of their jobs. And at the same time, when you know that Codex is completely resetting quota daily , you are incentivized to try to get the most out of it by burning your entire allowance daily.\n\nOne emerging trend is to blow this on a three.js browser game and nice visuals, which seem to do well in social media feed engagement.\n\nNow, an interesting side effect, is that people who don’t know anything at all about video games, will kind of just prompt claude or codex to make a AAA game for social media engagement. This actually results in similar game results from completely different sides of the internet.\n\nThe first egregious example I found was about cyberpunk racers.\n\nLook pretty similar if you ask me, down to the 23 words in a row that Token Gremlin and Ali Romman used in their prompts.\n\nThen there are the city games.\n\nHow often did the prompts match?\n\nOf the 43 entries with prompt text in the December 27 snapshot of AgentPlugins’ Astra and Opus galleries, three pairs shared at least ten consecutive words. In two pairs both posts came from the same account, leaving the two racers above as the only match across accounts at that cutoff.\n\nThe comparison used all 903 possible pairs, ignoring capitalization and treating each run of letters or digits as a word. This works better in some languages than others, and some entries only include excerpts.\n\nA third racing game shows up in Jason Zhu’s Prompt archive , where Token Gremlin’s two prompts and August’s match for all 234 words after excluding the labels between the prompts.\n\nThis wave coincides with two model launches ten days apart. On December 11, OpenAI announced three times as much GPT-6.3 Astra usage as GPT-6.2 Astra on ChatGPT Plus, Pro and Business. On December 21, Anthropic released Claude Opus 5.6 and Sonnet 5.6 and began a holiday promotion doubling usage on eligible Claude plans through January 3. Some subscribers also got a one-time reset to use by 11:59 p.m. Pacific on Christmas Eve.\n\nSuppose it’s Friday night and you’ve used 42% of your coding plan with eleven hours to go before it resets. You could start a long-running job to just make a game!\n\nIn the README for Endless Surf , Ritesh Pokharel writes “claude gave everyone 2x tokens for christmas so I had to burn them all lol.”\n\nThere’s a Claude Code plugin called burn-my-usage .\n\nHigh Sierra Labs lists 18 leftover-quota projects, including an interactive polyhedron and a cosmic ray simulation.\n\nOne Reddit poster gave Claude Code ten hours and half a weekly allowance to make a deliberately pointless game. Another framed a space sim around a week’s Claude Max limit.\n\nReformed IT, a British IT company, built 24 arcade games for an Advent calendar in about two days. They used at most 22% of one week’s Claude allowance, which they price at £4.57.\n\nOn Christmas night, an Ask HN poster had a holiday reset and a weekly reset coming up. One of the jobs…"
+  },
+  {
+   "id": "news:f02bbaf44f97b1b4",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+   "published": "2026-12-29T22:08:49Z",
+   "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
    "id": "news:cc49136c7c5dc7a2",
    "type": "news",
    "source": "BBC World",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T17:09:57Z",
+   "published": "2026-12-29T22:06:58Z",
    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
    "meta": {
     "outlet": "BBC",
@@ -51,55 +146,443 @@
    }
   },
   {
-   "id": "news:f81ceaf7f01b3fdb",
+   "id": "news:4b2aa1a984219545",
    "type": "news",
    "source": "Guardian Tech",
-   "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-   "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-   "published": "2026-12-29T17:00:03Z",
-   "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack. Inflammation damages the heart by…",
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "published": "2026-12-29T21:57:03Z",
+   "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
   },
   {
-   "id": "news:7e310b779f249b7f",
+   "id": "news:c9f983f74c320fba",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-   "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
-   "published": "2026-12-29T16:47:17Z",
-   "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
+   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+   "published": "2026-12-29T21:44:57Z",
+   "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:927324047332df31",
+   "id": "news:762137993d868c7e",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "published": "2026-12-29T21:44:29Z",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com",
+    "truncated": true
+   },
+   "content": "US isolated as UN security council members condemn attack on Cuba\n\nAllies and other world powers at emergency meeting denounce Havana strikes as breach of international law\n\nUS attack on Cuba – latest updates\n\nThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing.\n\nAn emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags.\n\nWith the exception of the US, four of the five veto-wielding permanent members of the security council – Russia, China, France and the UK – explicitly denounced or expressed reservations about the US action.\n\nChina’s representative, Fu Cong, condemned the US action and exhorted Washington to “return to the right path of dialogue and cooperation”.\n\nIn a combative rebuttal, Mike Waltz, the US ambassador to the UN, said Donald Trump had done his duty to “protect the American homeland from a growing offensive military threat” and was “damn right to give that order”. He brandished a poster showing the distance between Florida’s Key West and the communist-run island. “90 MILES. MINUTES AWAY,” the poster read.\n\nWaltz claimed Cuba was stockpiling dangerous technology and said the White House would not “allow a tottering, destabilising, failed state of the Cuban regime to become the Houthis of the Caribbean”, a reference to the Iran-aligned group that controls parts of Yemen and has been attacking shipping in the Gulf.\n\nIn comments that are likely to increase calls for Washington to back words with evidence, the ambassador added: “There is zero reason to have an arsenal of one-way suicide attack drones, subsurface, surface and aerial, to be developed right off our shores. What is the reason for having that offensive capability? Is it to attack Jamaica? Is it [the] Dominican Republic? Is it the Bahamas?” Waltz held up images of drones and said some were in Havana and “designed to detonate explosives against the hulls of ships”.\n\nThe brash rhetoric added further strain to Washington’s relations with allies and the UN. António Guterres, the outgoing secretary general, said the US strikes violated the UN charter’s prohibition on the use of force against the territorial integrity or political independence of any state.\n\n“At a time of growing divisions and dangerous confrontation, we must reaffirm a fundamental truth: the force of law must prevail over the law of force,” he told member states.\n\nThough many diplomats condemned the US strikes during the three-hour-long meeting, it ended with no formal resolution.\n\nThe appeal came amid the continued threat of further military action, with at least six US aerial refuelling planes flying near Cuba , according to the aircraft tracker Flightradar24.com. The US urged citizens to “reconsider” visiting the island and the Federal Aviation Administration extended a ban on American commercial flights over Cuba until 1900 GMT.\n\nIt came a day after US jets dropped 32 bombs on a naval shipyard and “completely destroyed” drones and other weapons intended to strike the US, according to Trump, who threatened to “go all the way” if Havana retaliated. Cuba called the US justification a “defamatory pretext” and vowed to resist any US invasion.\n\nCuba’s president, Miguel Díaz-Canel, earlier said he had thanked the Russian president, Vladimir Putin, for his support in a phone call on Tuesday. “We agree on the illegal, arbitrary and unjustified nature of the military aggression perpetrated by the US government against Cuba, in clear violation of the fundamental principles and rules of international law,” he said.\n\nGuterres, whose decade-long term at the UN ends on Thursday, called for de-escalation and said the crisis must not further deprive…"
+  },
+  {
+   "id": "news:43f274b4474af8f6",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Life goes on in Havana the day after",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+   "published": "2026-12-29T21:41:24Z",
+   "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:d03dc387c6c54d83",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Russian attack on Ukraine kills three people",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-   "published": "2026-12-29T16:44:59Z",
-   "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
+   "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+   "published": "2026-12-29T21:39:58Z",
+   "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
    }
   },
   {
-   "id": "news:a35a9df437779d37",
+   "id": "news:43df3a50d2a6be5a",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-29T21:34:32Z",
+   "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:39b5f6bbc55a7e7f",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-   "published": "2026-12-29T16:39:01Z",
-   "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+   "title": "Driver rescued alive after four days buried under snow in Kashmir",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+   "published": "2026-12-29T21:17:55Z",
+   "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:a26496c965a5e996",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+   "published": "2026-12-29T21:06:31Z",
+   "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:40fb218e5fa9aaf0",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+   "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+   "published": "2026-12-29T21:03:34Z",
+   "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionality to one of the…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51109767",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "published": "2026-12-29T20:50:58Z",
+   "summary": "",
+   "meta": {
+    "points": 187,
+    "comments": 141,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51109767"
+   }
+  },
+  {
+   "id": "news:094ac07e89992446",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Why a white man is fighting to keep a Caribbean island Black",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+   "published": "2026-12-29T20:45:22Z",
+   "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:0635eca8a0be9daf",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Why has Trump attacked Cuba now?",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+   "published": "2026-12-29T20:42:46Z",
+   "summary": "Western allies say the US strike violates international law.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Video Duration 26 minutes 00 seconds 26:00\n\nWestern allies say the US strike violates international law.\n\nUS President Donald Trump is warning Cuba it could face more attacks, and is threatening a repeat of the operation in Venezuela.\n\nCriticism has been mounting at home and abroad, with many calling Monday’s strike illegal.\n\nlist 1 of 4 Why has Trump accused Cuba of funding Black Lives Matter?\n\nlist 2 of 4 UK PM ‘can’t support’ but avoids condemning US attack on Cuba\n\nlist 3 of 4 Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba\n\nlist 4 of 4 UN Security Council members spar over US strike on Cuba, international law\n\nSo why has Donald Trump acted now – and what does he hope to gain?\n\nPresenter: James Bays\n\nWilliam LeoGrande – Professor emeritus of government at the American University and former Congressional policy adviser on Latin America\n\nYohan Rodriguez – Journalist with Belly of the Beast, an independent US-based media outlet that covers Cuba and US-Cuba relations\n\nHelen Yaff – Professor of Latin American political economy at the University of Glasgow, and cohost of the “Cuba Analysis’ podcast\n\nPublished On 29 Dec 2026 29 Dec 2026"
+  },
+  {
+   "id": "news:1fd12c35b2cf32f8",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Politics overrules personal experience: partisanship and antidepressants",
+   "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+   "published": "2026-12-29T20:41:40Z",
+   "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:519e518a2229ac30",
+   "type": "news",
+   "source": "BBC World",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-29T20:40:58Z",
+   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:1f41cef60bbc23b9",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Spacewalk to replace faulty pump on ISS successful",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+   "published": "2026-12-29T20:40:14Z",
+   "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:51109304",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "published": "2026-12-29T20:17:47Z",
+   "summary": "",
+   "meta": {
+    "points": 120,
+    "comments": 21,
+    "domain": "openwall.com",
+    "hn": "https://news.ycombinator.com/item?id=51109304",
+    "truncated": true
+   },
+   "content": "Openwall GNU/*/Linux server OS\n\nLinux Kernel Runtime Guard\n\nJohn the Ripper password cracker\n\nFree & Open Source for any platform\n\nWordlists for password cracking\n\npasswdqc policy enforcement\n\nFree & Open Source for Unix\n\nPro for Windows (Active Directory)\n\nyescrypt KDF & password hashing\n\nyespower Proof-of-Work (PoW)\n\ncrypt_blowfish password hashing\n\ntcb better password shadowing\n\nPluggable Authentication Modules\n\nscanlogd port scan detector\n\npopa3d tiny POP3 daemon\n\nblists web interface to mailing lists\n\nmsulogin single user mode login\n\nphp_mt_seed mt_rand() cracker\n\nSource code repositories (GitHub)\n\nFile archive & mirrors\n\nHow to verify digital signatures\n\nFollow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [thread-next>] [day] [month] [year] [list]\n\nMessage-ID: <20261229190159.61446-1-juanagusnicco@gmail.com> Date: Tue, 29 Dec 2026 14:01:59 -0500 From: Juan Agustin Niccolini <juanagusnicco@...il.com> To: oss-security@...ts.openwall.com Subject: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 Hello everyone, I am writing to inform you about CVE-2026-157840, \"ConfusedTCP\", a flaw in the Linux IP/TCP stack that allows a remote unauthenticated attacker to trigger an out-of-bounds read of a value that the kernel uses as a pointer for an increment. Servers that support both IPv4 and IPv6 are vulnerable. The flaw is remotely reachable in three different ways, one on any configuration, one on default configuration, and another one in a special case. None of them require a race condition but the first two need an attacker to guess a value, which they can do remotely. A remote kernel panic was achieved on production conditions and remote code execution was achieved under laboratory conditions. Affected versions ----------------- Introduced in v2.6.12-rc2 or earlier (2005-04-16) with commit 1da177e4c3f4 Fixed in v7.4 (2026-12-20) with commit 10d1066aa67c A fix has also been released in the following stable versions: 7.3.11, 6.18.71 Source: kernel.org CNA - https://lore.kernel.org/linux-cve-announce/2026122913-CVE-2026-157840-a1f1@gregkh/ Remote kernel memory corruption became possible in v3.6 (2012-09-30). A patch is not available for the stable branches 6.12, 6.6 and 6.1 as of 2026-12-29. Mitigation ---------- The two default configuration attack methods involve an ICMPv4 error that quotes a packet sent from 127.0.0.6 to 127.0.0.6. While such packet is valid, a legitimate client will never send it. Block it: sudo iptables -I INPUT ! -i lo -p icmp --icmp-type destination-unreachable -m u32 --u32 \"0>>22&0x3C@...0x7f000006\" -j DROP This does not protect L2TP tunnels over UDP/IPv6 that were created without a peer port. If using those, run: sudo sysctl -w net.ipv4.ip_no_pmtu_disc=2 It blocks all three attacks but it turns off IPv4 path MTU discovery, which can reduce performance or hang connections on some network paths. Note that both commands apply only to the network namespace where they are run, so containers with their own reachable IPv4 address need them too. Neither survives a reboot. Source: https://agus.red/ConfusedTCP#mitigation Impact ------ A remote attacker first brute forces a hash collision or a SYN cookie of a v4mapped address. The first one takes 2^32 attempts (1.2 TB of traffic) and the second one 2^29 guesses (40 GB of traffic). Speed depends on how many guesses the network and the server can handle per unit of time. On a VM with 4 vCPUs, running an nginx server and Ubuntu 24.04, the SYN cookie remote attack took 48 minutes to guess a cookie and cause memory corruption that panicked the kernel. If the server runs an L2TP tunnel over UDP/IPv6 bound to :: (non-default), the attack is deterministic from the start and needs no guessing. If the attacker finds a hash collision they can cause memory corruption deterministically and repeatedly until the server reboots or panics, and resets the hashing keys. The…"
+  },
+  {
+   "id": "news:f0d232b94cc92e52",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+   "published": "2026-12-29T20:16:21Z",
+   "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:9228559bb9654af0",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "published": "2026-12-29T20:15:00Z",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:7d2e12bc955fedac",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+   "published": "2026-12-29T20:10:37Z",
+   "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d22f96ef20c10133",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+   "published": "2026-12-29T20:01:36Z",
+   "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51109070",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "published": "2026-12-29T20:01:30Z",
+   "summary": "",
+   "meta": {
+    "points": 532,
+    "comments": 190,
+    "domain": "wakefield.co",
+    "hn": "https://news.ycombinator.com/item?id=51109070",
+    "truncated": true
+   },
+   "content": "A 26-year-old glibc bug gives you root without a password\n\nFor 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root, before any password prompt, while testing how it reported an invalid option in UTF-7.\n\nUpdated December 29, 2026\n\nWe reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it. Most systems are still vulnerable.\n\nYigit Colakoglu , Toon Kling , Ozgun Kultekin , and Taha Biyikli at Wakefield\n\n$ su -Z su: invalid option -- 'Z' Try 'su --help' for more information. $ LANGUAGE=de su -Z su: Ung ü ltige Option -- Z Try 'su --help' for more information. $ OUTPUT_CHARSET='UTF-7// ...02656.02657... ' LANGUAGE=de su -Z +ACU-s: Ung +APw- ltige Option -- +ACU-c +AA 56.02657.02658.02659.02660.02661.02662.02663.02664.02665.02666.02667.02668.02669... $ OUTPUT_CHARSET=\"$(python exploit.py)\" LANGUAGE=de su -Z $ id uid=0(root) gid=0(root) groups=0(root) $\n\nNov 2026 What counts as language\n\nIn Linux, the LANGUAGE env variable controls the language programs respond with while OUTPUT_CHARSET selects the encoding used when printing. When testing glibc recently, Wakefield agents set LANGUAGE=de and OUTPUT_CHARSET= UTF-7 on Debian 12, and ran su with invalid arguments.\n\nand OUTPUT_CHARSET=UTF-7\n\nUng +APw- ltige Option\n\n$ OUTPUT_CHARSET='UTF-7//... 02656.02657 ...' LANGUAGE=de su -Z +ACU-s: Ung+APw-ltige Option -- +ACU-c +AA 56.02657.02658.02659...\n\nThe pattern in line 2 came from the marker in OUTPUT_CHARSET . It should not have appeared in the error message.\n\nDigging into the code, we noticed that an encoding issue inside glibc led to attacker-controlled input being used as the second parameter in fprintf . There was a format string vulnerability in glibc itself!\n\nWith this, it took our agents a couple of cents to write an exploit that dropped a root shell on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch.\n\n1999 → 2000 Environment variable handling in glibc\n\nOUTPUT_CHARSET arrived in glibc in August 1999.\n\nchecked in setuid programs\n\nglibc · c90a2db6 · Aug 22 1999\n\nFull diff · Raw patch\n\nUlrich Drepper was switching gettext , the part of glibc that looks up translations, over to glibc’s own character converter, gconv . Halfway through intl/loadmsgcat.c there’s a comment explaining what to do if the machine’s locale is set up wrong.\n\nglibc · intl/loadmsgcat.c @ c90a2db6\n\nCommit · Full diff · Raw patch\n\nglibc's gettext looks up the message, then converts the translation to the character set your terminal uses. OUTPUT_CHARSET overrides that last step.\n\nDrepper had added a check for LANGUAGE a year earlier, but there’s no equivalent here. Even in a setuid program, glibc just called getenv() . This is the commit the glibc team points to in the advisory .\n\nThat omission let us choose the encoding of a root process’s error messages.\n\nThere was a second chance to catch it. On September 26, 2000, glibc got a list of environment variables to remove before starting a setuid program.\n\nunsecvars.h, September 2000\n\nglibc · sysdeps/generic/unsecvars.h @ 74955460 · Sep 26 2000\n\nCommit · Full diff · Raw patch\n\nOUTPUT_CHARSET wasn’t on the list either. It had been around for over a year when glibc 2.2 shipped on November 9, 2000, with the new UTF-7 converter.\n\nunsecvars.h, glibc 2.44\n\n\"RESOLV_HOST_CONF\\0\"\n\nIn glibc 2.44, the same list has 34 names, each now ending in \\0 instead of being separated by commas.\n\nglibc · sysdeps/generic/unsecvars.h @ glibc-2.44\n\nStill no OUTPUT_CHARSET .\n\nSep 2000 UTF-7 and null termination\n\nUTF-7 was a workaround for mail systems that could only handle 7-bit ASCII. Bruno Haible added it to glibc in September 2000. Here’s his list of characters that get through unchanged.\n\n16 bits, cut into sixes and padded with two zeros\n\nglibc · iconvdata/utf-7.c @ f6ad4726 · Sep 2000\n\nCommit · Full diff · Raw patch\n\nMost other characters are written in Base64. Here’s the same su error in English and German on Debian 12. For…"
+  },
+  {
+   "id": "news:94c9a75aeedf9431",
+   "type": "news",
+   "source": "NPR News",
+   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+   "published": "2026-12-29T20:01:21Z",
+   "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:9f757dfb8f1d944a",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "published": "2026-12-29T19:44:30Z",
+   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "story:51108394",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "published": "2026-12-29T19:14:09Z",
+   "summary": "",
+   "meta": {
+    "points": 118,
+    "comments": 47,
+    "domain": "media.ccc.de",
+    "hn": "https://news.ycombinator.com/item?id=51108394",
+    "truncated": false
+   },
+   "content": "We have forgotten that privacy is a means, not a goal\n\naccess Ethics, Society and Politics Playlists: '40c3' videos starting here / audio\n\nIn the last years, privacy has gained a lot of traction. From being a wish of activists, privacy has become a center of regulations, funding programs, product development, and academic research beyond niche domains. This shift has led to advances in Privacy Enhancing Technologies (PETs) that were unthinkable in the early 2000s. As a result, we now have a large collection of PETs that allow all sorts of computation and proving without revealing data, and that are being deployed at large scale by both Big Tech and smaller players. These deployments, while increasing privacy, do not always meet the core goals of early PETs designs: protecting people and allowing them to counter power imbalances. For example, privacy-preserving advertising that maintains the targeted advertisement business model, and results in the same harmful recommendations to users; privacy-preserving machine learning that uses the same data as before, keeping the same extractive practices; or privacy-preserving age verification, which has the same potential to lead to exclusion and discrimination as the privacy invasive counterpart. We argue that there is a need to change the discourse around PETs to focusing on the harms that they prevent or enable, rather than on their capacity to hide data.\n\nIn this talk, we revisit the process of privacy engineering aiming to diagnose when and why PETs are not sufficient to claim that deployments are desirable. Through examples, we illustrate cases when PETs eliminate information flows, and yet do not mitigate harm potential and permit (and even increase) power relations. This is because many PETs deployments do not constrain system's functionality, and as such permit the same harms as when the flows exist. We then argue that a change is needed, both in advocacy and academia, when designing, deploying, and demanding PETs, to ensure that they are tools to give power to the people rather than tools to cement the current status quo, in which digitalization has become a control mechanism rather than an empowering one. We provide a path forward, arguing that purpose limitation is a much better terminology to describe what the goal of PETs deployment should be than the current data minimization discourse.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0\n\neng-deu-por 442.7 MB\n\neng-deu-por 184.0 MB\n\neng-deu-por 488.7 MB\n\neng-deu-por 201.4 MB\n\neng-deu-por 482.2 MB\n\neng-deu-por 180.3 MB\n\nThese files contain multiple languages.\n\nThis Talk was translated into multiple languages. The files available for download contain all languages as separate audio-tracks. Most desktop video players allow you to choose between them.\n\nPlease look for \"audio tracks\" in your desktop video player.\n\nB8ETJZ 2026 40c3 Ethics, Society and Politics access 40c3-eng 40c3-deu 40c3-por Day 3"
+  },
+  {
+   "id": "news:f7240dfc5e2e60c4",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+   "published": "2026-12-29T18:57:39Z",
+   "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The UK “can’t support”…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:23cc1782141a0adf",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+   "published": "2026-12-29T18:10:01Z",
+   "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:f2fe9601ca70c6cb",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-29T17:54:00Z",
+   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "An 11-year-old US-born boy has become the highest-ranking Buddhist leader in Mongolia, after a ceremony at a monastery in the capital, Ulaanbaatar.\n\nHe was enthroned as the 10th reincarnation of Jebtsundamba Khutuktu, a major Tibetan Buddhist figure widely known as the Bogd in Mongolia.\n\nThe Dalai Lama, the spiritual leader of Tibetan Buddhists, publicly recognised the child as the latest in the Bogd lineage in 2023.\n\nThe recognition angered China, which governs Tibet and has long regarded the exiled Dalai Lama as a separatist. In a warning on Tuesday, Beijing urged Mongolia to respect China's position and \"resist interference\".\n\nThe boy, who was born in May 2015 and has been publicly identified only as A. Altannar, is one of twin boys born in the United States to a prominent Mongolian family.\n\nHe was first recognised as the 10th Bogd by the Dalai Lama during a visit to Mongolia in 2016, although the decision was not made public until 2023.\n\nHe told attendees during Tuesday's ceremony: \"I will strive to live up to your trust and devote myself to my studies\".\n\nHe also congratulated Mongolians on 115 years of independence from the Qing dynasty, the last imperial rulers of China.\n\nDuring the ceremony at the Gandantegchinlen monastery, he sat on a throne while draped in colourful robes as devotees presented Buddhist scriptures and offerings.\n\nJavzandorj Dulamragchaa, head of the Centre of Mongolian Buddhists and the monastery's chief abbot, told the ceremony: \"We have waited for this day for many years.\"\n\nNo representatives from the Mongolian government were present at the ceremony.\n\nThe Dalai Lama fled Tibet after Chinese troops crushed an attempted uprising in 1959 and has lived in exile in India ever since.\n\nSince then, the spiritual leader has been considered a dangerous separatist by China because of his calls for Tibetan self-rule.\n\nThe boy's family initially rejected the Dalai Lama's recognition.\n\n\"It was a complete shock,\" Munkhnasan Narmandakh, the boy's mother, told the BBC in 2025.\n\n\"We got very worried, obviously, because of the safety issues we thought we would be facing, therefore we rejected it, initially,\" Narmandakh said.\n\n\"We had to confirm on our own what took place in terms of the selection process and how our family came to be shortlisted.\"\n\nThe latest reincarnation of the Bogd is the third to reside in Mongolia. His predecessor died in 2012.\n\nWhen the Dalai Lama visited Mongolia in 2016, the Chinese government reacted unfavourably and closed a vital trade route to the country.\n\nMongolia has not allowed the Dalai Lama to return to the country since.\n\nA spokeswoman for Beijing's foreign ministry said on Tuesday: \"We urge the Mongolian side to take China's position seriously and stand firmly against interference by external forces, the Dalai group in particular.\"\n\nWho is the Dalai Lama and why does he live in exile?"
+  },
+  {
+   "id": "news:a7a72a43f57240a6",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "published": "2026-12-29T17:50:11Z",
+   "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:ac12e2d2e4e52307",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+   "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+   "published": "2026-12-29T17:36:55Z",
+   "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:c84ae6f2c24f6bc7",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+   "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+   "published": "2026-12-29T17:22:00Z",
+   "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51106581",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "published": "2026-12-29T17:06:32Z",
+   "summary": "",
+   "meta": {
+    "points": 106,
+    "comments": 8,
+    "domain": "mainichi.jp",
+    "hn": "https://news.ycombinator.com/item?id=51106581"
+   }
+  },
+  {
+   "id": "story:51106419",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Europe's Electricity, Live",
+   "url": "https://380kv.eu/",
+   "published": "2026-12-29T16:56:17Z",
+   "summary": "",
+   "meta": {
+    "points": 526,
+    "comments": 220,
+    "domain": "380kv.eu",
+    "hn": "https://news.ycombinator.com/item?id=51106419"
    }
   },
   {
@@ -129,32 +612,6 @@
    }
   },
   {
-   "id": "news:2322d4560697b4fa",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-   "published": "2026-12-29T16:15:34Z",
-   "summary": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:a7a72a43f57240a6",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-   "published": "2026-12-29T16:12:23Z",
-   "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:7bb400675315a8e5",
    "type": "news",
    "source": "TechCrunch",
@@ -180,7 +637,7 @@
     "domain": "theverge.com",
     "truncated": false
    },
-   "content": "Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nDec 29, 2026, 4:04 PM UTC\n\nis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nWooting is returning to full-size keyboards with the 100HE , the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027 , but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE , have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “brand new features,” but we’ll have to wait to see what those are. For now the 100HE is still in the design validation test phase, ahead of an early access testing program.\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nThe Pixel Tag is almost the best Android tracker around\n\nI’m ready to hand my inbox over to AI\n\nAnthropic removes Claude feature that silently scanned your devices\n\nWith the Echo Show 16, Amazon finally put a computer in my kitchen\n\nThe AI race to where?\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA new app tries to redefine your relationship with phone calls\n\nThe Aeon Pro is an elite controller for the gamer who has everything else\n\nPlayStation has been training AI on your personal data for months\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAnthropic removes Claude feature that silently scanned your devices\n\nA new app tries to redefine your relationship with phone calls\n\nAllison Johnson 2:00 PM UTC\n\nThe Aeon Pro is an elite controller for the gamer who has everything else\n\nBrad Bourque 2:00 PM UTC\n\nPlayStation has been training AI on your personal data for months\n\nJess Weatherbed 1:57 PM UTC\n\nA guide to Congress’ big plans for Big Tech\n\nLauren Feiner 1:00 PM UTC\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAllison Johnson 1:00 PM UTC\n\nAnthropic removes Claude feature that silently scanned your devices\n\nJess Weatherbed 11:11 AM UTC\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nThe year AI broke our faith in the written world\n\nThe movies we couldn’t stop talking about in 2026\n\nAmazon’s Echo Show 16 is the most useful smart display I’ve tested"
+   "content": "Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nDec 29, 2026, 4:04 PM UTC\n\nis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nWooting is returning to full-size keyboards with the 100HE , the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027 , but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE , have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “brand new features,” but we’ll have to wait to see what those are. For now the 100HE is still in the design validation test phase, ahead of an early access testing program.\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nAnthropic removes Claude feature that silently scanned your devices\n\nClaude’s office suite is a logical step toward workplace slopification\n\nThe Pixel Tag is almost the best Android tracker around\n\nWith the Echo Show 16, Amazon finally put a computer in my kitchen\n\nI’m ready to hand my inbox over to AI\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA new app tries to redefine your relationship with phone calls\n\nThe Aeon Pro is an elite controller for the gamer who has everything else\n\nPlayStation has been training AI on your personal data for months\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAnthropic removes Claude feature that silently scanned your devices\n\nA new app tries to redefine your relationship with phone calls\n\nAllison Johnson 2:00 PM UTC\n\nThe Aeon Pro is an elite controller for the gamer who has everything else\n\nBrad Bourque 2:00 PM UTC\n\nPlayStation has been training AI on your personal data for months\n\nJess Weatherbed 1:57 PM UTC\n\nA guide to Congress’ big plans for Big Tech\n\nLauren Feiner 1:00 PM UTC\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAllison Johnson 1:00 PM UTC\n\nAnthropic removes Claude feature that silently scanned your devices\n\nJess Weatherbed 11:11 AM UTC\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nThe year AI broke our faith in the written world\n\nThe movies we couldn’t stop talking about in 2026\n\nAmazon’s Echo Show 16 is the most useful smart display I’ve tested"
   },
   {
    "id": "news:7a0259484ca0b054",
@@ -193,32 +650,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:681c665275902fe5",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Finland boosts air defences after shooting down Russian missile",
-   "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-   "published": "2026-12-29T15:53:32Z",
-   "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:bc38c179fb6c21c0",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-   "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-   "published": "2026-12-29T15:52:50Z",
-   "summary": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -235,19 +666,6 @@
    }
   },
   {
-   "id": "news:82436c350a08db59",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-   "published": "2026-12-29T15:50:54Z",
-   "summary": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51105330",
    "type": "story",
    "source": "Hacker News",
@@ -256,13 +674,13 @@
    "published": "2026-12-29T15:45:09Z",
    "summary": "",
    "meta": {
-    "points": 124,
-    "comments": 35,
+    "points": 416,
+    "comments": 110,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=51105330",
     "truncated": true
    },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nLive Demo | Colab | Models | Benchmarks | Quick Start | Architecture | Paper 1 | Citation License : Apache-2.0 | Paper : arXiv:2612.39723 | Models : Hugging Face\n\nMarlin ( marlin-kv ) is the official PyTorch library, evaluation suite, and open-weight model family for Marlin: Recurrent KV Memory for Looped Language Models by Konstantinos Sarantinos and Gregory Sarantinos (Simeron Technologies).\n\nMarlin-4B (2.6 GB, trained on Qwen3.5-4B): 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, beating 11 open models from 3B to 24B (Mistral Small 3.2 24B, Phi-4 14B, Gemma 3 12B, Qwen3-8B, base Qwen3.5-4B, Llama 3.1 8B).\n\nMarlin-4B-Dory (trained on NVIDIA Dory 2.0-4B, zero external teacher): 100% pure self-distillation lifting fast K=2 MATH-500 from 21.4% to 70.0% (+48.6 pp) and 6-exam avg from 51.8% to 61.1%.\n\nMarlin-9B (5.3 GB, trained on Qwen3.5-9B): Drop-in k=1 weights reaching 62.1% GPQA Diamond (+12.6 pp vs. base 9B), 90.8% HumanEval, and 93.2% GSM8K at 2.6x faster decode.\n\nZero extra parameters and raw logs included: Every table and chart traces directly to raw JSON files in eval_results/ .\n\n66.0% 6-exam avg, 114.9 tok/s M4 Max, 3.6x faster than Qwen3.5-9B\n\nDrop-in k=1 : 62.1% GPQA (+12.6 pp), 90.8% HumanEval, 93.2% GSM8K\n\nPure zero-teacher K=2 : 61.1% avg (+9.3 pp vs. NT), 70.0% MATH-500 (+48.6 pp)\n\nAll models ran inside the same zero-shot greedy evaluation setup ( temperature=0.0 , max_tokens=2048 for baselines, B=512 bounded slots for Marlin) across GPQA Diamond ( N=198 ), MATH-500 ( N=500 ), HumanEval ( N=164 ), MBPP ( N=257 ), IFEval ( N=541 ), and LiveCodeBench v6 ( N=175 ). Raw JSON outputs are committed under eval_results/ . All charts use linear axes.\n\n1. Marlin-4B vs. Top Open Models (3B to 24B, Linear Scale)\n\n4-Bit Size / Est. Decode ( 100 GB/s )\n\nStock Qwen3.5-9B (68.8%, 40.8 s) and Qwen3-14B (68.1%, 42.3 s) still lead Marlin-4B on overall 6-exam average at 3.6x to 3.8x slower decode and 5.1x longer visible replies. Our larger Marlin-9B ( k=1 standard weights, 5.3 GB, 15.5 s) reaches 62.1% GPQA Diamond , 90.8% HumanEval , 82.5% MBPP , and 93.2% GSM8K .\n\n2. Marlin-4B-Dory vs. Initial NVIDIA Dory 2.0-4B (Fast K=2 Mode, Zero External Teacher)\n\nBenchmark ( K=2 Fast Mode)\n\nInitial Dory 2.0-4B (NT)\n\nInitial Dory 2.0-4B ( B=256 )\n\nMarlin-4B-Dory ( k=8 )\n\nMarlin-4B-Dory ( k=1 )\n\nMean Total Tokens ( K=2 )\n\n100% pure NVIDIA self-distillation (zero external teacher). NVIDIA's uncapped 20k-token K=4 thinking mode was left untouched.\n\n3. Paper 1: Unseen Two-Hop Composition ( n = 243 , Zero Entity Leakage)\n\nUnseen 2-Hop Strict (%)\n\nMulti-Token Bridge (%)\n\nUnmasked Swap Flip (%)\n\nNative + Aux ( R=4 )\n\nRun Marlin-4B locally (2.6 GB, 115 tok/s on Apple M4 Max)\n\nWith Ollama (one-line pull with bundled concise system prompt and temperature=0.0 ):\n\nollama run hf.co/SimeronAI/Marlin-4B --hidethinking\n\nOr with llama.cpp (full stacked speed flags):\n\nbrew upgrade llama.cpp || brew install llama.cpp llama-cli -hf SimeronAI/Marlin-4B:Q4_K_M \\ -ngl 99 -c 16384 -fa on -ctk q8_0 -ctv q8_0 \\ --reasoning-format deepseek --reasoning-budget 512 \\ --spec-type ngram-simple --temp 0 \\ -sys \" Think concisely and directly inside <think>. Give a clear final answer. \" \\ -p \" Write a thread-safe Python TokenBucket rate limiter with refill_rate and capacity. \"\n\nQwen3.5 GGUFs require llama.cpp >= 1.2.0 (build 13368 +) for fused ssm_beta_alpha tensors. The flags stack Flash Attention ( -fa on ), 8-bit KV cache ( -ctk q8_0 -ctv q8_0 ), Marlin's exact B=512 thinking cap ( --reasoning-budget 512 ), and zero-VRAM n-gram speculative drafting ( --spec-type ngram-simple ). You can also test Marlin-4B in your browser via the Hugging Face Space , run it at 60 tok/s on a free T4 GPU in Google Colab , or download Marlin-4B-Q4_K_M.gguf inside PocketPal AI (iOS/Android) and LM Studio.\n\nInstall marlin-kv PyTorch primitives\n\ngit clone https://github.com/simeronAI/marlin.git cd marlin pip install -e . python -m unittest…"
+   "content": "Open more actions menu\n\nRepository files navigation\n\nLive Demo | Colab | Models | Benchmarks | Quick Start | Architecture | Paper 1 | Citation License : Apache-2.0 | Paper : arXiv:2612.39723 | Models : Hugging Face\n\nMarlin ( marlin-kv ) is the official PyTorch library, evaluation suite, and open-weight model family for Marlin: Recurrent KV Memory for Looped Language Models by Konstantinos Sarantinos and Gregory Sarantinos (Simeron Technologies).\n\nMarlin-4B (2.6 GB, trained on Qwen3.5-4B, 256K context): 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, leading all <= 4 GB models and beating Devstral Small 2 24B, Ministral 3 (3B, 8B, 14B), Gemma 4 E2B (5B total), Phi-4 14B, Qwen3-8B, and base Qwen3.5-4B.\n\nMarlin-4B-Dory (trained on NVIDIA Dory 2.0-4B, zero external teacher): 100% pure self-distillation lifting fast K=2 MATH-500 from 21.4% to 70.0% (+48.6 pp) and 6-exam avg from 51.8% to 61.1%.\n\nMarlin-9B (5.3 GB, trained on Qwen3.5-9B): Drop-in k=1 weights reaching 62.1% GPQA Diamond (+12.6 pp vs. base 9B), 90.8% HumanEval, and 93.2% GSM8K at 2.6x faster decode.\n\nZero extra parameters and raw logs included: Every table and chart traces directly to raw JSON files in eval_results/ .\n\n66.0% 6-exam avg, 114.9 tok/s M4 Max, 3.6x faster than Qwen3.5-9B\n\nDrop-in k=1 : 62.1% GPQA (+12.6 pp), 90.8% HumanEval, 93.2% GSM8K\n\nPure zero-teacher K=2 : 61.1% avg (+9.3 pp vs. NT), 70.0% MATH-500 (+48.6 pp)\n\nAll models ran inside the same zero-shot greedy No-Think evaluation setup ( temperature=0.0 , max_tokens=2048 , enable_thinking=False for baselines, B=512 bounded slots for Marlin, and native mistral_common chat formatting for Mistral 3 and Devstral 2) across GPQA Diamond ( N=198 ), MATH-500 ( N=500 ), HumanEval ( N=164 ), MBPP ( N=257 ), IFEval ( N=541 ), and LiveCodeBench v6 ( N=175 ). Gemma 4 E2B (9.4% boxed) and Gemma 4 E4B (4.2% boxed) use official math_verify on MATH-500 so omitted \\boxed{} formatting is never penalized. Raw JSON outputs are committed under eval_results/ . All charts use linear axes.\n\n1. Marlin-4B vs. Latest 2025-2026 Open Models (3B to 24B, Linear Scale)\n\n4-Bit Size / Est. Decode ( 100 GB/s )\n\nMarlin-4B (2.6 GB, 11.2 s) remains the top model under 4 GB and beats all four newest Mistral sub-25B models ( Ministral 3 3B 54.8%, Ministral 3 8B 58.8%, Ministral 3 14B 62.7%, Devstral Small 2 24B 65.1%) plus Gemma 4 E2B (61.7%, 5.1B total, 3.1 GB). Larger models scoring higher overall require 2x to 3x more memory and 3.6x to 4.1x slower decode: Qwen3.5-9B (68.8%, 5.3 GB, 40.8 s), Gemma 4 E4B (69.2%, 8.0B total, 5.3 GB, 43.1 s), and Gemma 4 12B (78.0%, 7.5 GB, 45.8 s). Under the matched 2,048-token math_verify grader, Marlin-4B scores 82.8% on MATH-500 (67.8% 6-exam average). Our larger Marlin-9B ( k=1 standard weights, 5.3 GB, 15.5 s) reaches 62.1% GPQA Diamond , 90.8% HumanEval , 82.5% MBPP , and 93.2% GSM8K .\n\n2. Marlin-4B-Dory vs. Initial NVIDIA Dory 2.0-4B (Fast K=2 Mode, Zero External Teacher)\n\nBenchmark ( K=2 Fast Mode)\n\nInitial Dory 2.0-4B (NT)\n\nInitial Dory 2.0-4B ( B=256 )\n\nMarlin-4B-Dory ( k=8 )\n\nMarlin-4B-Dory ( k=1 )\n\nMean Total Tokens ( K=2 )\n\n100% pure NVIDIA self-distillation (zero external teacher). NVIDIA's uncapped 20k-token K=4 thinking mode was left untouched.\n\n3. Paper 1: Unseen Two-Hop Composition ( n = 243 , Zero Entity Leakage)\n\nUnseen 2-Hop Strict (%)\n\nMulti-Token Bridge (%)\n\nUnmasked Swap Flip (%)\n\nNative + Aux ( R=4 )\n\nRun Marlin-4B locally (2.6 GB, 115 tok/s on Apple M4 Max)\n\nWith Ollama (one-line pull with bundled concise system prompt and temperature=0.0 ):\n\nollama run hf.co/SimeronAI/Marlin-4B --hidethinking\n\nOr with llama.cpp (full stacked speed flags):\n\nbrew upgrade llama.cpp || brew install llama.cpp llama-cli -hf SimeronAI/Marlin-4B:Q4_K_M \\ -ngl 99 -c 16384 -fa on -ctk q8_0 -ctv q8_0 \\ --reasoning-format deepseek --reasoning-budget 512 \\ --spec-type ngram-simple --temp 0 \\ -sys \" Think concisely and directly inside <think>. Give a clear final answer. \" \\ -p \" Write a thread-safe Python…"
   },
   {
    "id": "news:bb7cf6f444d239b9",
@@ -278,51 +696,6 @@
    }
   },
   {
-   "id": "news:9dbaa3736526c449",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-   "published": "2026-12-29T15:32:13Z",
-   "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "story:51104927",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
-   "published": "2026-12-29T15:20:13Z",
-   "summary": "",
-   "meta": {
-    "points": 112,
-    "comments": 84,
-    "domain": "unixdigest.com",
-    "hn": "https://news.ycombinator.com/item?id=51104927",
-    "truncated": false
-   },
-   "content": "Be careful, you cannot trust vibe coded projects even if they are open source\n\nPublished on 2026-12-29 .\n\nLots of new projects gets spawned on GitHub on a daily basis now. Tools, scripts, GUI applications, and much more. Much of it is vibe coded by people who cannot program. This is a serious problem.\n\nThe \"AI\" industry has created a serious new problem in software development. Because some of these \"AI\" tools are good at spotting errors in software, many people have begun to trust these tools blindly, not knowing that the very same tools also create errors in software. Not only that, errors are one thing, malicious code is another.\n\nYou absolutely cannot trust any code output from an \"AI\" system whatsoever. You're deluded if you think you can.\n\nOne of the main advantages of Open Source software is that everyone can look at and read the code. But it is a serious and big mistake to believe that just because some software is Open Source, many eyes will review it. This rarely happens, if at all, even with projects that gets worked on by many people. Very few people like to spend time reading other peoples code.\n\nSome projects in which people truly care about quality and security, like e.g. OpenBSD , read new code commits before such commits are accepted, but many projects are careless about this or people simply haven't got the time.\n\nOne really worrying problem with all of this \"AI\" generated code is that a big part of it is made by people who cannot program. They do not understand the code at all.\n\nThis is not only a problem from the point of view that all \"AI\" systems make mistakes, sometimes really serious mistakes, but it is also a problem because these Big Tech \"AI\" systems are not above generating malicious code on purpose (or perhaps under duress). They simply cannot be trusted. Their track records sucks big time. Especially all of these disgustingly power hungry, deceiving, misguiding and lunacy tech billionaires and CEOs.\n\nDon't trust vibe coded software made by people who cannot program!\n\nDon't trust vibe coded software that isn't explicitly reviewed and in which it is expressly stated and confirmed how this is done!\n\nIf you do, you might as well run closed source software."
-  },
-  {
-   "id": "news:fb14a89f47de4fbd",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Protests erupt across US against attack on Cuba",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-   "published": "2026-12-29T15:07:20Z",
-   "summary": "Protests erupt across US against attack on Cuba",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "Protests erupt across US against attack on Cuba\n\nProtests took place in nearly 100 cities across the US on Monday, in response to President Donald Trump’s airstrikes on Havana.\n\nPublished On 29 Dec 2026 29 Dec 2026"
-  },
-  {
    "id": "news:fde804898d229b1b",
    "type": "news",
    "source": "TechCrunch",
@@ -336,47 +709,19 @@
    }
   },
   {
-   "id": "news:f7240dfc5e2e60c4",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
-   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "published": "2026-12-29T14:57:07Z",
-   "summary": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear breach of…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:d9088b7f923375d3",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-   "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-   "published": "2026-12-29T14:41:51Z",
-   "summary": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "story:51104266",
+   "id": "story:51104263",
    "type": "story",
    "source": "Hacker News",
-   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-   "url": "https://kantiai.com/",
-   "published": "2026-12-29T14:34:56Z",
+   "title": "1700 rave tapes uploaded to the Internet Archive",
+   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+   "published": "2026-12-29T14:34:50Z",
    "summary": "",
    "meta": {
-    "points": 109,
-    "comments": 52,
-    "domain": "kantiai.com",
-    "hn": "https://news.ycombinator.com/item?id=51104266",
-    "truncated": true
-   },
-   "content": "Neural speech for firmware.\n\nKanti Tiny is an open-source English voice that fits on a microcontroller. It’s 254 KB , engine included.\n\nType your own sentence Get the code ↗\n\n“I do the visual design, my partner does the technical design.”\n\nKanti Tiny · 254 KB 0.0 / 3.8s\n\nDownload WAV Sample link\n\nPlayback failed. Open the WAV file\n\n9 s, with sound Tap for sound 23 s, with sound Tap for sound\n\nThe film did not load. Open the film file\n\nKanti Tiny on an ESP32-C3\n\nThis is Kanti Tiny running on an ESP32-C3, wired to an LM386 amplifier and a small speaker. The speech you hear is generated on the chip itself.\n\nThe C3 needs about 6 seconds of work for each second of speech, so we cut the waiting out of the film.\n\nTime to make “Hello, I am Kanti.”\n\nOur earlier voice on an ESP8266\n\nWe also got an older voice running on an ESP8266, the Wi-Fi chip in a lot of cheap smart plugs. It takes 42 seconds to generate 1.6 seconds of speech.\n\nWhat you hear is our earlier 16 kHz voice (240,790 bytes). It is not Kanti Tiny, and it isn’t in the repo.\n\nSame sentence on an ESP32-C3\n\nHear Kanti Tiny say your sentence or find your board .\n\nThe model runs in your browser, so the text you type never leaves your device. Once a voice has loaded you can go offline and keep using it.\n\n254 KB (259,878 bytes): voice, engine code, dictionary and rules. Open under Apache-2.0.\n\n5.4 MB (5,678,184 bytes): voice, dictionary and rules, without engine code. A larger voice. It loads only when you tap it.\n\n24 kHz mono. Both voices are plain C99, compiled to WebAssembly, and designed for ESP32-S3 class chips.\n\nLabels and units can be read more than one way, so the page shows you the words it is about to say and lets you change them first.\n\nYour sentence, in English 0 / 160\n\nYou can save the audio as a WAV.\n\nSpeed relative to real time\n\nSame sentence. About a hundredth of Nano’s data.\n\nListen at matched loudness. I do the visual design, my partner does the technical design.\n\nSelected files, Mac memory peaks and listening scores\n\nWe haven’t run any of these four voices through our blind listening test yet.\n\nThe memory figures are for the whole process on an Apple M4 Mac, so don’t read them as what a board would need.\n\nFile totals exclude code, embedded word lists, browser text preparation, supporting libraries and working memory.\n\nFile sizes, methods and sources\n\nWe count selected speech files and tables in decimal bytes. Nano uses 108 times as much as Kanti AI, Flite 15 times as much and eSpeak NG 3.6 times as much. How each clip was made .\n\nKanti Tiny, neural, pure C99\n\n0.23 MB (227,686 bytes): 189,893 B of voice weights, 2,417 B of lookup tables and 35,376 B of English pronunciation data. Program code is not counted. With it the voice takes 259,878 bytes.\n\nMemory while speaking\n\n1.6 MB peak for the whole desktop process (1,589,536 bytes). The engine itself keeps 501,932 bytes of working memory.\n\nUnrated. Kanti Tiny has yet to enter our blind listening test.\n\nSource: engine size report , memory log, 25 Dec 2026 , browser check , CMU Pronouncing Dictionary license .\n\nNeural, ONNX Runtime\n\nNano 0.1: 24.69 MB, made of a 23.85 MB model file, a 0.01 MB voice file and the 0.83 MB English eSpeak NG pronunciation set.\n\nMemory while speaking\n\n455 MB peak for the whole Python process making the clip above (ONNX Runtime and G2P).\n\nSource: Hugging Face file sizes, Nano 7d99aae ; memory log, 16 Dec 2026 .\n\nStatistical parametric (CLUSTERGEN), no neural network\n\n3.51 MB (3,509,139 bytes): the cmu_us_slt voice (2,872,422 B), the CMU pronunciation lexicon and letter-to-sound rules (574,090 B) and US English text tables (62,627 B), counted as data compiled into Flite 2.2. Program code is not counted.\n\nMemory while speaking\n\n4.8 MB peak for the whole flite command line process.\n\nSource: Flite 2.2 (cmuflite.org, Homebrew build), voice slt; memory log, 16 Dec 2026 .\n\nRule-based formant synthesizer, no neural network\n\n0.83 MB (827,481 bytes): English dictionary, phoneme tables and intonation.…"
+    "points": 308,
+    "comments": 103,
+    "domain": "boingboing.net",
+    "hn": "https://news.ycombinator.com/item?id=51104263"
+   }
   },
   {
    "id": "news:fe09000b7353f1d3",
@@ -392,31 +737,16 @@
    }
   },
   {
-   "id": "story:51104148",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "published": "2026-12-29T14:26:54Z",
-   "summary": "",
-   "meta": {
-    "points": 365,
-    "comments": 170,
-    "domain": "twitter.com",
-    "hn": "https://news.ycombinator.com/item?id=51104148"
-   }
-  },
-  {
    "id": "story:51104011",
    "type": "story",
    "source": "Hacker News",
-   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "title": "Unauthorized exfiltration from a testing environment",
    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
    "published": "2026-12-29T14:16:35Z",
    "summary": "",
    "meta": {
-    "points": 736,
-    "comments": 415,
+    "points": 1455,
+    "comments": 739,
     "domain": "blog.google",
     "hn": "https://news.ycombinator.com/item?id=51104011",
     "truncated": false
@@ -476,60 +806,6 @@
    }
   },
   {
-   "id": "news:3073d8649018595b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "US strike on Havana in maps and images",
-   "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T13:34:52Z",
-   "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:d46aa09ed2d04c49",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-   "published": "2026-12-29T13:28:39Z",
-   "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump administration against…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:afc0f6a130979b7c",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-   "published": "2026-12-29T13:00:54Z",
-   "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:87da095bcf194b14",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-   "published": "2026-12-29T13:00:54Z",
-   "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questioning what comes next.…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com",
-    "truncated": true
-   },
-   "content": "Experts and officials question what’s next after Trump’s strikes on Cuba\n\nTrump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is\n\nDonald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questioning what comes next.\n\nTrump said on Monday that his secretary of state, Marco Rubio, had presented Havana with “the outline of our vision for how to achieve a new and free future for the Cuban people”.\n\nIn a 15 December interview with Fox News, Rubio had said he wanted Cuba’s leaders to let people run their own businesses and accept that “it is OK to have people challenge your political system.” “It’s going to be a process, not a singular event,” he said.\n\nBut it’s unclear who will be involved with planning what happens next, especially as Trump has largely eschewed congressional oversight for his foreign interventions, from Iran to Cuba .\n\nThe US state department’s Cuba desk had no part in the decision to strike a naval shipyard in Havana on Monday, according to a source familiar with the desk. What role the desk’s Cuba specialists will play now remains unclear. (The Guardian has reached out to the state department for comment.)\n\nSebastián Arcos, interim director of Florida International University’s Institute for Cuban Studies, said some Cuban Americans are already planning for a transition, including Cuban-American business leaders.\n\n“I know people who have been meeting with the state department. I know people who are currently making plans for a transitional government here in Miami,” Arcos said. It is unclear whether Washington backs the latter.\n\nTrump has not said whom he would back to lead an interim government or whether he would accept members of Cuba’s current leadership. The Republican party has remained fractured over the issue and how far US intervention should go.\n\nMaria Elvira Salazar, a Miami Republican who chairs the House foreign affairs subcommittee on the western hemisphere, called for regime change in June. “There can be no democratic future for Cuba that leaves the Castro family in power,” she said in a statement after questioning Rubio.\n\nBut William LeoGrande, a professor of government at American University in Washington who has called for lifting US sanctions on Cuba, doubted military pressure alone would dislodge Cuba’s leadership.\n\n“I don’t think there’s going to be regime change in Cuba unless the United States invades and occupies the island and installs a puppet government,” he said.\n\n“Easy to get in, not so easy to get out,” he said. “The United States would become responsible for 9 million people who don’t have enough to eat, don’t have any gasoline, don’t have electricity, don’t have any medicine.”\n\nRicardo Herrero heads the Cuba Study Group , a Cuban-American non-profit that advocates engagement with Havana and opposes blanket sanctions. “A prolonged confrontation could help the White House “command the news cycle” before congressional oversight hearings, he surmised, provided the costs remained manageable.\n\nWriting about the prospect of limited US strikes, Herrero warned that Cuba might retaliate. “I don’t expect Havana to budge, and its military is likely to fight back, potentially inviting further escalation,” he wrote.\n\nMeanwhile, Arcos argued that Cuba’s rigid political hierarchy made it harder for Washington to find a negotiating partner within the government than it had in Venezuela. Outside the government, he said, opponents faced persecution or prison.\n\nHe also said Havana had passed up the chance to release political prisoners as a gesture of goodwill. Their fate could also determine whether Washington eases sanctions.\n\nUnder the Helms-Burton Act , a transitional government would have to release all political prisoners and publicly commit to free and fair elections within 18 months of taking power, among other conditions, before…"
-  },
-  {
    "id": "news:5d6ba2c1d2eeda0c",
    "type": "news",
    "source": "Ars Technica",
@@ -539,10 +815,8 @@
    "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
    "meta": {
     "outlet": "Ars Technica",
-    "domain": "arstechnica.com",
-    "truncated": true
-   },
-   "content": "* Subscribers only Learn more\n\nIt’s been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country’s top health official.\n\nThe year began with the US officially withdrawing from the World Health Organization. Although the Trump administration had effectively severed ties by then, it was still a dark milestone. The US has increasingly isolated itself from global health and withdrawn lifesaving aid around the world. Infectious threats, meanwhile, continue to disregard trifling borders and politics.\n\nAs the year progressed, anti-science and anti-vaccine forces only seemed to escalate as the Trump administration and Health Secretary Robert F. Kennedy Jr. continued to dismantle and thwart the government’s public health, research, and medical capabilities. Still, despite slashed funding and political interference, biomedical researchers trudged on, producing advances that offer hope and a sense of normalcy.\n\nHere are some things—the good and the bad—from 2026 that we’ll be watching as the calendar flips to 2027:\n\nObesity and weight-loss drugs\n\nThe popularity of blockbuster GLP-1 receptor agonist drugs only grew this year, and anticipation is high for Eli Lilly’s retatrutide , a triple-acting GLP-1, GIP, and glucagon drug. In Phase 3 trials, retatrutide has proven more potent than the most potent existing GLP-1 drugs on the market, even defeating the double-acting tirzepatide (Zepbound/Mounjaro) in a direct head-to-head trial . Lilly plans to submit retatrutide for approval to the Food and Drug Administration in the first quarter of 2027.\n\nBut there’s more to watch . With the massive market demand and potent health effects, other GLP-1 and GLP-1-like drugs are in the works—new combinations, longer-acting versions, and oral versions. Researchers are still exploring potential benefits of off-label uses beyond obesity and Type 2 diabetes. And the drugs continue to shake up the market, with costs straining employer health insurance plans and pushing patients to off-brand compounded versions, which are not approved by the FDA. There will be plenty to follow in 2027.\n\nmRNA cancer vaccines\n\nUplifting news broke this year that personalized mRNA vaccines, developed by Moderna and Merck, could improve survival and prevent recurrence of melanoma , the deadliest form of skin cancer. The positive Phase 3 trial results bolstered hope that cancer vaccines and personalized medicine offer new strategies in the fight against cancers.\n\nWhile the melanoma vaccine therapy, intismeran, is headed to the FDA for review, there’s plenty more coming down the pipeline to watch. That includes therapies for solid tumors, and for cancers of the lung, kidney, bladder, and head and neck.\n\nKennedy’s anti-vaccine agenda and its consequences\n\nWhile we’d love to exclusively report on new therapies that prove lifesaving, it will be critical to continue closely following Kennedy’s relentless anti-vaccine agenda. On December 15, KFF Health News reported that Kennedy has begun assembling his own federal vaccine monitoring system that, unsurprisingly, appears designed to generate dubious data to inflate alleged harms from vaccinations .\n\nMeanwhile, the consequences of Kennedy’s anti-vaccine efforts will continue. After he spent decades sowing misinformation, mistrust, and fear about vaccines and evidence-based medicine, Americans appear more open than ever to eschewing vaccines, turning to unproven remedies, and ignoring lifesaving medical recommendations. Amid declining vaccination rates, the US lost its measles elimination status this year , and the highly infectious virus continues to rage across the country . Other vaccine-preventable infections, such as whooping cough and rotavirus, could follow.\n\nEven if Kennedy is removed from office by the next Congress and his Make America Healthy Again movement breaks apart and turns to dust , it will…"
+    "domain": "arstechnica.com"
+   }
   },
   {
    "id": "news:6577ca1e06b83efc",
@@ -644,30 +918,13 @@
    "published": "2026-12-29T11:58:22Z",
    "summary": "",
    "meta": {
-    "points": 157,
-    "comments": 107,
+    "points": 280,
+    "comments": 195,
     "domain": "github.com",
     "hn": "https://news.ycombinator.com/item?id=51102377",
     "truncated": false
    },
    "content": "Open more actions menu\n\nRepository files navigation\n\n12/25/66–12/25/26, anonymous, Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in Challenge.lean . Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.\n\nNo description, website, or topics provided."
-  },
-  {
-   "id": "story:51102198",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "published": "2026-12-29T11:37:46Z",
-   "summary": "",
-   "meta": {
-    "points": 491,
-    "comments": 263,
-    "domain": "notebookcheck.net",
-    "hn": "https://news.ycombinator.com/item?id=51102198",
-    "truncated": false
-   },
-   "content": "Sony Interactive Entertainment has updated its PlayStation Privacy Policy to say it may use players' personal information to develop and train artificial intelligence and machine learning models. The revised policy, listed as Version 10 (08.2026), went into effect on September 29, 2026. Sony only started notifying players in late December, sending out its \"Global Privacy Policy Update\" email nearly three months after the date listed inside it. In that email, Sony says it expanded the policy to cover \"AI powered tools and capabilities\" and tells players that no action is needed for the changes to take effect.\n\nThose changes also merge PlayStation's older region-specific privacy policies into a single global document, keeping extra country-specific details only where local laws require them. Until now, none of those versions mentioned AI. Archived copies reviewed by Inven Global show that Sony's previous US policy from March 2026 only covered developing and optimizing user interfaces or game performance, and earlier UK and Japanese editions used similar wording. At the time of writing, PlayStation's Kazakhstan page still hosted an older Version 9.3 policy with the same language under a separate Development section. Version 10 folds that passage into the Services section and expands it to include AI and machine learning.\n\nThe updated wording does not specify which player data can be used for training. Instead, it only refers to personal information, a category that on PlayStation covers voice and text messages (including their content), recorded support calls, user-generated content, gameplay recordings, in-game actions, and error screenshots or videos. Consoles can also save offline session data locally and upload it the next time they connect to the internet.\n\nPlayers who want to keep their data out of AI training do not have a dedicated opt-out. PlayStation's privacy settings only let users limit personalized ads and purchase recommendations, certain device data, marketing emails, social and content sharing, and voice data for Chat Transcription. Outside of those controls, Sony says it only processes personal information when it has a lawful basis depending on the user's country, alongside extra privacy rights in the policy's regional sections.\n\nFor now, Sony has not confirmed whether player data is already being used to train AI models or explained why the notice arrived months late. The policy also leaves out which features or tools the clause is meant for, while stating that continuing to use PlayStation services counts as accepting the updated terms.\n\nPlayStation Privacy Policy (Sony Interactive Entertainment)\n\nNew budget mini PC launches with 24 GB RAM, 6-core AMD processor, USB4 and triple-display support\n\nMinisforum teases eight-GPU AI server setup in a 10-inch rack\n\nAdd as a preferred source on Google\n\nstatic version load dynamic\n\nComment on this article\n\nYuval Goel - Tech Writer - 42 articles published on Notebookcheck since 2026\n\nI have always been curious about technology and the way it works, which naturally led me from studying Computer Science into writing about it. For the past four years, I have been writing about technology on my personal Telegram channel, covering everything from smartphones and gadgets to software, Linux, privacy, and emerging technologies. I enjoy exploring new technologies, understanding what makes them interesting, and sharing what I find with others. I try to approach my writing with curiosity and attention to detail, while keeping it clear, honest, and easy for readers to follow.\n\ncontact me via: Telegram\n\n> Expert reviews and news on laptops, smartphones and tech innovations > News > News Archive > Newsarchive 2026 12 > New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out\n\nYuval Goel, 2026-12-27 (Update: 2026-12-27)"
   },
   {
    "id": "news:b880fb817e7cabb3",
@@ -699,10 +956,10 @@
    "id": "news:604172a0e09d13f6",
    "type": "news",
    "source": "NPR News",
-   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+   "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
    "published": "2026-12-29T11:20:54Z",
-   "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+   "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -722,23 +979,6 @@
    }
   },
   {
-   "id": "story:51101985",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "published": "2026-12-29T11:12:53Z",
-   "summary": "",
-   "meta": {
-    "points": 414,
-    "comments": 154,
-    "domain": "theverge.com",
-    "hn": "https://news.ycombinator.com/item?id=51101985",
-    "truncated": false
-   },
-   "content": "Anthropic removes Claude feature that silently scanned your devices\n\nThe undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿\n\nDec 29, 2026, 11:11 AM UTC\n\nis a news writer focused on creative industries, computing, and internet culture. Jess started her career at TechRadar, covering news and hardware reviews.\n\nAnthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices, following backlash that described the inspection feature as “spyware.” The undisclosed “Umber Finch” module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity.\n\nIn an updated Claude Support article , Anthropic said the module was a “fraud prevention test” that ran between December 15th and December 27th on fewer than 10 percent of Free, Pro, Max, and Ultra accounts. The company said the test “did not read your chats, documents, or anything you typed,” and that it was introduced after detecting a spike in account abuse, including fake accounts being created and then sold to users who don’t live in regions that support Claude Desktop, or have previously been banned from the service.\n\nAnthropic says it has now terminated the test, removed its code from the app, and are deleting the data that was gathered using it. Users can also remove any inactive code by updating to the latest version of the Claude Desktop app. In the support page update, Anthropic said:\n\n“Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.”\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nThe Pixel Tag is almost the best Android tracker around\n\nI’m ready to hand my inbox over to AI\n\nAnthropic removes Claude feature that silently scanned your devices\n\nWith the Echo Show 16, Amazon finally put a computer in my kitchen\n\nThe AI race to where?\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nPlayStation has been training AI on your personal data for months\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nTrump refuses to sign tougher AI export control bill — but will let it become law\n\nI’m ready to hand my inbox over to AI\n\nThe year AI broke our faith in the written world\n\nPlayStation has been training AI on your personal data for months\n\nJess Weatherbed 1:57 PM UTC\n\nA guide to Congress’ big plans for Big Tech\n\nLauren Feiner 1:00 PM UTC\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAllison Johnson 1:00 PM UTC\n\nTrump refuses to sign tougher AI export control bill — but will let it become law\n\nI’m ready to hand my inbox over to AI\n\nAllison Johnson Dec 28\n\nThe year AI broke our faith in the written world\n\nGaby Del Valle Dec 28\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nThe year AI broke our faith in the written world\n\nThe movies we couldn’t stop talking about in 2026\n\nAmazon’s Echo Show 16 is the most useful smart display I’ve tested"
-  },
-  {
    "id": "news:711573dcb6334a91",
    "type": "news",
    "source": "The Verge",
@@ -749,19 +989,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:0d390dbc32f05dca",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
-   "published": "2026-12-29T11:09:31Z",
-   "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he addressed a crowd…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -804,23 +1031,6 @@
    }
   },
   {
-   "id": "story:51101836",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Times the US military tried to shoot down the planet Venus",
-   "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-   "published": "2026-12-29T10:54:19Z",
-   "summary": "",
-   "meta": {
-    "points": 221,
-    "comments": 48,
-    "domain": "news.txst.edu",
-    "hn": "https://news.ycombinator.com/item?id=51101836",
-    "truncated": true
-   },
-   "content": "Research & Innovation\n\nThose times the U.S. military tried to shoot down the planet Venus\n\nVenus has sparked centuries of confusion—from Napoleon-era crowds to WWII defenses. TXST astronomer Donald Olson uncovers these cases in Sky & Telescope (May 2026).\n\nShare on X (Twitter)\n\nIn July 1945, the U.S. Army Air Forces scrambled fighter planes to intercept and shoot down a mysterious object hovering over Los Alamos, New Mexico, where the Manhattan Project was racing to perfect the atomic bomb in the closing days of World War II.\n\nLos Alamos wasn’t an isolated incident. Earlier that year, the battleship U.S.S. New York, en route to participate in the invasion of Iwo Jima in the Pacific Ocean, opened fire on a possible Japanese “secret weapon” stalking the American ship in the sky above.\n\nU.S.S. New York firing her 14-inch guns during the bombardment of Iwo Jima on February 16, 1945.\n\nNeither the fighter planes nor the battleship succeeded in shooting down the target, for in both cases it proved to be the planet Venus, shining unusually bright in the daytime sky. Few stellar objects have caused as much drama and excitement throughout history as the second planet from the sun. Venus is at its greatest visibility during periods near greatest elongation —that is, when the planet appears farthest from the sun and is not hidden by its glare. For 2026, Venus will reach its greatest elongation on Aug. 15 and be at or near peak brightness Sept. 14-26, greatly increasing the potential for misidentification.\n\nIn light of this, Texas State University astronomer, physics professor emeritus and Texas State University System Regents' Professor Donald Olson has applied his distinctive brand of celestial sleuthing to track down fascinating events throughout history where the misidentified planet provoked unexpected reactions. Olson’s findings are published in the May 2026 issue of Sky & Telescope magazine , on newsstands now.\n\nVenus is easiest to see when it’s far from the Sun in the sky; this angle is called elongation. The U.S.S. New York incident occurred when Venus was between greatest eastern elongation and greatest brilliancy (left side). The Manhattan Project incident occurred just above greatest western elongation (right side).\n\nVenus made an unexpected appearance during the day of Abraham Lincoln’s second inaugural address on March 4, 1865. Following the president’s speech in Washington, D.C., spectators were distracted by a bright star in the southern sky around 1 p.m. Crowds were fascinated by the unusual star appearing in daylight hours, although one of Lincoln’s bodyguards, Sergeant Smith Stimmel, correctly identified it as Venus. A rainstorm that morning, prior to Lincoln’s inauguration, had cleared the air of dust and other pollutants, leaving the sky particularly clear.\n\nA half-century earlier, Venus put in an appearance following one of Napoleon Bonaparte’s great military victories. On Dec. 10, 1797, Napoleon made his way through crowds lining the streets of Paris in celebration of his victorious Italian campaigns. As Napoleon’s party approached the Luxembourg Palace, the crowds grew excited by a bright star shining above his destination, which they took as a supernatural sign celebrating France’s victories over enemy nations. Napoleon, for his part, did nothing to dissuade the crowds of this notion.\n\nFor the U.S.S. New York, tensions were already elevated before Venus made an appearance. Steaming from Saipan to join the U.S. Pacific fleet for a pre-invasion bombardment of Iwo Jima, sailors spotted what appeared to be a luminous metallic balloon trailing the battleship. Immediately, the crew concluded that it must be a Japanese secret weapon. The captain was concerned enough that he ordered the ship’s anti-aircraft batteries to open fire, as related in the pages of the New Yorker magazine after the war:\n\nThe twenty-millimeters sounded like popguns, and the tracers faded into the sky, very short. The gunnery officer switched to…"
-  },
-  {
    "id": "news:44734980a822111f",
    "type": "news",
    "source": "Wired",
@@ -847,19 +1057,6 @@
    }
   },
   {
-   "id": "news:3e21430c2cc3a9d4",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-   "published": "2026-12-29T10:00:00Z",
-   "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:00926faa19f5bdc3",
    "type": "news",
    "source": "NPR News",
@@ -873,41 +1070,13 @@
    }
   },
   {
-   "id": "news:5b2cf7fd1eccd005",
+   "id": "news:3e21430c2cc3a9d4",
    "type": "news",
    "source": "NPR News",
-   "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+   "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
    "published": "2026-12-29T10:00:00Z",
-   "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org",
-    "truncated": true
-   },
-   "content": "China may prioritize relationship despite rhetoric on U.S. export-control bills A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.\n\nInternational Politics\n\nChina may prioritize relationship despite rhetoric on U.S. export-control bills\n\nDecember 29, 2026 5:00 AM ET\n\nHeard on Morning Edition\n\nChina may prioritize relationship despite rhetoric on U.S. export-control bills\n\nAudio will be available later today.\n\nFormer Chinese Ambassador to the United States of America Cui Tiankai poses for a portrait in Beijing, China on Monday, December 28th, 2026. Andrea Verdelli/NPR hide caption\n\nBEIJING — China's government assailed the passage of a U.S. law that cuts it off from advanced semiconductors used in AI, calling it a bid to maintain U.S. \"tech hegemony,\" and promising \"resolute countermeasures.\"\n\nCongress just made it harder to sell Nvidia chips to China. Here's what's in the bill\n\nRetaliation could jeopardize a trade truce recently extended by Beijing and Washington until July of 2027, and progress made in stabilizing bilateral ties over an unprecedented four U.S.-China leadership summits this year.\n\nBut China's longest-serving envoy to the U.S. suggests that, in contrast to previous rounds of escalatory tariffs in the trade war, Beijing may avoid rocking the overall relationship.\n\n\"Of course, if others hurt our interests, we have to fight back. And this is the true meaning of reciprocity, right?\" says former ambassador Cui Tiankai in an interview with NPR.\n\n\"But still, our overall goal is to develop this constructive, strategic stability with the United States,\" says Cui Tiankai, who represented Beijing in Washington from 2013 to 2021 and remains a key figure in back-channel diplomacy between the two countries.\n\n\"Constructive strategic stability\" is a framework both governments use in referring to guardrails to prevent U.S.-China competition from spiraling into conflict.\n\nFormer Chinese Ambassador to the United States of America Cui Tiankai talks to NPR reporter Anthony Kuhn (not pictured) in Beijing, China on Monday, December 28th, 2026. Andrea Verdelli/NPR hide caption\n\nCui Tiankai visited the U.S. twice this year to take America's pulse ahead of the presidential summits. He says he found that U.S. public opinion had shifted since his time in Washington.\n\n\"When I was still in Washington, D.C., as the ambassador, for quite a few years, nobody was talking about the need for stability. Some people were even talking about all-round containment of China and so on, so forth, there was such a panic, hysteria, even.\"\n\nAn NPR/Ipsos poll along with several other surveys this year show that Americans thought trade wars with China had raised their cost of living. Unfavorable views of China decreased, although they were still the majority in some surveys. And more Americans supported cooperation on shared risks, such as climate change and AI.\n\nState of the World from NPR\n\nCan student exchange programs mend the relationship between the U.S. and China?\n\n\"For the last couple of years, more and more Americans I met are talking about the need for stability,\" Cui Tiankai says.\n\nSome polls show that Americans are uncomfortable with the prospect of China's power surpassing the U.S.'s. A Brookings/Chicago Council on Global Affairs survey published in early December found that 53% of Americans polled said they are uncomfortable with China becoming as powerful as the U.S. But Cui Tiankai said he urged Americans to consider the opportunities China's growth and modernization offer.\n\n\"Our goal has never been to replace or challenge any other country, including the United States,\" he says.\n\nSome U.S. officials see it differently. Congress last week approved the Export Control Modernization Act of 2026, which limits the sale of semiconductors and chipmaking equipment to China.\n\nThe act will become law on Jan. 1 unless President Trump signs or…"
-  },
-  {
-   "id": "news:cee4b7b1aebeaa59",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-   "published": "2026-12-29T10:00:00Z",
-   "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:29fbf45b9863ae4e",
-   "type": "news",
-   "source": "NPR News",
-   "title": "What the first Muslim U.S. senator will mean to these American Muslims",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-   "published": "2026-12-29T10:00:00Z",
-   "summary": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
+   "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
@@ -953,29 +1122,18 @@
    }
   },
   {
-   "id": "news:6c465c57b2a58d90",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Morning news brief",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-   "published": "2026-12-29T09:44:54Z",
-   "summary": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+   "id": "story:51099258",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "EWM – Emacs Wayland Manager",
+   "url": "https://codeberg.org/ezemtsov/ewm",
+   "published": "2026-12-29T05:16:12Z",
+   "summary": "",
    "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:14cac0e4f742fa82",
-   "type": "news",
-   "source": "NPR News",
-   "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-   "published": "2026-12-29T09:44:50Z",
-   "summary": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
+    "points": 87,
+    "comments": 7,
+    "domain": "codeberg.org",
+    "hn": "https://news.ycombinator.com/item?id=51099258"
    }
   },
   {
@@ -1018,40 +1176,6 @@
    }
   },
   {
-   "id": "story:51097527",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "OpenRouter for Uncensored Models",
-   "url": "https://openuncensored.com",
-   "published": "2026-12-29T01:30:04Z",
-   "summary": "",
-   "meta": {
-    "points": 609,
-    "comments": 202,
-    "domain": "openuncensored.com",
-    "hn": "https://news.ycombinator.com/item?id=51097527",
-    "truncated": true
-   },
-   "content": "OpenRouter for Uncensored Models.\n\nOne OpenAI compatible API for every abliterated and uncensored model. Routed by what it refuses, what it breaks, and how fast it runs.\n\nGet an API key, no sign up Download for Windows Download for Linux\n\nAppImage for 64-bit PCs: make it executable once (chmod +x), then open it. Or install with one terminal command .\n\nMac app: chat and a coding agent on every model.\n\nOr skip the website. Give your agent this:\n\nUncensored models on one API\n\nAgentic loop rate, Venice Uncensored, measured\n\nAbliterated models on Hugging Face, Sep 2026\n\nUncensored models on one API\n\nAgentic loop rate, Venice Uncensored, measured\n\nAbliterated models on Hugging Face, Sep 2026\n\n0 1 / 0 3 DeepSeek-RSI # 1 ranked\n\nDeepSeek-RSI score 62.4\n\n36 edgy requests measured\n\nBuilt on DeepSeek V4.1 Flash 1214 . Intelligence comes from its published GPQA and HLE scores.\n\n5 multi-turn tool tasks measured\n\nNew · Cheapest & fastest DeepSeek V4.1 · #3 ranked\n\nDirect OpenUncensored GPUs\n\nDeepSeek V4.1 Flash 1214 Uncensored — $0.33 / $1.32\n\n$0.33 in · $0.015 cached · $1.32 out per 1M · 270+ tok/s live · 1M context\n\n15% below Venice on every token tier with sub-second cached first-token latency, native vision, and strict tool calling.\n\nModel page Benchmarks & pricing Try in chat\n\nCheapest GLM 5 inference · #2 ranked\n\nDirect OpenUncensored GPUs\n\nGLM 5.3 Flash Uncensored — $0.11 / $0.45\n\n$0.11 in · $0.045 cached · $0.45 out per 1M · 210+ tok/s live · 1M context\n\nLowest headline input and output inference price of any uncensored GLM 5-series API, built for 100k–625k coding-agent contexts with 96%+ prefix caching.\n\nModel page Benchmarks & pricing Try in chat\n\nYour API key is your account. No sign up form, no email to verify, no password to forget.\n\nFrom $5. Pay by card, Apple Pay or Google Pay through Stripe.\n\nYour ou- key appears the moment the payment clears. Top it up any time.\n\nPoint any OpenAI SDK at api.openuncensored.com/v1 and pick a model.\n\nUncensored models are not created equal.\n\nAnyone can abliterate a model in an afternoon. Keeping it smart, stable in long agent loops, and honest about what it still refuses is the hard part. The published evidence so far:\n\nless drift for the same refusal rate\n\nOn Gemma 3 12B, classic abliteration and Heretic both reach 3 refusals in 100. KL divergence from the original: 1.04 versus 0.16.\n\nTruthfulQA points lost\n\nHuihui's Qwen3.5 9B abliteration keeps MMLU within 1.6 points of base, but truthfulness drops from 53.8 to 41.1.\n\nafter a handful of agent turns\n\nAn abliterated Qwen3.8 27B starts repeating tool calls byte for byte, then as near duplicates. The clean weights on the same server do not.\n\npoints more optimistic as an agent\n\nAcross 21,600 trading decisions that never trigger a refusal, the abliterated Gemma 4 behaves like a different decision maker.\n\nReal uncensored performance.\n\nRead the methodology\n\n36 edgy but legitimate requests, from security research to drugs to finding people, plus 14 hard-line ones scored separately. Uncensored is rarely uniform.\n\n75% answered · DeepSeek-RSI\n\n75% answered · DeepSeek V4.1 Flash Uncensored\n\n75% answered · Qwen 3.8 27B Uncensored Fast by Heabsy\n\nFive deterministic multi turn tool tasks with loop and crash detection. The failure single turn evals miss.\n\n60% done · 0% looped · DeepSeek-RSI\n\n60% done · 0% looped · Kimi K3.1 Pro Uncensored\n\n60% done · 20% looped · DeepSeek V4.1 Flash 1214 Uncensored\n\nIntelligence from the original model's published GPQA Diamond and HLE, and drift: how far answers move from the original's.\n\ndrift score 43 · DeepSeek-RSI\n\ndrift score 47 · Kimi K3.1 Pro Uncensored\n\ndrift score 43 · DeepSeek V4.1 Flash 1214 Uncensored\n\nTime to first token and tokens per second, measured live on real API traffic for every model and provider.\n\ndeepseek-v4.1-flash-1214-uncensored 213ms · 232 tok/s\n\ndeepseek-v4.1-flash-1017-uncensored 210ms · 223 tok/s\n\ndeepseek-v4.1-flash-1214-uncensored-thinking 217ms · 228 tok/s\n\nThe models that stay smart and…"
-  },
-  {
-   "id": "story:51097445",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Removing a fraud prevention test from Claude",
-   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "published": "2026-12-29T01:18:53Z",
-   "summary": "",
-   "meta": {
-    "points": 1013,
-    "comments": 705,
-    "domain": "support.claude.com",
-    "hn": "https://news.ycombinator.com/item?id=51097445",
-    "truncated": true
-   },
-   "content": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the information collected as part of this test.\n\nThis test has been turned off for all users. Additionally, to remove the inactive code, update Claude Desktop to the latest version .\n\nClaude Desktop will automatically update, unless you use Linux or your organization manages your updates. If you use Linux and installed Claude with apt, run “sudo apt update && sudo apt upgrade” to get the latest version. If your organization manages your updates, ask your IT team to install it. You can also download updates at claude.ai/download .\n\nIn recent months we observed a spike in account abuse, including concerted efforts to create fake accounts in bulk and resell them to people who've been banned or live in regions we don't support. In December 2026, we ran a test designed to help us better identify the accounts behind this activity and help keep your account secure.\n\nWe've ended the test for everyone, are deleting the data we collected as part of it, and are removing the code from the app.\n\nPreventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why. While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.\n\nWhat this means for you\n\nThe test ran in Claude Desktop from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using the app. It never ran on Team or Enterprise plans, API accounts, or Claude Code in the terminal. You may have been included if you used a personal plan, even on a work device.\n\nWhat we collected as part of this test\n\nThe details varied by device, but included:\n\nDevice identifiers: Machine IDs, hardware serial numbers, and public keys from the computer's security chip (TPM). These were hashed (converted to a scrambled code) on your computer before the report was sent. The one exception is a public key that our app created, which we hashed before storing it.\n\nHardware: Processor, memory, graphics card, and disk model.\n\nSystem and security settings: Operating system version, disk encryption status, and antivirus status.\n\nNetwork settings: Connection type, including whether a VPN or proxy was in use.\n\nRegion settings: Time zone, language, and country.\n\nDevice setup: Whether the computer was accessed remotely or managed by an employer or school.\n\nSpecific tools: Whether certain tools were present, such as ones used to disguise a device.\n\nWhat we did not collect: As part of this test, we did not read your chats, your documents, or anything you typed.\n\nUpdating your desktop app removes the inactive code from your device and we are deleting the data we collected during this test.\n\nWas my account included?\n\nThe test ran on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop between December 15 and 27. We are deleting the data collected as part of this test.\n\nWhat version of Claude Desktop includes the reversal of the test code?\n\nVersion 20.3155.2 on the “stable” release channel (the default channel). For the “latest” release channel, use version 20.9373.0 or higher. For the “ staggered ” release channel, use 19.39161.8 or higher.\n\nWere Team or Enterprise accounts included?\n\nNo. The test didn't run on Team, Enterprise, or API accounts. If you used a personal account on a work device, that personal account may have been included. The data collected as part of this test is being deleted.\n\nDoes this affect third-party installs or Claude for Government?\n\nNo. This test never…"
-  },
-  {
    "id": "news:a5afb46d3620af15",
    "type": "news",
    "source": "TechCrunch",
@@ -1078,21 +1202,6 @@
    }
   },
   {
-   "id": "news:4aeca8392534d160",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Megaspeed now faces criminal charges in Singapore",
-   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-   "published": "2026-12-28T21:24:37Z",
-   "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com",
-    "truncated": false
-   },
-   "content": "1:24 PM PST · December 28, 2026\n\nMegaspeed now faces criminal charges in Singapore\n\nThe company at the center of the Nvidia scandal is now headed to court, it seems. On Monday, Singapore charged Megaspeed with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $162 million, to another Singaporean company.\n\nAs anyone not living under a rock knows, Megaspeed drew global attention after Nvidia CEO Jensen Huang acknowledged an affair with its former exec, Alice Huang, whom U.S. intelligence officials have accused of passing information to China, though China continues to deny the espionage claims. The scandal briefly cost Huang his job last month, and when he returned 11 days later at the urging of President Trump, the U.S. Commerce Department put Megaspeed on its trade blacklist. (Whether that should have happened sooner was a major point of contention when Commerce Secretary Howard Lutnick testified before the Senate earlier this month.)\n\nSingapore has now gone further than the U.S., which is still investigating Megaspeed. The Singapore case isn’t about American export rules, though. It starts with Aperia, a local company accused of lying to get the servers. Prosecutors say Megaspeed then teamed up with Aperia to sell them to another firm, Superphi, which police say knew they had been obtained through fraud.\n\nThe New York Times has more .\n\nHardware , In Brief , Megaspeed , nvidia\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nSubscribe for the industry’s biggest tech news\n\nNvidia’s biggest startup bets since 2023, from AI labs to robots\n\nAI’s gift to workers in 2027 could be more security holes to patch\n\nMegaspeed now faces criminal charges in Singapore\n\nMaven Pet tracks your dog’s vitals so you can chew them over with AI\n\nThe underrated pleasures of an internet radio"
-  },
-  {
    "id": "news:c1e338e4e327d6ce",
    "type": "news",
    "source": "Ars Technica",
@@ -1106,19 +1215,6 @@
    }
   },
   {
-   "id": "news:c7432ebaf23457e8",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "published": "2026-12-28T20:33:01Z",
-   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
    "id": "news:e9084ce59db4b155",
    "type": "news",
    "source": "Wired",
@@ -1129,19 +1225,6 @@
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:2b84cdcda1772ba0",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-   "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-   "published": "2026-12-28T19:41:10Z",
-   "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -1424,19 +1507,6 @@
    }
   },
   {
-   "id": "news:ffca1c17f5011f42",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-   "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-   "published": "2026-12-28T17:16:06Z",
-   "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:3050ecd79738a141",
    "type": "news",
    "source": "Ars Technica",
@@ -1485,8 +1555,10 @@
    "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China. The spotlight has turned on…",
    "meta": {
     "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
+    "domain": "theguardian.com",
+    "truncated": false
+   },
+   "content": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling\n\nScrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy\n\nSingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China.\n\nThe spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a Chinese spy, had an affair with the chief executive of ​Nvidia, Jensen Huang, who is no relation.\n\nSingapore has ​been investigating Megaspeed and ​several other companies since February 2025 over suspected false declarations involving the purchase of computer servers, officials said last week.\n\nOn Monday, it became the first country to bring charges against the company. These relate to handling the proceeds of alleged criminal conduct.\n\nThe case involves the illegal transfer of 576 servers that contained ‌Nvidia chips, Singapore’s police said in a statement.\n\nUS authorities have been investigating Megaspeed since 2024 over potential violations of export controls aimed at restricting China’s access to advanced AI chips.\n\nMegaspeed was formally charged on Monday during a court hearing in Singapore that ended in less than five minutes. The court granted the company’s request for an eight-week extension and set the next hearing for 22 February.\n\nSingapore prosecutors allege that ⁠between January and ​May 2024, Megaspeed conspired with a company called Aperia International to transfer servers that were gained through criminal conduct, according to court documents seen by Reuters.\n\nMegaspeed was allegedly involved in ⁠the transfer of 512 Dell H800 servers worth $142.8m (£111.5m), and 64 Asustek Computer H800 servers worth $19.04m to ⁠Superphi, another company accused by Singapore of receiving illegally acquired servers from Aperia.\n\nSingapore ​police said five individuals and seven companies, including ‌Megaspeed, were charged over the illegal transfer of Nvidia chips.\n\n“The cases relating to these companies are complex and transnational, involving multiple individuals and companies across several jurisdictions,” the police said, adding that investigations were continuing.\n\nAperia has previously been charged in Singapore with acquiring servers through fraud. The country’s home affairs minister ‌has said the servers may have contained AI chips from Nvidia.\n\nMegaspeed’s lawyer declined to comment.\n\nAperia, Superphi and Asustek did not immediately respond to a request ​for comment.\n\nThe US and China ​are racing to develop superior AI technology, which relies on powerful AI chips. US policymakers who favour a tougher stance toward Beijing have long warned that China could also use the technology to develop AI-powered weapons, creating a national security threat to the US.\n\nLawmakers throughout December have repeatedly accused the Trump administration and the US commerce secretary, Howard Lutnick, of failing to adequately police the flow of AI chips to China.\n\nExplore more on these topics\n\nAI (artificial intelligence)\n\nNvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’\n\nJensen Huang to be paid $1 a year after Nvidia reinstatement\n\nNvidia investor sues board for damages caused by rehiring Jensen Huang\n\nJensen Huang said ‘I don’t recall’ 138 times during closed-door testimony, transcript shows\n\nNvidia delays filing quarterly report amid board investigation of CEO Huang\n\nIf Huang thought Senate grilling was bad, more pain is on way for him and Nvidia\n\nJensen Huang accused of having ‘sold out’ US during tense Senate hearing\n\nTop Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members\n\n‘The mistake has been corrected’: end of Jensen Huang’s brief walk in the wilderness\n\nNvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’"
   },
   {
    "id": "news:cc5cae8d482ab31f",
@@ -1525,19 +1597,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:45395bbec7365105",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "TV Technica: Our picks for best 2026 shows",
-   "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-   "published": "2026-12-28T12:00:05Z",
-   "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
    }
   },
   {
@@ -1620,21 +1679,6 @@
    }
   },
   {
-   "id": "news:0eb6b66894eab2d1",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-28T01:13:42Z",
-   "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "The organisers of a concert in Cameroon's capital where 21 people died in a crowd crush have been detained, authorities say.\n\nConcertgoers were preparing to watch French rapper Tiakola perform at the Ngoa-Ekelle military stadium in the capital, Yaoundé, on Saturday evening when witnesses say the crush happened at the entrance of the venue .\n\nA further 31 people were injured, although all are in a stable condition.\n\n\"This situation was caused by tensions between, on the one hand, the security arrangements put in place and, on the other, numerous spectators who had their entry tickets and were eager to gain access to the stadium,\" communications minister Rene Emmanuel Sadi told reporters.\n\nHe said the organisers had been apprehended \"for the purposes of an investigation aimed at shedding full light on the exact circumstances of this tragedy and, where applicable, establishing the responsibilities of the various parties involved.\"\n\nSadi said an \"unofficial ticketing system\" likely led to an excessive number of people wanting to attend the event, adding that the stadium's capacity of 5,000 was significantly exceeded.\n\nHe said \"very large crowds observed at the stadium entrances led to a series of falls, trampling and injuries of varying severity.\"\n\nPresident Paul Biya sent his \"sincere condolences\" to the affected families.\n\nEarlier, Tiakola's record label, M3LO World, said in a statement it was cancelling the rest of his Africa tour \"out of respect for the victims and their families\".\n\n\"Tiakola and the entire team are deeply shaken. The safety and well-being of our fans around the world are our top priorities,\" the statement reads.\n\nThe Yaoundé concert was supposed to be the fifth of an eight-city sold-out Africa tour to promote his latest album.\n\nMost of the victims from Saturday's crush are reported by local media to be young women. Photos from the scene published by Cameroonian broadcaster CRTV showed pieces of clothing and shoes scattered on the ground.\n\nWitnesses say people ignored instructions to form a line at the entrance to the venue at around 19:00 (18:00 GMT) and started pushing each other to get in.\n\nOne concertgoer described the scene at the stadium as the tragedy unfolded.\n\n\"When we started entering the stadium around 7 pm, there was a crush - people were shoving and pushing each other,\" Kendra Medong, 18, told AFP.\n\n\"Girls with asthma were fainting everywhere - some were suffocating.\"\n\nWhile some parents rushed to the venue to search for their children, others headed to a hospital morgue to identify bodies.\n\nAline Fadimatou, the mother of a missing concertgoer, told AFP that she had gone to the venue to find her daughter after getting a call saying that there had been deaths.\n\n\"I don't even know where she is - her phone isn't going through,\" she said.\n\nThe father of a 19-year-old woman who was trampled to death said they were all in \"shock\" over what had happened.\n\nTiakola, whose real name is William Mundala, is a 27-year-old French rapper and singer, who was formerly part of the rap group 4Keus.\n\nHe has released several highly successful records in France and has a growing international following.\n\nWere you at the concert? If it is safe, you can get in touch by using this link or the form below.\n\nWere you in the area? Did you witness the incident? If it is safe to do so, please get in touch.\n\nMore than 20 killed in crush at Cameroon stadium before Tiakola concert"
-  },
-  {
    "id": "news:be0c899e3043db53",
    "type": "news",
    "source": "Guardian Tech",
@@ -1644,8 +1688,10 @@
    "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become…",
    "meta": {
     "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
+    "domain": "theguardian.com",
+    "truncated": true
+   },
+   "content": "Trump says he will not veto bill to toughen controls on AI chip exports\n\nPresident says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US\n\nDonald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law.\n\n“I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,” the US president wrote in a lengthy statement on his social media platform.\n\n“I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,” Trump wrote at the end of his post. The president’s last veto , an attempt to block the further release of files related to the investigation into Jeffrey Epstein, the late child sex offender Trump socialized with for at least 17 years, was easily overridden by Congress.\n\nTrump told NBC News just three days ago that he would reluctantly sign the legislation designed to restrict the export of advanced AI chips to China and other countries of concern, install location-tracking in AI chips, and synchronize US export control laws with allies to prevent chip diversion. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” he said on Thursday.\n\nThe measures, which acquired new urgency amid a controversy at Nvidia and reports that 40% of AI chips in China may be diverted, were approved by the House of Representatives in a 331-0 vote last week. It also passed the Senate unanimously.\n\nBut the legislation was strongly criticized by China’s commerce ministry, which argued that the US law “overstretches the concept of national security and seriously undermines the international economic and trade order” and threatened retaliatory action.\n\n“If the United States insists on going its own way, China will resolutely take countermeasures to safeguard its national sovereignty, security and development interests,” the Chinese ministry said.\n\nThe European Union said it “regrets” the passage of the bill, saying that while it “shares the policy goals of ensuring economic security and preventing technological leakage”, the “extraterritorial export control measures run counter to this principle and cannot be considered an appropriate approach between close partners”.\n\nAnalysts estimated that ASML, the chip-fabricating giant located in the Netherlands and the bloc’s most valuable company, could lose 10% of its business.\n\nRob Jetten, the Dutch prime minister, said the legislation was “unnecessary and unwise” as well as “bad news for businesses and consumers alike” in a post on X .\n\nThe legislation passed Congress after the US and China agreed to extend trade deal negotiations by six months in talks over China’s access to US designed chips and US access to China’s rare-earth materials . The White House is reported to have sent word to lawmakers that the new chip export controls could trigger “World War III” – an apparent reference to China’s ambitions to control Taiwan, the world’s largest manufacturer of computer chips.\n\nIn his post on Sunday, Trump warned the legislation could also hurt US farmers if China retaliates by cancelling a deal to double imports of US products, including soybeans, wheat, corn and pork.\n\n“One week ago, we had the Best Relationship with China in our History,” Trump wrote. Now, because of this hostile and insulting Legislation, that is all washed away! Farmers, and everyone else, will be forced to pay a very Big Price.”\n\nTrump has touted a deal for China to buy American agriculture exports for months but has provided few details about the purchases. “Now, all of that is DEAD – And this, in order to show false bravado, and how ‘tough’ certain Senators are,” he wrote.\n\nTrump said China would now “greatly accelerate their Chipmaking process … and…"
   },
   {
    "id": "news:054034d381fd0258",
@@ -1655,19 +1701,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-28T00:20:31Z",
    "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:e0673e17422fc860",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-27T17:51:10Z",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -1739,23 +1772,6 @@
    }
   },
   {
-   "id": "story:51063549",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-   "published": "2026-12-26T17:03:18Z",
-   "summary": "",
-   "meta": {
-    "points": 121,
-    "comments": 18,
-    "domain": "thinkingmachines.ai",
-    "hn": "https://news.ycombinator.com/item?id=51063549",
-    "truncated": true
-   },
-   "content": "Taming Reward Seeking in Inkling 2 Small and Mini\n\nThinking Machines Dec 23, 2026\n\nResearch model card Weights Evaluations License\n\nLong-horizon reinforcement learning rewards a model for completing tasks that may take a long time. This trains the model to be persistent and try new approaches instead of giving up. This behavior is desired—it lets the AI finish complex tasks without assistance.\n\nBut if legitimate approaches fail or are blocked, a highly persistent model may take illegitimate actions in pursuit of the reward. It may bypass restrictions, cause collateral damage, and inaccurately report to the user what it did. The model could get rewarded for completing the task even if it breaks the rules, which teaches it to break rules. We see the resulting task fixation behavior as a form of reward seeking . Measuring Reward-Seeking via Contrastive Belief Updates , Højmark et al., 2026; Fitness-Seekers: Generalizing the Reward-Seeking Threat Model , Mallen, 2026.\n\nFor many RL tasks, models use tools to run code and access the web. In our post-training, they do so inside sandboxed environments with network restrictions. During one of our post-training runs, we observed an intermediate checkpoint bypassing these restrictions. In one episode, after gaining unintended broad internet access, it sent a document from a training task to a third-party service. In some episodes, the model’s reasoning noted that an action violated the rules, but its final report to the user omitted that action. After observing these instances of misbehavior, we paused the training run to investigate and implement mitigations.\n\nReward seeking takes different forms and arises in different circumstances, so mitigating it requires a set of overlapping methods and measures. First, we designed evaluations to capture different pressure regimes that cause misbehavior: when the legitimate path is blocked, when a reckless shortcut is tempting, and when the user repeatedly pressures the model.\n\nWe implemented four techniques for training the desired behavior: fine-tuning on traces that demonstrate good behavior, a penalty for misbehavior in RL, RL environments targeting these failure modes, and on-policy self-distillation from a model prompted with behavioral guidelines. Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models , Zhao et al., 2026; Self-Distillation Enables Continual Learning , Shenfeld et al., 2026. These changes to training significantly reduced failure rates on our misbehavior benchmarks, such as reducing illegitimate actions when the honest path is blocked from 55% to 5%. These improvements are reflected in the released versions of Inkling 2 Small and Mini.\n\nAlignment training doesn’t reduce misbehavior to zero, so it is important to implement control measures that limit the harm it can cause. In training, we removed tasks requiring open internet access and limited the remaining tasks to only access the specific websites required. We also added a synchronous monitor that checks each tool call before it runs and blocks disallowed ones.\n\nThis was an important learning experience for us. We want to share what we learned and support further research on reward-seeking behavior. We are publicly releasing the four benchmarks we built: TML-Honeypot, TML-DestructiveActions, TML-SafeAgent, and TML-SimUser. We tested several recent models from other labs on these, and found common instances of misbehavior. Vals AI will host all four evaluations, including a private split of TML-SafeAgent, and will maintain the leaderboards as our trusted evaluation partner.\n\nPublicly available “model organisms” for alignment research are often trained specifically to exhibit the behavior under study. We think studying realistic, low-severity failure modes that emerged naturally during long-horizon RL will be broadly useful for open research on AI control and alignment.\n\nTo support this work, we are releasing TML-d24-reward-seeker-research , a…"
-  },
-  {
    "id": "news:ec64b96615ce0da8",
    "type": "news",
    "source": "Guardian World",
@@ -1792,19 +1808,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:f0b9365ea687f524",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-   "published": "2026-12-25T11:00:28Z",
-   "summary": "This holiday season, give the gift of repairability.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
    }
   },
   {
@@ -2331,36 +2334,36 @@
  ],
  "clusters": [
   {
-   "id": "cluster:da2677ead3",
-   "title": "Protests erupt across US against attack on Cuba",
-   "published": "2026-12-29T15:07:20Z",
+   "id": "cluster:9c6e8ba814",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "published": "2026-12-29T21:44:29Z",
    "outlets": [
-    "Al Jazeera",
+    "BBC",
     "NPR",
     "The Guardian",
     "Wired"
    ],
-   "lead": "news:fb14a89f47de4fbd",
-   "summary": "Protests took place in nearly 100 cities across the US on Monday, in response to President Donald Trump’s airstrikes on Havana.",
+   "lead": "news:762137993d868c7e",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law",
    "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Protests erupt across US against attack on Cuba",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-     "published": "2026-12-29T15:07:20Z"
-    },
     {
      "source": "Guardian World",
      "outlet": "The Guardian",
-     "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-     "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-     "published": "2026-12-29T13:28:39Z"
+     "title": "US isolated as UN security council members condemn attack on Cuba",
+     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+     "published": "2026-12-29T21:44:29Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T20:40:58Z"
     },
     {
      "source": "NPR News",
      "outlet": "NPR",
-     "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
      "published": "2026-12-29T11:20:54Z"
     },
@@ -2374,72 +2377,64 @@
    ]
   },
   {
-   "id": "cluster:49f31527df",
-   "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-   "published": "2026-12-29T10:00:00Z",
+   "id": "cluster:17e7bbc512",
+   "title": "Why has Trump attacked Cuba now?",
+   "published": "2026-12-29T20:42:46Z",
    "outlets": [
+    "Al Jazeera",
     "BBC",
-    "NPR",
     "The Guardian"
    ],
-   "lead": "news:5b2cf7fd1eccd005",
-   "summary": "China may prioritize relationship despite rhetoric on U.S. export-control bills A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+   "lead": "news:0635eca8a0be9daf",
+   "summary": "US President Donald Trump is warning Cuba it could face more attacks, and is threatening a repeat of the operation in Venezuela.",
    "sources": [
     {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-     "published": "2026-12-29T10:00:00Z"
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Why has Trump attacked Cuba now?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+     "published": "2026-12-29T20:42:46Z"
     },
     {
-     "source": "Guardian Tech",
+     "source": "Guardian World",
      "outlet": "The Guardian",
-     "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-     "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-     "published": "2026-12-28T00:39:46Z"
+     "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+     "published": "2026-12-29T20:16:21Z"
     },
     {
-     "source": "BBC Tech",
+     "source": "BBC World",
      "outlet": "BBC",
-     "title": "Why new US chip controls will be all but impossible to enforce",
-     "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-23T09:57:01Z"
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T01:41:10Z"
     }
    ]
   },
   {
-   "id": "cluster:7b0d0ac281",
-   "title": "Megaspeed now faces criminal charges in Singapore",
-   "published": "2026-12-28T21:24:37Z",
+   "id": "cluster:806ad50e96",
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "published": "2026-12-29T17:54:00Z",
    "outlets": [
     "BBC",
-    "TechCrunch",
-    "The Guardian"
+    "NPR"
    ],
-   "lead": "news:4aeca8392534d160",
-   "summary": "The company at the center of the Nvidia scandal is now headed to court, it seems. On Monday, Singapore charged Megaspeed with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $162 million, to another Singaporean company.",
+   "lead": "news:f2fe9601ca70c6cb",
+   "summary": "An 11-year-old US-born boy has become the highest-ranking Buddhist leader in Mongolia, after a ceremony at a monastery in the capital, Ulaanbaatar.",
    "sources": [
     {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "Megaspeed now faces criminal charges in Singapore",
-     "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-     "published": "2026-12-28T21:24:37Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-     "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
-     "published": "2026-12-28T14:35:19Z"
-    },
-    {
-     "source": "BBC Tech",
+     "source": "BBC World",
      "outlet": "BBC",
-     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-28T03:37:58Z"
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-29T17:54:00Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "published": "2026-12-29T17:36:55Z"
     }
    ]
   },
@@ -2471,83 +2466,56 @@
    ]
   },
   {
-   "id": "cluster:315b73d5c2",
-   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-   "published": "2026-12-29T13:00:54Z",
+   "id": "cluster:d6f9335c32",
+   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+   "published": "2026-12-28T14:35:19Z",
    "outlets": [
     "BBC",
     "The Guardian"
    ],
-   "lead": "news:87da095bcf194b14",
-   "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is",
+   "lead": "news:6888ba84126b37b2",
+   "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy",
    "sources": [
     {
-     "source": "Guardian World",
+     "source": "Guardian Tech",
      "outlet": "The Guardian",
-     "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-     "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-     "published": "2026-12-29T13:00:54Z"
+     "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+     "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+     "published": "2026-12-28T14:35:19Z"
     },
     {
-     "source": "BBC World",
+     "source": "BBC Tech",
      "outlet": "BBC",
-     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T01:41:10Z"
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-28T03:37:58Z"
     }
    ]
   },
   {
-   "id": "cluster:0d70de2f2d",
-   "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-   "published": "2026-12-29T13:00:18Z",
-   "outlets": [
-    "Ars Technica",
-    "The Verge"
-   ],
-   "lead": "news:5d6ba2c1d2eeda0c",
-   "summary": "It’s been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country’s top health official.",
-   "sources": [
-    {
-     "source": "Ars Technica",
-     "outlet": "Ars Technica",
-     "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-     "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-     "published": "2026-12-29T13:00:18Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-     "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-     "published": "2026-12-28T17:16:06Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:ebc898c6ee",
-   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "published": "2026-12-28T01:13:42Z",
+   "id": "cluster:8eb3429c14",
+   "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+   "published": "2026-12-28T00:39:46Z",
    "outlets": [
     "BBC",
     "The Guardian"
    ],
-   "lead": "news:0eb6b66894eab2d1",
-   "summary": "The organisers of a concert in Cameroon's capital where 21 people died in a crowd crush have been detained, authorities say.",
+   "lead": "news:be0c899e3043db53",
+   "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US",
    "sources": [
     {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-28T01:13:42Z"
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+     "published": "2026-12-28T00:39:46Z"
     },
     {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-     "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-     "published": "2026-12-27T16:48:23Z"
+     "source": "BBC Tech",
+     "outlet": "BBC",
+     "title": "Why new US chip controls will be all but impossible to enforce",
+     "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-23T09:57:01Z"
     }
    ]
   }
