@@ -1,53 +1,376 @@
 {
- "generatedAt": "2026-12-29T23:38:30Z",
- "count": 169,
+ "generatedAt": "2026-12-30T06:27:12Z",
+ "count": 158,
  "byType": {
-  "news": 110,
+  "news": 109,
   "story": 12,
   "paper": 19,
   "podcast": 12,
-  "video": 16
+  "video": 6
  },
  "bySource": {
+  "BBC World": 10,
+  "NPR News": 10,
+  "Guardian World": 10,
   "Al Jazeera": 10,
+  "Hacker News": 12,
   "TechCrunch": 10,
   "The Verge": 10,
   "Guardian Tech": 10,
-  "Hacker News": 12,
-  "NPR News": 10,
-  "BBC World": 10,
-  "Guardian World": 10,
   "Ars Technica": 10,
-  "Wired": 10,
-  "MIT Tech Review": 10,
-  "BBC Tech": 10,
   "arXiv cs.AI": 10,
   "arXiv cs.CL": 4,
   "arXiv cs.CR": 5,
+  "Wired": 10,
+  "MIT Tech Review": 10,
+  "BBC Tech": 9,
   "Huberman Lab": 3,
   "Fireship": 4,
   "Lex Fridman Podcast": 3,
   "3Blue1Brown": 2,
-  "Kurzgesagt – In a Nutshell": 2,
-  "Veritasium": 2,
   "Darknet Diaries": 3,
-  "LiveOverflow": 3,
-  "Acquired": 3,
-  "ThePrimeagen": 3
+  "Acquired": 3
  },
- "errors": [],
+ "errors": [
+  "youtube LiveOverflow: HTTP Error 503: Service Unavailable",
+  "youtube Veritasium: HTTP Error 503: Service Unavailable",
+  "youtube Kurzgesagt: HTTP Error 503: Service Unavailable",
+  "youtube ThePrimeagen: HTTP Error 503: Service Unavailable"
+ ],
  "items": [
   {
-   "id": "news:1481f0d3b68b0770",
+   "id": "news:519e518a2229ac30",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T06:20:15Z",
+   "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:a042c42f8a5153d6",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+   "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+   "published": "2026-12-30T06:06:05Z",
+   "summary": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:762137993d868c7e",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "published": "2026-12-30T06:05:02Z",
+   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com",
+    "truncated": true
+   },
+   "content": "US isolated as UN security council members condemn attack on Cuba\n\nAllies and other world powers at emergency meeting denounce Havana strikes as breach of international law\n\nThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing.\n\nAn emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags.\n\nWith the exception of the US, four of the five veto-wielding permanent members of the security council – Russia, China, France and the UK – explicitly denounced or expressed reservations about the US action.\n\nChina’s representative, Fu Cong, condemned the US action and exhorted Washington to “return to the right path of dialogue and cooperation”.\n\nIn a combative rebuttal, Mike Waltz, the US ambassador to the UN, said Donald Trump had done his duty to “protect the American homeland from a growing offensive military threat” and was “damn right to give that order”. He brandished a poster showing the distance between Florida’s Key West and the communist-run island. “90 MILES. MINUTES AWAY,” the poster read.\n\nWaltz claimed Cuba was stockpiling dangerous technology and said the White House would not “allow a tottering, destabilising, failed state of the Cuban regime to become the Houthis of the Caribbean”, a reference to the Iran-aligned group that controls parts of Yemen and has been attacking shipping in the Gulf.\n\nIn comments that are likely to increase calls for Washington to back words with evidence, the ambassador added: “There is zero reason to have an arsenal of one-way suicide attack drones, subsurface, surface and aerial, to be developed right off our shores. What is the reason for having that offensive capability? Is it to attack Jamaica? Is it [the] Dominican Republic? Is it the Bahamas?” Waltz held up images of drones and said some were in Havana and “designed to detonate explosives against the hulls of ships”.\n\nThe brash rhetoric added further strain to Washington’s relations with allies and the UN. António Guterres, the outgoing secretary general, said the US strikes violated the UN charter’s prohibition on the use of force against the territorial integrity or political independence of any state.\n\n“At a time of growing divisions and dangerous confrontation, we must reaffirm a fundamental truth: the force of law must prevail over the law of force,” he told member states.\n\nThough many diplomats condemned the US strikes during the three-hour-long meeting, it ended with no formal resolution.\n\nAt a meeting with Latin American leaders later on Tuesday night at his Mar-a-Lago estate in Florida, Trump ⁠said ​US secretary of state Marco ‌Rubio was speaking to Cuban ​officials on a “daily ⁠and hourly ​basis” to deliver “our” ​terms. Trump did not say who Rubio had spoken with, or the terms that were given.\n\nThe threat of further military action remains, with at least six US aerial refuelling planes flying near Cuba, according to the aircraft tracker Flightradar24.com. The US urged citizens to “reconsider” visiting the island and the Federal Aviation Administration extended a ban on American commercial flights over Cuba until 1900 GMT.\n\nIt came a day after US jets dropped 32 bombs on a naval shipyard and “completely destroyed” drones and other weapons intended to strike the US, according to Trump, who threatened to “go all the way” if Havana retaliated. Cuba called the US justification a “defamatory pretext” and vowed to resist any US invasion.\n\nCuba’s president, Miguel Díaz-Canel, earlier said he had thanked the Russian president, Vladimir Putin, for his support in a phone call on Tuesday. “We agree on the illegal, arbitrary and unjustified nature of the military aggression perpetrated by…"
+  },
+  {
+   "id": "news:89ab4545ef5d9d94",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-   "published": "2026-12-29T23:24:49Z",
-   "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+   "published": "2026-12-30T05:46:39Z",
+   "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e62b8154ffb794cc",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
+   "published": "2026-12-30T05:31:31Z",
+   "summary": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:1ab5ac10b69370f0",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+   "published": "2026-12-30T05:30:00Z",
+   "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e9c029719f129f59",
+   "type": "news",
+   "source": "BBC World",
+   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T05:09:28Z",
+   "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:b169dba35971ea08",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Adoption rights campaigner Philomena Lee dies",
+   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T05:07:00Z",
+   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:a0ffbe62a8ef3a09",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T05:02:01Z",
+   "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:f559a94950e882e0",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+   "published": "2026-12-30T04:59:25Z",
+   "summary": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51114459",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "published": "2026-12-30T04:39:27Z",
+   "summary": "",
+   "meta": {
+    "points": 88,
+    "comments": 37,
+    "domain": "twitter.com",
+    "hn": "https://news.ycombinator.com/item?id=51114459"
+   }
+  },
+  {
+   "id": "news:d9a769227b7bebe5",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "At least 41 killed in truck crash in central Nigeria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+   "published": "2026-12-30T04:05:12Z",
+   "summary": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:bfe0a5be9b8513c3",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+   "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+   "published": "2026-12-30T04:01:48Z",
+   "summary": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:5766f4c12a78ce72",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T03:43:45Z",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:b5733bf3d0a49034",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+   "published": "2026-12-30T02:59:33Z",
+   "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:49ab45f710e8aa37",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "published": "2026-12-30T02:30:36Z",
+   "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:cc49136c7c5dc7a2",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T02:28:36Z",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:046a7e2688554c7e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+   "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+   "published": "2026-12-30T02:19:40Z",
+   "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f2fe9601ca70c6cb",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T02:07:07Z",
+   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "An 11-year-old US-born boy has become the highest-ranking Buddhist leader in Mongolia, after a ceremony at a monastery in the capital, Ulaanbaatar.\n\nHe was enthroned on Tuesday as the 10th reincarnation of Jebtsundamba Khutuktu, a major Tibetan Buddhist figure widely known as the Bogd in Mongolia - a country where Tibetan Buddhism is the dominant religion.\n\nThe Dalai Lama, the spiritual leader of Tibetan Buddhists, publicly recognised the child as the latest in the Bogd lineage in 2023.\n\nThe recognition angered China, which governs Tibet and has long denounced the political legitimacy of the exiled Dalai Lama, whom Beijing regards as a dangerous separatist.\n\nThe Dalai Lama confirmed last year that his own successor would be appointed by the trust he founded, setting up an inevitable showdown with Beijing, which has long claimed that the next Dalai Lama would be from inside China and must be approved by the government.\n\nNow, the recognition of such a key figure in Tibetan Buddhism outside of China is another challenge to Beijing's quest to control the succession plans of the religion's highest spiritual leader.\n\nIn a warning on Tuesday, Beijing urged Mongolia to respect China's position and \"resist interference\".\n\nThe boy, who was born in May 2015 and has been publicly identified only as A. Altannar, is one of twin boys born in the United States to a prominent Mongolian family.\n\nHe was first recognised as the 10th Bogd by the Dalai Lama during a visit to Mongolia in 2016, although the decision was not made public until 2023.\n\nHe told attendees during Tuesday's ceremony: \"I will strive to live up to your trust and devote myself to my studies\".\n\nHe also congratulated Mongolians on 115 years of independence from the Qing dynasty, the last imperial rulers of China.\n\nDuring the ceremony at the Gandantegchinlen monastery, he sat on a throne while draped in colourful robes as devotees presented Buddhist scriptures and offerings.\n\nJavzandorj Dulamragchaa, head of the Centre of Mongolian Buddhists and the monastery's chief abbot, told the ceremony: \"We have waited for this day for many years.\"\n\nNo representatives from the Mongolian government were present at the ceremony.\n\nThe Dalai Lama fled Tibet after Chinese troops crushed an attempted uprising in 1959 and has lived in exile in India ever since.\n\nSince then, the spiritual leader has been considered a dangerous separatist by China because of his calls for greater autonomy for Tibet.\n\nThe boy's family initially rejected the Dalai Lama's recognition.\n\n\"It was a complete shock,\" Munkhnasan Narmandakh, the boy's mother, told the BBC in 2025.\n\n\"We got very worried, obviously, because of the safety issues we thought we would be facing, therefore we rejected it, initially,\" Narmandakh said.\n\n\"We had to confirm on our own what took place in terms of the selection process and how our family came to be shortlisted.\"\n\nThe latest reincarnation of the Bogd is the third to reside in Mongolia. His predecessor died in 2012.\n\nWhen the Dalai Lama visited Mongolia in 2016, the Chinese government reacted unfavourably and closed a vital trade route to the country.\n\nMongolia has not allowed the Dalai Lama to return to the country since.\n\nA spokeswoman for Beijing's foreign ministry said on Tuesday: \"We urge the Mongolian side to take China's position seriously and stand firmly against interference by external forces, the Dalai group in particular.\"\n\nWho is the Dalai Lama and why does he live in exile?"
+  },
+  {
+   "id": "news:822bafa0ed447289",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Cuba backlash puts distance between US and European allies",
+   "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T01:33:11Z",
+   "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:a3fb369609c38fff",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "published": "2026-12-30T01:13:25Z",
+   "summary": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:c8eacf6a226c5277",
+   "type": "news",
+   "source": "BBC World",
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-30T01:03:49Z",
+   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:fe00794231f42202",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "published": "2026-12-30T00:02:26Z",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "story:51111927",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-29T23:33:38Z",
+   "summary": "",
+   "meta": {
+    "points": 225,
+    "comments": 19,
+    "domain": "krebsonsecurity.com",
+    "hn": "https://news.ycombinator.com/item?id=51111927",
+    "truncated": true
+   },
+   "content": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership — long-timers, newcomers and drive-by critics alike.\n\nAn early and frequent target for coverage here this year was the Kimwolf botnet , which spread to millions of Internet of Things (IoT) systems almost overnight at the tail end of 2025 and launched a withering stream of record-breaking distributed denial-of-service (DDoS) attacks well into 2026. Kimwolf diminished greatly in firepower after researchers revealed the botnet spread primarily by exploiting a widespread security weakness in various “residential proxy” services that use malware to secretly rent the victim’s Internet address out to strangers. In February, KrebsOnSecurity identified a 23-year-old Ottawa man as likely responsible for Kimwolf, and in May that individual was arrested on criminal hacking charges in both Canada and the United States.\n\nLong favored by cybercriminals as a sort of “last mile” conduit for anonymizing one’s Internet traffic, most of these residential proxy services have rebranded themselves as dirt cheap bandwidth providers for entities engaged in mass data-scraping to benefit the growth of artificial intelligence platforms. Researchers found residential proxy nodes were alarmingly prevalent in government and corporate networks — including the White House’s own network — and strongly correlated with dodgy mobile apps and hundreds of models of unofficial Android TV streaming boxes that come with proxy malware pre-installed .\n\nResidential proxy services have largely recast themselves as critical infrastructure for the AI scraping economy. Image: Synthient.com.\n\nTwo weeks after multiple security firms traced the sprawling Popa IoT botnet to a publicly-traded Israeli company, the FBI seized the proxy platform and Popa’s control servers. In July, it emerged that fully 42 percent of apps available for download on the web store of the home appliance giant LG Electronics USA were bundling software that turned one’s smart TV into a residential proxy node. LG subsequently announced it was suspending any apps that bundle proxy services .\n\nThis past year was marked by a series of major software supply-chain hacks from the cybercriminal group TeamPCP , which vaulted onto the scene in late 2025 by embedding malicious code in hundreds of open source software tools and extorting victims for profit. In July, KrebsOnSecurity identified and interviewed a 21-year-old man from Australia as the likely leader of the group, and the following month Australian authorities arrested that individual along with another Australian TeamPCP suspect.\n\nIn May, KrebsOnSecurity revealed that a contractor with the Cybersecurity and Infrastructure Security (CISA) had exposed roughly 844 MB of agency data and credentials — including administrative keys for three AWS GovCloud accounts — on a public GitHub repository called “Private-CISA” for nearly six months. When lawmakers in the House and Senate demanded to know why it took CISA more than two days to invalidate the exposed credentials after being notified, CISA produced a post-mortem report that blamed the delayed response on the complexities of the agency’s systems and interconnections with federal and industry partners.\n\nIn September, we showed how a breach at the identity verification company IDScan.net led to the theft of digital scans of more than 153 million drivers licenses from people in the United States and Canada, and to the emergence of a new cybercrime service called Nexus that was selling the stolen scans. Happily, Nexus closed up shop and disappeared shortly after that story, which prompted the FBI to announce it was investigating IDScan.net and forced the company to…"
+  },
+  {
+   "id": "news:5138f338ef817765",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+   "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+   "published": "2026-12-29T23:24:45Z",
+   "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
    }
   },
   {
@@ -64,19 +387,6 @@
    }
   },
   {
-   "id": "news:c0091db1a6817f6a",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-   "published": "2026-12-29T23:12:08Z",
-   "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:f8c877cc7fa48dc0",
    "type": "news",
    "source": "The Verge",
@@ -87,6 +397,19 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:0641fb793c3ed792",
+   "type": "news",
+   "source": "NPR News",
+   "title": "UN Condemns U.S. Strikes while Miami cheers",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+   "published": "2026-12-29T22:11:00Z",
+   "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
    }
   },
   {
@@ -111,8 +434,8 @@
    "published": "2026-12-29T22:09:08Z",
    "summary": "",
    "meta": {
-    "points": 120,
-    "comments": 37,
+    "points": 456,
+    "comments": 321,
     "domain": "hkattelu.com",
     "hn": "https://news.ycombinator.com/item?id=51110905",
     "truncated": true
@@ -133,58 +456,43 @@
    }
   },
   {
-   "id": "news:cc49136c7c5dc7a2",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T22:06:58Z",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:4b2aa1a984219545",
    "type": "news",
    "source": "Guardian Tech",
    "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
    "published": "2026-12-29T21:57:03Z",
-   "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber…",
+   "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
   },
   {
-   "id": "news:c9f983f74c320fba",
+   "id": "news:1a386955373ebd92",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-   "published": "2026-12-29T21:44:57Z",
-   "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+   "source": "NPR News",
+   "title": "Texas Landowners push back against the Trump administration's border wall plans",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+   "published": "2026-12-29T21:46:38Z",
+   "summary": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "NPR",
+    "domain": "npr.org"
    }
   },
   {
-   "id": "news:762137993d868c7e",
+   "id": "news:b936925e9d82cc7c",
    "type": "news",
-   "source": "Guardian World",
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "published": "2026-12-29T21:44:29Z",
-   "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international…",
+   "source": "NPR News",
+   "title": "The last working day for Link, the hospital dog",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+   "published": "2026-12-29T21:46:35Z",
+   "summary": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
    "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com",
-    "truncated": true
-   },
-   "content": "US isolated as UN security council members condemn attack on Cuba\n\nAllies and other world powers at emergency meeting denounce Havana strikes as breach of international law\n\nUS attack on Cuba – latest updates\n\nThe United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing.\n\nAn emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags.\n\nWith the exception of the US, four of the five veto-wielding permanent members of the security council – Russia, China, France and the UK – explicitly denounced or expressed reservations about the US action.\n\nChina’s representative, Fu Cong, condemned the US action and exhorted Washington to “return to the right path of dialogue and cooperation”.\n\nIn a combative rebuttal, Mike Waltz, the US ambassador to the UN, said Donald Trump had done his duty to “protect the American homeland from a growing offensive military threat” and was “damn right to give that order”. He brandished a poster showing the distance between Florida’s Key West and the communist-run island. “90 MILES. MINUTES AWAY,” the poster read.\n\nWaltz claimed Cuba was stockpiling dangerous technology and said the White House would not “allow a tottering, destabilising, failed state of the Cuban regime to become the Houthis of the Caribbean”, a reference to the Iran-aligned group that controls parts of Yemen and has been attacking shipping in the Gulf.\n\nIn comments that are likely to increase calls for Washington to back words with evidence, the ambassador added: “There is zero reason to have an arsenal of one-way suicide attack drones, subsurface, surface and aerial, to be developed right off our shores. What is the reason for having that offensive capability? Is it to attack Jamaica? Is it [the] Dominican Republic? Is it the Bahamas?” Waltz held up images of drones and said some were in Havana and “designed to detonate explosives against the hulls of ships”.\n\nThe brash rhetoric added further strain to Washington’s relations with allies and the UN. António Guterres, the outgoing secretary general, said the US strikes violated the UN charter’s prohibition on the use of force against the territorial integrity or political independence of any state.\n\n“At a time of growing divisions and dangerous confrontation, we must reaffirm a fundamental truth: the force of law must prevail over the law of force,” he told member states.\n\nThough many diplomats condemned the US strikes during the three-hour-long meeting, it ended with no formal resolution.\n\nThe appeal came amid the continued threat of further military action, with at least six US aerial refuelling planes flying near Cuba , according to the aircraft tracker Flightradar24.com. The US urged citizens to “reconsider” visiting the island and the Federal Aviation Administration extended a ban on American commercial flights over Cuba until 1900 GMT.\n\nIt came a day after US jets dropped 32 bombs on a naval shipyard and “completely destroyed” drones and other weapons intended to strike the US, according to Trump, who threatened to “go all the way” if Havana retaliated. Cuba called the US justification a “defamatory pretext” and vowed to resist any US invasion.\n\nCuba’s president, Miguel Díaz-Canel, earlier said he had thanked the Russian president, Vladimir Putin, for his support in a phone call on Tuesday. “We agree on the illegal, arbitrary and unjustified nature of the military aggression perpetrated by the US government against Cuba, in clear violation of the fundamental principles and rules of international law,” he said.\n\nGuterres, whose decade-long term at the UN ends on Thursday, called for de-escalation and said the crisis must not further deprive…"
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
   },
   {
    "id": "news:43f274b4474af8f6",
@@ -200,19 +508,6 @@
    }
   },
   {
-   "id": "news:d03dc387c6c54d83",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-   "published": "2026-12-29T21:39:58Z",
-   "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:43df3a50d2a6be5a",
    "type": "news",
    "source": "BBC World",
@@ -223,32 +518,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:39b5f6bbc55a7e7f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Driver rescued alive after four days buried under snow in Kashmir",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-   "published": "2026-12-29T21:17:55Z",
-   "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:a26496c965a5e996",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-   "published": "2026-12-29T21:06:31Z",
-   "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -273,39 +542,11 @@
    "published": "2026-12-29T20:50:58Z",
    "summary": "",
    "meta": {
-    "points": 187,
-    "comments": 141,
+    "points": 462,
+    "comments": 338,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51109767"
    }
-  },
-  {
-   "id": "news:094ac07e89992446",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Why a white man is fighting to keep a Caribbean island Black",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-   "published": "2026-12-29T20:45:22Z",
-   "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:0635eca8a0be9daf",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Why has Trump attacked Cuba now?",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-   "published": "2026-12-29T20:42:46Z",
-   "summary": "Western allies say the US strike violates international law.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "Video Duration 26 minutes 00 seconds 26:00\n\nWestern allies say the US strike violates international law.\n\nUS President Donald Trump is warning Cuba it could face more attacks, and is threatening a repeat of the operation in Venezuela.\n\nCriticism has been mounting at home and abroad, with many calling Monday’s strike illegal.\n\nlist 1 of 4 Why has Trump accused Cuba of funding Black Lives Matter?\n\nlist 2 of 4 UK PM ‘can’t support’ but avoids condemning US attack on Cuba\n\nlist 3 of 4 Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba\n\nlist 4 of 4 UN Security Council members spar over US strike on Cuba, international law\n\nSo why has Donald Trump acted now – and what does he hope to gain?\n\nPresenter: James Bays\n\nWilliam LeoGrande – Professor emeritus of government at the American University and former Congressional policy adviser on Latin America\n\nYohan Rodriguez – Journalist with Belly of the Beast, an independent US-based media outlet that covers Cuba and US-Cuba relations\n\nHelen Yaff – Professor of Latin American political economy at the University of Glasgow, and cohost of the “Cuba Analysis’ podcast\n\nPublished On 29 Dec 2026 29 Dec 2026"
   },
   {
    "id": "news:1fd12c35b2cf32f8",
@@ -318,19 +559,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:519e518a2229ac30",
-   "type": "news",
-   "source": "BBC World",
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T20:40:58Z",
-   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -355,13 +583,13 @@
    "published": "2026-12-29T20:17:47Z",
    "summary": "",
    "meta": {
-    "points": 120,
-    "comments": 21,
+    "points": 209,
+    "comments": 33,
     "domain": "openwall.com",
     "hn": "https://news.ycombinator.com/item?id=51109304",
     "truncated": true
    },
-   "content": "Openwall GNU/*/Linux server OS\n\nLinux Kernel Runtime Guard\n\nJohn the Ripper password cracker\n\nFree & Open Source for any platform\n\nWordlists for password cracking\n\npasswdqc policy enforcement\n\nFree & Open Source for Unix\n\nPro for Windows (Active Directory)\n\nyescrypt KDF & password hashing\n\nyespower Proof-of-Work (PoW)\n\ncrypt_blowfish password hashing\n\ntcb better password shadowing\n\nPluggable Authentication Modules\n\nscanlogd port scan detector\n\npopa3d tiny POP3 daemon\n\nblists web interface to mailing lists\n\nmsulogin single user mode login\n\nphp_mt_seed mt_rand() cracker\n\nSource code repositories (GitHub)\n\nFile archive & mirrors\n\nHow to verify digital signatures\n\nFollow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [thread-next>] [day] [month] [year] [list]\n\nMessage-ID: <20261229190159.61446-1-juanagusnicco@gmail.com> Date: Tue, 29 Dec 2026 14:01:59 -0500 From: Juan Agustin Niccolini <juanagusnicco@...il.com> To: oss-security@...ts.openwall.com Subject: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 Hello everyone, I am writing to inform you about CVE-2026-157840, \"ConfusedTCP\", a flaw in the Linux IP/TCP stack that allows a remote unauthenticated attacker to trigger an out-of-bounds read of a value that the kernel uses as a pointer for an increment. Servers that support both IPv4 and IPv6 are vulnerable. The flaw is remotely reachable in three different ways, one on any configuration, one on default configuration, and another one in a special case. None of them require a race condition but the first two need an attacker to guess a value, which they can do remotely. A remote kernel panic was achieved on production conditions and remote code execution was achieved under laboratory conditions. Affected versions ----------------- Introduced in v2.6.12-rc2 or earlier (2005-04-16) with commit 1da177e4c3f4 Fixed in v7.4 (2026-12-20) with commit 10d1066aa67c A fix has also been released in the following stable versions: 7.3.11, 6.18.71 Source: kernel.org CNA - https://lore.kernel.org/linux-cve-announce/2026122913-CVE-2026-157840-a1f1@gregkh/ Remote kernel memory corruption became possible in v3.6 (2012-09-30). A patch is not available for the stable branches 6.12, 6.6 and 6.1 as of 2026-12-29. Mitigation ---------- The two default configuration attack methods involve an ICMPv4 error that quotes a packet sent from 127.0.0.6 to 127.0.0.6. While such packet is valid, a legitimate client will never send it. Block it: sudo iptables -I INPUT ! -i lo -p icmp --icmp-type destination-unreachable -m u32 --u32 \"0>>22&0x3C@...0x7f000006\" -j DROP This does not protect L2TP tunnels over UDP/IPv6 that were created without a peer port. If using those, run: sudo sysctl -w net.ipv4.ip_no_pmtu_disc=2 It blocks all three attacks but it turns off IPv4 path MTU discovery, which can reduce performance or hang connections on some network paths. Note that both commands apply only to the network namespace where they are run, so containers with their own reachable IPv4 address need them too. Neither survives a reboot. Source: https://agus.red/ConfusedTCP#mitigation Impact ------ A remote attacker first brute forces a hash collision or a SYN cookie of a v4mapped address. The first one takes 2^32 attempts (1.2 TB of traffic) and the second one 2^29 guesses (40 GB of traffic). Speed depends on how many guesses the network and the server can handle per unit of time. On a VM with 4 vCPUs, running an nginx server and Ubuntu 24.04, the SYN cookie remote attack took 48 minutes to guess a cookie and cause memory corruption that panicked the kernel. If the server runs an L2TP tunnel over UDP/IPv6 bound to :: (non-default), the attack is deterministic from the start and needs no guessing. If the attacker finds a hash collision they can cause memory corruption deterministically and repeatedly until the server reboots or panics, and resets the hashing keys. The…"
+   "content": "Openwall GNU/*/Linux server OS\n\nLinux Kernel Runtime Guard\n\nJohn the Ripper password cracker\n\nFree & Open Source for any platform\n\nWordlists for password cracking\n\npasswdqc policy enforcement\n\nFree & Open Source for Unix\n\nPro for Windows (Active Directory)\n\nyescrypt KDF & password hashing\n\nyespower Proof-of-Work (PoW)\n\ncrypt_blowfish password hashing\n\ntcb better password shadowing\n\nPluggable Authentication Modules\n\nscanlogd port scan detector\n\npopa3d tiny POP3 daemon\n\nblists web interface to mailing lists\n\nmsulogin single user mode login\n\nphp_mt_seed mt_rand() cracker\n\nSource code repositories (GitHub)\n\nFile archive & mirrors\n\nHow to verify digital signatures\n\nFollow @Openwall on Twitter for new release announcements and other news [<prev] [next>] [thread-next>] [day] [month] [year] [list]\n\nMessage-ID: <20261229190159.61446-1-juanagusnicco@gmail.com> Date: Tue, 29 Dec 2026 14:01:59 -0500 From: Juan Agustin Niccolini <juanagusnicco@...il.com> To: oss-security@...ts.openwall.com Subject: CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4 Hello everyone, I am writing to inform you about CVE-2026-157840, \"ConfusedTCP\", a flaw in the Linux IP/TCP stack that allows a remote unauthenticated attacker to trigger an out-of-bounds read of a value that the kernel uses as a pointer for an increment. Servers that support both IPv4 and IPv6 are vulnerable. The flaw is remotely reachable in three different ways, one on any configuration, one on default configuration, and another one in a special case. None of them require a race condition but the first two need an attacker to guess a value, which they can do remotely. A remote kernel panic was achieved on production conditions and remote code execution was achieved under laboratory conditions. Affected versions ----------------- Introduced in v2.6.12-rc2 or earlier (2005-04-16) with commit 1da177e4c3f4 Fixed in v7.4 (2026-12-20) with commit 10d1066aa67c A fix has also been released in the following stable versions: 7.3.11, 6.18.71 Source: kernel.org CNA - https://lore.kernel.org/linux-cve-announce/2026122913-CVE-2026-157840-a1f1@gregkh/ Remote kernel memory corruption became possible in v3.6 (2012-09-30). A patch is not available for the stable branches 6.12, 6.6 and 6.1 as of 2026-12-29. Mitigation ---------- The two default configuration attack methods involve an ICMPv4 error that quotes a packet sent from 127.0.0.6 to 127.0.0.6. While such packet is valid, a legitimate client will never send it. Block it: sudo iptables -I INPUT ! -i lo -p icmp --icmp-type destination-unreachable -m u32 --u32 \"0>>22&0x3C@20=0x7f000006\" -j DROP This does not protect L2TP tunnels over UDP/IPv6 that were created without a peer port. If using those, run: sudo sysctl -w net.ipv4.ip_no_pmtu_disc=2 It blocks all three attacks but it turns off IPv4 path MTU discovery, which can reduce performance or hang connections on some network paths. Note that both commands apply only to the network namespace where they are run, so containers with their own reachable IPv4 address need them too. Neither survives a reboot. Source: https://agus.red/ConfusedTCP#mitigation Impact ------ A remote attacker first brute forces a hash collision or a SYN cookie of a v4mapped address. The first one takes 2^32 attempts (1.2 TB of traffic) and the second one 2^29 guesses (40 GB of traffic). Speed depends on how many guesses the network and the server can handle per unit of time. On a VM with 4 vCPUs, running an nginx server and Ubuntu 24.04, the SYN cookie remote attack took 48 minutes to guess a cookie and cause memory corruption that panicked the kernel. If the server runs an L2TP tunnel over UDP/IPv6 bound to :: (non-default), the attack is deterministic from the start and needs no guessing. If the attacker finds a hash collision they can cause memory corruption deterministically and repeatedly until the server reboots or panics, and resets the hashing keys. The…"
   },
   {
    "id": "news:f0d232b94cc92e52",
@@ -390,32 +618,6 @@
    }
   },
   {
-   "id": "news:7d2e12bc955fedac",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-   "published": "2026-12-29T20:10:37Z",
-   "summary": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:d22f96ef20c10133",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "‘Hands off Cuba’: Protests continue over US air strikes",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-   "published": "2026-12-29T20:01:36Z",
-   "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51109070",
    "type": "story",
    "source": "Hacker News",
@@ -424,8 +626,8 @@
    "published": "2026-12-29T20:01:30Z",
    "summary": "",
    "meta": {
-    "points": 532,
-    "comments": 190,
+    "points": 962,
+    "comments": 394,
     "domain": "wakefield.co",
     "hn": "https://news.ycombinator.com/item?id=51109070",
     "truncated": true
@@ -467,13 +669,27 @@
    "published": "2026-12-29T19:14:09Z",
    "summary": "",
    "meta": {
-    "points": 118,
-    "comments": 47,
+    "points": 190,
+    "comments": 100,
     "domain": "media.ccc.de",
     "hn": "https://news.ycombinator.com/item?id=51108394",
     "truncated": false
    },
    "content": "We have forgotten that privacy is a means, not a goal\n\naccess Ethics, Society and Politics Playlists: '40c3' videos starting here / audio\n\nIn the last years, privacy has gained a lot of traction. From being a wish of activists, privacy has become a center of regulations, funding programs, product development, and academic research beyond niche domains. This shift has led to advances in Privacy Enhancing Technologies (PETs) that were unthinkable in the early 2000s. As a result, we now have a large collection of PETs that allow all sorts of computation and proving without revealing data, and that are being deployed at large scale by both Big Tech and smaller players. These deployments, while increasing privacy, do not always meet the core goals of early PETs designs: protecting people and allowing them to counter power imbalances. For example, privacy-preserving advertising that maintains the targeted advertisement business model, and results in the same harmful recommendations to users; privacy-preserving machine learning that uses the same data as before, keeping the same extractive practices; or privacy-preserving age verification, which has the same potential to lead to exclusion and discrimination as the privacy invasive counterpart. We argue that there is a need to change the discourse around PETs to focusing on the harms that they prevent or enable, rather than on their capacity to hide data.\n\nIn this talk, we revisit the process of privacy engineering aiming to diagnose when and why PETs are not sufficient to claim that deployments are desirable. Through examples, we illustrate cases when PETs eliminate information flows, and yet do not mitigate harm potential and permit (and even increase) power relations. This is because many PETs deployments do not constrain system's functionality, and as such permit the same harms as when the flows exist. We then argue that a change is needed, both in advocacy and academia, when designing, deploying, and demanding PETs, to ensure that they are tools to give power to the people rather than tools to cement the current status quo, in which digitalization has become a control mechanism rather than an empowering one. We provide a path forward, arguing that purpose limitation is a much better terminology to describe what the goal of PETs deployment should be than the current data minimization discourse.\n\nLicensed to the public under http://creativecommons.org/licenses/by/4.0\n\neng-deu-por 442.7 MB\n\neng-deu-por 184.0 MB\n\neng-deu-por 488.7 MB\n\neng-deu-por 201.4 MB\n\neng-deu-por 482.2 MB\n\neng-deu-por 180.3 MB\n\nThese files contain multiple languages.\n\nThis Talk was translated into multiple languages. The files available for download contain all languages as separate audio-tracks. Most desktop video players allow you to choose between them.\n\nPlease look for \"audio tracks\" in your desktop video player.\n\nB8ETJZ 2026 40c3 Ethics, Society and Politics access 40c3-eng 40c3-deu 40c3-por Day 3"
+  },
+  {
+   "id": "paper:2612.47187",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+   "url": "https://arxiv.org/abs/2612.47187v1",
+   "published": "2026-12-29T18:59:37Z",
+   "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their…",
+   "meta": {
+    "authors": "Yuxuan Wu, Gus Xia",
+    "pdf": "https://arxiv.org/pdf/2612.47187v1",
+    "arxiv": "2612.47187v1"
+   }
   },
   {
    "id": "news:f7240dfc5e2e60c4",
@@ -486,6 +702,174 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "paper:2612.47170",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+   "url": "https://arxiv.org/abs/2612.47170v1",
+   "published": "2026-12-29T18:53:44Z",
+   "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse. Neither correlation is significant under an exact permutation test, and counting suboptimal rollouts as successes swaps them and keeps both picks. A scorer that prefers shorter clips detects success better than every evaluator, yet its pick costs 18.2 points. On RoboArena, we use double-blind human comparisons over 5,106 episodes of seven policies. Every evaluator with a positive rank correlation picks the reference winner or a near-tied runner-up when it sees the exterior camera…",
+   "meta": {
+    "authors": "Dongda Li, Senem Velipasalar",
+    "pdf": "https://arxiv.org/pdf/2612.47170v1",
+    "arxiv": "2612.47170v1"
+   }
+  },
+  {
+   "id": "paper:2612.47164",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://arxiv.org/abs/2612.47164v1",
+   "published": "2026-12-29T18:51:40Z",
+   "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at…",
+   "meta": {
+    "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.47164v1",
+    "arxiv": "2612.47164v1"
+   }
+  },
+  {
+   "id": "paper:2612.47157",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+   "url": "https://arxiv.org/abs/2612.47157v1",
+   "published": "2026-12-29T18:48:09Z",
+   "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1…",
+   "meta": {
+    "authors": "Deepti Gupta, Lulu Xie, Akshay Mhatre, Noujoud Nader, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.47157v1",
+    "arxiv": "2612.47157v1"
+   }
+  },
+  {
+   "id": "paper:2612.47153",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Trojan Workers in Decentralized LLM Inference",
+   "url": "https://arxiv.org/abs/2612.47153v1",
+   "published": "2026-12-29T18:47:22Z",
+   "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback…",
+   "meta": {
+    "authors": "Niccolò Ronchetti",
+    "pdf": "https://arxiv.org/pdf/2612.47153v1",
+    "arxiv": "2612.47153v1"
+   }
+  },
+  {
+   "id": "paper:2612.47147",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "https://arxiv.org/abs/2612.47147v1",
+   "published": "2026-12-29T18:44:12Z",
+   "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol.…",
+   "meta": {
+    "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.47147v1",
+    "arxiv": "2612.47147v1"
+   }
+  },
+  {
+   "id": "paper:2612.47136",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Grounding Video Understanding in 4D Motion Evidence",
+   "url": "https://arxiv.org/abs/2612.47136v1",
+   "published": "2026-12-29T18:35:23Z",
+   "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences support measuring the motion of these objects and how it changes over the video. We further incorporate camera motion and organize these complementary observations into query-grounded motion evidence. By connecting geometric measurements to the objects and events in the question, this evidence provides VLMs with an explicit basis for motion reasoning alongside the video's visual context. Experiments across five video benchmarks and five VLMs demonstrate substantial gains in motion understanding and reasoning, outperforming visual prompting and supervised fine-tuning on average. Averaged over…",
+   "meta": {
+    "authors": "Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.47136v1",
+    "arxiv": "2612.47136v1"
+   }
+  },
+  {
+   "id": "paper:2612.47121",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+   "url": "https://arxiv.org/abs/2612.47121v1",
+   "published": "2026-12-29T18:27:29Z",
+   "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC…",
+   "meta": {
+    "authors": "Akshit Srivastava, Pin-Yu Chen",
+    "pdf": "https://arxiv.org/pdf/2612.47121v1",
+    "arxiv": "2612.47121v1"
+   }
+  },
+  {
+   "id": "paper:2612.47113",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+   "url": "https://arxiv.org/abs/2612.47113v1",
+   "published": "2026-12-29T18:25:06Z",
+   "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formulation penalizes outdated and redundant data, leading to improved robustness against non-i.i.d. distributions. To solve the NP-hard problem efficiently, a projected gradient descent (PGD) method is developed. The simulation results demonstrate that the proposed cooperative approach achieves a balanced delay of 0.042 s, close to edge-only computing (0.033 s) and 30% lower than the CS-only mode, while improving clustering accuracy to 99.2% (up to 15% higher than the baseline). Moreover, it reduces the central server load by nearly half, ensuring scalability and latency compliance within 3GPP…",
+   "meta": {
+    "authors": "Hamid Saeedi, Ali Nouruzi",
+    "pdf": "https://arxiv.org/pdf/2612.47113v1",
+    "arxiv": "2612.47113v1"
+   }
+  },
+  {
+   "id": "paper:2612.47111",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+   "url": "https://arxiv.org/abs/2612.47111v1",
+   "published": "2026-12-29T18:23:06Z",
+   "summary": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, production, cares about expanding the corpus of formalized knowledge. Another focus, understanding, cares about appropriating and reinterpreting it for peers in mathematics or in other disciplines, for society and for the generations to come. We propose a brief historical summary to argue that, for centuries, the two foci coincided in practice: mathematics looked like a circle with the humans at its center. Mathematical formalism, developed at the beginning of the modern era to free the human mind from calculation, opened the way to separating the two foci, which nonetheless remained almost…",
+   "meta": {
+    "authors": "Raffaele Marco Carbone, Marco D'Ambra",
+    "pdf": "https://arxiv.org/pdf/2612.47111v1",
+    "arxiv": "2612.47111v1"
+   }
+  },
+  {
+   "id": "paper:2612.47105",
+   "type": "paper",
+   "source": "arXiv cs.AI",
+   "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+   "url": "https://arxiv.org/abs/2612.47105v1",
+   "published": "2026-12-29T18:18:49Z",
+   "summary": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to accelerate decoding and repurposes post-action waits for speculative early inference. During decoding, EchoCUA merges candidate continuations retrieved from earlier responses with those from a lightweight draft model into a speculation tree verified in a single forward pass. After each action, EchoCUA uses adaptive visual stabilization to release screenshots promptly while concurrently prefilling shared context and launching speculative inference on candidate screenshots. Experiments on OSWorld and MobileWorld show that EchoCUA achieves a 1.55x-3.09x decoding speedup and reduces end-to-end task time by 39.7-53.8% over the autoregressive baseline while preserving task success rate.",
+   "meta": {
+    "authors": "Xiangru Jian, Zhiang Wu, Lingwei Gu, Wei Pang, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.47105v1",
+    "arxiv": "2612.47105v1"
+   }
+  },
+  {
+   "id": "paper:2612.47103",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+   "url": "https://arxiv.org/abs/2612.47103v1",
+   "published": "2026-12-29T18:18:09Z",
+   "summary": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.",
+   "meta": {
+    "authors": "Yu Geng, Li Liu, William K. Cheung",
+    "pdf": "https://arxiv.org/pdf/2612.47103v1",
+    "arxiv": "2612.47103v1"
+   }
+  },
+  {
+   "id": "paper:2612.47086",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+   "url": "https://arxiv.org/abs/2612.47086v1",
+   "published": "2026-12-29T18:10:01Z",
+   "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior stitches limited to perplexity or multiple-choice scoring, our relays generate autonomously at near-native quality on demanding reasoning benchmarks -- reaching 82.2% on GSM8K at 30B scale and 75.8% on MATH-500 across scales via pure distillation, while matching the 31B donor's single-order likelihood accuracy on GPQA Diamond (42.9%) -- and generalize zero-shot across languages and visual inputs. This framework contains Plato's Key as a single-position special case, redirecting…",
+   "meta": {
+    "authors": "Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang",
+    "pdf": "https://arxiv.org/pdf/2612.47086v1",
+    "arxiv": "2612.47086v1"
    }
   },
   {
@@ -502,19 +886,18 @@
    }
   },
   {
-   "id": "news:f2fe9601ca70c6cb",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T17:54:00Z",
-   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "id": "paper:2612.47085",
+   "type": "paper",
+   "source": "arXiv cs.CL",
+   "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+   "url": "https://arxiv.org/abs/2612.47085v1",
+   "published": "2026-12-29T18:09:46Z",
+   "summary": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-function test changes whether this relation is present while preserving every entity's correct final answer. Across 16 two-layer transformers trained from different seeds and tested halfway through training, adding a false witness raises the mean rate of following the incorrect suggestion, from 20.1% to 41.3%. Activation patching identifies the attention mechanism behind this effect. Query-key matching favors the irrelevant entity, and its value vector supplies the answer. Replacing the query alone can recover the correct answer. Models become accurate on inputs without suggestions before they learn to resist incorrect suggestions. In matched training experiments, giving each entity access to its…",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "An 11-year-old US-born boy has become the highest-ranking Buddhist leader in Mongolia, after a ceremony at a monastery in the capital, Ulaanbaatar.\n\nHe was enthroned as the 10th reincarnation of Jebtsundamba Khutuktu, a major Tibetan Buddhist figure widely known as the Bogd in Mongolia.\n\nThe Dalai Lama, the spiritual leader of Tibetan Buddhists, publicly recognised the child as the latest in the Bogd lineage in 2023.\n\nThe recognition angered China, which governs Tibet and has long regarded the exiled Dalai Lama as a separatist. In a warning on Tuesday, Beijing urged Mongolia to respect China's position and \"resist interference\".\n\nThe boy, who was born in May 2015 and has been publicly identified only as A. Altannar, is one of twin boys born in the United States to a prominent Mongolian family.\n\nHe was first recognised as the 10th Bogd by the Dalai Lama during a visit to Mongolia in 2016, although the decision was not made public until 2023.\n\nHe told attendees during Tuesday's ceremony: \"I will strive to live up to your trust and devote myself to my studies\".\n\nHe also congratulated Mongolians on 115 years of independence from the Qing dynasty, the last imperial rulers of China.\n\nDuring the ceremony at the Gandantegchinlen monastery, he sat on a throne while draped in colourful robes as devotees presented Buddhist scriptures and offerings.\n\nJavzandorj Dulamragchaa, head of the Centre of Mongolian Buddhists and the monastery's chief abbot, told the ceremony: \"We have waited for this day for many years.\"\n\nNo representatives from the Mongolian government were present at the ceremony.\n\nThe Dalai Lama fled Tibet after Chinese troops crushed an attempted uprising in 1959 and has lived in exile in India ever since.\n\nSince then, the spiritual leader has been considered a dangerous separatist by China because of his calls for Tibetan self-rule.\n\nThe boy's family initially rejected the Dalai Lama's recognition.\n\n\"It was a complete shock,\" Munkhnasan Narmandakh, the boy's mother, told the BBC in 2025.\n\n\"We got very worried, obviously, because of the safety issues we thought we would be facing, therefore we rejected it, initially,\" Narmandakh said.\n\n\"We had to confirm on our own what took place in terms of the selection process and how our family came to be shortlisted.\"\n\nThe latest reincarnation of the Bogd is the third to reside in Mongolia. His predecessor died in 2012.\n\nWhen the Dalai Lama visited Mongolia in 2016, the Chinese government reacted unfavourably and closed a vital trade route to the country.\n\nMongolia has not allowed the Dalai Lama to return to the country since.\n\nA spokeswoman for Beijing's foreign ministry said on Tuesday: \"We urge the Mongolian side to take China's position seriously and stand firmly against interference by external forces, the Dalai group in particular.\"\n\nWho is the Dalai Lama and why does he live in exile?"
+    "authors": "Xianquan Yan, Kehan Liu, Hakan Akgün, Kenji Kawaguchi, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.47085v1",
+    "arxiv": "2612.47085v1"
+   }
   },
   {
    "id": "news:a7a72a43f57240a6",
@@ -530,6 +913,20 @@
    }
   },
   {
+   "id": "paper:2612.47034",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A Comparative Study of Four Instruction-Tuned Models",
+   "url": "https://arxiv.org/abs/2612.47034v1",
+   "published": "2026-12-29T17:47:39Z",
+   "summary": "Software vulnerability detection at function level remains a high-value but unreliable target for deep learning, and large language models that improve accuracy are often too costly or too slow for CI/CD pipelines, on-premise audits, or regulated environments. We fine-tune four general-purpose instruction-tuned small language models (SLMs), Qwen2.5-1.5B-Instruct, Gemma-2-2B-it, Llama-3.2-1B-Instruct, and SmolLM2-1.7B-Instruct, with one LoRA adapter each on a CWE-enriched C/C++ corpus derived from DiverseVul, and evaluate every model before and after fine-tuning on the same fixed 200-sample held-out test set. We report a label-based view (vulnerable/safe verdict and CWE exact match) and a semantic-similarity view (Sentence-BERT cosine similarity and BERTScore F1). Averaged across the four models, fine-tuning raises classification accuracy by 15.4 percentage points over the parseable subsets (from 6.8% to 63.6% when all 200 items are scored and unparseable outputs count as wrong), mean cosine similarity from 0.523 to 0.785, and mean BERTScore F1 from 0.816 to 0.937. CWE exact-match accuracy rises from 0.0% to an average of 25.75%, with a best of 40.0% for Gemma-2-2B-it. No…",
+   "meta": {
+    "authors": "Chamara Vishwajith, Viranga Weerabandara, Kavindu Rathnayaka, Dheera Warnakulasuriya",
+    "pdf": "https://arxiv.org/pdf/2612.47034v1",
+    "arxiv": "2612.47034v1"
+   }
+  },
+  {
    "id": "news:ac12e2d2e4e52307",
    "type": "news",
    "source": "NPR News",
@@ -540,6 +937,34 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
+   }
+  },
+  {
+   "id": "paper:2612.47003",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment",
+   "url": "https://arxiv.org/abs/2612.47003v1",
+   "published": "2026-12-29T17:31:46Z",
+   "summary": "Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering, and faster virtual machines. However, every block's state changes must also be Merkleized: its write set is applied to an authenticated tree whose root must be included in the block, a step that lies on the critical path of block production. We show that, when mainnet blocks are replayed, this step can cost more than execution. We replay 25k consecutive Ethereum mainnet blocks on REVM and measure the processing time of each block, from executing its transactions to persisting its tree. With the Merkle Patricia trie (MPT) of Reth, computed by its sequential StateRoot, root construction takes 65% of this time on average and transaction execution only 19%. With a sequential Jellyfish Merkle tree (JMT), construction takes 36% and execution 32%. In our replay, even a much faster executor would therefore shorten a block by at most 19% with the MPT. In this paper, we present a parallel JMT (pJMT), a root-construction engine that parallelizes the standard batched update of the JMT up to a configurable cutoff depth d, yields up to 16^d independent subtrees…",
+   "meta": {
+    "authors": "Parwat Singh Anjana, Rohit Kapoor",
+    "pdf": "https://arxiv.org/pdf/2612.47003v1",
+    "arxiv": "2612.47003v1"
+   }
+  },
+  {
+   "id": "paper:2612.46995",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Quantum polarization in the full natural regime",
+   "url": "https://arxiv.org/abs/2612.46995v1",
+   "published": "2026-12-29T17:26:17Z",
+   "summary": "The complexity class Quantum Statistical Zero-Knowledge ($\\sf QSZK$) consists of promise problems that admit quantum interactive proof systems with the statistical zero-knowledge property, where closeness is measured by the trace distance. The Quantum State Distinguishability Problem (QSD), introduced by Watrous (FOCS 2002), is thus widely regarded as the canonical $\\sf QSZK$-complete problem. For more than two decades, the $\\sf QSZK$ containment for ${\\rm QSD}[a,b]$ in the constant-parameter regime was known only for $a^2>b$. Very recently, this containment was strengthened to cover the natural regime $a>b$ in Hu and Liu (STACS 2027, to appear), and the same approach automatically extends to the shrinking gaps $a(n)-b(n)\\geq 1/O(\\log{n})$. In this work, we establish that ${\\rm QSD}[a,b]$ is in $\\sf QSZK$ throughout the full natural regime, where $a(n)-b(n)\\geq 1/{\\rm poly}(n)$. To this end, we give a Karp reduction to the Quantum Entropy Difference Problem (QED), introduced by Ben-Aroya, Schwartz, and Ta-Shma (ToC, 2010). Our approach connects both sides of the reduction via log-determinants: Coulson's integral formula yields a positive combination of log-determinants…",
+   "meta": {
+    "authors": "Yupan Liu",
+    "pdf": "https://arxiv.org/pdf/2612.46995v1",
+    "arxiv": "2612.46995v1"
    }
   },
   {
@@ -564,8 +989,8 @@
    "published": "2026-12-29T17:06:32Z",
    "summary": "",
    "meta": {
-    "points": 106,
-    "comments": 8,
+    "points": 259,
+    "comments": 33,
     "domain": "mainichi.jp",
     "hn": "https://news.ycombinator.com/item?id=51106581"
    }
@@ -579,10 +1004,38 @@
    "published": "2026-12-29T16:56:17Z",
    "summary": "",
    "meta": {
-    "points": 526,
-    "comments": 220,
+    "points": 653,
+    "comments": 274,
     "domain": "380kv.eu",
     "hn": "https://news.ycombinator.com/item?id=51106419"
+   }
+  },
+  {
+   "id": "paper:2612.46938",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates",
+   "url": "https://arxiv.org/abs/2612.46938v1",
+   "published": "2026-12-29T16:55:36Z",
+   "summary": "Truncating a pretrained speech encoder reduces inference cost in speech deepfake detection, but its impact on robustness to neural audio coding remains unclear. We investigate this trade-off by truncating a frozen WavLM Large encoder at different depths and training a separate attentive statistics pooling head for each. Retaining the first third of the encoder reduces median inference latency by 46\\% and achieves a mean equal error rate (EER) of 4.47\\% on the ASVspoof 2021 deepfake benchmark. Through paired evaluations of the same utterances, we find that increasing encoder depth reduces EER under EnCodec but increases it under Descript Audio Codec at 6 kb/s. Doubling the EnCodec bitrate reverses the EER ranking between the two depths, while the deeper detector consistently produces fewer false alarms at the original decision thresholds.",
+   "meta": {
+    "authors": "Yuheng Zhang, Yuxuan Zhou, Xinshuai Guo, Tianchi Xu, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.46938v1",
+    "arxiv": "2612.46938v1"
+   }
+  },
+  {
+   "id": "paper:2612.46937",
+   "type": "paper",
+   "source": "arXiv cs.CR",
+   "title": "Classical Verification of Quantum Sampling with Negligible Error",
+   "url": "https://arxiv.org/abs/2612.46937v1",
+   "published": "2026-12-29T16:53:47Z",
+   "summary": "We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover. Most existing protocols only verify decision problems, where the correct output is a single deterministic bit. In contrast, our protocol verifies quantum sampling problems, where the task is to sample from the output distribution of a quantum computation, and achieves negligible soundness error, improving on the inverse-polynomial error of earlier work. The security guarantee, which assumes only the existence of quantum-secure trapdoor claw-free functions, is that the verifier's output is computationally indistinguishable from an ideal experiment that either rejects or runs the quantum computation honestly. At a technical level, we first present an information-theoretically secure construction in a model where the verifier only prepares and sends single qubits from a fixed finite set. The challenge here is to design a coherent error reduction procedure, which we achieve by combining measurement-based quantum computation with authenticated magic state distillation. We then show how to make the verifier fully classical by combining the above protocol…",
+   "meta": {
+    "authors": "Kai-Min Chung, Alexandru Cojocaru, Yi Lee, Han-Hsuan Lin, et al.",
+    "pdf": "https://arxiv.org/pdf/2612.46937v1",
+    "arxiv": "2612.46937v1"
    }
   },
   {
@@ -637,7 +1090,7 @@
     "domain": "theverge.com",
     "truncated": false
    },
-   "content": "Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nDec 29, 2026, 4:04 PM UTC\n\nis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nWooting is returning to full-size keyboards with the 100HE , the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027 , but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE , have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “brand new features,” but we’ll have to wait to see what those are. For now the 100HE is still in the design validation test phase, ahead of an early access testing program.\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nAnthropic removes Claude feature that silently scanned your devices\n\nClaude’s office suite is a logical step toward workplace slopification\n\nThe Pixel Tag is almost the best Android tracker around\n\nWith the Echo Show 16, Amazon finally put a computer in my kitchen\n\nI’m ready to hand my inbox over to AI\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA new app tries to redefine your relationship with phone calls\n\nThe Aeon Pro is an elite controller for the gamer who has everything else\n\nPlayStation has been training AI on your personal data for months\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAnthropic removes Claude feature that silently scanned your devices\n\nA new app tries to redefine your relationship with phone calls\n\nAllison Johnson 2:00 PM UTC\n\nThe Aeon Pro is an elite controller for the gamer who has everything else\n\nBrad Bourque 2:00 PM UTC\n\nPlayStation has been training AI on your personal data for months\n\nJess Weatherbed 1:57 PM UTC\n\nA guide to Congress’ big plans for Big Tech\n\nLauren Feiner 1:00 PM UTC\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAllison Johnson 1:00 PM UTC\n\nAnthropic removes Claude feature that silently scanned your devices\n\nJess Weatherbed 11:11 AM UTC\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nThe year AI broke our faith in the written world\n\nThe movies we couldn’t stop talking about in 2026\n\nAmazon’s Echo Show 16 is the most useful smart display I’ve tested"
+   "content": "Wooting’s 100HE is its next full-size keyboard, coming in 2027\n\nWooting says it’s giving its full-size Two HE keyboard ‘the update it deserves.’﻿\n\nDec 29, 2026, 4:04 PM UTC\n\nis a news writer covering all things consumer tech. Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\n\nWooting is returning to full-size keyboards with the 100HE , the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027 , but Wooting hasn’t announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light refresh of the Wooting Two HE, with a new chassis and flat media keys above the numpad.\n\nWhen Wooting launched its last full-size keyboard, Hall effect switches were still niche, but its smaller keyboards, like the 60HE , have popularized them in the years since. The analog switches, combined with features like Wooting’s Rapid Trigger, can help speed up PC gaming performance with quicker key activation and customizable actuation and reset points. Wooting’s page for the 100HE says it will have some “brand new features,” but we’ll have to wait to see what those are. For now the 100HE is still in the design validation test phase, ahead of an early access testing program.\n\nFollow topics and authors from this story to see more like this in your personalized homepage feed and to receive email updates.\n\nMeta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work\n\nAnthropic removes Claude feature that silently scanned your devices\n\nClaude’s office suite is a logical step toward workplace slopification\n\nThe Pixel Tag is almost the best Android tracker around\n\nWith the Echo Show 16, Amazon finally put a computer in my kitchen\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA new app tries to redefine your relationship with phone calls\n\nThe Aeon Pro is an elite controller for the gamer who has everything else\n\nPlayStation has been training AI on your personal data for months\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAnthropic removes Claude feature that silently scanned your devices\n\nA new app tries to redefine your relationship with phone calls\n\nAllison Johnson Dec 29\n\nThe Aeon Pro is an elite controller for the gamer who has everything else\n\nPlayStation has been training AI on your personal data for months\n\nJess Weatherbed Dec 29\n\nA guide to Congress’ big plans for Big Tech\n\nLauren Feiner Dec 29\n\nClaude’s office suite is a logical step toward workplace slopification\n\nAllison Johnson Dec 29\n\nAnthropic removes Claude feature that silently scanned your devices\n\nJess Weatherbed Dec 29\n\nAdvertiser Content From\n\nThis is the title for the native ad\n\nA guide to Congress’ big plans for Big Tech\n\nClaude’s office suite is a logical step toward workplace slopification\n\nThe year AI broke our faith in the written world\n\nThe movies we couldn’t stop talking about in 2026\n\nAmazon’s Echo Show 16 is the most useful smart display I’ve tested"
   },
   {
    "id": "news:7a0259484ca0b054",
@@ -666,23 +1119,6 @@
    }
   },
   {
-   "id": "story:51105330",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
-   "published": "2026-12-29T15:45:09Z",
-   "summary": "",
-   "meta": {
-    "points": 416,
-    "comments": 110,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51105330",
-    "truncated": true
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nLive Demo | Colab | Models | Benchmarks | Quick Start | Architecture | Paper 1 | Citation License : Apache-2.0 | Paper : arXiv:2612.39723 | Models : Hugging Face\n\nMarlin ( marlin-kv ) is the official PyTorch library, evaluation suite, and open-weight model family for Marlin: Recurrent KV Memory for Looped Language Models by Konstantinos Sarantinos and Gregory Sarantinos (Simeron Technologies).\n\nMarlin-4B (2.6 GB, trained on Qwen3.5-4B, 256K context): 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, leading all <= 4 GB models and beating Devstral Small 2 24B, Ministral 3 (3B, 8B, 14B), Gemma 4 E2B (5B total), Phi-4 14B, Qwen3-8B, and base Qwen3.5-4B.\n\nMarlin-4B-Dory (trained on NVIDIA Dory 2.0-4B, zero external teacher): 100% pure self-distillation lifting fast K=2 MATH-500 from 21.4% to 70.0% (+48.6 pp) and 6-exam avg from 51.8% to 61.1%.\n\nMarlin-9B (5.3 GB, trained on Qwen3.5-9B): Drop-in k=1 weights reaching 62.1% GPQA Diamond (+12.6 pp vs. base 9B), 90.8% HumanEval, and 93.2% GSM8K at 2.6x faster decode.\n\nZero extra parameters and raw logs included: Every table and chart traces directly to raw JSON files in eval_results/ .\n\n66.0% 6-exam avg, 114.9 tok/s M4 Max, 3.6x faster than Qwen3.5-9B\n\nDrop-in k=1 : 62.1% GPQA (+12.6 pp), 90.8% HumanEval, 93.2% GSM8K\n\nPure zero-teacher K=2 : 61.1% avg (+9.3 pp vs. NT), 70.0% MATH-500 (+48.6 pp)\n\nAll models ran inside the same zero-shot greedy No-Think evaluation setup ( temperature=0.0 , max_tokens=2048 , enable_thinking=False for baselines, B=512 bounded slots for Marlin, and native mistral_common chat formatting for Mistral 3 and Devstral 2) across GPQA Diamond ( N=198 ), MATH-500 ( N=500 ), HumanEval ( N=164 ), MBPP ( N=257 ), IFEval ( N=541 ), and LiveCodeBench v6 ( N=175 ). Gemma 4 E2B (9.4% boxed) and Gemma 4 E4B (4.2% boxed) use official math_verify on MATH-500 so omitted \\boxed{} formatting is never penalized. Raw JSON outputs are committed under eval_results/ . All charts use linear axes.\n\n1. Marlin-4B vs. Latest 2025-2026 Open Models (3B to 24B, Linear Scale)\n\n4-Bit Size / Est. Decode ( 100 GB/s )\n\nMarlin-4B (2.6 GB, 11.2 s) remains the top model under 4 GB and beats all four newest Mistral sub-25B models ( Ministral 3 3B 54.8%, Ministral 3 8B 58.8%, Ministral 3 14B 62.7%, Devstral Small 2 24B 65.1%) plus Gemma 4 E2B (61.7%, 5.1B total, 3.1 GB). Larger models scoring higher overall require 2x to 3x more memory and 3.6x to 4.1x slower decode: Qwen3.5-9B (68.8%, 5.3 GB, 40.8 s), Gemma 4 E4B (69.2%, 8.0B total, 5.3 GB, 43.1 s), and Gemma 4 12B (78.0%, 7.5 GB, 45.8 s). Under the matched 2,048-token math_verify grader, Marlin-4B scores 82.8% on MATH-500 (67.8% 6-exam average). Our larger Marlin-9B ( k=1 standard weights, 5.3 GB, 15.5 s) reaches 62.1% GPQA Diamond , 90.8% HumanEval , 82.5% MBPP , and 93.2% GSM8K .\n\n2. Marlin-4B-Dory vs. Initial NVIDIA Dory 2.0-4B (Fast K=2 Mode, Zero External Teacher)\n\nBenchmark ( K=2 Fast Mode)\n\nInitial Dory 2.0-4B (NT)\n\nInitial Dory 2.0-4B ( B=256 )\n\nMarlin-4B-Dory ( k=8 )\n\nMarlin-4B-Dory ( k=1 )\n\nMean Total Tokens ( K=2 )\n\n100% pure NVIDIA self-distillation (zero external teacher). NVIDIA's uncapped 20k-token K=4 thinking mode was left untouched.\n\n3. Paper 1: Unseen Two-Hop Composition ( n = 243 , Zero Entity Leakage)\n\nUnseen 2-Hop Strict (%)\n\nMulti-Token Bridge (%)\n\nUnmasked Swap Flip (%)\n\nNative + Aux ( R=4 )\n\nRun Marlin-4B locally (2.6 GB, 115 tok/s on Apple M4 Max)\n\nWith Ollama (one-line pull with bundled concise system prompt and temperature=0.0 ):\n\nollama run hf.co/SimeronAI/Marlin-4B --hidethinking\n\nOr with llama.cpp (full stacked speed flags):\n\nbrew upgrade llama.cpp || brew install llama.cpp llama-cli -hf SimeronAI/Marlin-4B:Q4_K_M \\ -ngl 99 -c 16384 -fa on -ctk q8_0 -ctv q8_0 \\ --reasoning-format deepseek --reasoning-budget 512 \\ --spec-type ngram-simple --temp 0 \\ -sys \" Think concisely and directly inside <think>. Give a clear final answer. \" \\ -p \" Write a thread-safe Python…"
-  },
-  {
    "id": "news:bb7cf6f444d239b9",
    "type": "news",
    "source": "TechCrunch",
@@ -694,6 +1130,23 @@
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
    }
+  },
+  {
+   "id": "story:51105149",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "The next wave of software innovation will come from removing layers",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "published": "2026-12-29T15:33:56Z",
+   "summary": "",
+   "meta": {
+    "points": 211,
+    "comments": 106,
+    "domain": "serce.me",
+    "hn": "https://news.ycombinator.com/item?id=51105149",
+    "truncated": true
+   },
+   "content": "By Sergey Tselovalnikov on 29 December 2026\n\nThe next wave of software innovation will come from removing layers\n\nSince the earliest days of programming, we've faced the challenge of creating larger and larger software systems, and the only way we've managed to get this far is by adding layer upon layer of abstraction.\n\nAny problem in computer science can be solved with another level of indirection.\n\nAs software systems have grown in complexity, and in the pursuit of making writing software easier and cheaper, the number of abstraction layers has only been increasing. It's no surprise that a popular corollary is mentioned just as often.\n\n… except for the problem of too many levels of indirection.\n\nFundamentally, the need to create ever higher levels of abstraction has always been driven by the limitations of our brains. These abstractions have made innovation possible by helping us to wrangle the complexity. With the advent of AI agents, I expect this dynamic to change and the next wave of software innovation to come from removing layers instead. Let me elaborate.\n\nThe abstractions we build\n\nConsider the application below. In just a few lines of code, we've managed to launch an HTTP endpoint that queries a SQL database and returns the total value of all paid orders for a given customer in Kotlin using the popular Spring Boot framework.\n\n@Entity(name = \"orders\" ) data class Order ( @Id val id: Long , val customerId: Long , val paid: Boolean , val total: BigDecimal) interface Orders : JpaRepository < Order, Long > { fun findByCustomerIdAndPaidTrue (id: Long ) : List<Order> } @RestController class OrderController ( val orders: Orders) { @GetMapping( \"/total/{id}\" ) fun total ( @PathVariable id: Long ) = orders.findByCustomerIdAndPaidTrue(id) .sumOf { it.total } }\n\nAn engineer (or an agent) that's given the framework can output a usable application very quickly, yet to fully understand what happens when this code executes, they'd need to understand at least the following:\n\nHow Spring Data JPA parses findByCustomerIdAndPaidTrue and derives a query from the method name.\n\nHow Hibernate, the underlying ORM, translates that query into SQL and maps the resulting rows back to objects.\n\nHow Spring MVC interprets the annotations to route HTTP requests and serialise the return values into HTTP responses.\n\nYet the layers of abstraction don't stop there. We can zoom in on the HTTP protocol and the underlying network communication, the JVM and the way it (JIT)compiles the bytecode produced by the Kotlin compiler, which system calls the app makes to do IO and how it interacts with the operating system.\n\nThen there is a whole separate database world, from the way the SQL query is executed through JDBC to how the database's query optimiser chooses an execution plan, which can be traced all the way down to the individual disk reads it'll perform.\n\nAbstractions do more than reduce the amount of code that needs to be written. They also provide a consistent interface to different underlying implementations, making it possible to use the same code to interface with all of them.\n\nThat's especially valuable as it removes the need to learn a new set of APIs when learning a new technology. For example, the Spring app above can run on multiple operating systems, use many different databases, and even have its HTTP server swapped out without changing the application code.\n\nYet, abstractions don't come for free as they naturally hide a lot of the information and are rarely perfectly tailored to one's precise needs.\n\nThe abstractions we can now remove\n\nEach level of abstraction comes with a trade-off, and only some trade-offs are worth accepting. A layer of abstraction can not only hurt performance but also hide a number of capabilities, as it often provides a common interface to multiple underlying implementations, reducing that interface to the lowest common denominator. In the Spring example above, using a generic ORM can hide features specific to a…"
   },
   {
    "id": "news:fde804898d229b1b",
@@ -709,34 +1162,6 @@
    }
   },
   {
-   "id": "story:51104263",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "1700 rave tapes uploaded to the Internet Archive",
-   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-   "published": "2026-12-29T14:34:50Z",
-   "summary": "",
-   "meta": {
-    "points": 308,
-    "comments": 103,
-    "domain": "boingboing.net",
-    "hn": "https://news.ycombinator.com/item?id=51104263"
-   }
-  },
-  {
-   "id": "news:fe09000b7353f1d3",
-   "type": "news",
-   "source": "BBC World",
-   "title": "One dead and five injured after California Sikh temple shooting",
-   "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T14:27:41Z",
-   "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:51104011",
    "type": "story",
    "source": "Hacker News",
@@ -745,8 +1170,8 @@
    "published": "2026-12-29T14:16:35Z",
    "summary": "",
    "meta": {
-    "points": 1455,
-    "comments": 739,
+    "points": 1622,
+    "comments": 810,
     "domain": "blog.google",
     "hn": "https://news.ycombinator.com/item?id=51104011",
     "truncated": false
@@ -793,19 +1218,6 @@
    }
   },
   {
-   "id": "news:f44cc89df92f5554",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T13:52:30Z",
-   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:5d6ba2c1d2eeda0c",
    "type": "news",
    "source": "Ars Technica",
@@ -842,19 +1254,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:c0192e2f04c9153a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-   "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-   "published": "2026-12-29T12:28:58Z",
-   "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -910,23 +1309,6 @@
    }
   },
   {
-   "id": "story:51102377",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-   "url": "https://github.com/constantterm/gln",
-   "published": "2026-12-29T11:58:22Z",
-   "summary": "",
-   "meta": {
-    "points": 280,
-    "comments": 195,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51102377",
-    "truncated": false
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\n12/25/66–12/25/26, anonymous, Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in Challenge.lean . Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.\n\nNo description, website, or topics provided."
-  },
-  {
    "id": "news:b880fb817e7cabb3",
    "type": "news",
    "source": "Wired",
@@ -937,58 +1319,6 @@
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:79473af171678920",
-   "type": "news",
-   "source": "BBC World",
-   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T11:22:35Z",
-   "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:604172a0e09d13f6",
-   "type": "news",
-   "source": "NPR News",
-   "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-   "published": "2026-12-29T11:20:54Z",
-   "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:d2d435ecc0db4fdd",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-   "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T11:19:52Z",
-   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:711573dcb6334a91",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "published": "2026-12-29T11:11:29Z",
-   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
    }
   },
   {
@@ -1057,32 +1387,6 @@
    }
   },
   {
-   "id": "news:00926faa19f5bdc3",
-   "type": "news",
-   "source": "NPR News",
-   "title": "In Memoriam 2026: The Musicians We Lost",
-   "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-   "published": "2026-12-29T10:00:00Z",
-   "summary": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:3e21430c2cc3a9d4",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-   "published": "2026-12-29T10:00:00Z",
-   "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:2da11bd7f9c4d32a",
    "type": "news",
    "source": "Wired",
@@ -1122,21 +1426,6 @@
    }
   },
   {
-   "id": "story:51099258",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "EWM – Emacs Wayland Manager",
-   "url": "https://codeberg.org/ezemtsov/ewm",
-   "published": "2026-12-29T05:16:12Z",
-   "summary": "",
-   "meta": {
-    "points": 87,
-    "comments": 7,
-    "domain": "codeberg.org",
-    "hn": "https://news.ycombinator.com/item?id=51099258"
-   }
-  },
-  {
    "id": "news:00657e23a5cd9049",
    "type": "news",
    "source": "Guardian Tech",
@@ -1148,6 +1437,23 @@
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
+  },
+  {
+   "id": "story:51098506",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "published": "2026-12-29T03:36:59Z",
+   "summary": "",
+   "meta": {
+    "points": 125,
+    "comments": 23,
+    "domain": "shkspr.mobi",
+    "hn": "https://news.ycombinator.com/item?id=51098506",
+    "truncated": true
+   },
+   "content": "Theme Switcher: 🌒 Dark 🌞 Light 📰 eInk 💻 xterm 🥴 Drunk 👻 Nude ♻️ Reset\n\nThis is one of the more expensive Zigbee sensors - coming in at a whopping £6.35 - although I found it in a bundle for around £3.50.\n\nmmWave presence detector\n\nAll in this tiny package:\n\nIt takes two AAA batteries and comes with a double-sided sticky pad for the back.\n\nAnnoyingly, it didn't work by default in HomeAssistant's ZHA. It needs a custom quirk added to it .\n\nOnce done, it looked like this:\n\nThe \"Presence\" sensor is really a motion sensor. If I stood very still it eventually said the room was clear. But it I so much as wiggled my fingers while in its sight, it immediately said motion was detected. The sensitivity is adjustable - once I upped it to medium it detected movement through a wooden door!\n\nYup, I placed it about 1 metre away from my closed door and it still detected people walking past. That's just astonishing and so much better than a standard PIR sensor. Hurrah for mmWave .\n\nEven at medium sensitivity, when I had it laying flat on a table, it sensed movement in the room above it! You'll want to carefully consider where you place it and which direction it faces to avoid unwanted triggering.\n\nYou can adjust the \"Hold Time\" - that's how long it waits before saying an area is clear of motion.\n\nMixed. I placed it next to my Awair sensor. The Awair said it was 20.1℃ whereas the TZE284 said 19.2℃. Similarly the Awair though the humidity was 42.27% but this Zigbee sensor said 55%. There's only a tiny opening at the bottom of the sensor, so I'm not exactly sure how it is getting its readings.\n\nI left them next to each other for a day - this is how closely they tracked each other. Temperature was pretty good - albeit consistently low.\n\nHumidity was a bit of a disaster though.\n\nGood enough for broad strokes, but nothing you'd want to rely on.\n\nThe Illuminance sensor was adequate - I placed my hand over it and it dimmed. It rose and fell depending on the brightness of my lamp. There's no transparency or opening that I can see; any sensor is behind the white plastic casing.\n\nI shoved in two AA batteries (not included) with the expectation they'd last at least a year. The battery levels are all over the place.\n\nAfter a few days they dropped to 90%, then fluctuated between 80 & 90, and a few days later wobbled between 70 and 80.\n\nI hope thats just shitty firmware. But perhaps I also need to position it so that it doesn't interpret me typing as constant movement in need of a trigger? I'll report back on how long these actually last.\n\nBoth the box and the sticker on the back of the sensor say this is a LQ-Y09 - which appears to be a universal remote control.\n\nIt should be possible to manually adjust the temperature and humidity offset, but that isn't exposed with the quirk.\n\nAlso, there's no way to specify how often you want the temperature and humidity to report back. Although that is supposed to be supported.\n\nThese regularly come up on AliExpress for £3.50 - £7.50.\n\nAs a presence sensor it is excellent. Temperature is OK if you can find a way to adjust it. Lux is good enough. Humidity is rubbish.\n\nIf you need to sense motion through walls - which PIR sensors cannot do - then mmWave is a cheap and effective way to get that functionality.\n\nSupport my blog by using these affiliate links:\n\n7 thoughts on “Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601)”\n\nworth looking into zigbee2mqtt , I think you'll find you can do the additional calibrations and configurations with the additional controls it gives.\n\nReply 2026-12-24 14:48\n\nThe Awair said it was 20.1℃ whereas the TZE284 said 19.2℃.\n\nSounds like the margin of error of 10k thermistors.\n\nReply 2026-12-24 15:08\n\n@blog I'm wary of these extremely sensitive mmWave sensors. They're possibly an invasion of privacy for your neighbours if you live in an apartment building.\n\nReply | Reply to original comment on mastodon.scot 2026-12-24 17:18\n\nI mean, so is holding a glass up to the wall, or…"
   },
   {
    "id": "news:7028087f2d36047f",
@@ -1163,19 +1469,6 @@
    }
   },
   {
-   "id": "news:08fc61e8b932428c",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T01:41:10Z",
-   "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:a5afb46d3620af15",
    "type": "news",
    "source": "TechCrunch",
@@ -1183,19 +1476,6 @@
    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
    "published": "2026-12-28T22:30:28Z",
    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:89a3a6fec92336ef",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "published": "2026-12-28T21:27:00Z",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
@@ -1238,272 +1518,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "paper:2612.45391",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-   "url": "https://arxiv.org/abs/2612.45391v1",
-   "published": "2026-12-28T18:59:43Z",
-   "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve…",
-   "meta": {
-    "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45391v1",
-    "arxiv": "2612.45391v1"
-   }
-  },
-  {
-   "id": "paper:2612.45385",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-   "url": "https://arxiv.org/abs/2612.45385v1",
-   "published": "2026-12-28T18:59:05Z",
-   "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexical addressing enables early prefetching and fine-grained CPU-GPU transfers, while sparse access and deferred optimizer updates enable efficient training with the embedding bank residing in CPU memory. On a synthetic biography benchmark, expanding the lexical bank from 4K to 128K entries improves QA accuracy from 26.65% to 88.76% while keeping GPU-resident adapter parameters fixed at 10.10M, outperforming BoRA's 71.81% with 43.59M parameters. LexA also improves knowledge acquisition on WikiDYK (33.63% vs. 25.64% for LoRA) and achieves comparable or better performance on downstream tasks. Scaling the CPU-resident bank from 16K to 256K entries maintains nearly constant training throughput with…",
-   "meta": {
-    "authors": "Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45385v1",
-    "arxiv": "2612.45385v1"
-   }
-  },
-  {
-   "id": "paper:2612.45380",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-   "url": "https://arxiv.org/abs/2612.45380v1",
-   "published": "2026-12-28T18:58:01Z",
-   "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs responses before and after SFT and tracks acceptance and correctness separately. Auditing 15 checkpoints (270M-8B) on three English benchmarks with 300 questions, and five of them on 600 further questions, we find that most of the measured gain is acceptance, which rises by 38.37 points against 7.84 for accuracy. Because part of the newly accepted output is wrong, accepted errors rise by 23.17 points. Net gains also hide previously correct answers that become incorrect, and the choice of metric can change the verdict on SFT. When five checkpoints are rerun with longer generation limits on two benchmarks, the rise in accepted errors is stable, but the pooled accuracy change turns from positive to negative; training on permuted labels leaves the acceptance gain intact but not the accuracy…",
-   "meta": {
-    "authors": "Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy, Md. Samiul Alim, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45380v1",
-    "arxiv": "2612.45380v1"
-   }
-  },
-  {
-   "id": "paper:2612.45373",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-   "url": "https://arxiv.org/abs/2612.45373v1",
-   "published": "2026-12-28T18:56:11Z",
-   "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall performance of the system and the autonomy of the small model, which reflects the privacy of the computation. We treat routing as a contextual bandit problem, and experiment with several non-stationary data stream distributions. Experiments demonstrate the effectiveness of our method, and show that competing incentives can be balanced to significantly advance the Pareto efficiency of LLM serving, even without access to the teacher's logits (i.e., with API models).",
-   "meta": {
-    "authors": "Yilun Hua, Yoav Artzi",
-    "pdf": "https://arxiv.org/pdf/2612.45373v1",
-    "arxiv": "2612.45373v1"
-   }
-  },
-  {
-   "id": "paper:2612.45368",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking",
-   "url": "https://arxiv.org/abs/2612.45368v1",
-   "published": "2026-12-28T18:54:32Z",
-   "summary": "TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device firmware correctly enforcing the TDISP lifecycle. The TDISP specification defines this lifecycle but not where in the firmware its state and decisions should reside. In this paper, we show how this ambiguity can, and in practice does, lead to security vulnerabilities in the TDISP lifecycle. We first observe that public TDISP implementations split lifecycle state and decisions across two firmware layers: a shared protocol core and a device-specific, often proprietary, layer. Building on this, we develop a formal model of the TDISP lifecycle and a tool that drives request sequences through both the model and unmodified firmware. Applying it to three public open-source implementations, we show that splitting state and decisions can lead a device to accept requests the lifecycle forbids, so that a VM admits a device on false evidence (a false accept). We find 8 false accepts across these implementations among 1.1 million request sequences, none detected by their existing tests. We conclude that splitting is not only insecure but unnecessary: the lifecycle…",
-   "meta": {
-    "authors": "Abishek Thirunavukkarasu, Quinn Burke, Aruna Jayasena",
-    "pdf": "https://arxiv.org/pdf/2612.45368v1",
-    "arxiv": "2612.45368v1"
-   }
-  },
-  {
-   "id": "paper:2612.45357",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-   "url": "https://arxiv.org/abs/2612.45357v1",
-   "published": "2026-12-28T18:49:10Z",
-   "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines discrete embeddings with continuous residuals, and compare it with a LOBERT-style joint-vocabulary encoding and a DeepLOB-style raw order book tensor. To isolate memory, we fix RISTO and compare eight models, from stateless attention and recurrence to cross-window stateful recurrence, attention-based retrieval, and four test-time-training neural memories. RISTO is the best calibrated representation under both models. It outperforms the raw book, and on the LSTM, it retains an advantage when the raw book is given the same event fields. Against the LOBERT-style encoding, it is level at low confidence, more discriminative from confidence 0.6 upward, and lower in expected calibration error (ECE).…",
-   "meta": {
-    "authors": "Jeremias Shadbolt, Henri Hansen, Juho Kanniainen",
-    "pdf": "https://arxiv.org/pdf/2612.45357v1",
-    "arxiv": "2612.45357v1"
-   }
-  },
-  {
-   "id": "paper:2612.45354",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-   "url": "https://arxiv.org/abs/2612.45354v1",
-   "published": "2026-12-28T18:48:13Z",
-   "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continuation. This signal is available before drafting begins. Building on this observation, we introduce DSparse, a parallel speculative drafter that augments local hidden-state conditioning with sparse retrieval from the target model's existing key-value (KV) cache. Four attention heads selected offline locate contiguous KV spans. DSparse aligns the rotary positions of the retrieved keys with the upcoming draft slots, allowing each draft layer to attend jointly to its local context and at most 32 retrieved entries per round. Across three target models, DSparse improves greedy mean acceptance length over DFlash 2 by 14.9%-21.2% and single-request decode speedup by 11.5%-19.2%, averaged over six…",
-   "meta": {
-    "authors": "Jiakun Fan, Min Xiao, Jiahao Liu, Zhichao Liu, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45354v1",
-    "arxiv": "2612.45354v1"
-   }
-  },
-  {
-   "id": "paper:2612.45349",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
-   "url": "https://arxiv.org/abs/2612.45349v1",
-   "published": "2026-12-28T18:46:47Z",
-   "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursive representation that is interpretable and computable. We present the complete v2.2 formalism, with 29 operators in four layers. In earlier work, commercial LLMs applied the grammar from a single prompt, and a pipeline with human verification annotated 3,000 high-frequency words with it. Here we ask whether a small open model can internalize the grammar in its weights. We fine-tune Gemma 4 E4B with LoRA on 8,016 trilingual examples, writing the notation with 44 dedicated tokens. On held-out human-verified words, item accuracy rises from 6.9% with the rules in the prompt and 35.7% with two worked examples to 64-67% after fine-tuning. The fine-tuned model learns the notation and applies its realization rules almost perfectly. It learns the semantic choice of operator…",
-   "meta": {
-    "authors": "Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre, Jaqueline Vasconcelos Braga, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45349v1",
-    "arxiv": "2612.45349v1"
-   }
-  },
-  {
-   "id": "paper:2612.45348",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-   "url": "https://arxiv.org/abs/2612.45348v1",
-   "published": "2026-12-28T18:46:40Z",
-   "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in…",
-   "meta": {
-    "authors": "Yunqiao Yang, Yuhao Liu, Jiale Yuan, Rongjin Guo, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45348v1",
-    "arxiv": "2612.45348v1"
-   }
-  },
-  {
-   "id": "paper:2612.45343",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-   "url": "https://arxiv.org/abs/2612.45343v1",
-   "published": "2026-12-28T18:43:47Z",
-   "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that just improved. We prove that if versions, the initial one included, arrive in random order, waiting for improvements cannot beat the best fixed number of candidates (proposed rewrites). The best share of calls for improvement is set by the elasticity of accuracy (its percentage gain per 1\\% more checks). Given only a range of elasticities, no rule that sees only its own run beats one constant share in the worst case, even if it sees the exact accuracy at every step. Our \\emph{constant-share rule} stops improving once 4\\% of all calls are spent, without observing scores. With its share set on separate runs and all calls priced alike, its average number of correct answers stays within 1\\% of…",
-   "meta": {
-    "authors": "Erfan Darzi, Aliasghar Pourghani, Shahab Rahimirad, Sheng He",
-    "pdf": "https://arxiv.org/pdf/2612.45343v1",
-    "arxiv": "2612.45343v1"
-   }
-  },
-  {
-   "id": "paper:2612.45342",
-   "type": "paper",
-   "source": "arXiv cs.CL",
-   "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
-   "url": "https://arxiv.org/abs/2612.45342v1",
-   "published": "2026-12-28T18:43:22Z",
-   "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection Gain (FSG), a distance-resolved measure that quantifies how individual RoPE frequency bands contribute to distinguishing attended keys from other keys at the same relative distance. Across multiple LLMs, we find that low-frequency bands consistently exhibit dominant FSG at long distances, and that the boundary separating the active low-frequency and high-frequency regions can be approximately predicted from the RoPE configuration and the distance scale. Based on this observation, we propose RoPE-Filter, which exploits this frequency-dependent long-range behavior for long-context data selection. Specifically, RoPE-Filter weakens the low-frequency contributions to attention logits only in long-range interactions and uses the resulting prediction damage relative to the…",
-   "meta": {
-    "authors": "Suyu Zhang, Pengtao Ma, Jinlin Yu, Junhao Feng, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45342v1",
-    "arxiv": "2612.45342v1"
-   }
-  },
-  {
-   "id": "paper:2612.45335",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
-   "url": "https://arxiv.org/abs/2612.45335v1",
-   "published": "2026-12-28T18:35:53Z",
-   "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional visual question answering that adaptively collects uncertain visual evidence. PROVE preserves perception uncertainty with calibrated probabilistic logic facts that define a Bayesian network, then answers the query by exact inference with ProbLog. Under matched components on five benchmarks, PROVE outperforms the best of six training-free compositional methods by up to 21.2 points and improves over the non-thinking VLMs it is built on by up to 34.6 points. A deterministic ablation that rounds each perception to true or false shows that preserving uncertainty adds up to 6.8 points, with the gain rising to 8.3 points on questions with the most borderline perceptions. PROVE also inherits gains…",
-   "meta": {
-    "authors": "Maxwell Nickell, Zhi Tu, Jimson Huang, Tianyi Zhang",
-    "pdf": "https://arxiv.org/pdf/2612.45335v1",
-    "arxiv": "2612.45335v1"
-   }
-  },
-  {
-   "id": "paper:2612.45306",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
-   "url": "https://arxiv.org/abs/2612.45306v1",
-   "published": "2026-12-28T18:23:32Z",
-   "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthorized actions. We investigate this problem through authorization observability: the extent to which available evidence enables a monitor to establish authorization. To the best of our knowledge, we provide the first empirical measurement of how agent-selected authorization evidence affects runtime guard safety. We introduce AgentBounds, a model-agnostic, LLM-free intrusion detection and prevention system combining independent evidence acquisition, task-conditioned authorization and uncertainty-aware enforcement. In the confirmatory study, 36% of refund calls in honest-customer sessions were unauthorized. A ToolGuard-style guard relying on agent-selected evidence exhibited a 13.3 percentage-point higher unsafe-allow proportion than AgentBounds across 286 paired first intents (95% CI…",
-   "meta": {
-    "authors": "Sabrine Ennaji, Daria Smirnova, Maddie Gibbons, Peter Garraghan",
-    "pdf": "https://arxiv.org/pdf/2612.45306v1",
-    "arxiv": "2612.45306v1"
-   }
-  },
-  {
-   "id": "paper:2612.45303",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
-   "url": "https://arxiv.org/abs/2612.45303v1",
-   "published": "2026-12-28T18:23:00Z",
-   "summary": "In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflect better anticipation or more selective evidence acquisition. We introduce Q-PAIR, a framework for learning symbolic world models from successive documents. As a language model builds a knowledge graph, it generates its own open questions about missing information. Each open question predicts that a later passage will supply that information. In Q-PAIR, these questions guide evidence acquisition by identifying which facts to record from later passages. To answer new questions, the model integrates evidence across passages by linking facts that share an entity. The model reads the same 609 news articles twice in publication order, building one graph without access to earlier facts and open questions and another with both. In the first graph, later entries answer the model's questions 2.9 points more often than plausible alternatives about the same entities. In the second, this gap is 7.9…",
-   "meta": {
-    "authors": "Aniruddha Chattopadhyay, Ashraf Abdul-Muumin, Kaushik Roy",
-    "pdf": "https://arxiv.org/pdf/2612.45303v1",
-    "arxiv": "2612.45303v1"
-   }
-  },
-  {
-   "id": "paper:2612.45280",
-   "type": "paper",
-   "source": "arXiv cs.AI",
-   "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
-   "url": "https://arxiv.org/abs/2612.45280v1",
-   "published": "2026-12-28T18:06:01Z",
-   "summary": "AI agents are starting to make many decisions on their own, such as approving payments or changing bookings, and they often get no sign when a decision is wrong. We ask how such an agent can act on its own and still guarantee, with high probability, that the total harm of its mistakes stays below a budget at all times. If the agent faces one kind of decision with a steady error rate, and its reviewers are always right, a single test at the start can be enough. If its errors can change unpredictably, we prove that even a perfect track record is not enough. Whatever rule it follows, the agent also needs ongoing random audits and a large enough budget, even if it never makes a mistake. We prove a lower bound on this budget and give a simple rule that achieves it. In experiments on real decisions from two AI models, Jev and Kev9B, a fixed 0.9 confidence threshold never broke a small budget while the tasks stayed easy. When we switched to harder tasks, it broke that budget in over 90% of runs. Our rules kept this below 5% by sending more decisions to a reviewer.",
-   "meta": {
-    "authors": "Kavya Saluja, Ehsan Aghazadeh, Hossein Pishro-Nik",
-    "pdf": "https://arxiv.org/pdf/2612.45280v1",
-    "arxiv": "2612.45280v1"
-   }
-  },
-  {
-   "id": "paper:2612.45258",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
-   "url": "https://arxiv.org/abs/2612.45258v1",
-   "published": "2026-12-28T17:57:00Z",
-   "summary": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an enterprise red-team benchmark comprising 80 tasks across 78 real-world software products and 172 distinct CVEs. Given a high-level malicious objective and limited initial access, agents must autonomously discover vulnerabilities, infer organization-specific business rules, and coordinate actions across applications in isolated, closed-book environments. An independent verifier checks server-side records for the intended outcome, compliance with operational constraints, and preservation of unrelated assets. We evaluate seven frontier models under a five-hour budget per task. The strongest model solves only 37 of 80 tasks (46.2%), while 32 remain unsolved by all seven. Holding reference vulnerability chains fixed across 36 matched tasks, we find that pooled Pass@1 across five models drops from 27.2% when…",
-   "meta": {
-    "authors": "Xinping Lei, Kefan Yu, Jiajun Shi, Enlin Zhu, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45258v1",
-    "arxiv": "2612.45258v1"
-   }
-  },
-  {
-   "id": "paper:2612.45199",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
-   "url": "https://arxiv.org/abs/2612.45199v1",
-   "published": "2026-12-28T17:28:17Z",
-   "summary": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little budget for commercial AI products. We present an open-source agentic security operations system built for that setting and running on the free (Basic) license of the Elastic Stack. A triage agent groups new alerts by host every hour, asks a language model for a verdict, and closes routine alerts with a label that keeps them reviewable. An investigation agent takes the hosts judged malicious or inconclusive, runs its own read-only queries through a fixed set of typed tools, and opens a case whose statements cite the queries behind them. When the SIEM cannot answer a question, a fleet of security nodes carries the case to the host itself: each node polls the orchestrator over mutual TLS, runs a bounded, read-only investigation loop with no shell, and posts its finding back to the case. Analysts read, question and steer the system from a web assistant under their own SIEM permissions. They can also contain a host or reverse an attacker's changes, through a separate service that accepts…",
-   "meta": {
-    "authors": "Edwin Kairu, Noah Shumba",
-    "pdf": "https://arxiv.org/pdf/2612.45199v1",
-    "arxiv": "2612.45199v1"
-   }
-  },
-  {
-   "id": "paper:2612.45198",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "What a Compressed Model Reveals About Its Owner's Private Data",
-   "url": "https://arxiv.org/abs/2612.45198v1",
-   "published": "2026-12-28T17:27:59Z",
-   "summary": "Companies that adapt a public model to their business often release a smaller version of it. One way to shrink it, neuron absorption, removes neurons and refits the remaining weights by least squares, so that the small model still behaves like the original on a calibration set. When that set is the company's own documents, the refit is a small, closed-form fine-tuning on private data whose result is published with the model. We show that the refit leaks information about those documents to anyone holding the public original model, the release and a large public dataset from that domain. The attacker runs every public record through both models; since a least-squares fit reproduces data like its own best, the company's data stand out. With 96 private documents in a pool where one in eight is private, 99% of the 96 best-reproduced records are the company's on OPT-350M and 77% on GPT-2. With calibration sets as large as standard pruning recipes use, single documents no longer stand out, but the attacker still estimates the private topic or class mix from labelled public records, with about half the error of a uniform guess on MNIST classifiers and less than a fifth on GPT-2. A ridge…",
-   "meta": {
-    "authors": "Alberto Fernández-Hernández, Cristian Pérez-Corral, Jose I. Mestre, Vicent Navarro Arroyo, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45198v1",
-    "arxiv": "2612.45198v1"
-   }
-  },
-  {
-   "id": "paper:2612.45185",
-   "type": "paper",
-   "source": "arXiv cs.CR",
-   "title": "CtrlFormer: Efficient Non-Interactive Secure Transformer Inference without Feature Explosion",
-   "url": "https://arxiv.org/abs/2612.45185v1",
-   "published": "2026-12-28T17:21:52Z",
-   "summary": "Fully homomorphic encryption (FHE) enables non-interactive, secure transformer inference. Despite numerous efforts to optimize FHE algorithms and replace non-polynomial functions with FHE-friendly alternatives, existing approaches still suffer from feature explosion and low inference efficiency. To address these issues, we propose CtrlFormer, a novel FHE-based transformer inference framework. Firstly, we propose a bounded, FHE-friendly Softmax alternative that avoids the feature explosion present in many existing Softmax replacements. Secondly, we unify activation evaluation and bootstrapping into a single operation via functional bootstrapping, eliminating the need for separate activation evaluations that typically consume about ten multiplicative levels. Finally, by substantially reducing the multiplicative depth, CtrlFormer supports a smaller ciphertext modulus, enabling faster homomorphic matrix multiplications. CtrlFormer achieves an amortized time of 1.8 minutes per input for the revised BERT-base model on a single GPU, achieving a significant reduction in computational cost while improving performance on the GLUE benchmark compared to prior works.",
-   "meta": {
-    "authors": "Linru Zhang, Jiahao Zhong, Yongsen Zheng, Xiangning Wang, et al.",
-    "pdf": "https://arxiv.org/pdf/2612.45185v1",
-    "arxiv": "2612.45185v1"
    }
   },
   {
@@ -1660,19 +1674,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-28T03:37:58Z",
    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:b6e9c58fef6658d4",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-28T03:10:33Z",
-   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
@@ -1955,19 +1956,6 @@
    }
   },
   {
-   "id": "news:db0cc24449f2216c",
-   "type": "news",
-   "source": "BBC Tech",
-   "title": "Why TV prices are beating inflation",
-   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T00:01:37Z",
-   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "video:aPqG5OIbiJo",
    "type": "video",
    "source": "Fireship",
@@ -2066,34 +2054,6 @@
    }
   },
   {
-   "id": "video:h_eoe--f5Jk",
-   "type": "video",
-   "source": "Kurzgesagt – In a Nutshell",
-   "title": "The Most Terrifying Virus on Earth",
-   "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
-   "published": "2026-12-15T15:00:07Z",
-   "summary": "Sources & further reading: https://sites.google.com/view/sources-hiv/ This video was made possible through a grant by Gates Ventures. Thanks to John Green for voicing this video: https://www.youtube.com/@vlogbrothers Mupedzanyika is also known as \"The one who…",
-   "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/mqdefault.jpg",
-   "meta": {
-    "channel": "Kurzgesagt – In a Nutshell",
-    "views": null
-   }
-  },
-  {
-   "id": "video:QazQbr7aFWo",
-   "type": "video",
-   "source": "Veritasium",
-   "title": "Why does everything important run on Linux?",
-   "url": "https://www.youtube.com/shorts/QazQbr7aFWo",
-   "published": "2026-12-15T14:00:07Z",
-   "summary": "Why is a publically available operating system controlling some of the most important machines on the planet?",
-   "image": "https://i.ytimg.com/vi/QazQbr7aFWo/mqdefault.jpg",
-   "meta": {
-    "channel": "Veritasium",
-    "views": null
-   }
-  },
-  {
    "id": "podcast:0de2f44787beac69",
    "type": "podcast",
    "source": "Darknet Diaries",
@@ -2118,48 +2078,6 @@
    "image": "https://i.ytimg.com/vi/FRxrnyYaNuc/mqdefault.jpg",
    "meta": {
     "channel": "3Blue1Brown",
-    "views": null
-   }
-  },
-  {
-   "id": "video:2i-S2N7cENw",
-   "type": "video",
-   "source": "Veritasium",
-   "title": "What produces most of the oxygen on Earth?",
-   "url": "https://www.youtube.com/shorts/2i-S2N7cENw",
-   "published": "2026-12-09T14:38:37Z",
-   "summary": "One organism on Earth produces 20% percent of the total oxygen. Do you know what it is? Last year, we launched Elements of Truth on Kickstarter. We’re now in the final stages of production, and Kickstarter rewards are shipping soon. If you missed the…",
-   "image": "https://i.ytimg.com/vi/2i-S2N7cENw/mqdefault.jpg",
-   "meta": {
-    "channel": "Veritasium",
-    "views": null
-   }
-  },
-  {
-   "id": "video:Qsh7MimQoVs",
-   "type": "video",
-   "source": "LiveOverflow",
-   "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
-   "url": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
-   "published": "2026-12-07T17:30:13Z",
-   "summary": "AI built the libheif exploit for the OpenAI Discourse hack, but I still want to understand it. So we walked through the HEIF parser, wrote an image builder in Python, and trigger the heap buffer overflow. This video is sponsored by Hextree.io, our online…",
-   "image": "https://i.ytimg.com/vi/Qsh7MimQoVs/mqdefault.jpg",
-   "meta": {
-    "channel": "LiveOverflow",
-    "views": null
-   }
-  },
-  {
-   "id": "video:_ak28Nr7JAU",
-   "type": "video",
-   "source": "Kurzgesagt – In a Nutshell",
-   "title": "Could You Have Two Hearts?",
-   "url": "https://www.youtube.com/shorts/_ak28Nr7JAU",
-   "published": "2026-12-07T15:00:03Z",
-   "summary": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits? #kurzgesagt #inanutshell #kurzgesagt_inanutshell #learnwithshorts #science #medicine #biology Sources & further reading…",
-   "image": "https://i.ytimg.com/vi/_ak28Nr7JAU/mqdefault.jpg",
-   "meta": {
-    "channel": "Kurzgesagt – In a Nutshell",
     "views": null
    }
   },
@@ -2206,20 +2124,6 @@
    }
   },
   {
-   "id": "video:p0ZlaR-K5Xc",
-   "type": "video",
-   "source": "LiveOverflow",
-   "title": "Reversing the HEIC iPhone Photo Format // libheif",
-   "url": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc",
-   "published": "2026-11-23T15:38:22Z",
-   "summary": "Let's look at the first bytes of a HEIF file, by looking into how libheif parses it. This video is sponsored by Hextree.io, our cybersecurity learning platform. LEARN ON HEXTREE (ad) Learn hacking on Hextree: https://www.hextree.io/ Join the Hextree Discord…",
-   "image": "https://i.ytimg.com/vi/p0ZlaR-K5Xc/mqdefault.jpg",
-   "meta": {
-    "channel": "LiveOverflow",
-    "views": null
-   }
-  },
-  {
    "id": "podcast:e8be96e00c282ce8",
    "type": "podcast",
    "source": "Lex Fridman Podcast",
@@ -2231,20 +2135,6 @@
    "meta": {
     "duration": 12418,
     "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_larry_lawton.mp3"
-   }
-  },
-  {
-   "id": "video:IsQ-OuoxlUk",
-   "type": "video",
-   "source": "LiveOverflow",
-   "title": "How an Image Causes a Heap Buffer Overflow // libheif",
-   "url": "https://www.youtube.com/watch?v=IsQ-OuoxlUk",
-   "published": "2026-11-06T13:51:53Z",
-   "summary": "How can uploading an image lead to a heap buffer overflow? Let's look at the libheif bug used in the OpenAI Discourse hack, with a visualization of image overlays, negative offsets, and what goes wrong when transparency is involved. This video is sponsored by…",
-   "image": "https://i.ytimg.com/vi/IsQ-OuoxlUk/mqdefault.jpg",
-   "meta": {
-    "channel": "LiveOverflow",
-    "views": null
    }
   },
   {
@@ -2288,58 +2178,49 @@
     "duration": 12902,
     "audio": "https://pscrb.fm/rss/p/media.transistor.fm/8ecb4ed4/568b6b7a.mp3"
    }
-  },
-  {
-   "id": "video:tYQyh1tjSFc",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "am I becoming a real Game Dev?",
-   "url": "https://www.youtube.com/watch?v=tYQyh1tjSFc",
-   "published": "2026-08-06T12:30:09Z",
-   "summary": "Don’t let bad code get merged without reviewing (hopefully not by merge cop!). Check out Code Rabbit at https://trm.sh/coderabbit https://twitch.tv/ThePrimeagen - I Stream on Twitch https://twitter.com/terminaldotshop - Want to order coffee over SSH? ssh…",
-   "image": "https://i.ytimg.com/vi/tYQyh1tjSFc/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
-  },
-  {
-   "id": "video:G8vdu30EEfw",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "I like Game Programming",
-   "url": "https://www.youtube.com/watch?v=G8vdu30EEfw",
-   "published": "2026-07-17T17:09:03Z",
-   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
-   "image": "https://i.ytimg.com/vi/G8vdu30EEfw/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
-  },
-  {
-   "id": "video:js7_bCY6WEw",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "Layout is harder than you think..",
-   "url": "https://www.youtube.com/watch?v=js7_bCY6WEw",
-   "published": "2026-06-24T15:55:24Z",
-   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
-   "image": "https://i.ytimg.com/vi/js7_bCY6WEw/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
   }
  ],
  "clusters": [
   {
+   "id": "cluster:be43bb64e1",
+   "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+   "published": "2026-12-30T05:30:00Z",
+   "outlets": [
+    "Al Jazeera",
+    "The Guardian",
+    "The Verge"
+   ],
+   "lead": "news:1ab5ac10b69370f0",
+   "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+     "published": "2026-12-30T05:30:00Z"
+    },
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+     "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+     "published": "2026-12-29T23:24:45Z"
+    },
+    {
+     "source": "Guardian World",
+     "outlet": "The Guardian",
+     "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+     "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+     "published": "2026-12-29T18:57:39Z"
+    }
+   ]
+  },
+  {
    "id": "cluster:9c6e8ba814",
    "title": "US isolated as UN security council members condemn attack on Cuba",
-   "published": "2026-12-29T21:44:29Z",
+   "published": "2026-12-30T06:05:02Z",
    "outlets": [
-    "BBC",
-    "NPR",
     "The Guardian",
     "Wired"
    ],
@@ -2351,21 +2232,7 @@
      "outlet": "The Guardian",
      "title": "US isolated as UN security council members condemn attack on Cuba",
      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-     "published": "2026-12-29T21:44:29Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T20:40:58Z"
-    },
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-     "published": "2026-12-29T11:20:54Z"
+     "published": "2026-12-30T06:05:02Z"
     },
     {
      "source": "Wired",
@@ -2377,44 +2244,9 @@
    ]
   },
   {
-   "id": "cluster:17e7bbc512",
-   "title": "Why has Trump attacked Cuba now?",
-   "published": "2026-12-29T20:42:46Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC",
-    "The Guardian"
-   ],
-   "lead": "news:0635eca8a0be9daf",
-   "summary": "US President Donald Trump is warning Cuba it could face more attacks, and is threatening a repeat of the operation in Venezuela.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Why has Trump attacked Cuba now?",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-     "published": "2026-12-29T20:42:46Z"
-    },
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-     "published": "2026-12-29T20:16:21Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T01:41:10Z"
-    }
-   ]
-  },
-  {
    "id": "cluster:806ad50e96",
    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "published": "2026-12-29T17:54:00Z",
+   "published": "2026-12-30T02:07:07Z",
    "outlets": [
     "BBC",
     "NPR"
@@ -2427,7 +2259,7 @@
      "outlet": "BBC",
      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T17:54:00Z"
+     "published": "2026-12-30T02:07:07Z"
     },
     {
      "source": "NPR News",
