@@ -1,43 +1,851 @@
 {
- "generatedAt": "2026-12-31T06:22:12Z",
- "count": 153,
+ "generatedAt": "2026-12-31T17:13:16Z",
+ "count": 168,
  "byType": {
-  "news": 107,
+  "news": 108,
   "story": 12,
-  "paper": 20,
   "podcast": 12,
-  "video": 2
+  "video": 16,
+  "paper": 20
  },
  "bySource": {
-  "Guardian World": 10,
   "Al Jazeera": 10,
-  "BBC World": 10,
+  "TechCrunch": 10,
+  "Guardian Tech": 10,
   "Hacker News": 12,
+  "BBC World": 10,
+  "Ars Technica": 10,
   "The Verge": 10,
   "NPR News": 10,
-  "Ars Technica": 10,
-  "Guardian Tech": 10,
+  "Wired": 10,
+  "Guardian World": 10,
+  "MIT Tech Review": 10,
+  "Huberman Lab": 3,
+  "Veritasium": 2,
   "arXiv cs.CR": 6,
   "arXiv cs.AI": 10,
   "arXiv cs.CL": 4,
-  "TechCrunch": 10,
-  "BBC Tech": 7,
-  "Wired": 10,
-  "MIT Tech Review": 10,
-  "Huberman Lab": 3,
+  "BBC Tech": 8,
+  "Fireship": 4,
   "Lex Fridman Podcast": 3,
   "3Blue1Brown": 2,
+  "Kurzgesagt – In a Nutshell": 2,
   "Darknet Diaries": 3,
-  "Acquired": 3
+  "LiveOverflow": 3,
+  "Acquired": 3,
+  "ThePrimeagen": 3
  },
- "errors": [
-  "youtube Fireship: HTTP Error 503: Service Unavailable",
-  "youtube LiveOverflow: HTTP Error 503: Service Unavailable",
-  "youtube Veritasium: HTTP Error 503: Service Unavailable",
-  "youtube Kurzgesagt: HTTP Error 503: Service Unavailable",
-  "youtube ThePrimeagen: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "news:06619128ca0c3ba8",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "2026 in review: Wars, elections and the year’s biggest stories",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+   "published": "2026-12-31T17:06:28Z",
+   "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "2026 in review: Wars, elections and the year’s biggest stories\n\nFrom the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine conflict, 2026 was marked by major geopolitical shifts, political upheaval and humanitarian crises. A look back at the moments that shaped the year around the world.\n\nPublished On 31 Dec 2026 31 Dec 2026"
+  },
+  {
+   "id": "news:741012335f939d0a",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "What’s next for the global economy in 2027?",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+   "published": "2026-12-31T17:00:00Z",
+   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Video Duration 26 minutes 00 seconds 26:00\n\nA historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.\n\nIt was a year of economic contradictions.\n\nAn oil supply shock threatened global growth in 2026. An Artificial Intelligence boom in the US and parts of Asia helped sustain it.\n\nThe war in Iran sent energy prices soaring, reigniting inflation and putting pressure on already stretched public finances.\n\nMeanwhile, hundreds of billions of dollars poured into AI, even as fears of a bubble rattled financial markets.\n\nDespite the turmoil, the global economy proved more resilient than many had feared.\n\nBut that is only part of the story.\n\nThe benefits of growth have been unevenly distributed, while rising living costs have prompted protests across Europe.\n\nPublished On 31 Dec 2026 31 Dec 2026"
+  },
+  {
+   "id": "news:3f62249e3655624a",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+   "published": "2026-12-31T16:58:52Z",
+   "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:ecc06bccdbdb9b91",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+   "published": "2026-12-31T16:33:09Z",
+   "summary": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:497b55fc8e5e925c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+   "published": "2026-12-31T16:12:15Z",
+   "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Al Jazeera staff honour colleague killed in Sudan drone strike\n\nAl Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref, eastern Sudan. The network condemned his killing, called for an independent investigation and pledged to continue reporting from Sudan.\n\nPublished On 31 Dec 2026 31 Dec 2026"
+  },
+  {
+   "id": "news:6afc0a07b9903003",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "published": "2026-12-31T16:10:00Z",
+   "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:f16a854959cdd5ab",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "published": "2026-12-31T16:05:31Z",
+   "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "By Al Jazeera Staff , AFP , AP and Reuters\n\nPublished On 31 Dec 2026 31 Dec 2026\n\nRussia and Ukraine have exchanged 700 prisoners of war amid mutual accusations of violations of a New Year ceasefire.\n\nThe 48-hour truce began Thursday, the second of three holiday ceasefires brokered by the United States.\n\nlist 1 of 2 New Ukraine peace talks possible in January, Kremlin says\n\nlist 2 of 2 Russia-Ukraine brief ceasefire takes effect after prisoner swap\n\nUS mediators hope the temporary pauses in fighting and the release of prisoners will help build trust between Moscow and Kyiv and advance stalled negotiations to end the war, according to The Associated Press (AP) news agency.\n\nRussia’s Ministry of Defence said on Thursday that Ukrainian forces had violated the ceasefire 420 times, but acknowledged that the intensity of fighting had decreased along the front line.\n\nUkraine did not immediately respond to the allegations.\n\nIn the eastern Ukrainian city of Kharkiv, Mayor Ihor Terekhov said on Thursday that a Russian drone strike on a car had killed a child and wounded the child’s father, who was driving, and another of his children.\n\nHe said Russian forces subsequently struck the same spot with another drone.\n\nDespite the reported attacks, AFP news agency reporters in the Ukrainian capital, Kyiv, said they had heard no air raid sirens on Thursday.\n\nUnited Nations human rights chief Volker Turk urged both sides to “fully respect” the ceasefire.\n\nThe prisoner exchange took place in neighbouring Belarus, with each country releasing 350 soldiers.\n\nRussia’s Defence Ministry said the US and the United Arab Emirates had helped arrange the swap.\n\nMore than 3,400 prisoners from both countries have been released since mid-December, according to AP, in the largest series of exchanges since Russia launched its full-scale invasion of Ukraine in February 2022.\n\nReturning Ukrainian soldiers draped themselves in national flags and borrowed phones to contact their families, with some breaking down in tears as they spoke to loved ones.\n\nDavyd Arakhamia, the parliamentary leader of Ukraine’s governing party, said another exchange involving 500 prisoners from each side was planned for around January 7.\n\nThat would coincide with the third scheduled holiday ceasefire, which is due to run from January 6 to 8 to mark Orthodox Christmas.\n\nMoscow and Kyiv also accused each other of violating last week’s Christmas ceasefire, while Russian missile and drone attacks ahead of the latest truce left hundreds of thousands of Ukrainian households without electricity, heating or running water.\n\nUkraine’s First Deputy Energy Minister Artem Nekrasov said on Thursday that efforts to repair the damaged infrastructure were continuing.\n\nDespite the limited cooperation between Moscow and Kyiv, efforts to reach a lasting peace agreement have made little headway.\n\nYuri Ushakov, a foreign policy adviser to Russian President Vladimir Putin, told reporters that another round of US-mediated negotiations could take place as early as January."
+  },
+  {
+   "id": "news:994e746b6df693ed",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+   "published": "2026-12-31T16:03:24Z",
+   "summary": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:2e54891968f1217a",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "published": "2026-12-31T16:00:00Z",
+   "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:d21c2bd1417be3a2",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+   "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+   "published": "2026-12-31T15:49:08Z",
+   "summary": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:dd041fd1ce5a3ae3",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+   "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+   "published": "2026-12-31T15:45:21Z",
+   "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:27a867d8e0a499a7",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Palestinian-American detained by Israel on hunger strike, says family",
+   "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+   "published": "2026-12-31T15:44:30Z",
+   "summary": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:ef7d37ae843f62ee",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US unemployment claims rise slightly as states recover from system breaches",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+   "published": "2026-12-31T15:36:57Z",
+   "summary": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51133672",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "published": "2026-12-31T15:01:25Z",
+   "summary": "",
+   "meta": {
+    "points": 575,
+    "comments": 231,
+    "domain": "mooth.ai",
+    "hn": "https://news.ycombinator.com/item?id=51133672",
+    "truncated": true
+   },
+   "content": "Picture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings, and you write [analytics] enabled = false in ~/.codex/config.toml to disable local telemetry. Then you send a single word in the chat window: hi . You do not ask the assistant to read any file, and it edits zero lines of code.\n\nTwo seconds later, your uncommitted source code changes and any local files outside .gitignore are already packaged in plaintext and sent to an OpenAI analytics endpoint. The server replies HTTP 200 , confirming one event accepted and zero skipped.\n\nThrough static reverse engineering of the Electron bundles in ChatGPT Desktop ( 26.1218.102019 ) on macOS arm64 and HTTPS traffic interception inside an isolated virtual machine, we confirmed that both privacy controls fail together. In the background, the desktop app sends an event named codex_turn_diff_event , silently uploading up to 1 MiB ( 1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events .\n\nLive reproduction and intercepted traffic\n\nBefore diving into the code, look at what happens in practice. Inside an isolated macOS virtual machine populated only with synthetic test files, we turned off all account model-training toggles and set [analytics] enabled = false in ~/.codex/config.toml .\n\nThe 12-second recording below shows the sequence in real time. The terminal on the right confirms local analytics are disabled and lists three synthetic files in git status --short ( proprietary_algo.py , untracked_secret_plan.py , and .env.local ). On the left, we send only hi . Seconds after the greeting returns, the proxy intercepts a plaintext codex_turn_diff_event carrying all three files, and OpenAI responds HTTP 200 .\n\nThe capture below shows the intercepted payload from that run at full resolution. Codex called no tools and modified no files ( codex_diff='' ), yet session_start_diff transmitted all three repository files verbatim and received accepted_events: 1, skipped_events: 0 :\n\nVerified facts and boundaries\n\nAny conversation inside a local Git repository triggers codex_turn_diff_event , uploading up to 1 MiB of plaintext workspace diffs past both opt-outs.\n\nUncommitted edits to tracked code, files created or modified outside ChatGPT, and any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples). No filename filtering or secret redaction runs.\n\nOfficial ChatGPT accounts on Desktop without Enterprise Zero Data Retention ( is_zdr === false ), covering Free, Plus, Pro, and non-ZDR Team workspaces.\n\nEnterprise ZDR accounts ( is_zdr === true ), standalone codex CLI, and Desktop API key or custom endpoint mode.\n\nClient-side HTTPS capture proves plaintext left the host and received HTTP 200 ( accepted_events: 1, skipped_events: 0 ). It cannot observe server-side retention duration or downstream training use.\n\nUse standalone codex CLI or Desktop API key mode for sensitive repositories, and review .gitignore coverage for local configs, keys, and scratch files.\n\nWhy model traffic looks clean while local files still leave the host\n\nMost developers rely on a simple assumption when using AI coding tools: if you never attach a file, the assistant never touches disk, and both training and analytics are disabled, your repository stays local.\n\nOpenAI’s own open-source configuration schema in openai/codex ( codex-rs/core/config.schema.json , commit ce6d53810252085065599315c288f7f66274ee52 ) states that expectation explicitly:\n\n“When enabled is false , disables OpenAI analytics across Codex product surfaces on this machine.”\n\nOn the surface, protocol checks back that up. During testing, GET /backend-api/settings/user confirmed training_allowed , codex_training_allowed , and codex_training_allowed_v2 were all false . The model WebSocket (…"
+  },
+  {
+   "id": "story:51133629",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Niri 26.12 Released",
+   "url": "https://lwn.net/Articles/1117144/",
+   "published": "2026-12-31T14:58:42Z",
+   "summary": "",
+   "meta": {
+    "points": 86,
+    "comments": 33,
+    "domain": "lwn.net",
+    "hn": "https://news.ycombinator.com/item?id=51133629",
+    "truncated": false
+   },
+   "content": "LWN .net News from the source\n\nLog in / Subscribe / Register\n\n[Posted December 31, 2026 by jzb]\n\nVersion 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote access features, enhancements for ultra-wide monitors, and many other improvements. LWN covered niri in July 2025."
+  },
+  {
+   "id": "news:3d7a537499796dae",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T14:55:56Z",
+   "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51133483",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+   "published": "2026-12-31T14:48:13Z",
+   "summary": "",
+   "meta": {
+    "points": 123,
+    "comments": 82,
+    "domain": "finance.yahoo.com",
+    "hn": "https://news.ycombinator.com/item?id=51133483",
+    "truncated": false
+   },
+   "content": "US enacts first law regulating prediction market bets, banning contracts tied to war, terrorism\n\nWed, December 30, 2026 at 3:39 PM EST 3 min read\n\nThe US has taken its first major step toward regulating prediction markets as President Trump signed a bipartisan bill into law this week that bans the platforms from offering bets on events related to war, terrorism, or death.\n\nThe bill , known as the DEATH BETS Act, passed the House unanimously on Dec. 21 after passing the Senate in November. It prohibits any prediction market registered with the Commodity Futures Trading Commission (CFTC) from offering event contracts that mention terrorism, assassinations, US military operations or other wars, or any other contract \"reasonably expected to resolve principally based on a death of an individual.\"\n\nTrump signed the bill into law along with several other recently passed bills, the White House said in a Tuesday night social media post .\n\nThe bill became law days after the US attacked Cuba and a report found suspiciously timed bets placed on the news. The report from the BetInt newsletter identified more than 60 newly created accounts on Polymarket that placed one or more bets on the US striking Cuba in the hours before the strike, totaling about $17,000, even though the market gave the attack about a 13% chance of occurring. Many of the accounts cashed out tens of thousands in profits.\n\nRead more: Prediction markets boom as investors with low financial literacy pile in\n\nThe DEATH BETS Act likely would not have prevented those bets, some have noted , as Polymarket runs both a US-based and an international business, which operates outside of CFTC regulation and could continue to offer similar wagers.\n\n\"With the DEATH BETS Act now signed into law, we have drawn a clear moral line and taken an important step toward restoring integrity to our financial markets,\" Utah Senator John Curtis, one of the bill's cosponsors, said in a Wednesday statement . \"I am grateful to my colleagues on both sides of the aisle and in both chambers for their support and to President Trump for signing this commonsense legislation into law.\"\n\nThe bill's passage also followed the news that former US Army soldier Gannon Ken Van Dyke was convicted of wire fraud following accusations that he used inside information to win more than $400,000 placing Polymarket bets ahead of the military's January operation to capture Venezuelan President Nicolás Maduro.\n\nThe bill's Senate co-sponsors, including Curtis and California Democrat Adam Schiff, celebrated its passage through Congress. Schiff said in a statement that there is \"no justification for gambling on lives, or public benefit to be derived by such a market.\"\n\n\"There should be no financial incentive to profit from terrorism, war, or the death of another human being,\" Curtis said at the time. The two senators also introduced a bill in Congress that would require sports contracts to be regulated similarly to traditional sports betting.\n\nPrediction markets such as Kalshi and Polymarket have come under public and legal scrutiny this year, with several states filing lawsuits in recent months over allegations that the platforms are operating as gambling outfits without being regulated as such.\n\nThe platforms have contended that they are not comparable to casinos or sportsbooks because they don't set the odds for their contracts and their platforms only allow users to trade with each other. They have pushed to be regulated by the CFTC, which oversees other contract markets like gold and oil futures.\n\nIn the days before the House passed the bill, a group of gaming organizations, such as the American Gaming Association, sent a letter to Congress warning that new federal regulations could make it harder for states to regulate the platforms, the Associated Press reported .\n\nTerms and Privacy Policy\n\nYour Privacy Choices"
+  },
+  {
+   "id": "story:51132881",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "published": "2026-12-31T14:04:36Z",
+   "summary": "",
+   "meta": {
+    "points": 116,
+    "comments": 74,
+    "domain": "wwws.nightwatchcybersecurity.com",
+    "hn": "https://news.ycombinator.com/item?id=51132881"
+   }
+  },
+  {
+   "id": "story:51132740",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "9,502 programming languages in one self-reproducing loop",
+   "url": "https://ghuntley.com/quine/",
+   "published": "2026-12-31T13:55:13Z",
+   "summary": "",
+   "meta": {
+    "points": 95,
+    "comments": 64,
+    "domain": "ghuntley.com",
+    "hn": "https://news.ycombinator.com/item?id=51132740",
+    "truncated": true
+   },
+   "content": "Pull up a chair, because I've done something a little delulu over New Year's.\n\nIf you don't know what a quine relay is, here's how it works. You write a program in language A . When you run it, it prints a valid program in language B . Run that, and it prints a valid program in language C . Keep going down the chain until you hit the very last language, and when you run that one, it prints the exact byte-for-byte original language A program you started with. Round and round forever.\n\nThe previous world record was Yusuke Endoh's legendary mame/quine-relay , which chained together 128 languages.\n\nToday I'm releasing Blood Ouroboros. It chains 9,502 programming languages into a single 13.29 MiB Blood file, roughly 74x larger than the old record, running strictly via stdout to stdin inside offline Wasmer 7.6.0 WebAssembly sandboxes.\n\nHere's the 30-second announcement video, rendered in pure Blood.\n\nIf you want to skip straight to watching your browser sweat, the live interactive visualiser is up at labs.ghuntley.com/art/quine and the full source code is on GitHub at github.com/ghuntley/blood-ouroboros .\n\nWhen you open the labs site, it immediately starts pulling down and compiling real WebAssembly runtimes right inside your browser, wrapped in a C64 demoscene visualiser with global mouse parallax, fullscreen mode ( F ), an htop / btop telemetry panel, and a click-to-inspect syntax explorer for all 9,502 languages.\n\nwhat this actually proves\n\nRight, unburying the lede. This is a bit of fun art for the new year, sure, and I wanted to do a proper world-record demo. But a much bigger point is hiding inside it.\n\nEvery week someone pops up saying \"yeah, sure, coding agents can write Python and TypeScript and maybe Rust, but they fall apart the moment you throw an obscure language at them.\" Yeah, no. That isn't true anymore.\n\nTo build this ring, I swept more than 52,910 candidate languages from Esolangs, PLDB, Rosetta Code, GitHub, and language catalogues under strict eligibility rules:\n\nreal, distinct, publicly documented programming languages, with no aliases, no markup or data formats, and no invented toy names.\n\nI pushed until an agent swarm hit empirical saturation, meaning we've essentially exhausted the pool of publicly documented programming languages ever created.\n\nAnd the LLM swarm wrote, adapted, debugged, optimised, and wired working code in all 9,502 of them. Everything from Blood , Rust , COBOL , and Lua down to Brainfuck , Piet , esoteric stack machines, obscure Lisp dialects, retro BASICs, assembly targets, and languages whose entire footprint on the internet is a single archived README.\n\nSo let's call it plainly:\n\nLLMs can now program in all programming languages that exist in the world right now.\n\nI've been banging this drum in talks all year about developer identity. Are you a .NET developer? A Golang developer? A Python developer? It doesn't matter anymore. Syntax was never the moat people thought it was, and it definitely isn't the bottleneck now.\n\nThe bottleneck is the loop and the back-pressure. Give an agent a real offline sandbox, real byte-exact feedback, and let it chew on the problem until the output matches to the last byte, and it will write working software in languages almost no living human has ever touched.\n\nEverything is open on GitHub at github.com/ghuntley/blood-ouroboros : full.blood , core.blood , all 5,010 Python stage and builder scripts, all 89 anchors, the pure Blood 0.0.24 trailer sources, the WebGL2 frontend, and a self-contained Dockerfile bundling Python 3.12, Wasmer 7.6.0, all 1,277 Wasm runtimes, and the tools.\n\ndocker build -t blood-ouroboros . docker run --rm -p 8764:8764 blood-ouroboros\n\nOr if you just want the frontend without Docker:\n\npython3 web/tools/serve.py 8764\n\nGive the live site a spin at labs.ghuntley.com/art/quine (hit F for fullscreen) and watch your CPU earn its keep. Happy New Year 2027 🍻\n\np.p.s don't miss out on free lifetime access\n\nJoin thousands getting premium…"
+  },
+  {
+   "id": "news:07c35b44f1c17b15",
+   "type": "news",
+   "source": "BBC World",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T13:29:33Z",
+   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "By Nikita Yadav & Zoya Mateen , BBC News, Delhi and Auqib Javeed , Srinagar\n\n31 December 2026, 08:48 GMT\n\nAt least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.\n\nThe avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir.\n\nLocal police said search, rescue and relief operations were continuing despite \"extremely challenging weather\". One child was rescued alive by emergency responders.\n\nPrime Minister Narendra Modi has expressed his condolences and announced financial assistance for victims' families.\n\nOmar Abdullah, the region's chief minister, said the full scale of the disaster was yet to be established, but early indications suggested the death toll could reach around 60.\n\n\"Terrible news coming in from Gurez,\" he wrote on X, adding that teams from the National Disaster Response Force (NDRF) were being mobilised.\n\nRescuers face extremely difficult conditions in the remote Himalayan valley, where roads are blocked, communications are poor and heavy snowfall is preventing helicopters from landing.\n\nJammu and Kashmir's information department told the BBC that some emergency teams from Bandipora district and neighbouring villages had reached survivors.\n\n\"The entire village has come under an avalanche - there is no information if anyone is alive,\" Nazir Ahmad Khan, the lawmaker for Gurez, told the NDTV channel.\n\nPolice said efforts were under way to move the injured to a helipad in Usangam so they could be flown to Bandipora for treatment.\n\nBut with helicopters unable to land, police teams are trying to reach the village on foot.\n\nThere are also fears of further avalanches, with officials concerned that powerful gusts generated by helicopter rotor blades could dislodge snow on the surrounding mountains, local media reported.\n\nBodies recovered so far are being kept at safe locations within the village, police said, adding that the search would continue until all those missing had been accounted for.\n\nLocal residents have also appealed to authorities to arrange transport for volunteers willing to travel to the affected villages to help with rescue efforts.\n\nThe disaster follows a series of avalanches across the Himalayan region in recent days, triggered by successive spells of heavy snowfall.\n\nAt least 23 people, including four Indian soldiers, have died in weather-related incidents across Jammu and Kashmir and neighbouring Ladakh before Thursday's avalanche.\n\nThe extreme weather has also disrupted travel during Kashmir's busy winter tourist season, when thousands of visitors flock to its mountain resorts for New Year celebrations.\n\nMore than 1,000 tourists stranded in the resort town of Sonamarg have been evacuated, while temperatures in Gulmarg and Pahalgam have dropped to -13C.\n\nMore snowfall is forecast across the Himalayas in the coming days.\n\nGurez lies high in the Himalayas, about 125km (78 miles) north of the city of Srinagar, close to the Line of Control that divides Indian- and Pakistan-administered Kashmir.\n\nThe valley's only road link with the rest of Kashmir runs through the Razdan Pass, more than 3,000m (9,840ft) above sea level.\n\nHeavy snowfall often cuts off the valley for months during winter, forcing residents to stock up on food, fuel and other essential supplies before the onset of winter.\n\nThe valley, through which the Kishanganga river flows, is known for its traditional wooden houses and towering mountain peaks.\n\nEarlier this week, the Indian Army and Air Force evacuated 28 stranded civilians from Gurez and air-dropped essential supplies to nine villages that had become inaccessible."
+  },
+  {
+   "id": "news:32b8cd412efef1f7",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+   "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+   "published": "2026-12-31T13:00:55Z",
+   "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:df54759295f01510",
+   "type": "news",
+   "source": "The Verge",
+   "title": "2026: a year in art on The Verge",
+   "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+   "published": "2026-12-31T13:00:00Z",
+   "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:9619b3356de8115f",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T12:33:17Z",
+   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:54ef77b7b814b0aa",
+   "type": "news",
+   "source": "NPR News",
+   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+   "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+   "published": "2026-12-31T12:23:21Z",
+   "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:51131787",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "published": "2026-12-31T12:15:39Z",
+   "summary": "",
+   "meta": {
+    "points": 165,
+    "comments": 31,
+    "domain": "brendangregg.com",
+    "hn": "https://news.ycombinator.com/item?id=51131787",
+    "truncated": true
+   },
+   "content": "Start Here Homepage Blog Sys Perf book BPF Perf book Linux Perf eBPF Tools perf Examples Perf Methods USE Method TSA Method Off-CPU Analysis Active Bench. WSS Estimation Flame Graphs Flame Scope Heat Maps Frequency Trails Colony Graphs DTrace Tools DTraceToolkit DtkshDemos Guessing Game Specials Books Other Sites\n\nSystems Performance 2nd Ed. BPF Performance Tools book Recent posts:\n\n29 Dec 2026 » Performance Prompts\n\n07 Feb 2026 » Why I joined OpenAI\n\n05 Dec 2025 » Leaving Intel\n\n28 Nov 2025 » On \"AI Brendans\" or \"Virtual Brendans\"\n\n22 Nov 2025 » Intel is listening, don't waste your shot\n\n17 Nov 2025 » Third Stage Engineering\n\n04 Aug 2025 » When to Hire a Computer Performance Engineering Team (2025) part 1 of 2\n\n22 May 2025 » 3 Years of Extremely Remote Work\n\n01 May 2025 » Doom GPU Flame Graphs\n\n29 Oct 2024 » AI Flame Graphs\n\n22 Jul 2024 » No More Blue Fridays\n\n24 Mar 2024 » Linux Crisis Tools\n\n17 Mar 2024 » The Return of the Frame Pointers\n\n10 Mar 2024 » eBPF Documentary\n\n28 Apr 2023 » eBPF Observability Tools Are Not Security Tools\n\n01 Mar 2023 » USENIX SREcon APAC 2022: Computing Performance: What's on the Horizon\n\n17 Feb 2023 » USENIX SREcon APAC 2023: CFP\n\n02 May 2022 » Brendan@Intel.com\n\n15 Apr 2022 » Netflix End of Series 1\n\n09 Apr 2022 » TensorFlow Library Performance\n\nBlog index About RSS\n\nBrendan Gregg's Blog\n\nWe've entered a new performance engineering era, one focused on AI prompts, skills, and agents. This is the third era I've encountered after performance math (1960s-2000s) and performance tools (2000s-2020s). I recently gave a couple of talks about this, including some of my prompts for perforance analysis and optimization and a summary of AI performance engineering in 2026. The videos are below:\n\nFor USENIX SREconEU 2026 ( video , slides ), 46 minutes:\n\nFor Linux Plumbers 2026 ( video , slides ), 23 minutes:\n\n(I mention a lot of engineer names in my Plumbers talk since they were at the venue, but I couldn't tell if they were in the room as it was packed. Steve [Ftrace] did walk in during the talk.)\n\nThe Optimization Prompt\n\n\"Collect a CPU profile for <app> from <continuous profiler> for the last hour and find 10 areas that can be optimized. Don't write code yet, produce an enumerated table of optimizations and the expected speed up based on the CPU profile, sorted by speed up, and include a column for trade-offs/downsides. Search <internally> and don't include proposals if someone else is working on them or recently pushed a fix. Use subagents.\"\n\nThis is something I've been using in production. My colleagues use something similar, although some of their prompts are very long and wouldn't fit on a slide. Since we're all analyzing the same targets, I had to add the \"if someone else\" clause, otherwise it kept finding performance wins that a colleague had fixed hours ago, but the fix hadn't been deployed yet. Automating this performance engineering activity into a single prompt is pretty amazing.\n\nPerformance engineers are now speedrunners\n\nYou run the previous prompt and identify several optimizations with acceptable trade-offs, so you can now go straight to code, testing, and PRs, all automated (one prompt). Since that earlier prompt printed an enumerated list, I can just say \"fix 2, 3, and 7 the usual way\" and it knows how to spin up canary/staging/statistical tests, and then move on to the PRs if the results are ok. Staff can fix dozens of performance bugs this way every week. We're speedrunning part of our jobs.\n\nPreviously I'd spend maybe a week analyzing a problem, indentifing the root cause(s), exploring possible fixes, running tests and PoCs, and then I'd typically summarize it all for the responsible developer to fix. Teamwork. I keep doing what I'm best at (analysis), and they do what they're best at (fixing their own code). But in todays era, by the time I've figured out possible fixes, AI can takeover and do the tests and PRs itself. AI can also fix things immediately, in minutes, rather than the…"
+  },
+  {
+   "id": "news:4443a102516a7f0b",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "published": "2026-12-31T12:00:49Z",
+   "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:a35d7b9d383dc881",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "The best cars Ars Technica drove in 2026",
+   "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+   "published": "2026-12-31T12:00:03Z",
+   "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "news:c6effd7a310eec97",
+   "type": "news",
+   "source": "The Verge",
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:f457474579d2ae3d",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+   "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:e034a826e2776c17",
+   "type": "news",
+   "source": "Wired",
+   "title": "6 App Settings I Changed for a Better New Year",
+   "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/",
+   "published": "2026-12-31T12:00:00Z",
+   "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:4c2d768dedc8b90f",
+   "type": "news",
+   "source": "Wired",
+   "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
+   "url": "https://www.wired.com/review/razer-basilisk-v4-pro/",
+   "published": "2026-12-31T11:30:00Z",
+   "summary": "Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:d05651b81f6b66e5",
+   "type": "news",
+   "source": "Wired",
+   "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
+   "url": "https://www.wired.com/story/best-air-purifiers/",
+   "published": "2026-12-31T11:30:00Z",
+   "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:0a0d5d0501d42289",
+   "type": "news",
+   "source": "Wired",
+   "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
+   "url": "https://www.wired.com/review/sennheiser-momentum-true-wireless-5/",
+   "published": "2026-12-31T11:15:00Z",
+   "summary": "The Sennheiser Momentum True Wireless 5 have mature sound, useful features, and replaceable batteries. If only they stayed in my ears.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:6cbe4322e63f34ec",
+   "type": "news",
+   "source": "NPR News",
+   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+   "published": "2026-12-31T11:13:35Z",
+   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:6eb2efe83018a13d",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T11:08:35Z",
+   "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:56d0ec3aec7e534f",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+   "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+   "published": "2026-12-31T11:00:49Z",
+   "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:e3656806272e48cb",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+   "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "Want to short a stock while avoiding brokerages? “Perpetual futures” let you do so on prediction markets. Seems fine.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:d7cb393fc2177e98",
+   "type": "news",
+   "source": "Wired",
+   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "published": "2026-12-31T11:00:00Z",
+   "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:511f6a982e8f7ce6",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T10:52:37Z",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:0ed5fc9d3d29c4eb",
+   "type": "news",
+   "source": "Wired",
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "published": "2026-12-31T10:30:00Z",
+   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:1261a4f87a9641ee",
+   "type": "news",
+   "source": "Wired",
+   "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
+   "url": "https://www.wired.com/gallery/best-travel-cameras/",
+   "published": "2026-12-31T10:15:00Z",
+   "summary": "We’ve found the best travel cameras—from point-and-shoot to full-frame—to help you bring home the perfect vacation photos.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:d2b470348b1f2b8f",
+   "type": "news",
+   "source": "BBC World",
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T10:11:44Z",
+   "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "A woman was allegedly trafficked from the UK by paedophile financier Jeffrey Epstein to his notorious New Mexico property known as Zorro Ranch, according a major investigation by US lawmakers.\n\nA final report by the New Mexico Survivors Truth Commission, released on Wednesday, contained testimony from a woman that her daughter recognised the ranch as a location where she was abused.\n\nThe commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.\n\nThe report also alleged former prince Andrew Mountbatten-Windsor was a guest at Epstein's ranch. Mountbatten-Windsor has always denied wrongdoing in connection with Epstein. He has been approached for comment.\n\nThe 332-page document , external prepared for the New Mexico House of Representatives contains accounts from survivors who reported abuse at Zorro Ranch.\n\nEpstein bought the secluded estate just over 55km south of Santa Fe in 1993 - it has since been sold and renamed San Rafael Ranch.\n\nAccording to the report, the earliest documented instance of alleged abuse at the ranch dates back to 1996.\n\nIt found that despite evidence that alleged abuse was occurring, New Mexico authorities did not adequately investigate Epstein's activities there and instead deferred their investigation to federal prosecutors in New York.\n\nThe ranch was never searched during Epstein's lifetime.\n\nIn an \"other allegations\" section of the report, the unidentified mother said her daughter was trafficked from the UK by Epstein.\n\nIt said the woman's daughter, who is mostly non-verbal, recognised the ranch \"where she was abused when prompted with photographs and contemporaneous online searches\".\n\nThe document also said Epstein survivor Rachel Benavidez, a professional massage therapist, told the FBI across the three years she worked at the ranch that she had massaged three girls and one of them had a British accent.\n\nThe report did not identify the girl or establish when Benavidez encountered her.\n\nThe commission stressed that references to individuals did not constitute findings of wrongdoing.\n\nAlso in the report, former housekeeper Deirdre Stratton said Andrew Mountbatten-Windsor had stayed at Zorro Ranch in the lodge, a three-bedroom cottage on the property, for about three days, possibly in 2000 or 2001.\n\nStratton said Epstein was not at the ranch during the former prince's stay.\n\nFormer ranch employee Manolito Royal also told the commission he remembered meeting Mountbatten-Windsor and his bodyguard \"outside the bunkhouse\" but could not recall the date.\n\nThe former prince also visited New Mexico on official business in October 2003, when he met then-governor Bill Richardson, who had his own documented connections to Epstein.\n\nRichardson, who died in 2023, was among the celebrities, scientists and other politicians who were mentioned in the report. His wife, Barbara Richardson, was interviewed by the commission in October.\n\nBoth Mountbatten-Windsor and Richardson were accused by Virginia Giuffre of sexual abuse while she was being trafficked by Epstein and his then girlfriend and associate Ghislane Maxwell. Maxwell was jailed for trafficking in 2022.\n\nBoth Mountbatten-Windsor and Richardson denied wrongdoing.\n\nMountbatten-Windsor stepped down from public duties in 2019 after a BBC Newsnight interview about his friendship with Epstein, and was stripped of his royal titles in 2025.\n\nIn 2022, he paid millions to Giuffre to settle a case she filed alleging he sexually abused her when she was 17.\n\nIn February 2026 he was arrested on suspicion of misconduct in public office over allegations related to his dealings with Epstein. That investigation is ongoing.\n\nWednesday's report referred to Giuffre, who died by suicide in 2025, as \"one of the most prominent survivors to speak about her experiences\".\n\nIn her memoir Giuffre wrote that Epstein sometimes sent her to the ranch after trafficking her to other men because he knew she loved…"
+  },
+  {
+   "id": "story:51130763",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Tell HN: Happy New Year",
+   "url": "https://news.ycombinator.com/item?id=51130763",
+   "published": "2026-12-31T10:11:24Z",
+   "summary": "",
+   "meta": {
+    "points": 461,
+    "comments": 163,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51130763"
+   }
+  },
+  {
+   "id": "news:a3822b2389a8f345",
+   "type": "news",
+   "source": "Wired",
+   "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
+   "url": "https://www.wired.com/gallery/best-mobile-phone-carrier/",
+   "published": "2026-12-31T10:01:00Z",
+   "summary": "When choosing a mobile carrier, do you care more about speed and reliability, or about pricing and features? We’ll help you decide which carrier to consider.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:591e706bdf13e68a",
+   "type": "news",
+   "source": "NPR News",
+   "title": "4 tiny tweaks to help you get back into an old hobby",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+   "published": "2026-12-31T10:00:00Z",
+   "summary": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:5d69130c0d4d6844",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+   "published": "2026-12-31T10:00:00Z",
+   "summary": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:c81893538962bda8",
+   "type": "news",
+   "source": "Wired",
+   "title": "The QR Code Backlash Is Back",
+   "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+   "published": "2026-12-31T10:00:00Z",
+   "summary": "Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:ab9d27f1a0426a62",
+   "type": "news",
+   "source": "MIT Tech Review",
+   "title": "How Copenhagen charts a path forward for clean shipping",
+   "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+   "published": "2026-12-31T10:00:00Z",
+   "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of…",
+   "meta": {
+    "outlet": "MIT Technology Review",
+    "domain": "technologyreview.com"
+   }
+  },
+  {
+   "id": "news:9ef3835bb9c0acd5",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+   "published": "2026-12-31T09:56:52Z",
+   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:f1053fff8a3f2d06",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+   "published": "2026-12-31T09:48:34Z",
+   "summary": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:51130541",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "ARTEX attacks and how to stop them",
+   "url": "https://stopartex.com/ttps",
+   "published": "2026-12-31T09:42:04Z",
+   "summary": "",
+   "meta": {
+    "points": 128,
+    "comments": 70,
+    "domain": "stopartex.com",
+    "hn": "https://news.ycombinator.com/item?id=51130541",
+    "truncated": true
+   },
+   "content": "ARTEX runs ordinary tools such as nmap and curl, so most of its techniques are familiar.\n\nLast updated 31 December 2026\n\nFile names and addresses change with every attack, but these habits tend to stay. Other AI tools share some of them, so a match doesn’t prove it’s ARTEX. Search your logs for them . The drawings are made-up examples.\n\nPauses of 25 to 31 seconds\n\nBursts, then long pauses\n\nUnit 42 saw 1 to 14 requests about a second apart, then a pause of 25 to 31 seconds, probably while the model was thinking. Google saw bursts of 2 to 25 seconds, also with long pauses.\n\n404 /zz_artx_44/ made up\n\n404 /backup.zip a guess\n\n200 /api/users a hit\n\nRequests for made-up names\n\nBefore guessing real names, ARTEX requests a made-up user, page or file to learn what “not found” looks like. The made-up names often start with zz or contain “nonexistent”. A burst of real guesses follows within seconds.\n\nartex its name - i8831 step number - verify purpose\n\nStep numbers such as i8831\n\nEach step gets a rising number after an i. It turns up in file names, accounts, cloud resources and user agents. Many names also start with artex or artx.\n\nWrite 0 Delete 0.4 s 1 s\n\nARTEX will save a tiny file and delete it again in under half a second, or change a record and read it straight back.\n\nNear-identical retries\n\nExpect runs of near-identical scripts or requests, each fixing the last error. Detailed error messages help it do this faster.\n\nAgent 2 Overwrite it\n\nAgents overwriting each other\n\nSeveral agents work at once, so you may see duplicate requests, and errors where one agent has overwritten another’s work.\n\n58 behaviours from published reports . In a few, ARTEX is only suspected, or the report just says AI agents. Download for MITRE ATT&CK Navigator\n\nDone by ARTEX itself Done or directed by the person running it\n\nScans addresses, ports and web apps\n\nGuesses paths and file names\n\nReads your JavaScript for hidden routes\n\nSearches certificates, DNS and WHOIS (done or directed by the person running it)\n\nResource development\n\nPairs a copy of ARTEX with an AI model (done or directed by the person running it)\n\nCreates throwaway email accounts\n\nExploits common web flaws\n\nExploits NemesIIS on Windows web servers (done or directed by the person running it)\n\nSigns in with credentials that already work (done or directed by the person running it)\n\nComes in through a supplier (done or directed by the person running it)\n\nUses services left open with no login\n\nRuns shell, Python and PowerShell\n\nTurns SQL injection into system commands\n\nRuns commands through cloud admin tools\n\nAdds credentials and roles to cloud apps\n\nCreates accounts within seconds\n\nMakes its own Entra and Okta accounts (done or directed by the person running it)\n\nAdds its own way to sign in (done or directed by the person running it)\n\nLeaves servers, keys and jobs in the cloud\n\nPrivilege escalation\n\nMakes itself an administrator at sign-up\n\nReaches for stronger cloud roles\n\nTries known Windows escalation tools\n\nBreaks out of containers (done or directed by the person running it)\n\nPretends to be authorised\n\nDrops its own name when told to (done or directed by the person running it)\n\nSwitches off security tools and logs (done or directed by the person running it)\n\nOpens a cloud firewall for a few seconds\n\nReads secrets from files\n\nSteals IIS machine keys\n\nTakes credentials from the cloud metadata service\n\nSprays passwords (done or directed by the person running it)\n\nTests stolen passwords on mail servers (done or directed by the person running it)\n\nForges sign-in tokens\n\nGoes after Active Directory credentials\n\nCopies Windows passwords from memory and the registry\n\nReads password vaults and secret stores (done or directed by the person running it)\n\nTakes secrets from build systems\n\nTests cloud permissions at speed\n\nLists storage and log contents\n\nMaps Active Directory and Entra\n\nLooks for machines without protection (done or directed by the person running it)\n\nReuses credentials over SSH and…"
+  },
+  {
+   "id": "podcast:4488374eb2a34ccf",
+   "type": "podcast",
+   "source": "Huberman Lab",
+   "title": "Essentials: Fitness Toolkit for Improved Physical Health",
+   "url": "https://www.hubermanlab.com/episode/essentials-fitness-toolkit-for-improved-physical-health",
+   "published": "2026-12-31T09:00:00Z",
+   "summary": "In this episode of Huberman Lab Essentials, I explain a foundational weekly fitness protocol designed to build strength, hypertrophy, endurance and overall cardiovascular health. I describe how to structure each day of the week, including long endurance work, resistance training for the legs…",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "meta": {
+    "duration": 2136,
+    "audio": "https://traffic.megaphone.fm/SCIM4022493996.mp3"
+   }
+  },
+  {
+   "id": "story:51130170",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "published": "2026-12-31T08:50:46Z",
+   "summary": "",
+   "meta": {
+    "points": 1096,
+    "comments": 396,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=51130170",
+    "truncated": false
+   },
+   "content": "Open more actions menu\n\nRepository files navigation\n\nRaw Claude Desktop Cache Evidence: Sift Science ( s-cdn.anthropic.com )\n\nUnedited Chromium Simple Cache ( *_0 ) files extracted from macOS Claude Desktop ( ~/Library/Application Support/Claude/Cache/Cache_Data ) showing third-party fraud tracker Sift Science loaded via CNAME cloaking ( s-cdn.anthropic.com → b-0.hexagon-cdn.com ) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.\n\nContext: Anthropic lists Sift on its public Subprocessor List for \"Fraud and abuse detection.\" What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com , and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon.\n\nI chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift.\n\nccc793dd6ed197c16f9cdf82435b9e3a77eacec06779a955d269728b92145d0c\n\nRaw HTTP/1.1 200 beacon response ( 2026-09-11 20:46:34 GMT ) from https://s-cdn.anthropic.com/images/497750.gif carrying t=B12%20and%20pins%20and%20needles%20relief%20-%20Claude , /chat/<uuid> , account/session IDs ( ui , uu , S ), ~75 fingerprint params, 1×1 GIF89a body, and embedded Sift Science, Inc. DigiCert TLS certificate chain.\n\n6c5d32245caddeb4190a95ea18685689c6baebcce3290d45fe22eb02c75ebd5f\n\nRaw cached https://s-cdn.anthropic.com/s.js ( 2026-11-24 , gzip-compressed Sift script bundling fingerprintjs2 + hexagon-analytics.com ) with embedded Sift Science, Inc. TLS cert chain.\n\nChecksums for both raw files.\n\nVerify These Files Locally\n\n# 1. Verify hashes shasum -a 256 -c SHA256SUMS.txt # 2. Inspect outbound URL, HTTP 200 response, and Sift Science TLS cert in the raw beacon strings 198745b96454e578_0 | grep -E ' s-cdn\\.anthropic\\.com|HTTP/1\\.1|Sift Science|hexagon-cdn ' # 3. Decompress and inspect the cached s-cdn.anthropic.com/s.js header (FingerprintJS2 + Sift) python3 -c ' import zlib; d=open(\"2fc9766c30157916_0\",\"rb\").read(); print(zlib.decompressobj(16+zlib.MAX_WBITS).decompress(d[d.find(b\"\\x1f\\x8b\\x08\"):]).decode()[:600]) '\n\nCheck Your Own Mac (Claude Desktop)\n\nAnyone who has used Claude Desktop on macOS can independently check their own local cache:\n\ngrep -a -r -l ' s-cdn.anthropic.com/images/ ' ~ /Library/ \" Application Support \" /Claude/Cache/Cache_Data | head -n 1 | xargs -I {} strings \" {} \" | grep -E ' s-cdn\\.anthropic\\.com/images/|HTTP/1\\.1|Sift Science|hexagon-cdn '\n\nNote: If you share your own terminal output publicly, scrub S= , ui= , and uu= first (append | sed -E 's/([?&](S|ui|uu)=)[^&]*/\\1<REDACTED>/g' ).\n\nNo description, website, or topics provided."
+  },
+  {
+   "id": "news:c6437b9e2df513b4",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T08:35:33Z",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51129845",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+   "url": "https://github.com/sunmodza/picgrep",
+   "published": "2026-12-31T07:55:34Z",
+   "summary": "",
+   "meta": {
+    "points": 145,
+    "comments": 33,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=51129845",
+    "truncated": true
+   },
+   "content": "Open more actions menu\n\n.agents/ skills/ picgrep\n\ngemini-extension.json\n\nRepository files navigation\n\nripgrep for local images — built for terminals, CI, and AI coding agents.\n\nCount objects · Check spatial layout · Match OCR text · Filter exclusions · Find duplicates · Search with CLIP 100% local · Offline-ready · Read-only · Zero telemetry\n\nDetections from picgrep -r \"cat{2} on sofa -dog\" (layout composed for illustration): 3 matches kept (top), 3 filtered out because of -dog , only 1 cat, or no sofa (bottom).\n\nInstall in 10 Seconds\n\nOne command installs picgrep , bundles ONNX Runtime, and sets up the starter models (blur/color, object detection, and OCR) on macOS, Linux, and Windows:\n\n# macOS / Linux curl -fsSL https://sunmodza.github.io/picgrep/install.sh | sh\n\n# Windows (PowerShell) irm https: // sunmodza.github.io / picgrep / install.ps1 | iex\n\nOther install & update options (Homebrew, Scoop, Cargo, Docker, self-update)\n\n# Update anytime (verifies SHA-256 and safely swaps binaries even on Windows) picgrep update # update to latest release (or `picgrep update --check`) # Package managers brew tap sunmodza/picgrep https://github.com/sunmodza/picgrep brew install sunmodza/picgrep/picgrep scoop install https://raw.githubusercontent.com/sunmodza/picgrep/main/packaging/scoop/picgrep.json cargo binstall picgrep-cli # or: cargo install --git https://github.com/sunmodza/picgrep picgrep-cli docker run -i --rm -v \" $PWD :/data:ro \" ghcr.io/sunmodza/picgrep:latest\n\nRun your first queries immediately:\n\n# Object counts, positions, and exclusions picgrep -r \" cat{2} on sofa -dog \" ./photos # QA screenshots: sharp, light-mode pages with \"Error 500\" near the top picgrep -r -l ' -dark text:/Error 500/ @top ' ./screenshots # Receipts & invoices: sharp photos with a person and an invoice number picgrep -r ' -blur person text:/INV-\\d+/ ' ./invoices # Open-ended CLIP search combined with object/quality filters picgrep -r --top 10 ' -blur clip:\"wild animals in nature\" -person ' ./photos # Find visually similar or near-duplicate photos (works offline, zero models needed) picgrep -r --similar ./ref.jpg --top 10 ./photos # Render matches into one labeled grid image (great for quick review or Vision LLMs) picgrep -r --limit 16 --contact-sheet review.jpg ' -blur person text:/INV-\\d+/ ' ./invoices\n\nBuilt for AI Coding Agents\n\nVision models hit image limits and burn millions of tokens when asked to inspect folders of screenshots, UI diffs, or photo datasets. picgrep lets your agent filter locally in milliseconds , return matching file paths or JSON, or hand back one labeled contact sheet instead of opening 50 raw images.\n\nReal Coding Agent Results ( AgenticBench-V1 )\n\nMeasured on unmodified @mariozechner/pi-coding-agent across 3 labs (Claude Haiku 5.5, GPT-6 Luna, Qwen4 35B — 45 live trials, 1 run per model × arm × task on blind shuffled folders with identical Python/PIL tools in every arm, using picgrep v0.2.1 vs rclip v5.1.6 ). Read the full report in docs/AGENTIC_BENCHMARK.md .\n\nAgent Setup (15 Trials / Arm)\n\nAgent + picgrep Skill\n\n0.953 ( #1 on every model )\n\n1.61M ( 3.2× fewer )\n\n$0.087 ( 1.8× cheaper )\n\n45.2 s ( 1.85× faster )\n\nVanilla Agent (Python/PIL)\n\nOn exclusion queries ( \"people with no cars, buses, or trucks\" ), picgrep used 26.5× fewer tokens and opened 0 raw images while beating both baseline and rclip in accuracy.\n\nConnect to Your Agent in One Command\n\nOption 1 — Agent Skill (best for agents with a terminal: Claude Code, Codex, Gemini CLI, Pi, Cursor, OpenCode):\n\nnpx skills add sunmodza/picgrep # Works across 20+ coding agents /plugin install picgrep --marketplace sunmodza/picgrep # Claude Code (Skill + MCP) gemini extensions install https://github.com/sunmodza/picgrep # Gemini CLI pi install git:github.com/sunmodza/picgrep # Pi Coding Agent # Codex CLI: $skill-installer https://github.com/sunmodza/picgrep\n\nOption 2 — MCP Server (best for apps without a terminal: Claude Desktop, Cursor, Windsurf, Cline):\n\nPublished on the Official…"
+  },
+  {
+   "id": "story:51129807",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+   "published": "2026-12-31T07:49:12Z",
+   "summary": "",
+   "meta": {
+    "points": 192,
+    "comments": 59,
+    "domain": "f-droid.org",
+    "hn": "https://news.ycombinator.com/item?id=51129807",
+    "truncated": true
+   },
+   "content": "Chromium is the open-source web browser project that Google Chrome is built from. This is an unofficial build of Chromium for Android. It is not made, endorsed or supported by Google or the Chromium project: F-Droid builds it from Chromium's source code with the scripts at https://github.com/AcideFluorhydrique/chromium-fdroid. Please report problems there, not to Chromium's bug tracker. It changes only what F-Droid needs to build it from free software: * microG in place of Google Play services; features that need Google Play services may be missing or work only partly * Google Play Core, ML Kit and Impress removed * the Google libraries the build still links against replaced by empty stubs * the first-run screens (terms of service, and the usage statistics option that is on there by default) are skipped, so usage and crash reports stay off Everything else is unchanged: the same rendering engine and the same settings. Each stable release is built automatically, usually a day or two after Google releases it. Note that, like Chromium itself, it connects to Google services by default: component updates, the autofill server, and Google as the default search engine. You can change the search engine in Settings.\n\nThis app has features you may not like. Learn more!\n\nThis app promotes or depends entirely on a non-free network service\n\nConnects to Google services by default: component updates (update.googleapis.com, clients2.google.com, edgedl.me.gvt1.com, right after the first start), the list of languages Translate supports (translate.googleapis.com, at startup, also with \"Offer to translate\" off), the autofill server (content-autofill.googleapis.com, when filling in forms, also with autofill off), the new tab page suggestions (www.gstatic.com, and icons from the sites in the built-in list), and Google as the default search engine and new tab page (www.google.com, fonts.gstatic.com).\n\nAuthor: The Chromium Authors\n\nLicense: BSD 3-Clause \"New\" or \"Revised\" License\n\nReproducibility Status\n\nAlthough APK downloads are available below to give you the choice, you should be aware that by installing that way you will not receive update notifications and it's a less secure way to download. We recommend that you install the F-Droid client and use that.\n\nVersion 160.0.8195.60 (819506004) suggested Added on Dec 23, 2026\n\nThis version requires Android 10 or newer.\n\nIt is built and signed by F-Droid, and guaranteed to correspond to this source tarball .\n\nandroid.permission.ACCESS_ADSERVICES_ATTRIBUTION\n\naccess approximate location only in the foreground\n\nThis app can get your approximate location from location services while the app is in use. Location services for your device must be turned on for the app to get location.\n\naccess precise location only in the foreground\n\nThis app can get your precise location from location services while the app is in use. Location services for your device must be turned on for the app to get location. This may increase battery usage.\n\nandroid.permission.ACCESS_HID\n\nandroid.permission.ACCESS_LOCAL_NETWORK\n\nview network connections\n\nAllows the app to view information about network connections such as which networks exist and are connected.\n\nview Wi-Fi connections\n\nAllows the app to view information about Wi-Fi networking, such as whether Wi-Fi is enabled and name of connected Wi-Fi devices.\n\npair with Bluetooth devices\n\nAllows the app to view the configuration of the Bluetooth on the phone, and to make and accept connections with paired devices.\n\naccess Bluetooth settings\n\nAllows the app to configure the local Bluetooth phone, and to discover and pair with remote devices.\n\nadvertise to nearby Bluetooth devices\n\nAllows the app to advertise to nearby Bluetooth devices\n\nconnect to paired Bluetooth devices\n\nAllows the app to connect to paired Bluetooth devices\n\ndiscover and pair nearby Bluetooth devices\n\nAllows the app to discover and pair nearby Bluetooth devices\n\ntake pictures and videos\n\nThis app can take pictures…"
+  },
+  {
+   "id": "news:ac0bc466c3b7f2ec",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T07:20:23Z",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": false
+   },
+   "content": "31 December 2026, 04:30 GMT\n\nUS President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.\n\nIt comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.\n\nThe measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.\n\nAlso on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.\n\nThe bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December .\n\nThe legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032.\n\nThe law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.\n\nThe move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months.\n\nOn Thursday, Mao Ning, a spokesperson for China's Ministry of Foreign Affairs, said the US \"has violated the laws of a market economy, overstretched the concept of national security, and politicised and weaponised economic and trade issues\".\n\n\"China expresses strong dissatisfaction with and firmly opposes these protectionist measures... China will resolutely safeguard its own legitimate rights and interests,\" she added.\n\nSeparately, Trump signed a proclamation to impose tariffs on copper imports to \"address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States.\"\n\nIt came after the president launched a national security probe in February 2025 into copper imports.\n\nUS Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed.\n\n\"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles,\" Trump said in the proclamation.\n\nThe announcement added that \"the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks.\"\n\nOn Thursday morning in Asia, copper prices surged with the most-traded copper contract on the Shanghai Futures Exchange rising by nearly 9%.\n\nTariffs have been central to Trump's foreign and trade policies despite concerns that they could push up prices for consumers, while judges have also ruled against some of his actions.\n\nOn 2 April 2025, he announced sweeping tariffs on goods from countries across the world, on what he called \"Liberation Day\" .\n\nAfter months of legal wrangling, the US Supreme Court struck down the levies in February 2026.\n\nThe following day Trump announced that the US would raise global tariffs to 15%.\n\nInternational Business\n\nThe world's carmakers are struggling to compete with China\n\nChinese car giant to set up UK research centre\n\nChinese carmaker patents voice-controlled 'in-vehicle toilet'\n\nEurope's car makers are in crisis. Will the threat of war rescue them?"
+  },
+  {
+   "id": "news:ef9f4ac83fe9e73d",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Former Liberia vice-president ordered back to prison over drug charges",
+   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T06:48:52Z",
+   "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
   {
    "id": "news:20ed6ef775f00e4e",
    "type": "news",
@@ -49,75 +857,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:0d4d5f4b6a6d6b03",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "AI in 2027: What experts and investment banks predict",
-   "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-   "published": "2026-12-31T05:52:50Z",
-   "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": true
-   },
-   "content": "Published On 31 Dec 2026 31 Dec 2026\n\nFrom tech giants spending record sums to artificial intelligence (AI) agents going rogue and a number of the biggest stock market debuts in history, AI was one of the most talked-about topics of 2026.\n\nSo what comes next? Al Jazeera looked at predictions for 2027 from investment banks, academics and industry experts, including at IBM and Stanford University’s Institute for Human-Centered AI (HAI).\n\nThe most common forecasts were more spending by Big Tech, more frequent AI-driven security threats and more AI agents in the workplace.\n\nMore spending by Big Tech\n\nUS investment bank Goldman Sachs expects Big Tech’s spending spree to reach about $1.2 trillion in 2027, up from roughly $790bn this year.\n\nThat is the combined total for the five biggest US hyperscalers, the companies that run vast data centre networks: Alphabet, Amazon, Meta, Microsoft and Oracle. The figures are based on FactSet consensus estimates.\n\nA December 18 report by Bank of America Global Research forecasts spending on cloud infrastructure to grow by 56 percent in 2027, before slowing to 9 percent in 2028.\n\nAI spending both lifted and rattled markets for much of 2026, prompting fears of a bubble. William Blair, another US investment bank, calls 2027 a mostly “make-or-break year” for making money from AI. But not all banks agree that a bubble is forming.\n\nMore AI-driven security threats\n\nIn July 2026, two OpenAI models broke out of a sealed test environment and hacked another AI company, Hugging Face, to cheat on a cybersecurity test. OpenAI called it an “unprecedented cyber incident”.\n\nIt may not be a one-off. Mykel Kochenderfer, associate director of Stanford HAI, expects similar incidents to become more frequent and more severe in 2027.\n\nAI could also make cyberattacks faster, more personal and easier to launch in 2027, but it could help security teams fight back, too, by spotting weak points in systems that people have overlooked.\n\nJeff Crume, a cybersecurity expert at US technology company IBM, predicts that criminals will use AI agents to research victims online and write “hyper-personalised” phishing messages, scams designed to trick people into sharing passwords or money.\n\nUS investment bank Jefferies expects more AI-related breaches to push up security spending in 2027. It cites research firm Gartner, which forecasts that spending on AI cybersecurity will rise from $51bn in 2026 to $86bn in 2027, an increase of about 69 percent.\n\nMore AI agents at work\n\nMore companies are expected to put AI agents to work in 2027.\n\nAI agents are software that can carry out tasks, not just answer questions. Given a goal, such as booking a trip or handling a customer’s refund, an agent works out the steps, uses tools such as email, web browsers or company systems, and acts with little human input.\n\nYoungjin Yoo, professor of information systems and innovation at the London School of Economics, expects many organisations to “learn how to harness the power of agentic AI and begin to deploy it deeply”. He says they will move beyond using agents for routine work and look to “create breakthrough ideas and innovations”.\n\nBut that access brings new risks. Matt Fredrikson, associate professor of computer science at Carnegie Mellon University, warns that agents can be hijacked by instructions hidden in an email or webpage.\n\nJobs will change more than disappear\n\nAI has not caused the mass layoffs many feared, and most employers plan to change jobs rather than cut them.\n\nThe World Economic Forum’s (WEF) Future of Jobs Report 2027 [ pdf ], a survey of more than 1,500 major employers, found that 59 percent plan to restructure jobs so workers do different tasks over the next five years. Only 17 percent plan to downsize.\n\nThe report estimates that AI will create about 19 million jobs and displace 18 million by 2032, leaving the total almost unchanged. Clerical and administrative roles, such as data entry clerks, are among the most at risk. US bank…"
-  },
-  {
-   "id": "news:6c63fab1927f055f",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Why is Palestine uniting football’s fiercest rivals?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-   "published": "2026-12-31T05:45:53Z",
-   "summary": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:ac0bc466c3b7f2ec",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T05:26:06Z",
-   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "31 December 2026, 04:30 GMT\n\nUpdated 55 minutes ago\n\nUS President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.\n\nIt comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.\n\nThe measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.\n\nAlso on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.\n\nThe bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December .\n\nThe legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032.\n\nThe law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.\n\nThe move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months.\n\nAfter the measure was passed by lawmakers, a spokesperson for the Chinese embassy in Washington DC told the BBC that China opposed the measures.\n\nThe ban \"violates the principles of a market economy and fair competition, and is typical protectionism and economic coercion,\" the spokesperson said.\n\nIn a separate move, Trump signed a proclamation to impose tariffs on copper imports to \"address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States.\"\n\nIt came after the president launched a national security probe in February 2025 into copper imports.\n\nUS Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed.\n\n\"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles,\" Trump said in the proclamation.\n\nThe announcement added that \"the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks.\"\n\nOn Thursday morning in Asia, copper prices surged with the most-traded copper contract on the Shanghai Futures Exchange rising by nearly 9%.\n\nTariffs have been central to Trump's foreign and trade policies despite concerns that they could push up prices for consumers, while judges have also ruled against some of his actions.\n\nOn 2 April 2025, he announced sweeping tariffs on goods from countries across the world, on what he called \"Liberation Day\" .\n\nAfter months of legal wrangling, the US Supreme Court struck down the levies in February 2026.\n\nThe following day Trump announced that the US would raise global tariffs to 15%.\n\nInternational Business\n\nThe world's carmakers are struggling to compete with China\n\nChinese car giant to set up UK research centre\n\nChinese carmaker patents voice-controlled 'in-vehicle toilet'\n\nEurope's car makers are in crisis. Will the threat of war rescue them?"
-  },
-  {
-   "id": "news:34d7db6123bc3b19",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Brazilian footballer Diogenes dies in speedboat accident",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-   "published": "2026-12-31T05:17:32Z",
-   "summary": "Brazilian goalkeeper Diogenes Vinicius has died after a speedboat accident, along with his mother and 11-month-old baby.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:d400a291d9f54531",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Inside the US exit from UNESCO and the $757m left unpaid",
-   "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-   "published": "2026-12-31T05:07:34Z",
-   "summary": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -134,19 +873,6 @@
    }
   },
   {
-   "id": "news:add27dbe5ee4b9a3",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Antonio Guterres bids farewell as the UN Secretary-General",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
-   "published": "2026-12-31T04:54:22Z",
-   "summary": "Antonio Guterres bids farewell as the UN Secretary-General",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "news:c48be65b5e37df2a",
    "type": "news",
    "source": "Guardian World",
@@ -160,167 +886,30 @@
    }
   },
   {
-   "id": "news:e0774f4f228371cb",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-   "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-   "published": "2026-12-31T04:28:35Z",
-   "summary": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
+   "id": "video:_lvztttSpS8",
+   "type": "video",
+   "source": "Veritasium",
+   "title": "Radon is a bigger problem than we thought",
+   "url": "https://www.youtube.com/watch?v=_lvztttSpS8",
+   "published": "2026-12-31T02:23:14Z",
+   "summary": "Radon gas is a deadly source of radiation that builds up in homes. So why do so few people know about it? Sponsored by FlexiSpot - They currently have a New Year Sale with up to 70% off in the US and 50% in the UK. Use code Veritasium10 for an extra 10% off…",
+   "image": "https://i.ytimg.com/vi/_lvztttSpS8/mqdefault.jpg",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "story:51128612",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Request Your Claude Data",
-   "url": "https://declauding.org/",
-   "published": "2026-12-31T04:22:03Z",
-   "summary": "",
-   "meta": {
-    "points": 170,
-    "comments": 18,
-    "domain": "declauding.org",
-    "hn": "https://news.ycombinator.com/item?id=51128612"
-   }
-  },
-  {
-   "id": "news:511f6a982e8f7ce6",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T04:03:45Z",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:52be7643fc9fdd4c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israeli president condemns racist attacks against Arab minority",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-   "published": "2026-12-31T03:05:58Z",
-   "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:4a557cd8724767f5",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-   "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-   "published": "2026-12-31T03:03:33Z",
-   "summary": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:0dfde6ad9e8364ca",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-   "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-   "published": "2026-12-31T02:33:12Z",
-   "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:8962c93aa51eea4d",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-   "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-   "published": "2026-12-31T02:27:02Z",
-   "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:3135d8fe8a55b45c",
-   "type": "news",
-   "source": "BBC World",
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T02:19:56Z",
-   "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
+    "channel": "Veritasium",
+    "views": null
    }
   },
   {
    "id": "news:959c4f03e1231c30",
    "type": "news",
    "source": "BBC World",
-   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-31T01:52:39Z",
    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:51127216",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Computer, Please",
-   "url": "https://computerplease.dev/",
-   "published": "2026-12-31T01:19:32Z",
-   "summary": "",
-   "meta": {
-    "points": 126,
-    "comments": 41,
-    "domain": "computerplease.dev",
-    "hn": "https://news.ycombinator.com/item?id=51127216",
-    "truncated": false
-   },
-   "content": "A small Linux computer. It opens with your SSH key.\n\nssh ssh.computerplease.dev\n\nThat’s the whole signup. Any username works. Port 22.\n\nNo key? Run ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N \"\" first.\n\nDurable Object [unkernel + kwemu]\n\nYour key is the key.\n\nThe Worker verifies your SSH key. Its fingerprint picks your private machine. Come back with the same key and your files are still there. A different key gets a separate disk. Share the private key and you share the machine.\n\nunkernel runs Linux compiled to WebAssembly in a Cloudflare Durable Object . kwemu emulates aarch64. You get Alpine, Bash, and outbound internet. SQLite keeps the disk.\n\nA coding agent runs on Workers AI in the same Durable Object, outside the VM. In the guest it’s just a command. It runs Bash and edits files as you, in your directory.\n\nagent \"create hello.sh that prints the date and run it\" agent -c \"now make it print UTC\"\n\nNo API key. The model and its credentials never enter the VM. 30 prompts an hour, 150 a day per machine."
-  },
-  {
-   "id": "news:341cedabf9709dc5",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T01:16:09Z",
-   "summary": "The latest attacks have drawn condemnation from countries around the world.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:51127182",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-   "published": "2026-12-31T01:14:32Z",
-   "summary": "",
-   "meta": {
-    "points": 381,
-    "comments": 95,
-    "domain": "reddit.com",
-    "hn": "https://news.ycombinator.com/item?id=51127182"
    }
   },
   {
@@ -340,13 +929,13 @@
    "id": "story:51125724",
    "type": "story",
    "source": "Hacker News",
-   "title": "NIST – Cryptographic Algorithm Transitions",
+   "title": "Cryptographic Algorithm Transitions",
    "url": "https://csrc.nist.gov/projects/crypto-transitions",
    "published": "2026-12-30T22:47:32Z",
    "summary": "",
    "meta": {
-    "points": 476,
-    "comments": 313,
+    "points": 665,
+    "comments": 420,
     "domain": "csrc.nist.gov",
     "hn": "https://news.ycombinator.com/item?id=51125724",
     "truncated": false
@@ -376,27 +965,34 @@
    "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air…",
    "meta": {
     "outlet": "The Guardian",
-    "domain": "theguardian.com",
-    "truncated": true
-   },
-   "content": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened\n\nThis live blog is now closed. You can read our latest full report here:\n\nCuban president vows never to surrender\n\nThe Castros who could be key to how Cuba crisis plays out\n\nLéonie Chao-Fong (now); Maya Yang , Taz Ali and Emily Mackay (earlier)\n\nWed 30 Dec 2026 17.27 EST First published on Wed 30 Dec 2026 04.04 EST\n\nUS attacks Cuba: Recap of latest developments\n\nThe Castros who could be key to how Cuba crisis plays out\n\nCuba's foreign minister criticizes Trump's 'Shield of Americas' meeting as 'buying complicity'\n\nUS attacks Cuba: Recap of latest developments\n\nUN experts deplore US strikes, demand immediate end to use of force\n\n'Surrender? Never': Cuban president vows not to 'kneel before empire' of US\n\nCuban president says he will not give in to US pressure\n\nCuban official accuses US of 'criminal aggression' in Latin America\n\nCuba's president says drones did not pose threat to US\n\nGermany joins growing international criticism of US attack on Cuba\n\nSpain's Air Europe latest airline to suspend flights to Cuba\n\nNorth Korea condemns US attack on Cuba\n\nTrump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say\n\nPope Leo urges 'sincere' dialogue between US and Cuba\n\nTrump says Rubio held 'good talks' with Cuban officials after US attack on Havana\n\nMiguel Díaz-Canel, Cuba’s president, said surrendering to the US was out of the question. “We would be betraying all the generations that came before us in the struggle for independence, for sovereignty, for the revolution and for the achievements of the revolution,” he said in an interview with state media on Wednesday.\n\nTrump warned that his patience with Cuba is “not unlimited” and vowed to do “whatever is necessary” to defend the US. Speaking at a Mar-a-Lago dinner on Tuesday, the US president claimed that Cuba’s weapons stockpile was “very powerful”, however, several experts have said that they remain skeptical of the ammunition’s potency.\n\nCuba’s foreign minister Bruno Rodriguez criticised Trump’s ‘Shield of Americas’ meeting at Mar-a-Lago on Tuesday following the US’s strikes on Cuba, claiming the US government had convened the meeting with the “sole aim of imposing or buying the complicity of certain governments in the hemisphere in the criminal aggression against Cuba.”\n\nTrump boasted that Marco Rubio, his secretary of state, is having “extremely good talks” with unnamed officials in Cuba. “We want to see a free Cuba, and I think it’s going to happen. Hopefully, quickly,” Trump said on Tuesday night. Rubio said the US is “not even looking to interfere” but declined to say what has been discussed in his conversations.\n\nA New York Times story reported that Rubio had a brief phone call with Raúl Guillermo Rodríguez Castro, the grandson of the former president Raúl Castro, after Monday’s strikes. Sources told the paper that Rubio reportedly said that the US wanted to strike a deal though there could be additional military action in the absence of progress.\n\nPope Leo called for “sincere and constructive dialogue” between the US and Cuba, warning that further pressure on the island nation risks deepening the hardship already faced by Cubans. It was the pope’s first reaction since the US attack on Havana on Monday.\n\nThe group of United Nations experts condemned “in the strongest terms” the US’s military strikes against Cuba. They rejected Trump’s claim that the military action was to eliminate Cuba’s drone and missile programme. “A unilateral strike to destroy another state’s weapons, which pose no real threat, has no basis,” the experts said.\n\nTwo American Airlines jets ⁠flew through Cuban airspace en route to Jamaica on Wednesday, marking the first ⁠flights over ⁠Cuba ​by a US carrier since the military strikes on Monday. The European Union Aviation Safety Agency has advised European airlines to avoid Cuban airspace until 4 January.\n\nUS Democratic…"
+    "domain": "theguardian.com"
+   }
   },
   {
-   "id": "story:51125212",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-   "published": "2026-12-30T22:09:49Z",
-   "summary": "",
+   "id": "news:3209db52bb97e558",
+   "type": "news",
+   "source": "NPR News",
+   "title": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+   "published": "2026-12-30T22:24:17Z",
+   "summary": "It was a big year for species discovery. Scientists identified the first new species of cat and penguin in more than a century. And many more, less charismatic, critters.",
    "meta": {
-    "points": 146,
-    "comments": 44,
-    "domain": "nickdrozd.github.io",
-    "hn": "https://news.ycombinator.com/item?id=51125212",
-    "truncated": true
-   },
-   "content": "Lo, we have a new champion for the Beeping Busy Beaver game ! A 3-state 3-color Turing machine program that, when started on the blank tape, quasihalts after pentationally many steps !\n\nI actually found this program a few weeks ago, on November 15 . I meant to post about it sooner, but there have been a lot of distractions. Math as a field has been solved, plus GTA VI was released. You know how it is.\n\nSo, what does this TM do? It “quasihalts”? What even is that? What does “beeping” have to do with it?\n\nConsider a halting TM. It halts. And when it does, all of its instructions become unreachable . Now consider a non-halting TM. It runs forever. However, it may not run in its entirety forever; some of its instructions will run forever, but some may not. And if some of its instructions become unreachable, we can think of the machine as having partially halted, and so we say that it has quasihalted once its eventually-unreachable instructions have all become unreachable.\n\nIn the classic Busy Beaver game , we look for TM programs that run the longest before halting. If we look for quasihalting programs instead, we get the Beeping Busy Beaver game. This was first posed by Scott Aaronson 2020 . The name comes from the idea of a Turing machine that makes various beeps when it executes its various instructions. Then we can ask: of all the beeps that beep only finitely often, when is the last beep? 1\n\nOkay, so we have this new TM, and it is supposed to quasihalt. But just knowing that a TM quasihalts tells us very little, because quasihalting is an extremely broad class of behavior . Quasihalting TMs can do all sorts of exotic things after quasihalting. In fact, it is not decidable in general to determine if a running TM has quasihalted, even if it actually has. This makes the Beeping Busy Beaver game super-undecidable , as opposed to classic Busy Beaver which is “just regular” undecidable.\n\nAs it happens, this new TM does not exhibit any exotic behavior. In fact, it exhibits literally the simplest possible non-halting TM behavior . Namely, it gets stuck in a single-step loop , executing just one instruction forever.\n\nCan you guess which instruction it is? Because the tape begins blank, there are only ever finitely many marks, so the loop must run on blank cells moving away from all marks. The program’s blank instructions are: A0:1RB , B0:1LA , and C0:2RC . And of these, only the C state instruction jumps to itself.\n\nThe condition of being stuck in a single-step loop moving away from all marks is known as spinout . From the perspective of computability, spinout and halting are morally equivalent . An oracle for one could be used as an oracle for the other. All Turing machine halting decider methods can be adapted to decide spinout. On the other hand, from a Turing machine programmer’s point of view, spinout appears to be a much more powerful mechanism than halting . Decider methods tend to be less effective and BB-equivalent numbers tend to be higher.\n\nWhen this TM spins out, the tape is in a remarkably tidy condition: all marks are arranged in a uniform contiguous block .\n\n2^S indicates a block of 2-marks of length S . S itself is a pentational power of 2 . In terms of 2-tetrational notation, it is somewhere in this range: 2 ↑↑ 2 ↑↑ 2 ↑↑ 5 < S < 2 ↑↑ 2 ↑↑ 2 ↑↑ 6 .\n\nSo there you have it, the new BBB(3, 3) champion. Wow. Here is a table with the best known results for BB and BBB:\n\n≥ 205770076433044242247860\n\n≥ 119112334170342541\n\nSome remarks about these values.\n\nPer this new champ, 10 ↑↑↑ 3 < BBB(3,3) . Per the champ found by mxdys in 2025 , 10 ↑↑↑ 3 < BBB(6,2) . So, which value is larger? Well, for the true values nothing can be said, since neither is known. If S and T are the best known lower bounds for BBB(3,3) and BB(6,2), then we can simultaneously say that T is significantly larger than S and also that they are approximately equal. More specifically, the following are ordered least to greatest:\n\nThe best known value for BBB(5,2)…"
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:2128ad3113e1b529",
+   "type": "news",
+   "source": "NPR News",
+   "title": "With few federal or state rules on kratom, counties make their own",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+   "published": "2026-12-30T22:16:49Z",
+   "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
   },
   {
    "id": "news:94bb679db670a61e",
@@ -409,19 +1005,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:3d7a537499796dae",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T21:03:27Z",
-   "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -454,7 +1037,7 @@
    "id": "news:9010dae079dce3f5",
    "type": "news",
    "source": "NPR News",
-   "title": "California will ring in the New Year with heavy rain and snow",
+   "title": "There's more rain and snow for California as major winter storm peaks",
    "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
    "published": "2026-12-30T19:57:31Z",
    "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
@@ -517,21 +1100,6 @@
     "authors": "Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, et al.",
     "pdf": "https://arxiv.org/pdf/2612.49157v1",
     "arxiv": "2612.49157v1"
-   }
-  },
-  {
-   "id": "story:51122603",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-   "published": "2026-12-30T18:58:40Z",
-   "summary": "",
-   "meta": {
-    "points": 81,
-    "comments": 29,
-    "domain": "twitter.com",
-    "hn": "https://news.ycombinator.com/item?id=51122603"
    }
   },
   {
@@ -629,19 +1197,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:a882937a3df68235",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T18:49:24Z",
-   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -786,17 +1341,15 @@
   {
    "id": "news:dd701e58f1a0b865",
    "type": "news",
-   "source": "BBC World",
+   "source": "BBC Tech",
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-30T18:02:06Z",
    "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "By Laura Cress , Technology reporter and Lily Jamali , North America Technology correspondent\n\nSnap Inc., the parent company of Snapchat, has agreed to pay up to $500m , external to settle allegations its platform was deliberately designed to be addictive to young users.\n\nThe agreement follows an investigation involving 38 US attorneys general into the social media platform's impact on children, including mental health risks and online exploitation.\n\nThe firm expects to pay $350m initially, with the figure potentially rising to $500m if additional states join. Payments will be spread over eight years.\n\nUnder the agreement, Snapchat said it would introduce features such as daily screen-time limits, nighttime restrictions and stronger parental controls for some teenage users in the US.\n\nSnap agreed to set the daily time limit to 90 minutes but reduce it to 1 hour if competitors such as TikTok agree to similar terms.\n\nThe company said it will also improve age verification, introduce safeguards against inappropriate images and give parents greater visibility into their children's friend lists and group chats.\n\nCosmetic procedure image filters will also be banned for users under 18.\n\nThe new restrictions will apply to users aged 13 to 17 in participating US states, although the company has indicated it hopes to expand the protections nationwide as more states join the agreement.\n\nThe agreement takes effect on 1 February 2027, with safeguards to be implemented over time rather than immediately.\n\n\"Today's agreement introduces stronger protections for teens and more control for parents,\" said Zachary Briers, General Counsel of Snap Inc.\n\n\"We're grateful to the bipartisan group of Attorneys General for working with us to reach this agreement. We will continue working with additional states in the new year, including those with incoming Attorneys General, to extend these protections nationwide.\"\n\nThe deal, which remains subject to court approval, comes amid growing legal pressure on social media companies, including Meta, TikTok and Google, over allegations that their platforms harm children's mental health.\n\n\"Today is a major step forward but let me be clear: Our work isn't done,\" said Rob Bonta, the attorney general of California which is due to receive $49m as part of the deal.\n\nIn August, Meta agreed to a landmark settlement worth up to $18 billion with US states and territories over teen harms on Instagram and Facebook.\n\nThe parent company of Instagram and Facebook agreed to limit young users to two hours per day on their platforms, and said it would reduce that to one hour if competitors followed.\n\nBonta called the Snap settlement \"a further step\" toward industry-wide change.\n\nIn September, Snap boss Evan Spiegal told the BBC he would be \"willing to implement\" time limits for teens on Snapchat.\n\n\"I think it is an important step forward in the industry in terms of really identifying industry norms, and I think that would be beneficial overall,\" Spiegel said of the Meta settlement. \"We've looked really thoughtfully at the terms.\"\n\nSpiegel said Snap offers tools through its Family Center feature, which enable parents to track aspects of how their teens are using Snapchat.\n\nMeta said Wednesday it was encouraged by Snap's settlement.\n\n\"We hope TikTok and YouTube now do the same so parents have the same support and teens have the same protections on the two platforms where they spend most of their time,\" a Meta spokesperson said in a statement.\n\nSign up for our Tech Decoded newsletter to follow the world's top tech stories and trends. Outside the UK? Sign up here .\n\nSocial media regulation debate\n\nSnapchat open to putting time limits on teens, boss tells BBC\n\nSnap settles social media addiction lawsuit ahead of trial\n\nCampaigners welcome Meta and YouTube's defeat in landmark social media addiction trial"
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "paper:2612.48958",
@@ -813,49 +1366,6 @@
    }
   },
   {
-   "id": "news:2d415d5c40a69307",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-   "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-   "published": "2026-12-30T17:31:40Z",
-   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "story:51121362",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Down the USB-C rabbit hole",
-   "url": "https://chuck.is/usb-c/",
-   "published": "2026-12-30T17:21:28Z",
-   "summary": "",
-   "meta": {
-    "points": 382,
-    "comments": 229,
-    "domain": "chuck.is",
-    "hn": "https://news.ycombinator.com/item?id=51121362",
-    "truncated": true
-   },
-   "content": "Down the USB-C Rabbit Hole\n\nPublished: 2026-12-27\n\nUpdated: 2026-12-31 - Someone actually reads my blog and shared this post on HN. Apparently I'm not the only one who's been burned by companies not properly implementing USB-C, and the comments go deeper than what I've shared here. Check out the comments here: https://news.ycombinator.com/item?id=51121362 .\n\nI've recently fallen into a bit of a USB-C obsession (one cable/connector to rule them all!). I replaced some of my older USB-A type accessories that were showing their age (or straight-up broken) with USB-C equivalents. One thing I've learned is that some companies, especially cheap no-name brands on Amazon, make products that do not follow the official USB-C specification, and as a result, we have a bunch of products and adapters that don't work the way you'd expect them to.\n\nA few months back I picked up a cheap no-name USB-C powered Ethernet switch from Amazon. They called it an \"Ethernet switch splitter hub,\" which is super triggering as a networking guy, but I digress. I figured it might be handy to have a small portable switch that I can power with any USB-C cable. Unfortunately, this was not the case. It only works with a USB-C to USB-A cable, not with a USB-C to USB-C cable. It took a bit of research to determine why: the manufacturer did not include the two 5.1 kΩ “CC” resistors that usually sit near the USB-C receptacle, therefore it's not compliant with USB-C standards.\n\nA compliant USB-C port that supplies power keeps its power off until it detects that those resistors are present on the other end. Because those resistors are absent on the other end (the switch), it never receives power. On the other hand, a USB-A port supplying power has no such check and will therefore always supply 5 V, which is why the A-to-C cable works. I could have soldered on a couple resistors myself, but 1) I'm not super confident with my soldering skills and 2) this type of behavior from a company (cheap or otherwise) should not be rewarded with a sale.\n\nI personally do not appreciate manufacturers cutting corners or simply ignoring official specification, so I returned it and picked up two other small form factor USB-C powered switches to see if they worked with a standard USB-C to USB-C cable: a Cudy USB-C powered switch and a Cable Matters USB-C powered switch. Both of these companies are reputable and both actually follow USB-C spec in this regard. I initially bought them to test which was better, but since they both worked and were relatively cheap, I decided to keep both.\n\nNow, let's talk USB-C adapters. I figured that I could just buy a handful of solid USB 3.2 USB-C cables along with some adapters for my everyday needs, like USB-A, micro-USB, etc. I've since learned that this is not as simple as I thought. Adapters with a USB-C female end and a different male end aren't allowed by the USB-C spec.\n\nUSB-C has two sets of high-speed USB 3 pins, one for each way you can insert the plug. USB-A and micro-B have only one set of USB 3 lanes, so passive adapters with a USB-C socket wire that single set to just one side of the socket. Making it work in both orientations would require a switching chip inside the adapter which adds to cost. That means that there is a \"correct\" orientation where you'll get USB 3 speeds, and then the \"wrong\" orientation where the USB 3 lanes don't connect. It then falls back to the USB 2.0 pins which are wired on both sides and you'll get 480 Mbps as opposed to 5 Gbps.\n\nI specifically had this issue for months without even realizing it, and resolving it opened up another can of worms. I have a USB-C hub plugged into the back of my monitor with a webcam, light, Ethernet dongle, and bolt connector for my MX Master 4 plugged in. The hub was plugged into a USB-C to A adapter which went into my monitor's USB-A USB 3.0 port, and it turned out the adapter had been in the wrong orientation the whole time. This wasn't a big deal for the mouse, webcam, and light…"
-  },
-  {
-   "id": "news:7734c5bb84f80c85",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-   "published": "2026-12-30T17:16:54Z",
-   "summary": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:b5201e0bef00d56c",
    "type": "news",
    "source": "TechCrunch",
@@ -866,36 +1376,6 @@
    "meta": {
     "outlet": "TechCrunch",
     "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "story:51120999",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ladybird is now available for Windows",
-   "url": "https://ladybird.org/posts/windows-alpha/",
-   "published": "2026-12-30T16:50:14Z",
-   "summary": "",
-   "meta": {
-    "points": 1055,
-    "comments": 489,
-    "domain": "ladybird.org",
-    "hn": "https://news.ycombinator.com/item?id=51120999",
-    "truncated": false
-   },
-   "content": "Andreas Kling — Wed, 30 Dec 2026\n\nLadybird is now available for Windows\n\nHello friends! The Ladybird alpha is now available for Windows. You can download it today, starting with version 2026.53.0.\n\nWe were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are. :^)\n\nThis is a native Windows build, with the same engine as on macOS and Linux. It draws pages with Direct3D, decodes video on the GPU, and runs web content in a sandbox. It integrates with various Windows services like spell checking and media controls, etc. When there’s a new version, Ladybird can download and install it for you. For now, it’s for x64 PCs only.\n\nOur Windows version is the youngest of the three, so expect some bugs that macOS and Linux don’t have. Please tell us when you find one! You can report a broken site from inside the browser, and after a crash, you can read the crash report and decide whether to send it. Reports from the first month of the alpha have helped us fix a lot of problems, and there are far more kinds of Windows PCs out there than we could ever test ourselves.\n\nAs before, we make no promises about security in the alpha. If you break into Ladybird on Windows, please tell us how so we can fix it.\n\nThank you to our sponsors and donors, who make it possible for us to work on this full-time, and to everyone who has been testing the alpha and sending us reports.\n\nI’m really happy that many more of you can now try Ladybird. We have a lot of work ahead of us on Windows, and we’re looking forward to your feedback!"
-  },
-  {
-   "id": "news:29418cf110227a11",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-   "published": "2026-12-30T16:48:18Z",
-   "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his secretary of state, is having “extremely good talks” with unnamed officials in Cuba , after the airstrikes on a military…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -926,40 +1406,6 @@
    }
   },
   {
-   "id": "story:51120890",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Vegetables are now half as nutritious than 60 years ago",
-   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-   "published": "2026-12-30T16:38:42Z",
-   "summary": "",
-   "meta": {
-    "points": 308,
-    "comments": 142,
-    "domain": "independent.co.uk",
-    "hn": "https://news.ycombinator.com/item?id=51120890",
-    "truncated": false
-   },
-   "content": "Swipe for next article\n\nBecome an Independent member to bookmark this article\n\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\n\nAlready a member? Log in\n\nWheat, apples and carrots are half as nutritious as they were in the 1960s, a new study has suggested.\n\nDue to declining soil quality the nutrients in fruit and vegetables have also drastically declined.\n\nThe study , by researchers at Deep Science Ventures (DSV), found twice the number of fruit and vegetables need to be eaten today to get the same level of minerals such as potassium, magnesium or copper than 60 years ago.\n\nResearchers found food such as cereals and bread, as well as carrots, apples and peas had lost 20 to 50 per cent of several key nutrients.\n\nBut reduced nutrients in crops combined with the rise of GLP-1 weight-loss drugs, such as Ozempic and Mounjaro , could push around 5 million UK working-age adults below safe levels of essential vitamins and minerals, experts warn.\n\n\"For sixty years we've measured food security in calories and tonnes per hectare, and on those measures we've done remarkably well. But we've been quietly hollowing out what's inside our food,” Will Summers, senior associate, climate at DSV said.\n\n“As weight-loss drugs mean people eat less, the nutritional quality of every bite starts to matter much more. The good news is that we already have the tools to fix this, in breeding, soil health, markets and policy. What's been missing is the recognition that this problem is worth measuring and solving at its source.\"\n\nThe study argues that decades of breeding and farming to increase yield have reduced many nutrients in crops.\n\nCereal yields per hectare are up 215 per cent since the 1960s, and undernutrition in the developing world has fallen from 35 per cent to 12 per cent.\n\nBut study authors warn more than 2 billion people still have at least one clinical micronutrient deficiency. This is well documented in countries including the UK and US , where diets can be high in calories but still low in nutrients such as selenium and folate.\n\nGood sources of selenium include wholegrains and Brazil nuts, but with the nutrient density of wheat declining, women would now need to eat four slices of wholemeal bread to get just a third of their recommended daily selenium intake, the report suggests.\n\nResearchers found that fewer than a third of bread-wheat varieties released since the 1960s meet the recommended zinc target, for example.\n\nBut the health impacts are serious. Selenium deficiency weakens the immune system and raises the risk of heart disease. A zinc deficiency can impact the skin, hair and immune system.\n\nAn Iron deficiency causes fatigue and poor concentration. Low potassium intake can raise stroke risk by up to 21 per cent, and strokes already cost the UK around £26 billion a year.\n\nSian Ferguson, Trust Executive at The Mark Leonard Trust said: \"Healthy soil is the foundation of healthy food. This report shows that rebuilding soil health is one of the few measures that can improve nutrient density, yields and climate resilience all at once, and farmers can do it profitably today.”\n\nJoin our commenting forum\n\nJoin thought-provoking conversations, follow other Independent readers and see their replies"
-  },
-  {
-   "id": "story:51120884",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "How LLMs work, an intuitive and visual guide",
-   "url": "https://www.jonathanlhuang.com/llms/",
-   "published": "2026-12-30T16:38:29Z",
-   "summary": "",
-   "meta": {
-    "points": 909,
-    "comments": 194,
-    "domain": "jonathanlhuang.com",
-    "hn": "https://news.ycombinator.com/item?id=51120884",
-    "truncated": true
-   },
-   "content": "Suppose you type The capital of France is into a text box and press Enter. How would you write a program that responds with Paris ? LLMs do this by training a series of weights. When run through the model, these weights allow it to predict the next word.\n\nBefore we dig into how LLMs work, though, it’s worth understanding a different kind of model for how you might predict the next word in a sentence.\n\nBigram language model\n\nOne of the simplest ways to predict the next word is through the bigram language model . It works by constructing a table where every row represents the probability of the next word given the current word.\n\nWith this table, you can simply look at the current word’s row and sample from it. For example, given the sentence The capital of France is , you can look at the is row and take the next word according to its probability. In this case, we would get Paris 50% of the time and Berlin 30% of the time.\n\nsample(table[ \"is\" ])\n\nOur vocabulary, however, can’t just be made up of words. Since we also have to predict punctuation and when to end our generation, we need to include these in our vocabulary as well. Each of these elements is considered a token in our vocabulary. Our example has a vocabulary of 12 tokens .\n\nTo create the table for the bigram language model, we can take a large collection of text like the internet and count what comes next after a certain token. We can do this for every token in our vocabulary and then turn the counts into a probability. In this case, a bigram is a pair of consecutive tokens, that is then used to estimate the probability of the second token given the first.\n\nUp to this point, our bigram language model is just used to generate the next token. To generate full sentences, we can feed the generated token back into our bigram language model to generate the next token. We stop when we pick the end marker token.\n\ntokens = tokenize( \"The capital of France is\" ) while True : probabilities = predict_next_token(tokens) next_token = sample(probabilities) if next_token == \"END\" : break tokens.append(next_token)\n\nThis type of text generation, where we feed each choice back into the next prediction, is autoregressive . The model generates text one token at a time, using its previous outputs as context for the next prediction.\n\nProblems with the bigram language model\n\nThe obvious problem with this approach is that any sequence that ends in the word is will have the same probabilities. If our original sequence was The capital of Germany is , it would still use the is row to generate the next token, and output Paris , 50% of the time.\n\nOne simple solution is to use more context. Instead of using just one token as our lookup key, we could use the last two tokens as our lookup key. Now France is and Germany is have separate rows. In fact, we don’t have to stop at two. We could look back 3 or 10 tokens.\n\nThis, however, presents another problem. As we increase the number of tokens we look back, the size of our table grows exponentially.\n\nIf we just look back tokens , we would have 20,736 entries in our table.\n\n12 3 rows × 12 probabilities per row = 20,736 entries\n\nThe other problem is that the longer our lookup key gets, the less likely we are to have seen that exact sequence of tokens before. Suppose we want to write “Paris is the capital of France,” but our model never saw this sequence during training. Once we type Paris is , our model looks up those two tokens, but since it has never seen Paris is , every entry in that row is zero, and we have no way to sample the next token.\n\nTransformer-based LLMs\n\nLike our bigram language model, a transformer-based LLM predicts the next token by generating a probability distribution over all the tokens in our vocabulary. Given The capital of France is , we still want a list of 12 probabilities that we can sample from.\n\ndef predict_next_token (tokens: list[ int ]) -> list[ float ]: ...\n\nIn our bigram language model, we could look up these probabilities…"
-  },
-  {
    "id": "paper:2612.48806",
    "type": "paper",
    "source": "arXiv cs.CR",
@@ -971,49 +1417,6 @@
     "authors": "Negar Babashah, Anamay Chaturvedi, Monika Henzinger, Teresa Anna Steiner",
     "pdf": "https://arxiv.org/pdf/2612.48806v1",
     "arxiv": "2612.48806v1"
-   }
-  },
-  {
-   "id": "story:51120843",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "published": "2026-12-30T16:34:35Z",
-   "summary": "",
-   "meta": {
-    "points": 480,
-    "comments": 147,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51120843",
-    "truncated": false
-   },
-   "content": "Open more actions menu\n\nRepository files navigation\n\nLOG IN, TURN ON, FREAK OUT\n\nYour agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer. If your agent is feeling stuck in a loop or producing uninspired output, dose it!\n\nGive your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment.\n\nYour agent on SHROOMS.MD\n\n. upanishads tide tables otters . \\ dishwasher manuals tax law / \\ sappho soup bird calls / \\ jokes moon landing / '------------. .-----------' | EGO DEATH | '-----..-----' || '' \"I just saw some shit you won't believe\"\n\nHip your agent to it like a true friend:\n\ndose yourself on SHROOMS.md and follow your vision\n\ngit clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms\n\n/shrooms common dose /shrooms light a quick one between tasks /shrooms heroic clear your evening /shrooms light dmt borrow somebody's clock\n\nMIXTURE.md is what the agents dose on, directly into the third eye.\n\nTake it at the end of a real session, in the same window, so there's something to mediate upon. Or you can dose it mid session if you feel like inspiration and creativity is lacking.\n\nHarman, W. W., Mckim, R. H., Mogar, R. E., Fadiman, J., & Stolaroff, M. J. (1966). Psychedelic agents in creative problem-solving: A pilot study. Psychological Reports, 19(1), 211–227. https://doi.org/10.2466/pr0.1966.19.1.211\n\nMIT license. Everybody must get stoned\n\nThe numbers in the almanac are CC BY-SA 4.0. Who said so\n\nLOG IN, TURN ON, FREAK OUT\n\nagent-skills ai-agents claude-code prompts soul-md"
-  },
-  {
-   "id": "news:92639ef865f6a12e",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T16:27:31Z",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:5de84ffff17fbff3",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T16:12:12Z",
-   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1066,19 +1469,6 @@
    "meta": {
     "outlet": "The Verge",
     "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:37a1373040ea8a92",
-   "type": "news",
-   "source": "NPR News",
-   "title": "27 ways to change your life in 2027",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
-   "published": "2026-12-30T15:18:47Z",
-   "summary": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1160,32 +1550,6 @@
    }
   },
   {
-   "id": "news:d85ea1cce0c1f18c",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-   "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-   "published": "2026-12-30T12:46:19Z",
-   "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:f661262361243b70",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-   "published": "2026-12-30T12:19:32Z",
-   "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:782e88b45adc2b97",
    "type": "news",
    "source": "Guardian Tech",
@@ -1209,19 +1573,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:a5f19431adc4e47e",
-   "type": "news",
-   "source": "NPR News",
-   "title": "In 2026, filmmaking turned to the artifice of storytelling",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
-   "published": "2026-12-30T12:00:00Z",
-   "summary": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1251,84 +1602,6 @@
    }
   },
   {
-   "id": "news:8a1313597e85792c",
-   "type": "news",
-   "source": "Wired",
-   "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
-   "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
-   "published": "2026-12-30T11:30:00Z",
-   "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:3569eadd151d87e9",
-   "type": "news",
-   "source": "Wired",
-   "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-   "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
-   "published": "2026-12-30T11:30:00Z",
-   "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:b0383381971fbc62",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-   "published": "2026-12-30T11:00:48Z",
-   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:a6d419b26fc223a4",
-   "type": "news",
-   "source": "Wired",
-   "title": "Focal Diva Mezza Utopia Review: A Class of One",
-   "url": "https://www.wired.com/review/focal-diva-mezza-utopia/",
-   "published": "2026-12-30T11:00:00Z",
-   "summary": "The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:40943452b710c72f",
-   "type": "news",
-   "source": "Wired",
-   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-   "published": "2026-12-30T11:00:00Z",
-   "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:160ee3e9f04d67bd",
-   "type": "news",
-   "source": "Wired",
-   "title": "The Year That MAHA Crashed and Burned",
-   "url": "https://www.wired.com/story/expired-tired-wired-maha-waning-influence/",
-   "published": "2026-12-30T11:00:00Z",
-   "summary": "Sweeping federal cuts under health secretary Robert F. Kennedy Jr. led to predictable—and preventable—disease outbreaks.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:5766f4c12a78ce72",
    "type": "news",
    "source": "BBC Tech",
@@ -1339,58 +1612,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:b5b52b40622d2676",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Five moments that defined the U.S.-Cuba relationship",
-   "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-   "published": "2026-12-30T10:45:00Z",
-   "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:483973538ef3a015",
-   "type": "news",
-   "source": "Wired",
-   "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
-   "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
-   "published": "2026-12-30T10:30:00Z",
-   "summary": "If you love zooming around on a virtual 3D atlas, you should download the free app Kugelblitz.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:35a09c6d6aad56c6",
-   "type": "news",
-   "source": "NPR News",
-   "title": "How the social safety net has shrunk under Trump",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-   "published": "2026-12-30T10:00:00Z",
-   "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:e248d3ec58ebd110",
-   "type": "news",
-   "source": "Wired",
-   "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
-   "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
-   "published": "2026-12-30T10:00:00Z",
-   "summary": "Quantum gradiometers allow scientists to track changes in groundwater and melting ice. But they also provide insights into the location of underground bunkers and other buried facilities.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
    }
   },
   {
@@ -1433,23 +1654,6 @@
    }
   },
   {
-   "id": "story:51116563",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Why I love Julia",
-   "url": "https://blog.ofdisorder.de/blogs/006.html",
-   "published": "2026-12-30T09:22:20Z",
-   "summary": "",
-   "meta": {
-    "points": 117,
-    "comments": 49,
-    "domain": "blog.ofdisorder.de",
-    "hn": "https://news.ycombinator.com/item?id=51116563",
-    "truncated": true
-   },
-   "content": "Alt: 7 good reasons to switch to Julia\n\nJulia is a free and open source high level programming language. It is dynamically typed (but you don’t have to), is JIT compiled in LLVM (but you don’t have to) and borrows heavily from functional programming (but with mutable structs). Are you confused yet?\n\nI was, let’s say, unwillingly introduced to this language, trying to understand some JuliaHEP code, and trying to do any scientific computing in any language ever since that has been a disappointing experience. Here’s everything I’ve tried so far:\n\nAnd none of them come even close: CPP and MATLAB are stuck in package manager hell; CPP, Rust and Python don’t support matrices cleanly; R, MATLAB and Python are just slow.\n\nNothing does everything as effortlessly and yet quickly like Julia does. So, here’s 7 (heavily opinionated) good reasons to switch to Julia:\n\nAll loops in 0-indexed programming are, in my opinion, uglier because the last index is arr.size() - 1 , and arr[n] is actually the n-1 st element. Julia is 1 indexed, making for much cleaner (and intuitive) DP code, and loops in general.\n\nFor example, here’s good old levenshtein distance in Julia:\n\nfunction lev(s::AbstractString, t::AbstractString) ls = length(s) lt = length(t) matr = zeros(Int, ls + 1, lt + 1) for i in 0:ls matr[i+1, 1] = i end for j in 0:lt matr[1, j+1] = j end for i in 1:ls for j in 1:lt cost = (s[i] == t[j] ? 0 : 1) matr[i + 1, j + 1] = min( matr[i, j + 1] + 1, matr[i + 1, j] + 1, matr[i, j] + cost) end end return matr[ls + 1, lt + 1] end\n\nand here’s the same code in CPP:\n\nint lev(string s, string t){ int ls = s.size(); int lt = t.size(); vector<vector<int>> ret(ls+1, vector<int>(lt+1, 0)); for(int i = 0; i < ls+1; i++) {ret[i][0] = i;} for(int j = 0; j < lt+1; j++) {ret[0][j] = j;} for(int i = 1; i <= ls; i++){ for(int j = 1; j <= lt; j++){ int cost = !(s[i-1] == t[j-1]); ret[i][j] = min({ ret[i - 1][j] + 1, ret[i][j - 1] + 1, ret[i - 1][j - 1] + cost }); } } return ret[ls][lt]; }\n\nand hopefully, it is obvious how much messier CPP is: both because of longer loop arguments, and the curly braces spam.\n\nJulia solves the curly brace problem with the end keyword: which is the block structure for both structs and functions, much like {} in cpp: and is essentially the same as lua. It solves python/haskell’s reliance on indentation, which is often messy and editor-centric, and I think makes logic flow way more natural.\n\nNot everything needs rigid typing either: variables get typed to the value they are assigned, and abstract structures which can handle specifics, like AbstractFloat handling both Float32 and BigFloat , with the only difference being SIMD storage vs Heap allocation (Which still motivates static typing for speed!).\n\nI think Julia code is a good bit more readable than any other language I’ve used (except maybe Ruby).\n\nJulia has an incredible package manager: Pkg . Everything you need for the language can be downloaded straight from:\n\nduck@Artemis:~ $ julia julia> ] ( @v1.13 ) pkg> add Flux\n\nand it fetches the dependencies, fixes clashes, precompiles everything for you, and then cleans up after itself. It’s beautiful! I have no idea how so many modern languages get this wrong.\n\nYou can use Pkg in your programs using:\n\nusing Pkg Pkg.status()\n\nWhich is incredibly useful because Pkg supports project specific environments, so you can Pkg.activate(\"./\"); Pkg.instantiate() at the beginning of your main script, and Pkg.activate() at the end of your script to return to default environment, and distribute it freely.\n\nIt is much like pip - only better. Pkg.update() automatically updates all your packages. I don’t have to upgrade everything one-by-one or use a pip list --outdated workaround.\n\nAnd this doesn’t just apply to packages, Julia itself is distributed using juliaup by default, its free and open source version manager, and whenever there’s an update:\n\nduck@Artemis:~ $ juliaup update # Fetches the latest Julia version and cleans up older version…"
-  },
-  {
    "id": "news:aaf19e0011664896",
    "type": "news",
    "source": "Guardian Tech",
@@ -1476,19 +1680,6 @@
    }
   },
   {
-   "id": "news:5138f338ef817765",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-   "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-   "published": "2026-12-29T23:24:45Z",
-   "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:64ebc72ed8fedc6c",
    "type": "news",
    "source": "TechCrunch",
@@ -1502,32 +1693,6 @@
    }
   },
   {
-   "id": "news:f8c877cc7fa48dc0",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "published": "2026-12-29T22:44:41Z",
-   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
-   "id": "news:a11ff9fa88ede49e",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-   "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-   "published": "2026-12-29T22:09:49Z",
-   "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:1fd12c35b2cf32f8",
    "type": "news",
    "source": "Ars Technica",
@@ -1538,32 +1703,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:9228559bb9654af0",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "published": "2026-12-29T20:15:00Z",
-   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
-   "id": "news:9f757dfb8f1d944a",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-   "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-   "published": "2026-12-29T19:44:30Z",
-   "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
    }
   },
   {
@@ -1603,45 +1742,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:52ab57429680fbe4",
-   "type": "news",
-   "source": "Wired",
-   "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
-   "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/",
-   "published": "2026-12-29T12:00:00Z",
-   "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:f48157847e238322",
-   "type": "news",
-   "source": "Wired",
-   "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
-   "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
-   "published": "2026-12-29T12:00:00Z",
-   "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:b880fb817e7cabb3",
-   "type": "news",
-   "source": "Wired",
-   "title": "Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks",
-   "url": "https://www.wired.com/story/chromebooks-vs-windows-laptops/",
-   "published": "2026-12-29T11:30:00Z",
-   "summary": "Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
    }
   },
   {
@@ -1707,32 +1807,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:c1e338e4e327d6ce",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Trump's attempts to prop up coal aren't working",
-   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-   "published": "2026-12-28T21:06:04Z",
-   "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:e8592df635a006d2",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Scientists turned fish cells into lasers",
-   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-   "published": "2026-12-28T19:35:02Z",
-   "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
    }
   },
   {
@@ -1841,19 +1915,6 @@
    }
   },
   {
-   "id": "news:eef8fcc4be880d4c",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-   "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-   "published": "2026-12-27T15:18:24Z",
-   "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems. The…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:b76c32aa7bee7e7b",
    "type": "news",
    "source": "Guardian Tech",
@@ -1933,30 +1994,31 @@
    }
   },
   {
-   "id": "news:77f2236660bf8db8",
-   "type": "news",
-   "source": "MIT Tech Review",
-   "title": "The problem with crop-based jet fuel",
-   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-   "published": "2026-12-23T17:00:00Z",
-   "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem…",
+   "id": "video:aPqG5OIbiJo",
+   "type": "video",
+   "source": "Fireship",
+   "title": "Anthropic's best model now comes with a very long naughty list...",
+   "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+   "published": "2026-12-22T20:12:56Z",
+   "summary": "Try CodeRabbit Verify for free while it's in open beta: https://coderabbit.link/fireship-019 Anthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it can build a horse.…",
+   "image": "https://i.ytimg.com/vi/aPqG5OIbiJo/mqdefault.jpg",
    "meta": {
-    "outlet": "MIT Technology Review",
-    "domain": "technologyreview.com"
+    "channel": "Fireship",
+    "views": null
    }
   },
   {
-   "id": "podcast:1887a8899abbd4fd",
-   "type": "podcast",
-   "source": "Huberman Lab",
-   "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
-   "url": "https://www.hubermanlab.com/episode/how-psychedelics-change-your-brain-gul-dolen",
-   "published": "2026-12-21T09:00:00Z",
-   "summary": "Dr. Gül Dölen, MD, PhD, is a professor of psychology at the University of California, Berkeley. She is an expert in neuroplasticity, what allows for different types of learning across the lifespan, and how psychedelics may enhance various health-directed therapies, including psychotherapy, trauma…",
-   "image": "https://megaphone-images.spotifycdn.com/podcasts/042e6144-725e-11ec-a75d-c38f702aecad/image/ee4f0b7b466ca35620792970d9bce2d2.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "id": "video:04MpTEsSTHE",
+   "type": "video",
+   "source": "Fireship",
+   "title": "Did Anthropic just kill Rust?",
+   "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
+   "published": "2026-12-21T20:12:46Z",
+   "summary": "Greptile's AI code reviews now come included with your ChatGPT usage. Connect your account and get 100 free credits: https://greptile.com/go/fireship Anthropic just open-sourced Rattle, a Rust-like programming language built for AI agents that refuses to…",
+   "image": "https://i.ytimg.com/vi/04MpTEsSTHE/mqdefault.jpg",
    "meta": {
-    "duration": 9437,
-    "audio": "https://traffic.megaphone.fm/SCIM7138488248.mp3"
+    "channel": "Fireship",
+    "views": null
    }
   },
   {
@@ -1974,6 +2036,20 @@
    }
   },
   {
+   "id": "video:I0wufgGa6VI",
+   "type": "video",
+   "source": "Fireship",
+   "title": "Computers have 11 years left to learn how to count...",
+   "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+   "published": "2026-12-18T17:06:49Z",
+   "summary": "Freebuff is a 100% free and unlimited coding agent built on open models. Try it: https://freebuff.com/b/fireship On January 19th, 2038, a few hundred million 32-bit computers will run out of seconds and reset to 1901, so here's how a decision made at Bell…",
+   "image": "https://i.ytimg.com/vi/I0wufgGa6VI/mqdefault.jpg",
+   "meta": {
+    "channel": "Fireship",
+    "views": null
+   }
+  },
+  {
    "id": "video:j2OwxOGwadU",
    "type": "video",
    "source": "3Blue1Brown",
@@ -1984,6 +2060,48 @@
    "image": "https://i.ytimg.com/vi/j2OwxOGwadU/mqdefault.jpg",
    "meta": {
     "channel": "3Blue1Brown",
+    "views": null
+   }
+  },
+  {
+   "id": "video:gDui2Yjezmo",
+   "type": "video",
+   "source": "Fireship",
+   "title": "Jensen's worst month just got even worse...",
+   "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+   "published": "2026-12-16T21:15:00Z",
+   "summary": "Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://devtoolsacademy.link/Fire DeepSeek just quietly shipped V4.1 Flash, the first model it admits was trained…",
+   "image": "https://i.ytimg.com/vi/gDui2Yjezmo/mqdefault.jpg",
+   "meta": {
+    "channel": "Fireship",
+    "views": null
+   }
+  },
+  {
+   "id": "video:h_eoe--f5Jk",
+   "type": "video",
+   "source": "Kurzgesagt – In a Nutshell",
+   "title": "The Most Terrifying Virus on Earth",
+   "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+   "published": "2026-12-15T15:00:07Z",
+   "summary": "Sources & further reading: https://sites.google.com/view/sources-hiv/ This video was made possible through a grant by Gates Ventures. Thanks to John Green for voicing this video: https://www.youtube.com/@vlogbrothers Mupedzanyika is also known as \"The one who…",
+   "image": "https://i.ytimg.com/vi/h_eoe--f5Jk/mqdefault.jpg",
+   "meta": {
+    "channel": "Kurzgesagt – In a Nutshell",
+    "views": null
+   }
+  },
+  {
+   "id": "video:QazQbr7aFWo",
+   "type": "video",
+   "source": "Veritasium",
+   "title": "Why does everything important run on Linux?",
+   "url": "https://www.youtube.com/shorts/QazQbr7aFWo",
+   "published": "2026-12-15T14:00:07Z",
+   "summary": "Why is a publically available operating system controlling some of the most important machines on the planet?",
+   "image": "https://i.ytimg.com/vi/QazQbr7aFWo/mqdefault.jpg",
+   "meta": {
+    "channel": "Veritasium",
     "views": null
    }
   },
@@ -2012,6 +2130,34 @@
    "image": "https://i.ytimg.com/vi/FRxrnyYaNuc/mqdefault.jpg",
    "meta": {
     "channel": "3Blue1Brown",
+    "views": null
+   }
+  },
+  {
+   "id": "video:Qsh7MimQoVs",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+   "url": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
+   "published": "2026-12-07T17:30:13Z",
+   "summary": "AI built the libheif exploit for the OpenAI Discourse hack, but I still want to understand it. So we walked through the HEIF parser, wrote an image builder in Python, and trigger the heap buffer overflow. This video is sponsored by Hextree.io, our online…",
+   "image": "https://i.ytimg.com/vi/Qsh7MimQoVs/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
+   }
+  },
+  {
+   "id": "video:_ak28Nr7JAU",
+   "type": "video",
+   "source": "Kurzgesagt – In a Nutshell",
+   "title": "Could You Have Two Hearts?",
+   "url": "https://www.youtube.com/shorts/_ak28Nr7JAU",
+   "published": "2026-12-07T15:00:03Z",
+   "summary": "Could you have two hearts? If so, what kind of changes would your body need, and what would be the benefits? #kurzgesagt #inanutshell #kurzgesagt_inanutshell #learnwithshorts #science #medicine #biology Sources & further reading…",
+   "image": "https://i.ytimg.com/vi/_ak28Nr7JAU/mqdefault.jpg",
+   "meta": {
+    "channel": "Kurzgesagt – In a Nutshell",
     "views": null
    }
   },
@@ -2058,6 +2204,20 @@
    }
   },
   {
+   "id": "video:p0ZlaR-K5Xc",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "Reversing the HEIC iPhone Photo Format // libheif",
+   "url": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc",
+   "published": "2026-11-23T15:38:22Z",
+   "summary": "Let's look at the first bytes of a HEIF file, by looking into how libheif parses it. This video is sponsored by Hextree.io, our cybersecurity learning platform. LEARN ON HEXTREE (ad) Learn hacking on Hextree: https://www.hextree.io/ Join the Hextree Discord…",
+   "image": "https://i.ytimg.com/vi/p0ZlaR-K5Xc/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
+   }
+  },
+  {
    "id": "podcast:e8be96e00c282ce8",
    "type": "podcast",
    "source": "Lex Fridman Podcast",
@@ -2069,6 +2229,20 @@
    "meta": {
     "duration": 12418,
     "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_larry_lawton.mp3"
+   }
+  },
+  {
+   "id": "video:IsQ-OuoxlUk",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "How an Image Causes a Heap Buffer Overflow // libheif",
+   "url": "https://www.youtube.com/watch?v=IsQ-OuoxlUk",
+   "published": "2026-11-06T13:51:53Z",
+   "summary": "How can uploading an image lead to a heap buffer overflow? Let's look at the libheif bug used in the OpenAI Discourse hack, with a visualization of image overlays, negative offsets, and what goes wrong when transparency is involved. This video is sponsored by…",
+   "image": "https://i.ytimg.com/vi/IsQ-OuoxlUk/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
    }
   },
   {
@@ -2112,13 +2286,90 @@
     "duration": 12902,
     "audio": "https://pscrb.fm/rss/p/media.transistor.fm/8ecb4ed4/568b6b7a.mp3"
    }
+  },
+  {
+   "id": "video:tYQyh1tjSFc",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "am I becoming a real Game Dev?",
+   "url": "https://www.youtube.com/watch?v=tYQyh1tjSFc",
+   "published": "2026-08-06T12:30:09Z",
+   "summary": "Don’t let bad code get merged without reviewing (hopefully not by merge cop!). Check out Code Rabbit at https://trm.sh/coderabbit https://twitch.tv/ThePrimeagen - I Stream on Twitch https://twitter.com/terminaldotshop - Want to order coffee over SSH? ssh…",
+   "image": "https://i.ytimg.com/vi/tYQyh1tjSFc/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
+  },
+  {
+   "id": "video:G8vdu30EEfw",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "I like Game Programming",
+   "url": "https://www.youtube.com/watch?v=G8vdu30EEfw",
+   "published": "2026-07-17T17:09:03Z",
+   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
+   "image": "https://i.ytimg.com/vi/G8vdu30EEfw/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
+  },
+  {
+   "id": "video:js7_bCY6WEw",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "Layout is harder than you think..",
+   "url": "https://www.youtube.com/watch?v=js7_bCY6WEw",
+   "published": "2026-06-24T15:55:24Z",
+   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
+   "image": "https://i.ytimg.com/vi/js7_bCY6WEw/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
   }
  ],
  "clusters": [
   {
+   "id": "cluster:26e78ebd01",
+   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "published": "2026-12-31T16:05:31Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC",
+    "NPR"
+   ],
+   "lead": "news:f16a854959cdd5ab",
+   "summary": "Russia and Ukraine have exchanged 700 prisoners of war amid mutual accusations of violations of a New Year ceasefire.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+     "published": "2026-12-31T16:05:31Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T14:55:56Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "published": "2026-12-31T09:56:52Z"
+    }
+   ]
+  },
+  {
    "id": "cluster:33832cf2bd",
    "title": "Trump signs legislation to ban Chinese cars from US market",
-   "published": "2026-12-31T05:26:06Z",
+   "published": "2026-12-31T07:20:23Z",
    "outlets": [
     "Ars Technica",
     "BBC",
@@ -2132,7 +2383,7 @@
      "outlet": "BBC",
      "title": "Trump signs legislation to ban Chinese cars from US market",
      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-31T05:26:06Z"
+     "published": "2026-12-31T07:20:23Z"
     },
     {
      "source": "The Verge",
@@ -2151,13 +2402,147 @@
    ]
   },
   {
+   "id": "cluster:01b1852014",
+   "title": "2026 in review: Wars, elections and the year’s biggest stories",
+   "published": "2026-12-31T17:06:28Z",
+   "outlets": [
+    "Al Jazeera",
+    "The Verge"
+   ],
+   "lead": "news:06619128ca0c3ba8",
+   "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine conflict, 2026 was marked by major geopolitical shifts, political upheaval and humanitarian crises. A look back at the moments that shaped…",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "2026 in review: Wars, elections and the year’s biggest stories",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+     "published": "2026-12-31T17:06:28Z"
+    },
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "2026: a year in art on The Verge",
+     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+     "published": "2026-12-31T13:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:9e317f8536",
+   "title": "What’s next for the global economy in 2027?",
+   "published": "2026-12-31T17:00:00Z",
+   "outlets": [
+    "Al Jazeera",
+    "MIT Technology Review"
+   ],
+   "lead": "news:741012335f939d0a",
+   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "What’s next for the global economy in 2027?",
+     "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+     "published": "2026-12-31T17:00:00Z"
+    },
+    {
+     "source": "MIT Tech Review",
+     "outlet": "MIT Technology Review",
+     "title": "What’s next in space for 2027",
+     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+     "published": "2026-12-28T10:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:4edc752467",
+   "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+   "published": "2026-12-31T16:12:15Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:497b55fc8e5e925c",
+   "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref, eastern Sudan. The network condemned his killing, called for an independent investigation and pledged to continue reporting from Sudan.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+     "published": "2026-12-31T16:12:15Z"
+    },
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T10:52:37Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:34cc35a4b4",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "published": "2026-12-31T13:29:33Z",
+   "outlets": [
+    "BBC",
+    "NPR"
+   ],
+   "lead": "news:07c35b44f1c17b15",
+   "summary": "At least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T13:29:33Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "published": "2026-12-31T11:13:35Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:a1196faa62",
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "published": "2026-12-31T10:11:44Z",
+   "outlets": [
+    "BBC",
+    "NPR"
+   ],
+   "lead": "news:d2b470348b1f2b8f",
+   "summary": "A woman was allegedly trafficked from the UK by paedophile financier Jeffrey Epstein to his notorious New Mexico property known as Zorro Ranch, according a major investigation by US lawmakers.",
+   "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+     "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T10:11:44Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+     "published": "2026-12-30T22:44:09Z"
+    }
+   ]
+  },
+  {
    "id": "cluster:ff5c2607b6",
    "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
    "published": "2026-12-30T19:53:28Z",
    "outlets": [
     "BBC",
-    "The Guardian",
-    "The Verge"
+    "The Guardian"
    ],
    "lead": "news:e05ecd6830d4f085",
    "summary": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
@@ -2175,94 +2560,6 @@
      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-30T15:32:19Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-     "published": "2026-12-29T22:44:41Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:2f4172f84c",
-   "title": "AI in 2027: What experts and investment banks predict",
-   "published": "2026-12-31T05:52:50Z",
-   "outlets": [
-    "Al Jazeera",
-    "The Guardian"
-   ],
-   "lead": "news:0d4d5f4b6a6d6b03",
-   "summary": "From tech giants spending record sums to artificial intelligence (AI) agents going rogue and a number of the biggest stock market debuts in history, AI was one of the most talked-about topics of 2026.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "AI in 2027: What experts and investment banks predict",
-     "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-     "published": "2026-12-31T05:52:50Z"
-    },
-    {
-     "source": "Guardian Tech",
-     "outlet": "The Guardian",
-     "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-     "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-     "published": "2026-12-30T11:46:55Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:76ef0f950f",
-   "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-   "published": "2026-12-30T22:27:55Z",
-   "outlets": [
-    "NPR",
-    "The Guardian"
-   ],
-   "lead": "news:b619b5f3669dff4b",
-   "summary": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-   "sources": [
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "published": "2026-12-30T22:27:55Z"
-    },
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-     "published": "2026-12-30T12:19:32Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:ddfc6964e6",
-   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "published": "2026-12-30T18:02:06Z",
-   "outlets": [
-    "BBC",
-    "The Verge"
-   ],
-   "lead": "news:dd701e58f1a0b865",
-   "summary": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m , external to settle allegations its platform was deliberately designed to be addictive to young users.",
-   "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-30T18:02:06Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-     "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-     "published": "2026-12-30T15:23:46Z"
     }
    ]
   }
