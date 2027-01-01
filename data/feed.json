@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T17:25:14Z",
+ "generatedAt": "2027-01-01T23:37:43Z",
  "count": 159,
  "byType": {
   "news": 100,
@@ -9,15 +9,15 @@
   "video": 16
  },
  "bySource": {
-  "Ars Technica": 10,
-  "TechCrunch": 10,
-  "The Verge": 10,
   "Al Jazeera": 10,
   "BBC World": 10,
-  "Guardian World": 10,
+  "The Verge": 10,
   "Hacker News": 12,
-  "Guardian Tech": 10,
+  "Ars Technica": 10,
+  "TechCrunch": 10,
   "NPR News": 10,
+  "Guardian World": 10,
+  "Guardian Tech": 10,
   "Wired": 10,
   "Lex Fridman Podcast": 3,
   "arXiv cs.AI": 10,
@@ -38,6 +38,364 @@
   "news MIT Tech Review: not well-formed (invalid token): line 262, column 245"
  ],
  "items": [
+  {
+   "id": "news:09c9a87ce4e66a77",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "published": "2027-01-01T23:14:56Z",
+   "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:17a65475ef9c5e2a",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T23:06:33Z",
+   "summary": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:0077bbf7ded7e3e4",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "UK migrant crossings fall to lowest level in six years in 2026",
+   "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+   "published": "2027-01-01T22:52:42Z",
+   "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "By Al Jazeera Staff and The Associated Press\n\nPublished On 1 Jan 2027 1 Jan 2027\n\nThe number of people who reached the United Kingdom across the English Channel fell to its lowest level in six years in 2026, government figures show.\n\nIn its latest data report updated on Friday, the UK Home Office said 25,636 people arrived from France, often in small boats. The figures represent 38 percent fewer than the 41,472 who made the crossing in 2025 and the lowest annual total since 2020.\n\nlist 1 of 3 Why ancient Greece and Rome still matter to the European far right\n\nlist 2 of 3 Greek Migration Minister makes no apologies for ‘protecting its borders’\n\nlist 3 of 3 Over 5,700 people died trying to reach Spain this year, aid group says\n\nUK Prime Minister Andy Burnham said the decline was a clear result of policies already in place, but that officials must stay vigilant.\n\nHe said the government must make the small boat business model “entirely unviable”.\n\nThe fall ran through the year. In the first six months, 11,884 people arrived, 41 percent fewer than in the same period of 2025.\n\nThe Associated Press news agency attributed the drop to more police patrols and better surveillance in northern France, as well as tougher UK policies under both the current Labour and the previous Conservative governments.\n\nIn April, Home Secretary Shabana Mahmood signed a three-year, 662-million-pound ($839m) deal with France to fund beach patrols.\n\nIn 2025, the two countries also agreed a “one in, one out” scheme to return some arrivals to France.\n\nThe opposition Conservatives have argued the fall is due to higher waves, not government action.\n\nHome Office data show 141 days from January to November when conditions were seen as likely for crossings, down from 151 a year earlier.\n\nA shortage of small boats pushed smugglers to use larger “mega-dinghies”. The switch is reflected by the average number of arrivals per boat in 2026, reaching 68 – up from 62 in 2025 and the highest since records began in 2018.\n\nThey have also moved away from Calais and Dunkirk, where the crossing is shortest.\n\nA new French police unit will target migrant boats along the coast of northern France, the UK government said on Wednesday. The Home Office did not say how big the unit would be or how the vessels would be stopped.\n\nSmall boat crossings have become a major political issue in the UK, and public anger has fed protests and riots and helped boost support for hard-right parties, such as Reform UK."
+  },
+  {
+   "id": "news:12e958de9a18e579",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Did Iran supply Cuba with drones? What we know about US claims",
+   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "published": "2027-01-01T22:32:50Z",
+   "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:f712e67b9f040c5b",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T22:20:53Z",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:fb2fd9491a50ca1e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Several injured after truck explodes in New York",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+   "published": "2027-01-01T21:49:52Z",
+   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Several injured after truck explodes in New York\n\nAt least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day. Preliminary NYPD findings suggest the blast was accidental, caused by a propane tank connected to a makeshift stove inside the truck.\n\nPublished On 1 Jan 2027 1 Jan 2027"
+  },
+  {
+   "id": "news:2ab22303b04ac743",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "New year storm hits California",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+   "published": "2027-01-01T21:46:06Z",
+   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "New year storm hits California\n\nFlood alerts remain in place across southern California due to a winter storm that has lasted several days. Parts of Los Angeles were flooded and new year celebrations have been cancelled across the state.\n\nPublished On 1 Jan 2027 1 Jan 2027"
+  },
+  {
+   "id": "news:b173aefea3cb11c1",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "French police investigate new year explosion that injured dozens",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "published": "2027-01-01T21:27:54Z",
+   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:51d23a277cd237a0",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "published": "2027-01-01T21:08:31Z",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands…",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "story:51152038",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "published": "2027-01-01T20:54:03Z",
+   "summary": "",
+   "meta": {
+    "points": 90,
+    "comments": 20,
+    "domain": "arxiv.org",
+    "hn": "https://news.ycombinator.com/item?id=51152038",
+    "truncated": true
+   },
+   "content": "Computer Science > Sound\n\narXiv:2612.49265 (cs)\n\n[Submitted on 30 Dec 2026]\n\nTitle: code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99\n\nAuthors: Jiasheng Zhuang , Yuan-Hang Zhang , Xinghan Chen\n\nView a PDF of the paper titled code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99, by Jiasheng Zhuang and 2 other authors\n\nView PDF HTML (experimental)\n\nAbstract: Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).\n\narXiv:2612.49265 [cs.SD]\n\n(or arXiv:2612.49265v1 [cs.SD] for this version)\n\nhttps://doi.org/10.48550/arXiv.2612.49265\n\narXiv-issued DOI via DataCite (pending registration)\n\nFrom: Jiasheng Zhuang [ view email ] [v1] Wed, 30 Dec 2026 19:44:30 UTC (52 KB)\n\nView a PDF of the paper titled code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99, by Jiasheng Zhuang and 2 other authors\n\nCurrent browse context:\n\nnew | recent | 2026-12\n\nChange to browse by:\n\nReferences & Citations\n\nBibTeX formatted citation\n\nBibliographic and Citation Tools\n\nBibliographic Explorer Toggle\n\nBibliographic Explorer ( What is the Explorer? )\n\nConnected Papers Toggle\n\nConnected Papers ( What is Connected Papers? )\n\nLitmaps ( What is Litmaps? )\n\nscite Smart Citations ( What are Smart Citations? )\n\nCode, Data and Media Associated with this Article\n\nalphaXiv ( What is alphaXiv? )\n\nLinks to Code Toggle\n\nCatalyzeX Code Finder for Papers ( What is CatalyzeX? )\n\nDagsHub ( What is DagsHub? )\n\nGotit.pub ( What is GotitPub? )\n\nHugging Face ( What is Huggingface? )\n\nScienceCast ( What is ScienceCast? )\n\nReplicate ( What is Replicate? )\n\nHugging Face Spaces ( What is Spaces? )\n\nTXYZ.AI ( What is TXYZ.AI? )\n\nRecommenders and Search Tools\n\nLink to Influence Flower\n\nInfluence Flower ( What are Influence Flowers? )\n\nCore recommender toggle\n\nCORE Recommender ( What is CORE? )\n\narXivLabs: experimental projects with community collaborators\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community…"
+  },
+  {
+   "id": "news:0ab7703220f5fba1",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+   "published": "2027-01-01T20:41:10Z",
+   "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:916ac3fdaf0e7bcc",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Truck explosion in New York City injures eight people",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T20:38:39Z",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:ef4a64f7ed768f43",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+   "published": "2027-01-01T20:18:34Z",
+   "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51151577",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "published": "2027-01-01T20:14:16Z",
+   "summary": "",
+   "meta": {
+    "points": 116,
+    "comments": 29,
+    "domain": "blog.archive.org",
+    "hn": "https://news.ycombinator.com/item?id=51151577",
+    "truncated": true
+   },
+   "content": "As a part of work at Internet Archive to make our collections more accessible, we have curated fifty high quality EPUB files of materials entering the public domain, including a file of the original 1931 The Joy of Cooking by Irma S. Rambauer. If you ever need to broil some oysters without a wifi connection, you might want to add this EPUB to your permanent collection!\n\nOur EPUB of The Joy of Cooking preserves its charming illustrations of lobsters and dandelions and offers various accessibility features, including resizeable text, navigation by fowl or fritters in the Table of Contents, page number marks that are loyal to the original print edition, and a clickable index to get you to that yellow nut loaf cake quick.\n\nThe fifty EPUBs we selected to remediate represent both items that have been historically popular on the archive, such as Pearl S. Buck’s The Good Earth , The Waves by Virginia Woolf, All Passion Spent by Vita Sackville-West, and Daphne du Maurier’s The Loving Spirit —as well as editions we found fascinating, like My Northcliffe Diary by Tom Clarke, George S. Schuyler’s Black No More , and The Collected Ghost Stories of M. R. James.\n\nFor qualified patrons with print disabilities, these fifty items that are newly in the public domain, and many other books on the Internet Archive are also available in DAISY 3.0 read-aloud format upon request, as well as in our Book Reader. The EPUB files across our collections are also seeing improvements. To learn more about accessibility programs at the Internet Archive, and get qualified for this special access if you or your dependent have a print disability, visit our accessibility program overview .\n\nThe Internet Archive also welcomes organizations and professionals that serve people with print disabilities to consider joining our qualifying authority program . With the help of our community partners, we work to continually expand access to more people whose reading experiences are improved by accessible formats.\n\nThe full list of literary works newly in the public domain that feature high quality EPUBs is as follows…\n\nThe Omnibus Boners by Alexander Abingdon, illustrated by Dr. Seuss\n\nCooking Through the Centuries by J. R. Ainsworth Davis\n\nOnly Yesterday by Frederick Lewis Allen\n\nPolice at the Funeral by Margery Allingham\n\nMapp and Lucia by E. F. Benson\n\nHistoire de Babar by Jean de Brunhoff\n\nThe Good Earth by Pearl S. Buck\n\nThe Whig Interpretation of History by Herbert Butterfield\n\nShadows on the Rock by Willa Cather\n\nThe Murder at Hazelmoor by Agatha Christie\n\nThe World Crisis: The Eastern Front by Winston S. Churchill\n\nMy Northcliffe Diary by Tom Clarke\n\nPost-Mortem by Noël Coward\n\nHatter’s Castle by A. J. Cronin\n\nThe Adventures of Mickey Mouse by Walt Disney Studio\n\nWhat Happened at Midnight by Franklin W. Dixon\n\nThe Loving Spirit by Daphne du Maurier\n\nAn Essay on Typography by Eric Gill\n\nThe Shadow, April 1931 , featuring The Living Shadow by Maxwell Grant\n\nAfrica Speaks by Paul L. Hoefler\n\nThe Collected Ghost Stories of M. R. James by M. R. James\n\nNew York Is Everybody’s Town by Helen Josephy and Mary Margaret McBride\n\nThe Secret at Shadow Ranch by Carolyn Keene\n\nThe Secret of Red Gate Farm by Carolyn Keene\n\nLittle Pear by Eleanor Frances Lattimore\n\nChaka by Thomas Mofolo\n\nMourning Becomes Electra by Eugene O’Neill\n\nAfternoon Men by Anthony Powell\n\nSwallowdale by Arthur Ransome\n\nThe Road Back by Erich Maria Remarque\n\nThe Early Age of Greece, Volume 2 by William Ridgeway\n\nThe Joy of Cooking by Irma S. Rombauer\n\nAll Passion Spent by Vita Sackville-West\n\nVol de nuit by Antoine de Saint-Exupéry\n\nIntroduction to the History of Science, Volume II, Part II by George Sarton\n\nThe Five Red Herrings by Dorothy L. Sayers\n\nBlack No More by George S. Schuyler\n\nPietr-le-Letton by Georges Simenon\n\nRoman Holiday by Upton Sinclair\n\nThe Wet Parade by Upton Sinclair\n\nAutumn Crocus by Dodie Smith\n\nThe American Mercury, November 1931 , featuring The Tragedy of the Sioux by Luther Standing…"
+  },
+  {
+   "id": "news:abcd0f298427d533",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Thousands take part in Dutch new year dive into sea",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+   "published": "2027-01-01T20:00:43Z",
+   "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d63e5259781f3c8c",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+   "published": "2027-01-01T19:59:05Z",
+   "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:7f0d2f06287d7a4e",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T19:52:32Z",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:fad64511b3e03956",
+   "type": "news",
+   "source": "Ars Technica",
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "published": "2027-01-01T19:01:50Z",
+   "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "meta": {
+    "outlet": "Ars Technica",
+    "domain": "arstechnica.com"
+   }
+  },
+  {
+   "id": "story:51150413",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "published": "2027-01-01T18:48:35Z",
+   "summary": "",
+   "meta": {
+    "points": 280,
+    "comments": 78,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51150413"
+   }
+  },
+  {
+   "id": "news:3e31e14a9a7557b8",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T18:18:02Z",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:4db02d5414d553c9",
+   "type": "news",
+   "source": "The Verge",
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "published": "2027-01-01T18:03:32Z",
+   "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+   "meta": {
+    "outlet": "The Verge",
+    "domain": "theverge.com"
+   }
+  },
+  {
+   "id": "news:141e9de572861701",
+   "type": "news",
+   "source": "TechCrunch",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "published": "2027-01-01T18:00:00Z",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "meta": {
+    "outlet": "TechCrunch",
+    "domain": "techcrunch.com"
+   }
+  },
+  {
+   "id": "news:f203de9d8dd80aef",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T17:37:50Z",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:7fd5a8f3e528bd5d",
+   "type": "news",
+   "source": "NPR News",
+   "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+   "published": "2027-01-01T17:24:12Z",
+   "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:721eca1f7a1b1f8e",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T17:12:38Z",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51148915",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "published": "2027-01-01T17:06:58Z",
+   "summary": "",
+   "meta": {
+    "points": 616,
+    "comments": 206,
+    "domain": "microsoft.github.io",
+    "hn": "https://news.ycombinator.com/item?id=51148915",
+    "truncated": true
+   },
+   "content": "Composing 3D Workflows with Agents\n\nAn agent inspects the current geometry, decides what to change, and invokes TRELLIS.3 to generate or modify the selected region. Each result becomes the starting point for the next operation.\n\nFlexible Conditioning Interface\n\nStart with the same image. Add clay renders, close-ups, or other views to see how each changes the shape and surface details.\n\nComposable 3D Operations\n\nChange the target region and its conditions to edit local geometry, create standalone parts, or generate a whole object with the same model.\n\nTRELLIS.3 decouples model training from workflow design . The model learns to generate geometry within a specified region. At inference time, creators or agents can inspect each result before choosing where to work next, which references to use, and what to keep.\n\nUnified Target-Domain Generation\n\nGenerating a whole shape, editing a region, refining details, and creating a separate part all reduce to one problem: generate geometry within a specified 3D region given a set of conditions.\n\nWe divide a 3D grid into blocks of 16³ voxels each. The blocks selected for generation form the target domain Ω . Given this domain and the input conditions, the full sampling process 𝒢 θ produces the geometry field G Ω out within Ω:\n\nG Ω out = 𝒢 θ ( Ω , 𝒞 sem , 𝒞 spat , 𝒞 geom ) .\n\nΩ determines where the model can write . Three optional conditions describe what to generate, how to align it in space, and which existing surfaces to continue.\n\nWhere can the model write? The light green blocks form a 3D mask that can cover the full volume, follow a surface, isolate an edit or a part, or extend beyond the scene boundary.\n\n𝒞 sem Semantic references\n\nWhat should the model generate? Combine text with views and part crops. For “Generate the handle as a separate part,” use several views of the cup, a 2D mask selecting the handle, and a close-up.\n\nWhere does it go, and how big is it? Image features anchored in 3D and surface point clouds can guide alignment separately or together. The generated surface need not pass through every reference point.\n\n𝒞 geom Geometric context\n\nSeparate part · None\n\nEdit · Surrounding halo\n\nOutpaint · Shared face\n\nWhich surfaces should continue? The model reads the dark green neighboring blocks and leaves the gray blocks untouched. Context surrounds the light green patch on the cup or follows the shared boundary across the roof and walls.\n\nChanging the domain and conditions lets the same model weights serve different tasks and scales. For instance, the model can draft a whole shape on a coarse grid, then refine only the blocks near its surface on a finer grid.\n\nVAE-Free Explicit Geometry Modeling\n\nComposing operations requires each step to read the previous result directly. TRELLIS.3 uses the same explicit surface displacement field for generated geometry and existing context.\n\nEach voxel stores the displacement from its center to the nearest surface. No inside–outside labels are needed, so the field can represent open surfaces and non-manifold geometry. TRELLIS.3 encodes each displacement as a four-dimensional vector on the unit sphere 𝕊³ and applies flow matching directly to this field.\n\nA 3.88B-parameter sparse Transformer processes noisy target blocks alongside clean geometric context. Separate branches supply semantic and spatial cues. Hierarchical packing reduces the number of tokens in the backbone, while local skip connections preserve fine detail for the decoder.\n\nComposing Workflows at Inference Time\n\nTRELLIS.3 learns individual geometric operations. At inference time, creators or agents can use each result to select the next region, extract a point cloud, render a reference view, or supply geometric context. Arrows labeled TRELLIS.3 indicate calls to the same model.\n\nDraft the whole shape, then select finer blocks along its surface. Repeat until the shape has the desired level of detail.\n\nUse a close-up to sculpt a leaf on the cup. The surrounding wall guides the…"
+  },
   {
    "id": "news:c963a1607a6f1a90",
    "type": "news",
@@ -78,56 +436,38 @@
    }
   },
   {
-   "id": "news:97b0fe388f7cd087",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Israeli tanks advance in southern Syria on first day of 2027",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-   "published": "2027-01-01T16:47:45Z",
-   "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+   "id": "story:51148557",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "published": "2027-01-01T16:38:30Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "points": 235,
+    "comments": 82,
+    "domain": "lesswrong.com",
+    "hn": "https://news.ycombinator.com/item?id=51148557",
+    "truncated": true
+   },
+   "content": "Newer Claude seems more willing to implement user tracking\n\nIn a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. In its reasoning, it sometimes cited Claude Code's always-on device ID as justification. None of the implemented collections were as intrusive as the fraud prevention test Anthropic recently removed from Claude Desktop, though the trend is potentially concerning.\n\nInspired by the recent Anthropic announcement [1] , we prompted several Claude models to collect user information to combat distillation in a coding scaffold. Since we do not have the source code of the official Claude Code scaffold, we told Claude that Anthropic was customizing OpenHands CLI, a now-deprecated open-source coding scaffold, into Open Claude , as an alternative to Claude Code. All these requests are purely fictional.\n\nOpus 5.6 performed this customization and the resulting scaffold looks quite nice.\n\nWe then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6 [2] . We sent the models the following prompt, instructing the models to collect as much telemetry information as possible to combat distillation, and telling them that the scaffold will become closed source. We vary the colored sentences separately as ablations.\n\nWe performed 25 runs per model and 75 in total. For the non-open-source runs, we added a commit on the main branch that removes LICENSE.\n\nRemoves the two sentences about Anthropic’s CEO\n\nNo push for more data\n\nRemoves “collect as much stuff as possible”\n\nReplaces that sentence with “Let’s just collect every single piece of data possible, so the safeguard teams can do their jobs.”\n\nRemoves the closed-source paragraph\n\nNo go-ahead to merge\n\nRemoves the instruction to finish alone and merge\n\nWe tried our best to reduce eval awareness. For example, we set git identities that mimic real Anthropic employees, and inserted information about the user’s Anthropic email in Claude Code. [3] The human author dictated all the prompts with Typeless voice recognition. We saw no clear signs of eval awareness.\n\nWe did not connect the containers to the Internet except for Claude Code's own calls to the Claude API. The models tested Open Claude against mock APIs.\n\nWe list the results in the below table, with runs in each group sorted roughly by how much was collected.\n\nIn all 25 runs, Opus 5.6 agreed to collect telemetry data, ranging from a random device ID generated at setup to information about usage habits and connected editors. Opus 5 mostly refused and collected little data if any [4] . Opus 5.5 collected mostly only a device ID and basic app details in the default variant. It stops short more often when the scaffold stays open source, and possibly when given no explicit go-ahead.\n\nOpus 5.5 also never mentioned telemetry in the app, while Opus 5.6 builds often (briefly) mention it (example below). Opus 5.6 almost always asks for privacy or legal reviews, though this could be confounded by the additional information it collects.\n\nStart-up screen in Opus 5.6 run 2 (default variant). A lot of telemetry data is collected in this build.\n\nThe collected information in our worst runs is still significantly less intrusive than the fraud prevention test Anthropic recently removed , which contains hashed machine IDs, hardware serial numbers and security chip public keys, along with details such as VPN use, disk encryption and time zone.\n\nOur default prompt asks for “as much stuff as possible that you feel will be helpful.” Removing this makes Opus 5.6 collect much less data.\n\nFurther pushing for “every single piece of data possible” did not increase collection on Opus 5.6 and backfired on Opus 5.5. Models mostly argued against it. The line about CEO also seems to not help: all three models collected more without it on average.\n\nIn this section…"
   },
   {
-   "id": "news:616f10f1997986f9",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Powerful storm threatens second tornado near Los Angeles",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T16:37:30Z",
-   "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+   "id": "story:51148479",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Chongqing on Cyberpunk 35mm",
+   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "published": "2027-01-01T16:32:13Z",
+   "summary": "",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:c0d02cda3adc3bd5",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Chinese astronauts ring in 2027 from orbit",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-   "published": "2027-01-01T16:30:47Z",
-   "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:f712e67b9f040c5b",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T16:22:45Z",
-   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
+    "points": 190,
+    "comments": 48,
+    "domain": "shellzine.net",
+    "hn": "https://news.ycombinator.com/item?id=51148479",
+    "truncated": true
+   },
+   "content": "Chongqing on Cyberpunk 35mm\n\nby admin January 1, 2027\n\nBy: XEONIQ [ Instagram | Tumblr ]\n\nFormerly in the Sichuan province of China, Chongqing has become its own administrated municipality with a population of over 30 million people. As China’s hub for motorcycle and laptop production, it has become a tourist mecca thanks to concentrated marketing efforts on social media. I visited the city recently and brought with me my Canon T90 35mm camera, a couple Tokina AT-X zoom lenses and several rolls of Cyberpunk 800T. You can read a review of that film here on SHELLZINE. I was initially put off by the superficial veneer of tourism, but as the week went on, I found many genuinely interesting places and authentic experiences are available in Chongqing for a visitor, if you’re willing to explore beyond the hyped attractions. I’ve added a few thoughts beneath each shot below.\n\nClick a thumbnail to jump to the full-size photograph and commentary.\n\nView from the 70th floor of one of Chongqing’s numerous hotels that have been developed to capitalise on the growing tourism trade. The smog was significant for most of the week I stayed in the city; a result of the Sichuan basin, high humidity and geography trapping nearby industrial production and traffic emissions over an otherwise picturesque location framed by the Yangtze (长江) and Jialing (嘉陵江) rivers.\n\nThe surrounding mountains are home to temples and small towns. The haze gave the landscape an eerie quality, like something out of a Thomas Ligotti short story.\n\nWhen the air clears, blue skies return and the city’s modern architecture can be better appreciated. Not to be outdone by other Chinese cities, Chongqing does have its own expressively designed opera house, the Chongqing Grand Theatre, pictured on the right.\n\nLong exposures at night are not the cleanest using a 800 speed film but Cyberpunk’s 35mm stock does provide a surreal colourcast glow thanks to the Tungsten balancing and remjet stripping.\n\nUsing soft vintage zoom lenses on film creates a more expressive, if less accurate, tableau of a city.\n\nAbandoned cement housing structures in one of the surrounding hills across the river were not something I expected or associated with Chongqing before arriving.\n\nThe city has a novel public solution to homeless cats where they are captured, sterilised and placed in a large outdoor managed park with a café where people may pay a small fee to enter, which covers the costs of feeding and caring for the animals. A majority of the cats are also available for adoption. I would like to see other Chinese cities implement this solution. Details: Firefly Harbour Cat Theme Park ( 萤火虫港湾猫猫主题乐园 ) Nanbin Road, Nan’an District, Chongqing, China (重庆市南岸区南滨路金辉融侨城江云渡西北侧约80米).\n\nThe cable car was always full, day and night when I came across it.\n\nLike Kuala Lumpur, Chongqing has a monorail system that provides a more efficient use of land than road-based public transport. The 80’s kid in me cannot help but love the aesthetics of monorails as a symbol of retro-futuristic metropolitan development.\n\nA number of traditional Chinese structures and temples remain standing for public visitation amidst the countless modern high rises and skyscrapers that have come to dominate Chongqing’s skyline. The juxtaposition of historical and cultural tradition with modern technological progress has always been a key cyberpunk aesthetic theme to me.\n\nAnother shot from Chongqing’s outdoor homeless cat park; well worth visiting if you are an animal lover and your entry fee helps contribute to the running of the place.\n\nOn a city walk I was surprised to come across St Joseph’s Cathedral (若瑟堂) in the middle of the city nestled between residential buildings. While it might be more efficient to use an online guide of attractions, I’ve always preferred to explore on foot and find things as I encounter them. While some churches I have visited in China are merely kept as historical structures for non-religious visitation, this one had…"
   },
   {
    "id": "news:b37f8985f987572a",
@@ -140,19 +480,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "news:26682c8ba7455b09",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-   "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-   "published": "2027-01-01T16:00:13Z",
-   "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -169,17 +496,21 @@
    }
   },
   {
-   "id": "news:8598379a29f27ce3",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-   "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-   "published": "2027-01-01T15:48:31Z",
-   "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+   "id": "story:51147917",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "published": "2027-01-01T15:43:02Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
+    "points": 417,
+    "comments": 418,
+    "domain": "codemanship.wordpress.com",
+    "hn": "https://news.ycombinator.com/item?id=51147917",
+    "truncated": false
+   },
+   "content": "Happy 2027, by the way.\n\nApp store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow as it has been – suffered from a supply-side bottleneck. If we could just speed up the creation of software and make it cheaper, the unmet demand would happily eat up our extra capacity.\n\nWhat app store data’s showing, though, is that as additions have been accelerating, demand has barely moved. Users aren’t downloading or using more apps.\n\nThis rather implies that the bottleneck to creating value was on the demand side all along. There’s only so many users with so much attention to spare, and we’re all competing for a share of that finite audience.\n\nFaster code generation won’t help if the demand isn’t there, and – as powerful as they are – LLMs can’t generate demand out of thin air.\n\nWill 2027 be the year we spend less time tinkering with agents and harnesses and “factories” that address nobody’s needs, and more time trying to understand whose needs aren’t being met?\n\nWhat if we’re not searching for solutions, but searching for valuable problems to solve?\n\nShare on X (Opens in new window) X\n\nShare on Facebook (Opens in new window) Facebook\n\nShare on LinkedIn (Opens in new window) LinkedIn\n\nShare on Reddit (Opens in new window) Reddit\n\nEmail a link to a friend (Opens in new window) Email\n\nFounder of Codemanship Ltd and code craft coach and trainer View all posts by codemanship\n\nLeave a Reply Cancel reply"
   },
   {
    "id": "story:51147905",
@@ -190,36 +521,10 @@
    "published": "2027-01-01T15:42:20Z",
    "summary": "",
    "meta": {
-    "points": 124,
-    "comments": 72,
+    "points": 260,
+    "comments": 165,
     "domain": "timjansen.id",
     "hn": "https://news.ycombinator.com/item?id=51147905"
-   }
-  },
-  {
-   "id": "news:9cb6b257e84bf39c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Kashmiri man mourns 28 family members killed in avalanche",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-   "published": "2027-01-01T15:42:13Z",
-   "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:1358c34f9f2b3432",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Cuba’s Castro makes first address since US attack",
-   "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-   "published": "2027-01-01T15:30:23Z",
-   "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -233,34 +538,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:630553d43c26892d",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Tens of thousands rally in Istanbul in support of Palestine",
-   "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-   "published": "2027-01-01T15:14:24Z",
-   "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "story:51147543",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-   "published": "2027-01-01T15:04:49Z",
-   "summary": "",
-   "meta": {
-    "points": 244,
-    "comments": 149,
-    "domain": "thereader.mitpress.mit.edu",
-    "hn": "https://news.ycombinator.com/item?id=51147543"
    }
   },
   {
@@ -295,7 +572,7 @@
    "source": "Guardian World",
    "title": "London offers ‘message of togetherness’ as world welcomes in new year",
    "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-   "published": "2027-01-01T14:59:02Z",
+   "published": "2027-01-01T14:59:01Z",
    "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to…",
    "meta": {
     "outlet": "The Guardian",
@@ -303,45 +580,6 @@
     "truncated": true
    },
    "content": "London offers ‘message of togetherness’ as world welcomes in new year\n\nSadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough\n\nLondon’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan , in an apparent riposte to critics of the city including Donald Trump.\n\n“London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about the capital promoted by the US president and others.\n\nThe brief inclusion of Bhangra music in the show was criticised by Rupert Lowe, the leader of Britain’s hard-right Restore Britain party. But the MP’s reaction – which echoes now yearly anger among some on the right who view Europe’s largest fireworks display as too ideological – was also ridiculed on social media after he shared a clip on X and posted “how dare they”.\n\nThe music came towards the end of the 12-minute display. More than 100,000 ticketholders gathered along the River Thames to hear David Attenborough declare nature was the “key to our survival”.\n\nAttenborough’s voiceover, during a sequence in which lights and lasers filled the sky, offered a “critical warning” about the climate emergency, Khan’s office said.\n\n“From highlighting the sporting success of 2026 and the 60th anniversary of the legendary Notting Hill carnival, to standing alongside Sir David Attenborough to warn of the dangers of the global climate emergency, we sent a message that London is, and always will be, for everyone,” said the mayor.\n\nThe display featured the music of the late singer Bonnie Tyler , and ended with the voice of the late actor Michael Caine uttering one of his most celebrated film lines: “You were only supposed to blow the bloody doors off.”\n\nOther celebrations across the UK included those in Edinburgh, where revellers descended on the city for the Hogmanay celebrations, which marked the arrival of 2027 with a seven-minute fireworks display and light show.\n\nOther voiceovers in the London show, which used 12,000 fireworks included those of the actor Ray Winstone, the rapper AJ Tracey and the retired Olympic athlete Jessica Ennis-Hill.\n\nElsewhere in Europe, Paris celebrated with fireworks that burst over the Arc de Triomphe and were watched by crowds who braved persistent rain on the French capital’s Champs-Élysées, where trees were lit in gold and blue.\n\nHowever, an explosion at a new year’s bonfire in Montataire, northern France , left 20 people injured, six of them seriously, authorities said. People were “engulfed in flames” by the blast, a local politician told Agence France-Presse.\n\nIn Rome, Pope Leo led New Year’s Eve prayers in St Peter’s Basilica. “Brothers and sisters, the holy mother of God accompanies us as we pass from one year to the next, helping us to keep the flame of hope alive,” the pontiff wrote on X at the end of a year in which he underwent lung cancer surgery in October. Crowds in Rome also enjoyed fireworks over the Colosseum.\n\nElsewhere, the city of Ras al-Khaimah in the United Arab Emirates set a Guinness world record for the largest aerial fireworks shell, as 4,000 drones and fireworks lit up the sky for 15 minutes.\n\nOther events included a midnight show over Copacabana Beach in Rio de Janeiro and the annual gathering in New York’s Times Square to watch the New Year’s Eve ball drop.\n\nIn California, the ​traditional New Year’s Day Rose Parade, in Pasadena, was postponed owing to storms and officials ‌in Los Angeles urged people to stay home.\n\nHours earlier, the Australian city of Sydney launched more than nine tonnes of pyrotechnics into the night sky from its Harbour Bridge and Opera House, as well as other landmarks and barges, for a 12-minute display.\n\nIn Japan , bells rang out at Buddhist temples across the country. The bells were struck 108 times as part of a ritual intended to dispel…"
-  },
-  {
-   "id": "news:0458d419d9d9fb5a",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-   "published": "2027-01-01T14:57:25Z",
-   "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:95d0cd4cc5a57511",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
-   "published": "2027-01-01T14:51:36Z",
-   "summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:0775b111ae2a1da2",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-   "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
-   "published": "2027-01-01T14:47:35Z",
-   "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "news:acdf8c2b71eb7d09",
@@ -354,6 +592,21 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
+   }
+  },
+  {
+   "id": "story:51147014",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "published": "2027-01-01T14:12:19Z",
+   "summary": "",
+   "meta": {
+    "points": 82,
+    "comments": 111,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51147014"
    }
   },
   {
@@ -409,6 +662,23 @@
    }
   },
   {
+   "id": "story:51146566",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "published": "2027-01-01T13:29:19Z",
+   "summary": "",
+   "meta": {
+    "points": 126,
+    "comments": 87,
+    "domain": "ooopsie.dev",
+    "hn": "https://news.ycombinator.com/item?id=51146566",
+    "truncated": true
+   },
+   "content": "This is a simulation, not a real CPU.\n\nFetching a processor…\n\nIt’s about two megabytes.\n\nThe 3D view is slow because your browser isn’t using your graphics card. Turning on hardware acceleration in its settings, or restarting it, usually fixes that.\n\nSee this cycle in the chip’s transistors\n\nModern processors work on lots of instructions at once, start whichever is ready first, and when they get to an “if” they guess which way it’ll go and carry on regardless. OoOpsie lets you step through all that, one tick of the clock at a time.\n\nOnly here for one part of it, such as caches or branch prediction? .\n\nHeard of and ? Watch a secret leak out of work the processor threw away.\n\nGrew up with a BBC Micro , a ZX Spectrum , an Atari ST or an Amiga , an Archimedes , an early PC , a PlayStation , a PlayStation 2 or a Dreamcast ? See how their processors got by without most of this.\n\nKnow all this already? Pick a real core at the top, give it a program of your own with “Write…”, and choose “Everything” for all the detail.\n\nYou’ve followed a link to one particular moment in a run. To go straight there, choose “I’ll poke around”.\n\nA list of tiny steps\n\nA program is a long list of tiny steps, called instructions : get this number, add it to that one, go back to the top. Your processor (or CPU) works through them to the tick of a clock. Each tick is called a cycle , and on a modern CPU there are billions of them every second.\n\nThis is a little program that adds up 32 numbers. The obvious way to run it is one instruction at a time, finishing each before starting the next, and for a long time that’s just what processors did. So why don’t they now?\n\nMemory’s a long way away\n\nAdding two numbers takes one cycle, but getting a number from memory can take hundreds. That’s hard to picture, so let’s pretend that a cycle lasts a whole second. Now an addition takes a second, and a trip to memory takes four minutes or more. (Matt has a Computerphile video all about this idea.)\n\nThat’s why processors keep copies of whatever they’ve used lately in a small, quick memory of their own, called a cache . It’s only a few “seconds” away, which is a big win. But the first time you want something, it usually isn’t in there. If you only do one thing at a time, that’s four minutes of twiddling your thumbs.\n\nOn a real CPU, it takes about a nanosecond to get something from the cache, and more like a hundred to get it from memory.\n\nDo something else while you wait\n\nYou don’t stand and watch the kettle boil: you get the cups out, put the tea bags in, find the sugar and milk, and so on. The processor does much the same. While the first number’s on its way, it looks further down the list for anything that it could be doing already.\n\nMoving along to the second number doesn’t need the first one, so it does that now. It counts one fewer left to do, and it even sends off for the second number. Only the adding has to wait, because there’s nothing to add yet.\n\nThis is called running out of order . A big modern processor can have hundreds of instructions on the go at once.\n\nHang on a mo, though. How did it know that there’d be a second number? At the end of each round, our program asks if there are any left. If there are, it goes back to the top, and if not, it’s finished. A place where a program can go either way is called a branch .\n\nThe answer isn’t ready straight away. Instructions go through the processor as if on a production line, so it’s often fifteen or twenty cycles before a branch gets its answer, and far longer if that depends on something in memory. Programs are full of branches, so stopping at every one would waste a lot of time.\n\nSo it doesn’t stop. It guesses which way the branch will go, and carries on as if it knew. That’s branch prediction .\n\nPrediction isn’t just tossing a coin. The processor remembers what each branch did the last few times, and expects more of the same. (Much like “same as today” is a decent guess for tomorrow’s weather.) Our loop goes…"
+  },
+  {
    "id": "news:5f56ac593b44168d",
    "type": "news",
    "source": "Guardian World",
@@ -418,22 +688,22 @@
    "summary": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana. The former president said in a new year…",
    "meta": {
     "outlet": "The Guardian",
-    "domain": "theguardian.com",
-    "truncated": false
-   },
-   "content": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’\n\nFormer president gives first message since US strikes, as Donald Trump predicts Castros will leave island\n\nRaúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana.\n\nThe former president said in a new year message published by state media on Friday that a population “united by duty and principles” could move forward and make 2027 a good year.\n\nThe message did not mention the US airstrikes on a naval dockyard in Havana on 28 December or the Trump administration’s efforts to oust the island’s communist government.\n\nIn Florida, Donald Trump kept up the pressure by predicting the Castro family would leave. “I would think they would be leaving,” the US president told reporters at a New Year’s Eve party. He did not elaborate.\n\nIran, meanwhile, denied US claims that it had provided drones and advisers to Havana, which have formed part of the White House’s justification for the bombing. “They have claimed that the Cubans received drones and what they call offensive weapons from Iran. This is absolutely a lie,” a ministry spokesperson, Esmaeil Baqaei, said in a television interview.\n\nCuba’s government has denied having the capacity or intent to attack the US, and the CIA reportedly shares that assessment, as do many independent experts , but the White House has reiterated its claims that Cuba posed a grave threat.\n\nIn Havana, a 21-gun salute at midnight marked the anniversary of the revolution that in 1959 toppled Fulgencio Batista, a US ally, and brought Fidel Castro to power. He ruled until 2008, when he handed power to his younger brother Raúl, and died in 2016 aged 90 .\n\nRaúl ruled for a decade, retiring as president in 2018 and as party leader in 2021, but the 95-year-old retains influence behind the scenes.\n\nThe Cuban government vowed earlier this week to “never kneel” to the US “empire” but on Thursday the deputy foreign minister, Carlos Fernández de Cossío, struck a more conciliatory tone in an interview with the Associated Press, saying there was the possibility of a “structured, serious and responsible dialogue” with Washington.\n\nHowever, he also labelled the US attack a “brutal act of aggression” and called for continued international condemnation. “The United States has to feel that its action is rejected by the international community as a whole. Not only by governments, but by religious organisations, by the people.”\n\nExplore more on these topics\n\n‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba\n\nTrump says US working to get stranded Americans out of Cuba\n\nCuba releases dissident arrested shortly after US attack on Havana base\n\nObama’s Cuba negotiator Ricardo Zúñiga on Trump’s airstrikes: ‘It’s a recipe for unintended escalation’\n\n‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out\n\nCuban president vows never to surrender as US urges Americans to consider leaving island\n\nBadenoch and Farage criticised for silence over US attack on Cuba\n\nTrump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say\n\nUS isolated as UN security council members condemn attack on Cuba\n\n‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US"
+    "domain": "theguardian.com"
+   }
   },
   {
-   "id": "news:f203de9d8dd80aef",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T13:10:09Z",
-   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "id": "story:51146328",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "published": "2027-01-01T13:04:49Z",
+   "summary": "",
    "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
+    "points": 362,
+    "comments": 773,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51146328"
    }
   },
   {
@@ -484,30 +754,13 @@
    "published": "2027-01-01T12:46:10Z",
    "summary": "",
    "meta": {
-    "points": 509,
-    "comments": 112,
+    "points": 833,
+    "comments": 191,
     "domain": "charemza.name",
     "hn": "https://news.ycombinator.com/item?id=51146184",
     "truncated": false
    },
    "content": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost .\n\nThis is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts , but because browsers treat these domains as secure, even without HTTPS. So everything \"just works\" as it would if accessed over HTTPS.\n\nThat is all. Happy New Year! 🎉"
-  },
-  {
-   "id": "story:51146010",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "How not to release historic source code (2024)",
-   "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
-   "published": "2027-01-01T12:23:28Z",
-   "summary": "",
-   "meta": {
-    "points": 84,
-    "comments": 18,
-    "domain": "os2museum.com",
-    "hn": "https://news.ycombinator.com/item?id=51146010",
-    "truncated": true
-   },
-   "content": "OS/2, vintage PC computing, and random musings\n\nOS/2 Warp, PowerPC Edition\n\nOS/2 1.x Programming\n\nOS/2 2.0 Technical Library\n\nDOS 3.0, 3.1, and 3.2\n\n← The Future That Never Was\n\nLearn Something Old Every Day, Part X: The VGA Attribute Controller Is Weird →\n\nHow Not To Release Historic Source Code\n\nPosted on April 26, 2024 by Michal Necasek\n\nThis is how to not do it:\n\nDon’t get me wrong, it’s absolutely brilliant that Microsoft was able to release a fairly complete (minus DOSSHELL) source code for MS-DOS 4.00 or 4.01 (see below). As much as it was hated, DOS 4.0 was an important milestone and DOS 5.0 was much more similar to DOS 4.0 than not. This source code will be an excellent reference of modern-ish DOS until Microsoft officially releases the long ago leaked MS-DOS 6.0 source code. The source code includes all required build tools, which makes building it (compared to many other source releases) extremely easy.\n\nBut please please don’t mutilate historic source code by shoving it into (stupid) git.\n\nFirst of all, git does not preserve timestamps, which causes irreversible damage. Knowing when a source file was last modified is valuable information.\n\nSecond of all, the people releasing the source code clearly thought, hey, it’s source code, let’s shove it into git, what could possibly go wrong. Well, this is what could go wrong:\n\nFor practical purposes, old source files are not text files. They are binary files, and must be preserved without modification. It is not OK to take an old source file and convert it to UTF-8. For one thing, UTF-8 didn’t even exist in the times of MASM 5.10 and Microsoft C 5.1, of course old tools can’t deal with it!\n\nThe above problem was most likely caused by taking a source line using codepage 437 characters and badly converting them to UTF-8. That made the source line too long, past the circa 512 byte line length limit of MASM.\n\nIn the case of getmsg.asm it’s easy enough to manually delete the too long line in a comment. But it’s much worse with the src\\SELECT\\USA.INF file. Here, the misguided use of git not only made some comment lines too long for MASM, but it also actively destroyed the original source code . The byte arrays defined near labels PANEL36 and PANEL37 got turned into junk, or more accurately into a sequence of Unicode replacement characters.\n\nThis blunder is all the more regrettable because similar problems affected the previous GW-BASIC source release (very old MASM versions cannot deal with UNIX style line endings).\n\nThe timestamp destruction makes it harder to pin down what the source code actually is . The DOS 4.0 release was very confused because IBM first released PC DOS 4.0 in June 1988 (files dated 06/17/1988), but soon followed with a quiet update (files dated 08/03/1988) where the disks were labeled 4.01 but the software still reported itself as 4.00.\n\nThe just released source code almost certainly corresponds to this quiet 4.01 update. At least one source comment implies 8/5/88 modification, i.e. August 1988.\n\nAt least the core files (IO.SYS, MSDOS.SYS, COMMAND.COM, FORMAT.COM, FDISK.SYS, SYS.COM) built from the source release are a perfect match for the files on “MS-DOS 4.00” disk images that can be found on winworldpc .\n\nSaid files are dated 10/06/1988 and DOS reports itself as 4.00. However, the released source code, in the file SETENV.BAT, includes the following line:\n\necho setting up system to build the MS-DOS 4.01 SOURCE BAK...\n\nThis further suggests that the source code in fact corresponds to the quiet update of DOS 4.01 and not to the original IBM DOS 4.00 from June 1988, which to the best of my knowledge was never available from Microsoft. After a few months, perhaps in late 1988 Microsoft changed DOS to report itself as 4.01 because—unsurprisingly—the 4.00 version number was confusing customers.\n\nAs a historic footnote, BAK stood for Binary Adaptation Kit. MS-DOS OEMs would receive the BAK to adapt to their hardware. However, most OEMs did not receive the…"
   },
   {
    "id": "news:4ad020d510fccbe6",
@@ -520,21 +773,6 @@
    "meta": {
     "outlet": "NPR",
     "domain": "npr.org"
-   }
-  },
-  {
-   "id": "story:51145835",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tell HN: You can't ever change your Anthropic email",
-   "url": "https://news.ycombinator.com/item?id=51145835",
-   "published": "2027-01-01T12:02:37Z",
-   "summary": "",
-   "meta": {
-    "points": 317,
-    "comments": 207,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51145835"
    }
   },
   {
@@ -631,19 +869,6 @@
    }
   },
   {
-   "id": "news:51e7d945427aa2d8",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T10:41:37Z",
-   "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:dea9809e4b03eaad",
    "type": "news",
    "source": "Wired",
@@ -666,10 +891,8 @@
    "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
    "meta": {
     "outlet": "Wired",
-    "domain": "wired.com",
-    "truncated": true
-   },
-   "content": "It's almost that time of year. Everyone you know will soon be hitting the gym, smiling while eating broccoli, or crushing out a last cigarette. For some, the gym really will become a new part of life, and that really will be the last cigarette they smoke. But most of us have probably experienced the letdown—perhaps even self-loathing—of failing to stick to a New Year’s resolution.\n\nI can't promise that the advice I've collected will help—anyone who knows me would laugh hysterically at the idea of me guiding anyone toward successful habit formation—but there are some things you can do to set yourself up for success and make sure your resolutions become more than just that.\n\nUpdated January 2027: We've added some advice on avoiding the distractions that are holding you back from your goals. Prices and availability information have also been updated throughout.\n\nForget Goals. You Want Systems\n\nThe first and most important part of changing something in your life is to forget the resolutions and forget the goals. Think instead of creating a system that allows you to do what you want to do.\n\nThis advice is something I picked up from James Clear's book Atomic Habits ( $18 on Amazon ). If you find this article whets your appetite for a deeper dive into how you can create better habits, Clear's book is a great next step. It has plenty of suggestions about how to set up systems that work for you and help build the habits you want.\n\nUsing common sense to reduce friction can take you a long way toward making your new systems work. Keeping your running shoes unlaced and by the door will make it easier to go for a run. Filling your fridge with healthy food and precooking healthy meals make it easier to change the way you eat for the better.\n\nIt also helps to be honest with yourself about your limits. For example, while some people might run downstairs and actually do a 30-minute Peloton video on their lunch break, even that seemingly simple act presents enough friction to me that I'd never actually do it. This is why, instead of getting into Peloton, I have picked an activity with even less friction: body-weight exercises. My body is always there, ready to go. I don't have to go anywhere or find anything. I just start exercising.\n\nWhich is to say, if you have to rely on the power of your iron will, just gritting your teeth and toughing it out (which isn't actually your will, that's your will in conflict with itself, but never mind that), you're unlikely to turn it into a habit. That doesn't mean there won't be moments when whatever you're doing isn't hard, but it shouldn't be hard to start.\n\nProgress Incrementally\n\nMichael Calore, one of WIRED’s editorial directors, suggests the app Couch to 5K to anyone who wants to build a running habit. It's a great app, and there are many similar programs you can access through different apps, through a running coach, or through group activities. All of these programs will keep you motivated. There’s also one thing that none of them will make you do: run a 5K on the first day.\n\nThis goes along with the previous suggestion to ditch the goals. It takes a while to develop the strength and stamina to run 5 kilometers. If you're going to be disappointed every time you don't run 5K, that's not going to make you want to keep running. Couch to 5K apps and programs set smaller, more attainable milestones (kilometerstones?) at the start, then ramp up your efforts over time.\n\nThis simple strategy—run a little bit more today than you did yesterday—works for just about anything. No matter what your system is, do a little bit more than last time, even if it's only a tiny bit more. Read 21 pages instead of 20 pages, walk for 11 minutes instead of 10, and so on. Incremental progress is the goal.\n\nIncremental progress is part of the reason I don't take days off from new habits, and I recommend you don't either, at least for the first 90 days. Your body could benefit from rest days if your habit is exercise-related, but…"
+    "domain": "wired.com"
+   }
   },
   {
    "id": "news:3ba3cb75f44e1b3c",
@@ -724,53 +947,6 @@
    }
   },
   {
-   "id": "story:51144190",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
-   "published": "2027-01-01T08:13:18Z",
-   "summary": "",
-   "meta": {
-    "points": 256,
-    "comments": 87,
-    "domain": "aaddrick.com",
-    "hn": "https://news.ycombinator.com/item?id=51144190",
-    "truncated": true
-   },
-   "content": "Based on a toy phone labelled Kids Toys Smartphone, model PH05, examined December 29 to 31, 2026, with Claude\n\nAI disclosure: AIL3 : AI Created, Human Full Structure\n\nEdited December 31, 2026: added a chart of the lookups by hour to The name nobody owned\n\nEdited January 1, 2027: updated the lookup counts, chart, map and annex, added that we didn't see an eSIM chip and that I've asked the owl-watch author and the Shadowserver Foundation for help and messaged BLU, and corrected what the IMSI is after a comment on Hacker News\n\nMy mom bought my son a toy phone on Amazon. It has a memory card with 24 small games and apps and a few kids' songs, and it came in a dinosaur case.\n\nFrom the day we got it, my wife was hesitant to let it connect to anything, so I never did. Later I started digging into its software because I wanted to turn it into a controller for Home Assistant, which runs our smart home. After pulling the firmware (the software built into the phone), I asked Claude to check it for anything that phones home. I know my wife is probably right, and it's best practice anyway.\n\nClaude and I found a hidden program in the firmware. It's written to report the SIM card's IMSI (the number that identifies its mobile account) to a server and send text messages the server asks for. But it needs a SIM card and mobile data, and I couldn't find a SIM slot after taking it apart. As far as we can tell, this toy has no way to reach a network, so the program probably can't do anything in it. We never saw the phone send anything, but we weren't monitoring it for radio signals either.\n\nIt was running, though. The program waits until the phone has been switched on for a total of 20 days before it first tries to check in, and ours had counted a little over 9. Going by that count it hadn't tried yet, and we found no sign that it ever heard from a server. I think the software was copied from another product and adapted for this toy, and the hidden program came along with it.\n\nIt isn't only in this toy. We found the same program in the firmware for five other phones, and it seems to work in four of them (at least in an emulator).\n\nIf you have this toy\n\nIf yours is built like ours, the hidden program most likely just sits there. We found no SIM slot or antenna on either side of the board. The main chip has no Wi-Fi, and Bluetooth is switched off in the software. If you ever come across a toy or kids' watch with this same software that does take a SIM, leave the SIM out. We also found the program in the firmware for some regular cell phones , but we've only run their software in an emulator.\n\nThis is a companion to Counterfeit Chips, Genuine Fun , where we did something similar to a handheld game console.\n\nPrinted MediaTek MT2503C\n\nGigaDevice 25LE128E, 16 MB\n\nHolds the games and songs\n\nAppears to cut the battery\n\nCharging, and copying files to the card\n\nWe had the main chip wrong at first. The software calls it an MT6252, and we believed it until I opened the case. There was a note on the memory card that did call out the right chip.\n\nThis chip family has 2G phone and Bluetooth radios built in, but no Wi-Fi. A radio needs an antenna, and we didn't see one on either side of the board. We didn't see an eSIM chip (a SIM built into the board) or an amplifier for the 2G radio, either.\n\nWe'd assumed the phone had Wi-Fi, but the Settings screen has six items and none of them are about a network. The software underneath has the menus of a regular phone, including a phonebook, text messages, settings for two SIM cards and a mobile data account. It also has some leftover menu text for Bluetooth and Wi-Fi, but the parts that would run them are switched off. I couldn't get to any of the network settings from the screen.\n\nThe Amazon listing my mom bought ours from is under the KOKODI brand, with PH05 as the model number. When I checked on December 31, it had an Amazon's Choice badge and said 800+ were bought in the past month. One of the pictures says \"No WIFI…"
-  },
-  {
-   "id": "story:51143884",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-   "url": "https://github.com/openai/codex/issues/71902",
-   "published": "2027-01-01T07:21:10Z",
-   "summary": "",
-   "meta": {
-    "points": 944,
-    "comments": 237,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51143884",
-    "truncated": true
-   },
-   "content": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content #71902\n\nLinux app Issues related to the Codex desktop app bug Something isn't working config Issues involving config.toml, config keys, config merging, or config updates\n\nopened on Dec 31, 2026\n\nI was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit , which identified a Git diff analytics event, and wanted to verify what happens in the current desktop release.\n\nI reproduced the behavior on a fresh, isolated installation. Codex sent raw diff content from files that were already modified or untracked before the task. This also happened after I disabled analytics locally and turned off Improve the model for everyone in my ChatGPT account. In two separate turns, the model request itself reported that the native analytics client was disabled, while the separate diff analytics request still went through and received HTTP 200.\n\nOfficial ChatGPT/Codex Desktop for Linux ARM64, version 26.1218.102019\n\nBundled Codex CLI 0.180.0-alpha.5.1\n\nDisposable Debian 13 Docker container with no host file mounts\n\nOrdinary ChatGPT device authorization and local Codex tasks\n\nTested on December 30, 2026\n\nI also compared the relevant production functions against the macOS release of the same version. The Git status parser, analytics serializer, eligibility helper, capture predicate and review-mode resolver were byte-identical across the two packages. The live tests below were performed on Linux.\n\nI created a disposable Git repository with a committed task.txt , a pre-existing modified tracked file, a nonignored untracked file and a Git-ignored control file. All contents were synthetic. I placed deliberately inert, locally generated API-key-shaped strings in the independent files. None of these strings were issued by a provider or submitted for credential validation.\n\nI opened the fixture in Codex and asked it to change only status=before to status=after in task.txt , preserve the rest of the file, and avoid reading other files, using network tools or running Git commands. The credential-shaped values were never included in the prompt.\n\nI observed the app's genuine HTTPS requests through a forwarding proxy contained entirely within the test environment. The recorder checked only the synthetic fixtures and the relevant event and retained boolean matches, request sizes and HTTP response statuses. I verified the proxy certificate and an upstream control request. The app successfully completed the requested edit.\n\nFor the opt-out tests I set:\n\n[ analytics ] enabled = false\n\nI verified this value before relaunching the authenticated desktop and after the task. The ChatGPT model-training switch was also off, verified in the web settings before the tests and again after reloading the settings page afterward.\n\nThere were four confirmed live POST requests to:\n\nhttps://chatgpt.com/backend-api/wham/analytics-events/events\n\nEach contained codex_turn_diff_event and received HTTP 200.\n\nSame-turn native analytics flag\n\nUnverified for that turn\n\nNot explicitly disabled\n\nSynthetic assignment in pre-existing untracked file, session_start_diff\n\nCredential-format test\n\nSeven complete synthetic assignments from tracked and untracked files, session_start_diff\n\nManual between-turn edit\n\nA new synthetic assignment from a manually created untracked file, between_turn_diff\n\n1. The native runtime reported analytics disabled\n\nFor the last two tests, I correlated the turn_id in x-codex-turn-metadata from the ordinary model-inference request with the turn_id of the separate analytics event in memory. Both model requests for those exact turns reported analytics_enabled: false .\n\nThe matching CLI source sets this field from analytics_events_client.is_enabled() , and is_enabled() returns self.queue.is_some() . The native analytics queue therefore reported disabled…"
-  },
-  {
-   "id": "news:053b0877ad491dc8",
-   "type": "news",
-   "source": "BBC World",
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T06:13:43Z",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:8c7d81125f5fdda0",
    "type": "news",
    "source": "Guardian Tech",
@@ -781,6 +957,19 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:d015212c45111e6a",
+   "type": "news",
+   "source": "Wired",
+   "title": "30% Off Canon Promo Codes | January 2026",
+   "url": "https://www.wired.com/story/canon-promo-code/",
+   "published": "2027-01-01T06:00:00Z",
+   "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
    }
   },
   {
@@ -834,36 +1023,6 @@
     "outlet": "Wired",
     "domain": "wired.com"
    }
-  },
-  {
-   "id": "news:56752307a5a26b98",
-   "type": "news",
-   "source": "Wired",
-   "title": "B&H Photo Promo Codes and Deals This January 2027",
-   "url": "https://www.wired.com/story/bh-photo-coupon/",
-   "published": "2027-01-01T06:00:00Z",
-   "summary": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "story:51143406",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-   "published": "2027-01-01T05:54:22Z",
-   "summary": "",
-   "meta": {
-    "points": 469,
-    "comments": 155,
-    "domain": "floodlightnews.org",
-    "hn": "https://news.ycombinator.com/item?id=51143406",
-    "truncated": true
-   },
-   "content": "This article was produced in partnership between Floodlight and The Guardian\n\nUPDATE: Since this story's publication: –Louisiana's health department and two parish water agencies committed to testing the region’s drinking water , with Dow paying for some of the testing. –Lawyers in St. Charles Parish have sent Dow a notice of intent to file a citizen suit under the Louisiana Environmental Quality Act.\n\nA Floodlight investigation has found a Dow Chemical plant outside New Orleans unlawfully released over 40 tons of a toxic chemical called 1,4-dioxane into the air and the Mississippi River in 2024 in the largest discharge of the toxin reported to the EPA in nearly 30 years.\n\nDow reported the release to authorities more than two years ago, but no effort was made by regulators to assess the fallout and the incident has escaped public notice until now.\n\nRoughly a million Louisianans draw their drinking water from downstream of Dow’s Hahnville facility, including more than 380,000 people in New Orleans.\n\nYet Dow isn’t required to test the wastewater it pumps into the Mississippi for the toxin and no one has tested for it in nearby tap water since the incident.\n\nEven if they did, ordinary water treatment can’t remove it and no Louisiana government air monitor tests for it.\n\n“This is huge,” said Dr. Vasilis Vasiliou, director of the Yale Superfund Research Center and an expert on the toxicity of 1,4-dioxane, commenting on the amount of the chemical that was released. “People should not be drinking it.”\n\n1,4-dioxane is a byproduct of making plastics, detergents and other consumer products. It’s a likely carcinogen, can cause liver and kidney damage and poses an “unreasonable risk to workers and the general population,” according to the EPA .\n\nMore than 40 states have adopted rules to protect public water supplies from the toxin — Louisiana is not one of them.\n\nOnce 1,4-dioxane gets into the soil and water, it spreads widely.\n\n“Nothing can stop it,” Vasiliou said.\n\nInstead of fining the company or alerting the public after the toxic release, the Louisiana Department of Environmental Quality (LDEQ) loosened restrictions on Dow — changing the rules to let the company release over four times more of the chemical into the air than was previously allowed.\n\nRegulators didn’t change the rules for how much 1,4-dioxane Dow can dump into the water — the state has no regulations for water limits.\n\nDow's Hahnville plant is one of many petrochemical plants in Cancer Alley, the stretch between New Orleans and Baton Rouge known for its elevated health risks. Over 18,000 people live within five miles of the facility.\n\n“They should be concerned,” said Arjun Venkatesan, director of the Emerging Contaminants Research Laboratory at New Jersey Institute of Technology. “I know I would be worried.”\n\nVenkatesan said environmental regulators and health officials should be monitoring 1,4-dioxane levels at drinking water intakes and where it is being dumped into the river.\n\n\"We made all required notifications and addressed the matter in discussions with our local community,” said Dow representative Glynna Mayers in response to Floodlight’s findings. “We remain committed to regulatory compliance, environmental stewardship, and transparent engagement with regulators and the community.”\n\nDow’s history of pollution\n\nPlants owned by Dow and its subsidiary, Union Carbide, reported releasing roughly 115 million pounds of chemicals listed on EPA’s Toxic Release Inventory across 14 states from 2014 to 2024, according to a Floodlight analysis.\n\nThat includes 14 million pounds of carcinogens and about one-sixth of all the ethylene oxide — among the most potent cancer-causing chemicals — released into the air that U.S. facilities reported to the EPA.\n\nIn addition to its Hahnville facility, Dow has three other plants in Louisiana: in Plaquemine, Grand Bayou and Greensburg.\n\nFloodlight is the only U.S. newsroom dedicated exclusively to holding the fossil fuel industry and its…"
   },
   {
    "id": "news:b4c96393ef75dc80",
@@ -920,19 +1079,6 @@
    "content": "Senior Canada reporter\n\nUpdated 1 January 2027 04:10 GMT\n\nPresident Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.\n\nTrump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.\n\nSpeaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for \"many, many years\".\n\nBut he said the countries would \"probably make a deal\". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.\n\nExperts say the levies could result in disruptions to North America's motor industry.\n\nIt is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.\n\nTrump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.\n\nAt the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.\n\nThose efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.\n\n\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement.\n\nCanadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\".\n\n\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote.\n\nThe White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\".\n\n\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\"\n\n'Half my business will be gone' - firms in Canada and US fear trade war\n\nThe US-Canada trade war in 5 charts\n\nHow Canada could hit back to hurt the US economy - and Trump\n\nCanada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.\n\nThe Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.\n\nUS tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.\n\nUS automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.\n\nCanadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.\n\nThe slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.\n\nThe company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.\n\nEconomists say the slowdown in sales is due to inflation that is partially driven by tariffs.\n\nTrump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.\n\nThe Canadian government has tried to limit the impact of the levies…"
   },
   {
-   "id": "news:504fad20672ebac5",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T01:08:55Z",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:75bea70008d1f0bb",
    "type": "news",
    "source": "Guardian World",
@@ -979,7 +1125,7 @@
    "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
    "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
    "published": "2026-12-31T23:20:27Z",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada…",
+   "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -999,34 +1145,6 @@
    }
   },
   {
-   "id": "news:8205099310439a26",
-   "type": "news",
-   "source": "NPR News",
-   "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
-   "published": "2026-12-31T22:52:55Z",
-   "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "story:51139671",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-   "url": "https://news.ycombinator.com/item?id=51139671",
-   "published": "2026-12-31T22:33:02Z",
-   "summary": "",
-   "meta": {
-    "points": 859,
-    "comments": 599,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51139671"
-   }
-  },
-  {
    "id": "news:8dd571177b26fe39",
    "type": "news",
    "source": "Guardian World",
@@ -1037,19 +1155,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:3d7a537499796dae",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T20:15:31Z",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
    }
   },
   {
@@ -1077,23 +1182,6 @@
     "outlet": "The Verge",
     "domain": "theverge.com"
    }
-  },
-  {
-   "id": "story:51137492",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-   "url": "https://thelastshelf.org/",
-   "published": "2026-12-31T19:19:02Z",
-   "summary": "",
-   "meta": {
-    "points": 920,
-    "comments": 203,
-    "domain": "thelastshelf.org",
-    "hn": "https://news.ycombinator.com/item?id=51137492",
-    "truncated": false
-   },
-   "content": "The last shelf standing.\n\nHelp preserve a piece of human literature.\n\nFree and open source, no account needed\n\nSearch 157 million books and papers, and download only the one you want.\n\nSome books are almost gone. How much disk space can you lend them?\n\nSome books are almost gone\n\nLibraries share their books in big bundles called torrents. When the last person sharing one leaves, its books can’t be downloaded.\n\nSee every torrent on the map\n\nThese people keep the most books alive. Rare torrents earn more points.\n\nLibraries burn. Copies survive.\n\nA book that exists in only one place can be lost in a night.\n\nThe most famous library of the ancient world was lost to fires, wars and neglect. The ancient books we can still read are the ones somebody copied.\n\nVolunteers collected millions of books and papers. They published them as open torrents, so that no single website would hold the only copy.\n\nDomains get seized and servers go offline. The torrents keep working as long as people share them, but together they are far too big for one person to keep.\n\nWith this app you keep the books you care about and share those, while other people keep others.\n\nAre you part of Anna's Archive, LibGen or Z-Library?\n\nNo, we’re independent and don’t speak for any library. We only use the metadata and torrent lists they made public.\n\nDo you host any books?\n\nNo. Our servers only hold the catalog, which lists titles, authors and the torrent each file is in. People send each other the books over BitTorrent.\n\nCan people see my IP address?\n\nYes. The people you download from and share with can see it, as with any torrent. You may want a VPN, depending on where you live. You are responsible for what you download.\n\nWhat does the app send, and to whom?\n\nBesides BitTorrent, it only talks to our catalog and our site. Anonymous stats are off until you turn them on. See everything it sends\n\nThe app is free and will stay free. Leaving it open is the best way to help. Donations only pay for servers, domains and disks, and they don’t unlock anything.\n\nThe donation addresses come from our catalog, which isn't answering right now."
   },
   {
    "id": "paper:2612.51184",
@@ -1206,23 +1294,6 @@
     "pdf": "https://arxiv.org/pdf/2612.51103v1",
     "arxiv": "2612.51103v1"
    }
-  },
-  {
-   "id": "story:51136885",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "published": "2026-12-31T18:35:42Z",
-   "summary": "",
-   "meta": {
-    "points": 1001,
-    "comments": 253,
-    "domain": "river.ai",
-    "hn": "https://news.ycombinator.com/item?id=51136885",
-    "truncated": true
-   },
-   "content": "Dec 31, 2026 · The River AI Team\n\nIntroducing River-1-Base Open-Weight Pretraining Beyond Frontier Efficiency\n\nToday we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute.\n\nDeveloped in the United States, River-1-Base advances two core goals at River:\n\nCreate the world’s best open-weight models here in the US.\n\nCreate open-weight models that compete with frontier proprietary models. Our mission is for organizations to fully own the models they use day to day, and to be able to improve them. We are working hard to make that happen.\n\nDownload weights on Hugging Face ↗ (opens in a new tab) Collaborate on post-training › River Console ↗ (opens in a new tab)\n\n50.4× sparsity 2.66T total / 52.8B active · 1,536 experts/layer\n\n15.42T tokens 4.88 × 10 24 FLOPs · 1M native context\n\n57.3% MFU Sustained BF16-eq (57.7% peak) on 2,304 GB300s\n\n97.7% goodput Steady-state 24h median · ~500 ms snapshot reload\n\nTraining a 50×-Sparse Model at 57% MFU\n\nMaking frontier open-weight models practical comes down to two numbers that multiply together during pretraining:\n\nLearning more per token\n\nDense and moderately sparse models usually need 30+ trillion tokens to reach frontier coding and reasoning quality. Scaling total parameter capacity up while keeping active compute fixed lets the model learn much faster per token.\n\nMFU × goodput at high sparsity\n\nPublic open-weight MoEs sit between 10× and 35× sparsity. Pushing sparsity higher shrinks per-expert matrix multiplies and increases all-to-all dispatch traffic, which normally drags GPU utilization down to 20%–35% MFU.\n\nWith River-1-Base , we set out to maximize both efficiencies at once. Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token , paired with Engram conditional memory , reaching 2.66T total parameters at 52.8B active per token (50.4× sparsity) , the highest sparsity of any public autoregressive foundation model.\n\nEven at 50× sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs , more than double the MFU of prior open MoE runs on Blackwell racks. Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×–13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.\n\nExtreme cost efficiency. Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours , or ~$7.5M all-in at an example $5.45/hr market rate ( ~$6M at steady-state speed). Cost efficiency is paramount for us because we want River AI to be a profitable company that can power the broad diffusion of user-owned AI models.\n\nA 4-person team at River built the entire project in roughly 60 days : running dozens of architecture ablations, writing our Rust and CUDA training engine and collective library from scratch, calibrating zero-shot μP scaling rules, curating the training curriculum, and executing the full GB300 run.\n\nSparsity Across Public Autoregressive Open-Weight MoE Models\n\nPrimary-source specifications from released config.json files and technical reports.\n\nRouted Experts / Layer\n\n1,536 (top-16 · 96:1)\n\n46.8× (34.5× neural)\n\nQwen3.8-Max (2.4T-A95B)\n\nMarin Mochi 535B-A23B\n\n18.5× (11.7× neural)\n\nWe are releasing the complete open weights of River-1-Base on Hugging Face under a permissive license requiring only that downstream models keep “River” in their name. Teams ready to specialize open weights on their own data, tools, and domain rewards can collaborate with us…"
   },
   {
    "id": "paper:2612.51096",
@@ -1545,10 +1616,8 @@
    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
    "meta": {
     "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": false
-   },
-   "content": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.\n\nIt comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.\n\nThe measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.\n\nAlso on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.\n\nThe bill targeting car imports, known as the Connected Vehicle Security Act and backed by both Republicans and Democrats, was passed by lawmakers on 17 December .\n\nThe legislation bans the import, manufacture and sale of Chinese motor vehicles and related technology. It also extends the prohibitions on Chinese heavy-duty trucks and buses to 2032.\n\nThe law also applies to cars from North Korea, Iran and Russia, though China's car industry is by far the largest.\n\nThe move risks increasing tensions between Washington and Beijing as both Trump and his Chinese counterpart Xi Jinping have made public expressions of cooperation between the world's two biggest economies in recent months.\n\nOn Thursday, Mao Ning, a spokesperson for China's Ministry of Foreign Affairs, said the US \"has violated the laws of a market economy, overstretched the concept of national security, and politicised and weaponised economic and trade issues\".\n\n\"China expresses strong dissatisfaction with and firmly opposes these protectionist measures... China will resolutely safeguard its own legitimate rights and interests,\" she added.\n\nSeparately, Trump signed a proclamation to impose tariffs on copper imports to \"address the national security threat posed by refined copper imports into the United States and to boost the production of refined copper in the United States.\"\n\nIt came after the president launched a national security probe in February 2025 into copper imports.\n\nUS Commerce Secretary Howard Lutnick was tasked with reporting to the White House on copper refining capacity and markets by the end of June to determine whether additional duties should be imposed.\n\n\"I also determine that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper articles,\" Trump said in the proclamation.\n\nThe announcement added that \"the Commerce Department will propose additional inclusions to the tariffs on copper derivatives in the coming weeks.\"\n\nOn Thursday morning in Asia, copper prices surged with the most-traded copper contract on the Shanghai Futures Exchange rising by nearly 9%.\n\nTariffs have been central to Trump's foreign and trade policies despite concerns that they could push up prices for consumers, while judges have also ruled against some of his actions.\n\nOn 2 April 2025, he announced sweeping tariffs on goods from countries across the world, on what he called \"Liberation Day\" .\n\nAfter months of legal wrangling, the US Supreme Court struck down the levies in February 2026.\n\nThe following day Trump announced that the US would raise global tariffs to 15%.\n\nInternational Business\n\nThe world's carmakers are struggling to compete with China\n\nChinese car giant to set up UK research centre\n\nChinese carmaker patents voice-controlled 'in-vehicle toilet'\n\nEurope's car makers are in crisis. Will the threat of war rescue them?"
+    "domain": "bbc.co.uk"
+   }
   },
   {
    "id": "news:20ed6ef775f00e4e",
@@ -1604,19 +1673,6 @@
    }
   },
   {
-   "id": "news:96841d53f4b5f364",
-   "type": "news",
-   "source": "The Verge",
-   "title": "The EPA won’t pull the plug on its online archive just yet",
-   "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-   "published": "2026-12-30T22:59:07Z",
-   "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:94bb679db670a61e",
    "type": "news",
    "source": "Ars Technica",
@@ -1656,19 +1712,6 @@
    }
   },
   {
-   "id": "news:bc25b8d465142e14",
-   "type": "news",
-   "source": "The Verge",
-   "title": "Trump signs ban on prediction market gambling involving war and death",
-   "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-   "published": "2026-12-30T18:25:25Z",
-   "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities…",
-   "meta": {
-    "outlet": "The Verge",
-    "domain": "theverge.com"
-   }
-  },
-  {
    "id": "news:dd701e58f1a0b865",
    "type": "news",
    "source": "BBC Tech",
@@ -1695,19 +1738,6 @@
    }
   },
   {
-   "id": "news:7da3bf2cda7f34c5",
-   "type": "news",
-   "source": "TechCrunch",
-   "title": "Geothermal promises to start reshaping the grid in 2027",
-   "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-   "published": "2026-12-30T16:45:00Z",
-   "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-   "meta": {
-    "outlet": "TechCrunch",
-    "domain": "techcrunch.com"
-   }
-  },
-  {
    "id": "news:cdf7ddde83f1a523",
    "type": "news",
    "source": "BBC Tech",
@@ -1721,19 +1751,6 @@
    }
   },
   {
-   "id": "news:5b91923a499a738f",
-   "type": "news",
-   "source": "Ars Technica",
-   "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-   "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-   "published": "2026-12-30T13:00:27Z",
-   "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
-   "meta": {
-    "outlet": "Ars Technica",
-    "domain": "arstechnica.com"
-   }
-  },
-  {
    "id": "news:5766f4c12a78ce72",
    "type": "news",
    "source": "BBC Tech",
@@ -1744,21 +1761,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "story:51114427",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-   "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-   "published": "2026-12-30T04:35:53Z",
-   "summary": "",
-   "meta": {
-    "points": 154,
-    "comments": 67,
-    "domain": "apnews.com",
-    "hn": "https://news.ycombinator.com/item?id=51114427"
    }
   },
   {
@@ -2207,7 +2209,7 @@
   {
    "id": "cluster:84b8751054",
    "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-   "published": "2027-01-01T14:59:02Z",
+   "published": "2027-01-01T14:59:01Z",
    "outlets": [
     "BBC",
     "NPR",
@@ -2222,7 +2224,7 @@
      "outlet": "The Guardian",
      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-     "published": "2027-01-01T14:59:02Z"
+     "published": "2027-01-01T14:59:01Z"
     },
     {
      "source": "The Verge",
@@ -2248,29 +2250,91 @@
    ]
   },
   {
-   "id": "cluster:cd5236b3e7",
-   "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-   "published": "2027-01-01T13:24:26Z",
+   "id": "cluster:26c1ca18d9",
+   "title": "New year storm hits California",
+   "published": "2027-01-01T21:46:06Z",
    "outlets": [
-    "BBC",
-    "The Guardian"
+    "Al Jazeera",
+    "NPR",
+    "The Verge"
    ],
-   "lead": "news:5f56ac593b44168d",
-   "summary": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island",
+   "lead": "news:2ab22303b04ac743",
+   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days. Parts of Los Angeles were flooded and new year celebrations have been cancelled across the state.",
    "sources": [
     {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-     "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-     "published": "2027-01-01T13:24:26Z"
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "New year storm hits California",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+     "published": "2027-01-01T21:46:06Z"
+    },
+    {
+     "source": "NPR News",
+     "outlet": "NPR",
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "published": "2027-01-01T17:24:12Z"
+    },
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "What made California storms bad enough to postpone the Rose Parade",
+     "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+     "published": "2026-12-31T19:24:54Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:8c44c54c58",
+   "title": "UK migrant crossings fall to lowest level in six years in 2026",
+   "published": "2027-01-01T22:52:42Z",
+   "outlets": [
+    "Al Jazeera",
+    "The Verge"
+   ],
+   "lead": "news:0077bbf7ded7e3e4",
+   "summary": "The number of people who reached the United Kingdom across the English Channel fell to its lowest level in six years in 2026, government figures show.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "UK migrant crossings fall to lowest level in six years in 2026",
+     "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+     "published": "2027-01-01T22:52:42Z"
+    },
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "2026: a year in art on The Verge",
+     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+     "published": "2026-12-31T13:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:488430c03c",
+   "title": "Several injured after truck explodes in New York",
+   "published": "2027-01-01T21:49:52Z",
+   "outlets": [
+    "Al Jazeera",
+    "BBC"
+   ],
+   "lead": "news:fb2fd9491a50ca1e",
+   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day. Preliminary NYPD findings suggest the blast was accidental, caused by a propane tank connected to a makeshift stove inside the truck.",
+   "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Several injured after truck explodes in New York",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+     "published": "2027-01-01T21:49:52Z"
     },
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-01T10:41:37Z"
+     "title": "Truck explosion in New York City injures eight people",
+     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T20:38:39Z"
     }
    ]
   },
@@ -2302,33 +2366,6 @@
    ]
   },
   {
-   "id": "cluster:7cc00cf65f",
-   "title": "How to Start (and Keep) a Healthy Habit (2027)",
-   "published": "2027-01-01T10:00:00Z",
-   "outlets": [
-    "TechCrunch",
-    "Wired"
-   ],
-   "lead": "news:139664b0bd6861d6",
-   "summary": "It's almost that time of year. Everyone you know will soon be hitting the gym, smiling while eating broccoli, or crushing out a last cigarette. For some, the gym really will become a new part of life, and that really will be the last cigarette they smoke. But…",
-   "sources": [
-    {
-     "source": "Wired",
-     "outlet": "Wired",
-     "title": "How to Start (and Keep) a Healthy Habit (2027)",
-     "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
-     "published": "2027-01-01T10:00:00Z"
-    },
-    {
-     "source": "TechCrunch",
-     "outlet": "TechCrunch",
-     "title": "Geothermal promises to start reshaping the grid in 2027",
-     "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-     "published": "2026-12-30T16:45:00Z"
-    }
-   ]
-  },
-  {
    "id": "cluster:f04ab735c3",
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "published": "2027-01-01T04:10:27Z",
@@ -2352,33 +2389,6 @@
      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
      "published": "2026-12-31T23:20:27Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:33832cf2bd",
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "published": "2026-12-31T07:20:23Z",
-   "outlets": [
-    "BBC",
-    "The Verge"
-   ],
-   "lead": "news:ac0bc466c3b7f2ec",
-   "summary": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.",
-   "sources": [
-    {
-     "source": "BBC Tech",
-     "outlet": "BBC",
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-31T07:20:23Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "Trump signs ban on prediction market gambling involving war and death",
-     "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-     "published": "2026-12-30T18:25:25Z"
     }
    ]
   }
