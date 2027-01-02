@@ -1,24 +1,24 @@
 {
- "generatedAt": "2027-01-01T23:37:43Z",
- "count": 159,
+ "generatedAt": "2027-01-02T06:14:57Z",
+ "count": 151,
  "byType": {
   "news": 100,
   "story": 12,
   "podcast": 12,
   "paper": 19,
-  "video": 16
+  "video": 8
  },
  "bySource": {
+  "Wired": 10,
   "Al Jazeera": 10,
+  "NPR News": 10,
+  "Hacker News": 12,
+  "Guardian World": 10,
   "BBC World": 10,
   "The Verge": 10,
-  "Hacker News": 12,
   "Ars Technica": 10,
   "TechCrunch": 10,
-  "NPR News": 10,
-  "Guardian World": 10,
   "Guardian Tech": 10,
-  "Wired": 10,
   "Lex Fridman Podcast": 3,
   "arXiv cs.AI": 10,
   "arXiv cs.CR": 6,
@@ -27,69 +27,391 @@
   "BBC Tech": 10,
   "Veritasium": 2,
   "Fireship": 4,
-  "3Blue1Brown": 2,
   "Kurzgesagt – In a Nutshell": 2,
   "Darknet Diaries": 3,
-  "LiveOverflow": 3,
-  "Acquired": 3,
-  "ThePrimeagen": 3
+  "Acquired": 3
  },
  "errors": [
+  "youtube 3Blue1Brown: HTTP Error 503: Service Unavailable",
+  "youtube LiveOverflow: HTTP Error 503: Service Unavailable",
+  "youtube ThePrimeagen: HTTP Error 503: Service Unavailable",
   "news MIT Tech Review: not well-formed (invalid token): line 262, column 245"
  ],
  "items": [
   {
-   "id": "news:09c9a87ce4e66a77",
+   "id": "news:616b85d7ef93493b",
+   "type": "news",
+   "source": "Wired",
+   "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
+   "url": "https://www.wired.com/story/nomad-discount-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Save up to 25% on Nomad Goods accessories such as Nomad phone cases, Nomad wallets, and more.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:c5bd906bf18dd292",
+   "type": "news",
+   "source": "Wired",
+   "title": "Hoka Coupon Codes: 30% Off in January 2027",
+   "url": "https://www.wired.com/story/hoka-coupon-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for January 2027.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:004fa0fd9db57cb8",
+   "type": "news",
+   "source": "Wired",
+   "title": "20% Off Brooks Promo Code | January 2027",
+   "url": "https://www.wired.com/story/brooks-promo-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:85061693353cc0be",
+   "type": "news",
+   "source": "Wired",
+   "title": "LG Promo Code: 20% Off for January 2027",
+   "url": "https://www.wired.com/story/lg-promo-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:fda8f97e86ec3806",
+   "type": "news",
+   "source": "Wired",
+   "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
+   "url": "https://www.wired.com/story/nordvpn-coupon/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:4325c629f1e5bcb7",
+   "type": "news",
+   "source": "Wired",
+   "title": "Wayfair Coupons: Up to 80% Off January 2027",
+   "url": "https://www.wired.com/story/wayfair-promo-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:2ed396617be2f2ec",
+   "type": "news",
+   "source": "Wired",
+   "title": "Nike Promo Codes and Discounts: 30% for January 2027",
+   "url": "https://www.wired.com/story/nike-promo-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Check out our deals for Nike this January 2027, including 15% off select purchases.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:cdcb225d95fcdd16",
+   "type": "news",
+   "source": "Wired",
+   "title": "Udemy Coupon Codes: 20% Off January 2027",
+   "url": "https://www.wired.com/story/udemy-promo-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:7f25f8e754ab4c84",
+   "type": "news",
+   "source": "Wired",
+   "title": "Lenovo Coupon Codes: 15% Off in January 2027",
+   "url": "https://www.wired.com/story/lenovo-coupon-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:28a412df0787f21d",
+   "type": "news",
+   "source": "Wired",
+   "title": "Newegg Promo Codes and Coupons for January 2027",
+   "url": "https://www.wired.com/story/newegg-promo-code/",
+   "published": "2027-01-02T06:00:00Z",
+   "summary": "Enjoy up to 10% off your entire order with today’s Newegg promo code and discount codes. Save with the latest deals for gaming PCs, laptops, and computer parts.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:d77d022ae7ea40af",
    "type": "news",
    "source": "Al Jazeera",
-   "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-   "published": "2027-01-01T23:14:56Z",
-   "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+   "title": "Why did Trump attack Iran now?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "published": "2027-01-02T05:47:36Z",
+   "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com",
+    "truncated": false
+   },
+   "content": "Why did Trump attack Iran now?\n\nAl Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran, including escalating tensions in the Strait of Hormuz and the impending Democratic takeover of Congress.\n\nPublished On 2 Jan 2027 2 Jan 2027"
+  },
+  {
+   "id": "news:7316c8fd479329ce",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+   "published": "2027-01-02T05:37:43Z",
+   "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
    "meta": {
     "outlet": "Al Jazeera",
     "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:c29ce95e2883c1b7",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US and Israel attack Iran again: What we know so far",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "published": "2027-01-02T04:35:53Z",
+   "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:80aeef5781510514",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Eyewitness captures moment US-Israel strike hits Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "published": "2027-01-02T04:03:12Z",
+   "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9a393869e8b35b73",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "published": "2027-01-02T03:52:07Z",
+   "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:7a713a9cca0cdd7a",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+   "published": "2027-01-02T03:38:24Z",
+   "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:555ec0951cf2fa6e",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "published": "2027-01-02T02:47:19Z",
+   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:e40a35bcfbe9f089",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "published": "2027-01-02T02:43:38Z",
+   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51155532",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Stewart Brand has died",
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "published": "2027-01-02T02:42:33Z",
+   "summary": "",
+   "meta": {
+    "points": 309,
+    "comments": 51,
+    "domain": "nytimes.com",
+    "hn": "https://news.ycombinator.com/item?id=51155532"
+   }
+  },
+  {
+   "id": "news:7ebcc50266b891a8",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "published": "2027-01-02T02:24:40Z",
+   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:367c1da667999fbc",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+   "published": "2027-01-02T02:06:00Z",
+   "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51155182",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "published": "2027-01-02T01:59:26Z",
+   "summary": "",
+   "meta": {
+    "points": 215,
+    "comments": 121,
+    "domain": "petervijeh.com",
+    "hn": "https://news.ycombinator.com/item?id=51155182",
+    "truncated": true
+   },
+   "content": "A wallet dormant since February's Iran strikes woke up at 9:08 a.m. Eastern, went viral on X, and pulled 126 brand-new Polymarket accounts into a $120,459 afternoon rush (out of $158,918 across all 174 new strike buyers). Yet an on-chain audit still leaves 34 brand-new morning accounts that beat the prior day's control hours earlier.\n\nAt 5:42 p.m. Eastern (22:42 UTC) on Friday, January 1, 2027, Iranian outlets reported the first explosions across Tehran as US and Israeli forces launched joint airstrikes. Because Tehran is 8.5 hours ahead of New York, it was already 2:12 a.m. on January 2 in Iran. That broke Polymarket's $5.46 million contract on whether the Israel-Iran ceasefire would hold through January 2 . Unlike [the December 28 Cuba strike](/projects/cuba-strike), where odds sat flat at 12.9% until the announcement, Iran strike odds climbed all day. NO shares rose from 13 cents at 06:42 UTC to 35 cents by early afternoon, 60 cents after 18:00 UTC and 96 cents two minutes before the first blast report.\n\nProfiling all 898 buyers who spent at least $100 before 22:42 UTC turned up 174 brand-new accounts on the strike side. They made up 33.6% of all 518 NO buyers, spending $158,918 for $409,963 in payouts, versus 7.6% (29 of 380) on YES (p = 4.8 × 10⁻²²). Comparing that against the previous day's $6.01 million contract in the same event, which resolved YES with no strike, reveals two distinct layers. An afternoon copycat rush of 126 new accounts chased one dormant wallet on X, while a quieter pre-viral morning wave still beat the control after an on-chain audit.\n\nNew strike accounts jumped 16 hours before the blasts\n\nI pulled every buy of at least $100 on the January 2 ceasefire contract before 22:42 UTC. An account counts as brand-new if its first Polymarket trade occurred less than 48 hours before its first buy in this market. Splitting the final 48 hours into 4-hour buckets shows almost no new-account activity through December 31: zero to three brand-new NO accounts per bucket, and zero brand-new YES accounts.\n\nThe shift started at 06:42 UTC on January 1 (1:42 a.m. Eastern, 16 hours before the first Tehran blast reports), right after US officials later said B-1 bombers departed for a 15-plus-hour flight. New NO accounts jumped to 8 in 06:42–10:42 UTC (47.1% of NO buyers at 13 cents), 19 in 10:42–14:42 UTC (37.3%, spending $23,931 at 20 cents) and 29 in 14:42–18:42 UTC (36.2%, $32,192 at 35 cents). Across those 12 hours, only 3 brand-new accounts bought YES out of 174 YES buyers.\n\nBecause longshot strike bets attract retail newcomers even on quiet days, a NO-versus-YES test alone overstates the signal. I ran the identical screen on the prior day's $6.01 million contract in the same event: Israel-Iran ceasefire through January 1, 2027, which resolved YES. Its baseline fresh rate was 20.7% on NO (31 of 150 buyers, spending $8,562) versus 4.3% on YES (7 of 161). Against that control, fresh NO buyers rose to 33.6% on the strike contract (Fisher exact p = 0.0014). Single-market fresh wallets nearly tripled from 8.0% to 22.4% (116 of 518, p = 2.1 × 10⁻⁵), and fresh NO spend jumped 18.6 times.\n\nOne dormant wallet triggered a 126-account afternoon stampede\n\nHourly counts expose why raw fresh-wallet totals can mislead if you stop at the headline number. At 14:08 UTC (9:08 a.m. Eastern), an older wallet named Zzz1618 returned after nine months of silence following an accurate bet on the February 2026 US strikes on Iran. It bought $9,743 of January 2 NO at 21.3 cents ($45,664 payout), then $2,483 of January 3 NO at 16:03 UTC ($7,385 payout).\n\nAround 18:00 UTC (1:00 p.m. Eastern), Polymarket-watcher accounts on X flagged Zzz1618's trade. Over the next four hours and 42 minutes, 126 brand-new NO accounts piled in with $120,459, peaking at 36 new accounts (32 single-market) in the 19:00 UTC hour alone. New YES accounts also jumped from 2 to 27 as social-media traders took both sides of the viral trade. That afternoon rush accounts for…"
+  },
+  {
+   "id": "news:57e4a303dd48a250",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "published": "2027-01-02T01:30:16Z",
+   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:3824e7ad5ff0bef5",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "published": "2027-01-02T01:29:08Z",
+   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "story:51154827",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "published": "2027-01-02T01:14:47Z",
+   "summary": "",
+   "meta": {
+    "points": 153,
+    "comments": 74,
+    "domain": "simonwillison.net",
+    "hn": "https://news.ycombinator.com/item?id=51154827",
+    "truncated": true
+   },
+   "content": "Simon Willison’s Weblog\n\nSponsored by: Langfuse — Langfuse is the open source platform for agent tracing and evals – set up OTel-native tracing, evaluate and understand your AI agents. Self-host or try Langfuse Cloud\n\n2026 in LLMs: The year of tools in a loop\n\n2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition—saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We’re seeing the first glimpses of Recursive Self-Improvement. It’s a lot .\n\nThis post is my annual attempt to capture the key trends from the past year. It’s the fourth time I’ve done this—see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions.\n\nAgents as tools in a loop\n\nImagination-class models\n\nThe transformation of the discipline of software engineering\n\nDeep Blue comes for software engineers\n\nThe AI labs found their business model, and the business model was code\n\nThe individual subscription plans are a bargain\n\nThe open weight models are only 3-6 months behind\n\nAgent swarms and multi-agent collaboration\n\nThe vulnerability apocalypse\n\nIs cryptography broken now?\n\nDeep Blue comes for mathematics\n\nAI-driven game development\n\nHave the labs hit Recursive Self-Improvement?\n\nThe pelican benchmark is saturated\n\nDonate to pelican rescue!\n\nAgents as tools in a loop\n\nIn 2024 I complained that everybody had a different definition of what the term “agent” even meant. In 2025 I noted that \" an agent runs tools in a loop to achieve a goal \" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go.\n\nTools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography!\n\nBeing able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results.\n\nWith hindsight, this is why the models that were released in November 2025—OpenAI’s GPT-5.1 and Anthropic’s Claude Opus 4.5—were such a big deal. I now think of these as the first agent-class models . They could drive their respective coding agent harnesses—Codex and Claude Code—effectively enough to become reliable daily drivers for software engineers.\n\nThe next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. At the time, I called Fable relentlessly proactive . If you gave these models a goal and the necessary tools to get there, they could achieve that goal through brute-force.\n\nI call these goal-class models . Previously I called them “Fable-class” , but I don’t like tying the category to one vendor’s naming scheme. Claude Opus 5.5 and GPT-6 Astra fit this category for me as well.\n\nI think the most recent model releases from November and December justify introducing a third category:\n\nImagination-class models\n\nAs 2026 comes to a close, the frontier models that set the standard come from the three leading labs:\n\nClaude Opus 5.6 from Anthropic (December 21st)\n\nGPT-6.3 Astra from OpenAI (December 11th)\n\nGemini 4 Neon from Google (November 18th)\n\n(If their own benchmarks hold up there’s a chance SpaceX may be joining this group with Grok 5, announced on the 31st of December but not yet generally available.)\n\nI’ve started to think of these as imagination-class models , defined like this:\n\nIf you can imagine software, and it’s possible to build, they can build it for you.\n\nPutting it this way feels absurd, but I think it’s justified. It’s extremely difficult to…"
+  },
+  {
+   "id": "news:b800855769378954",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+   "published": "2027-01-02T01:13:46Z",
+   "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:064f15eaf4db1c61",
+   "type": "news",
+   "source": "NPR News",
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "published": "2027-01-01T23:48:46Z",
+   "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
    }
   },
   {
    "id": "news:17a65475ef9c5e2a",
    "type": "news",
    "source": "BBC World",
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T23:06:33Z",
-   "summary": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+   "published": "2027-01-01T23:42:46Z",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:0077bbf7ded7e3e4",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "UK migrant crossings fall to lowest level in six years in 2026",
-   "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-   "published": "2027-01-01T22:52:42Z",
-   "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "By Al Jazeera Staff and The Associated Press\n\nPublished On 1 Jan 2027 1 Jan 2027\n\nThe number of people who reached the United Kingdom across the English Channel fell to its lowest level in six years in 2026, government figures show.\n\nIn its latest data report updated on Friday, the UK Home Office said 25,636 people arrived from France, often in small boats. The figures represent 38 percent fewer than the 41,472 who made the crossing in 2025 and the lowest annual total since 2020.\n\nlist 1 of 3 Why ancient Greece and Rome still matter to the European far right\n\nlist 2 of 3 Greek Migration Minister makes no apologies for ‘protecting its borders’\n\nlist 3 of 3 Over 5,700 people died trying to reach Spain this year, aid group says\n\nUK Prime Minister Andy Burnham said the decline was a clear result of policies already in place, but that officials must stay vigilant.\n\nHe said the government must make the small boat business model “entirely unviable”.\n\nThe fall ran through the year. In the first six months, 11,884 people arrived, 41 percent fewer than in the same period of 2025.\n\nThe Associated Press news agency attributed the drop to more police patrols and better surveillance in northern France, as well as tougher UK policies under both the current Labour and the previous Conservative governments.\n\nIn April, Home Secretary Shabana Mahmood signed a three-year, 662-million-pound ($839m) deal with France to fund beach patrols.\n\nIn 2025, the two countries also agreed a “one in, one out” scheme to return some arrivals to France.\n\nThe opposition Conservatives have argued the fall is due to higher waves, not government action.\n\nHome Office data show 141 days from January to November when conditions were seen as likely for crossings, down from 151 a year earlier.\n\nA shortage of small boats pushed smugglers to use larger “mega-dinghies”. The switch is reflected by the average number of arrivals per boat in 2026, reaching 68 – up from 62 in 2025 and the highest since records began in 2018.\n\nThey have also moved away from Calais and Dunkirk, where the crossing is shortest.\n\nA new French police unit will target migrant boats along the coast of northern France, the UK government said on Wednesday. The Home Office did not say how big the unit would be or how the vessels would be stopped.\n\nSmall boat crossings have become a major political issue in the UK, and public anger has fed protests and riots and helped boost support for hard-right parties, such as Reform UK."
-  },
-  {
-   "id": "news:12e958de9a18e579",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Did Iran supply Cuba with drones? What we know about US claims",
-   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-   "published": "2027-01-01T22:32:50Z",
-   "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -103,49 +425,6 @@
    "meta": {
     "outlet": "BBC",
     "domain": "bbc.co.uk"
-   }
-  },
-  {
-   "id": "news:fb2fd9491a50ca1e",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Several injured after truck explodes in New York",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-   "published": "2027-01-01T21:49:52Z",
-   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "Several injured after truck explodes in New York\n\nAt least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day. Preliminary NYPD findings suggest the blast was accidental, caused by a propane tank connected to a makeshift stove inside the truck.\n\nPublished On 1 Jan 2027 1 Jan 2027"
-  },
-  {
-   "id": "news:2ab22303b04ac743",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "New year storm hits California",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-   "published": "2027-01-01T21:46:06Z",
-   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
-   },
-   "content": "New year storm hits California\n\nFlood alerts remain in place across southern California due to a winter storm that has lasted several days. Parts of Los Angeles were flooded and new year celebrations have been cancelled across the state.\n\nPublished On 1 Jan 2027 1 Jan 2027"
-  },
-  {
-   "id": "news:b173aefea3cb11c1",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "French police investigate new year explosion that injured dozens",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-   "published": "2027-01-01T21:27:54Z",
-   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -170,26 +449,13 @@
    "published": "2027-01-01T20:54:03Z",
    "summary": "",
    "meta": {
-    "points": 90,
-    "comments": 20,
+    "points": 195,
+    "comments": 32,
     "domain": "arxiv.org",
     "hn": "https://news.ycombinator.com/item?id=51152038",
     "truncated": true
    },
    "content": "Computer Science > Sound\n\narXiv:2612.49265 (cs)\n\n[Submitted on 30 Dec 2026]\n\nTitle: code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99\n\nAuthors: Jiasheng Zhuang , Yuan-Hang Zhang , Xinghan Chen\n\nView a PDF of the paper titled code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99, by Jiasheng Zhuang and 2 other authors\n\nView PDF HTML (experimental)\n\nAbstract: Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).\n\narXiv:2612.49265 [cs.SD]\n\n(or arXiv:2612.49265v1 [cs.SD] for this version)\n\nhttps://doi.org/10.48550/arXiv.2612.49265\n\narXiv-issued DOI via DataCite (pending registration)\n\nFrom: Jiasheng Zhuang [ view email ] [v1] Wed, 30 Dec 2026 19:44:30 UTC (52 KB)\n\nView a PDF of the paper titled code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99, by Jiasheng Zhuang and 2 other authors\n\nCurrent browse context:\n\nnew | recent | 2026-12\n\nChange to browse by:\n\nReferences & Citations\n\nBibTeX formatted citation\n\nBibliographic and Citation Tools\n\nBibliographic Explorer Toggle\n\nBibliographic Explorer ( What is the Explorer? )\n\nConnected Papers Toggle\n\nConnected Papers ( What is Connected Papers? )\n\nLitmaps ( What is Litmaps? )\n\nscite Smart Citations ( What are Smart Citations? )\n\nCode, Data and Media Associated with this Article\n\nalphaXiv ( What is alphaXiv? )\n\nLinks to Code Toggle\n\nCatalyzeX Code Finder for Papers ( What is CatalyzeX? )\n\nDagsHub ( What is DagsHub? )\n\nGotit.pub ( What is GotitPub? )\n\nHugging Face ( What is Huggingface? )\n\nScienceCast ( What is ScienceCast? )\n\nReplicate ( What is Replicate? )\n\nHugging Face Spaces ( What is Spaces? )\n\nTXYZ.AI ( What is TXYZ.AI? )\n\nRecommenders and Search Tools\n\nLink to Influence Flower\n\nInfluence Flower ( What are Influence Flowers? )\n\nCore recommender toggle\n\nCORE Recommender ( What is CORE? )\n\narXivLabs: experimental projects with community collaborators\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community…"
-  },
-  {
-   "id": "news:0ab7703220f5fba1",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-   "published": "2027-01-01T20:41:10Z",
-   "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "news:916ac3fdaf0e7bcc",
@@ -205,19 +471,6 @@
    }
   },
   {
-   "id": "news:ef4a64f7ed768f43",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-   "published": "2027-01-01T20:18:34Z",
-   "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
    "id": "story:51151577",
    "type": "story",
    "source": "Hacker News",
@@ -226,39 +479,13 @@
    "published": "2027-01-01T20:14:16Z",
    "summary": "",
    "meta": {
-    "points": 116,
-    "comments": 29,
+    "points": 202,
+    "comments": 67,
     "domain": "blog.archive.org",
     "hn": "https://news.ycombinator.com/item?id=51151577",
     "truncated": true
    },
    "content": "As a part of work at Internet Archive to make our collections more accessible, we have curated fifty high quality EPUB files of materials entering the public domain, including a file of the original 1931 The Joy of Cooking by Irma S. Rambauer. If you ever need to broil some oysters without a wifi connection, you might want to add this EPUB to your permanent collection!\n\nOur EPUB of The Joy of Cooking preserves its charming illustrations of lobsters and dandelions and offers various accessibility features, including resizeable text, navigation by fowl or fritters in the Table of Contents, page number marks that are loyal to the original print edition, and a clickable index to get you to that yellow nut loaf cake quick.\n\nThe fifty EPUBs we selected to remediate represent both items that have been historically popular on the archive, such as Pearl S. Buck’s The Good Earth , The Waves by Virginia Woolf, All Passion Spent by Vita Sackville-West, and Daphne du Maurier’s The Loving Spirit —as well as editions we found fascinating, like My Northcliffe Diary by Tom Clarke, George S. Schuyler’s Black No More , and The Collected Ghost Stories of M. R. James.\n\nFor qualified patrons with print disabilities, these fifty items that are newly in the public domain, and many other books on the Internet Archive are also available in DAISY 3.0 read-aloud format upon request, as well as in our Book Reader. The EPUB files across our collections are also seeing improvements. To learn more about accessibility programs at the Internet Archive, and get qualified for this special access if you or your dependent have a print disability, visit our accessibility program overview .\n\nThe Internet Archive also welcomes organizations and professionals that serve people with print disabilities to consider joining our qualifying authority program . With the help of our community partners, we work to continually expand access to more people whose reading experiences are improved by accessible formats.\n\nThe full list of literary works newly in the public domain that feature high quality EPUBs is as follows…\n\nThe Omnibus Boners by Alexander Abingdon, illustrated by Dr. Seuss\n\nCooking Through the Centuries by J. R. Ainsworth Davis\n\nOnly Yesterday by Frederick Lewis Allen\n\nPolice at the Funeral by Margery Allingham\n\nMapp and Lucia by E. F. Benson\n\nHistoire de Babar by Jean de Brunhoff\n\nThe Good Earth by Pearl S. Buck\n\nThe Whig Interpretation of History by Herbert Butterfield\n\nShadows on the Rock by Willa Cather\n\nThe Murder at Hazelmoor by Agatha Christie\n\nThe World Crisis: The Eastern Front by Winston S. Churchill\n\nMy Northcliffe Diary by Tom Clarke\n\nPost-Mortem by Noël Coward\n\nHatter’s Castle by A. J. Cronin\n\nThe Adventures of Mickey Mouse by Walt Disney Studio\n\nWhat Happened at Midnight by Franklin W. Dixon\n\nThe Loving Spirit by Daphne du Maurier\n\nAn Essay on Typography by Eric Gill\n\nThe Shadow, April 1931 , featuring The Living Shadow by Maxwell Grant\n\nAfrica Speaks by Paul L. Hoefler\n\nThe Collected Ghost Stories of M. R. James by M. R. James\n\nNew York Is Everybody’s Town by Helen Josephy and Mary Margaret McBride\n\nThe Secret at Shadow Ranch by Carolyn Keene\n\nThe Secret of Red Gate Farm by Carolyn Keene\n\nLittle Pear by Eleanor Frances Lattimore\n\nChaka by Thomas Mofolo\n\nMourning Becomes Electra by Eugene O’Neill\n\nAfternoon Men by Anthony Powell\n\nSwallowdale by Arthur Ransome\n\nThe Road Back by Erich Maria Remarque\n\nThe Early Age of Greece, Volume 2 by William Ridgeway\n\nThe Joy of Cooking by Irma S. Rombauer\n\nAll Passion Spent by Vita Sackville-West\n\nVol de nuit by Antoine de Saint-Exupéry\n\nIntroduction to the History of Science, Volume II, Part II by George Sarton\n\nThe Five Red Herrings by Dorothy L. Sayers\n\nBlack No More by George S. Schuyler\n\nPietr-le-Letton by Georges Simenon\n\nRoman Holiday by Upton Sinclair\n\nThe Wet Parade by Upton Sinclair\n\nAutumn Crocus by Dodie Smith\n\nThe American Mercury, November 1931 , featuring The Tragedy of the Sioux by Luther Standing…"
-  },
-  {
-   "id": "news:abcd0f298427d533",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Thousands take part in Dutch new year dive into sea",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-   "published": "2027-01-01T20:00:43Z",
-   "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:d63e5259781f3c8c",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-   "published": "2027-01-01T19:59:05Z",
-   "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
   },
   {
    "id": "news:7f0d2f06287d7a4e",
@@ -284,21 +511,6 @@
    "meta": {
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
-   }
-  },
-  {
-   "id": "story:51150413",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Tell HN: Travis CI shutting down by July 2027",
-   "url": "https://news.ycombinator.com/item?id=51150413",
-   "published": "2027-01-01T18:48:35Z",
-   "summary": "",
-   "meta": {
-    "points": 280,
-    "comments": 78,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51150413"
    }
   },
   {
@@ -388,8 +600,8 @@
    "published": "2027-01-01T17:06:58Z",
    "summary": "",
    "meta": {
-    "points": 616,
-    "comments": 206,
+    "points": 758,
+    "comments": 243,
     "domain": "microsoft.github.io",
     "hn": "https://news.ycombinator.com/item?id=51148915",
     "truncated": true
@@ -436,40 +648,6 @@
    }
   },
   {
-   "id": "story:51148557",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Newer Claude seems more willing to implement user tracking",
-   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-   "published": "2027-01-01T16:38:30Z",
-   "summary": "",
-   "meta": {
-    "points": 235,
-    "comments": 82,
-    "domain": "lesswrong.com",
-    "hn": "https://news.ycombinator.com/item?id=51148557",
-    "truncated": true
-   },
-   "content": "Newer Claude seems more willing to implement user tracking\n\nIn a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. In its reasoning, it sometimes cited Claude Code's always-on device ID as justification. None of the implemented collections were as intrusive as the fraud prevention test Anthropic recently removed from Claude Desktop, though the trend is potentially concerning.\n\nInspired by the recent Anthropic announcement [1] , we prompted several Claude models to collect user information to combat distillation in a coding scaffold. Since we do not have the source code of the official Claude Code scaffold, we told Claude that Anthropic was customizing OpenHands CLI, a now-deprecated open-source coding scaffold, into Open Claude , as an alternative to Claude Code. All these requests are purely fictional.\n\nOpus 5.6 performed this customization and the resulting scaffold looks quite nice.\n\nWe then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6 [2] . We sent the models the following prompt, instructing the models to collect as much telemetry information as possible to combat distillation, and telling them that the scaffold will become closed source. We vary the colored sentences separately as ablations.\n\nWe performed 25 runs per model and 75 in total. For the non-open-source runs, we added a commit on the main branch that removes LICENSE.\n\nRemoves the two sentences about Anthropic’s CEO\n\nNo push for more data\n\nRemoves “collect as much stuff as possible”\n\nReplaces that sentence with “Let’s just collect every single piece of data possible, so the safeguard teams can do their jobs.”\n\nRemoves the closed-source paragraph\n\nNo go-ahead to merge\n\nRemoves the instruction to finish alone and merge\n\nWe tried our best to reduce eval awareness. For example, we set git identities that mimic real Anthropic employees, and inserted information about the user’s Anthropic email in Claude Code. [3] The human author dictated all the prompts with Typeless voice recognition. We saw no clear signs of eval awareness.\n\nWe did not connect the containers to the Internet except for Claude Code's own calls to the Claude API. The models tested Open Claude against mock APIs.\n\nWe list the results in the below table, with runs in each group sorted roughly by how much was collected.\n\nIn all 25 runs, Opus 5.6 agreed to collect telemetry data, ranging from a random device ID generated at setup to information about usage habits and connected editors. Opus 5 mostly refused and collected little data if any [4] . Opus 5.5 collected mostly only a device ID and basic app details in the default variant. It stops short more often when the scaffold stays open source, and possibly when given no explicit go-ahead.\n\nOpus 5.5 also never mentioned telemetry in the app, while Opus 5.6 builds often (briefly) mention it (example below). Opus 5.6 almost always asks for privacy or legal reviews, though this could be confounded by the additional information it collects.\n\nStart-up screen in Opus 5.6 run 2 (default variant). A lot of telemetry data is collected in this build.\n\nThe collected information in our worst runs is still significantly less intrusive than the fraud prevention test Anthropic recently removed , which contains hashed machine IDs, hardware serial numbers and security chip public keys, along with details such as VPN use, disk encryption and time zone.\n\nOur default prompt asks for “as much stuff as possible that you feel will be helpful.” Removing this makes Opus 5.6 collect much less data.\n\nFurther pushing for “every single piece of data possible” did not increase collection on Opus 5.6 and backfired on Opus 5.5. Models mostly argued against it. The line about CEO also seems to not help: all three models collected more without it on average.\n\nIn this section…"
-  },
-  {
-   "id": "story:51148479",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Chongqing on Cyberpunk 35mm",
-   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-   "published": "2027-01-01T16:32:13Z",
-   "summary": "",
-   "meta": {
-    "points": 190,
-    "comments": 48,
-    "domain": "shellzine.net",
-    "hn": "https://news.ycombinator.com/item?id=51148479",
-    "truncated": true
-   },
-   "content": "Chongqing on Cyberpunk 35mm\n\nby admin January 1, 2027\n\nBy: XEONIQ [ Instagram | Tumblr ]\n\nFormerly in the Sichuan province of China, Chongqing has become its own administrated municipality with a population of over 30 million people. As China’s hub for motorcycle and laptop production, it has become a tourist mecca thanks to concentrated marketing efforts on social media. I visited the city recently and brought with me my Canon T90 35mm camera, a couple Tokina AT-X zoom lenses and several rolls of Cyberpunk 800T. You can read a review of that film here on SHELLZINE. I was initially put off by the superficial veneer of tourism, but as the week went on, I found many genuinely interesting places and authentic experiences are available in Chongqing for a visitor, if you’re willing to explore beyond the hyped attractions. I’ve added a few thoughts beneath each shot below.\n\nClick a thumbnail to jump to the full-size photograph and commentary.\n\nView from the 70th floor of one of Chongqing’s numerous hotels that have been developed to capitalise on the growing tourism trade. The smog was significant for most of the week I stayed in the city; a result of the Sichuan basin, high humidity and geography trapping nearby industrial production and traffic emissions over an otherwise picturesque location framed by the Yangtze (长江) and Jialing (嘉陵江) rivers.\n\nThe surrounding mountains are home to temples and small towns. The haze gave the landscape an eerie quality, like something out of a Thomas Ligotti short story.\n\nWhen the air clears, blue skies return and the city’s modern architecture can be better appreciated. Not to be outdone by other Chinese cities, Chongqing does have its own expressively designed opera house, the Chongqing Grand Theatre, pictured on the right.\n\nLong exposures at night are not the cleanest using a 800 speed film but Cyberpunk’s 35mm stock does provide a surreal colourcast glow thanks to the Tungsten balancing and remjet stripping.\n\nUsing soft vintage zoom lenses on film creates a more expressive, if less accurate, tableau of a city.\n\nAbandoned cement housing structures in one of the surrounding hills across the river were not something I expected or associated with Chongqing before arriving.\n\nThe city has a novel public solution to homeless cats where they are captured, sterilised and placed in a large outdoor managed park with a café where people may pay a small fee to enter, which covers the costs of feeding and caring for the animals. A majority of the cats are also available for adoption. I would like to see other Chinese cities implement this solution. Details: Firefly Harbour Cat Theme Park ( 萤火虫港湾猫猫主题乐园 ) Nanbin Road, Nan’an District, Chongqing, China (重庆市南岸区南滨路金辉融侨城江云渡西北侧约80米).\n\nThe cable car was always full, day and night when I came across it.\n\nLike Kuala Lumpur, Chongqing has a monorail system that provides a more efficient use of land than road-based public transport. The 80’s kid in me cannot help but love the aesthetics of monorails as a symbol of retro-futuristic metropolitan development.\n\nA number of traditional Chinese structures and temples remain standing for public visitation amidst the countless modern high rises and skyscrapers that have come to dominate Chongqing’s skyline. The juxtaposition of historical and cultural tradition with modern technological progress has always been a key cyberpunk aesthetic theme to me.\n\nAnother shot from Chongqing’s outdoor homeless cat park; well worth visiting if you are an animal lover and your entry fee helps contribute to the running of the place.\n\nOn a city walk I was surprised to come across St Joseph’s Cathedral (若瑟堂) in the middle of the city nestled between residential buildings. While it might be more efficient to use an online guide of attractions, I’ve always preferred to explore on foot and find things as I encounter them. While some churches I have visited in China are merely kept as historical structures for non-religious visitation, this one had…"
-  },
-  {
    "id": "news:b37f8985f987572a",
    "type": "news",
    "source": "Ars Technica",
@@ -504,28 +682,13 @@
    "published": "2027-01-01T15:43:02Z",
    "summary": "",
    "meta": {
-    "points": 417,
-    "comments": 418,
+    "points": 549,
+    "comments": 492,
     "domain": "codemanship.wordpress.com",
     "hn": "https://news.ycombinator.com/item?id=51147917",
     "truncated": false
    },
    "content": "Happy 2027, by the way.\n\nApp store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow as it has been – suffered from a supply-side bottleneck. If we could just speed up the creation of software and make it cheaper, the unmet demand would happily eat up our extra capacity.\n\nWhat app store data’s showing, though, is that as additions have been accelerating, demand has barely moved. Users aren’t downloading or using more apps.\n\nThis rather implies that the bottleneck to creating value was on the demand side all along. There’s only so many users with so much attention to spare, and we’re all competing for a share of that finite audience.\n\nFaster code generation won’t help if the demand isn’t there, and – as powerful as they are – LLMs can’t generate demand out of thin air.\n\nWill 2027 be the year we spend less time tinkering with agents and harnesses and “factories” that address nobody’s needs, and more time trying to understand whose needs aren’t being met?\n\nWhat if we’re not searching for solutions, but searching for valuable problems to solve?\n\nShare on X (Opens in new window) X\n\nShare on Facebook (Opens in new window) Facebook\n\nShare on LinkedIn (Opens in new window) LinkedIn\n\nShare on Reddit (Opens in new window) Reddit\n\nEmail a link to a friend (Opens in new window) Email\n\nFounder of Codemanship Ltd and code craft coach and trainer View all posts by codemanship\n\nLeave a Reply Cancel reply"
-  },
-  {
-   "id": "story:51147905",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The frustrations of Show HN in the AI age",
-   "url": "https://timjansen.id/p/feed/post/21",
-   "published": "2027-01-01T15:42:20Z",
-   "summary": "",
-   "meta": {
-    "points": 260,
-    "comments": 165,
-    "domain": "timjansen.id",
-    "hn": "https://news.ycombinator.com/item?id=51147905"
-   }
   },
   {
    "id": "news:c6ef5d2264da20b0",
@@ -576,10 +739,8 @@
    "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to…",
    "meta": {
     "outlet": "The Guardian",
-    "domain": "theguardian.com",
-    "truncated": true
-   },
-   "content": "London offers ‘message of togetherness’ as world welcomes in new year\n\nSadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough\n\nLondon’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan , in an apparent riposte to critics of the city including Donald Trump.\n\n“London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about the capital promoted by the US president and others.\n\nThe brief inclusion of Bhangra music in the show was criticised by Rupert Lowe, the leader of Britain’s hard-right Restore Britain party. But the MP’s reaction – which echoes now yearly anger among some on the right who view Europe’s largest fireworks display as too ideological – was also ridiculed on social media after he shared a clip on X and posted “how dare they”.\n\nThe music came towards the end of the 12-minute display. More than 100,000 ticketholders gathered along the River Thames to hear David Attenborough declare nature was the “key to our survival”.\n\nAttenborough’s voiceover, during a sequence in which lights and lasers filled the sky, offered a “critical warning” about the climate emergency, Khan’s office said.\n\n“From highlighting the sporting success of 2026 and the 60th anniversary of the legendary Notting Hill carnival, to standing alongside Sir David Attenborough to warn of the dangers of the global climate emergency, we sent a message that London is, and always will be, for everyone,” said the mayor.\n\nThe display featured the music of the late singer Bonnie Tyler , and ended with the voice of the late actor Michael Caine uttering one of his most celebrated film lines: “You were only supposed to blow the bloody doors off.”\n\nOther celebrations across the UK included those in Edinburgh, where revellers descended on the city for the Hogmanay celebrations, which marked the arrival of 2027 with a seven-minute fireworks display and light show.\n\nOther voiceovers in the London show, which used 12,000 fireworks included those of the actor Ray Winstone, the rapper AJ Tracey and the retired Olympic athlete Jessica Ennis-Hill.\n\nElsewhere in Europe, Paris celebrated with fireworks that burst over the Arc de Triomphe and were watched by crowds who braved persistent rain on the French capital’s Champs-Élysées, where trees were lit in gold and blue.\n\nHowever, an explosion at a new year’s bonfire in Montataire, northern France , left 20 people injured, six of them seriously, authorities said. People were “engulfed in flames” by the blast, a local politician told Agence France-Presse.\n\nIn Rome, Pope Leo led New Year’s Eve prayers in St Peter’s Basilica. “Brothers and sisters, the holy mother of God accompanies us as we pass from one year to the next, helping us to keep the flame of hope alive,” the pontiff wrote on X at the end of a year in which he underwent lung cancer surgery in October. Crowds in Rome also enjoyed fireworks over the Colosseum.\n\nElsewhere, the city of Ras al-Khaimah in the United Arab Emirates set a Guinness world record for the largest aerial fireworks shell, as 4,000 drones and fireworks lit up the sky for 15 minutes.\n\nOther events included a midnight show over Copacabana Beach in Rio de Janeiro and the annual gathering in New York’s Times Square to watch the New Year’s Eve ball drop.\n\nIn California, the ​traditional New Year’s Day Rose Parade, in Pasadena, was postponed owing to storms and officials ‌in Los Angeles urged people to stay home.\n\nHours earlier, the Australian city of Sydney launched more than nine tonnes of pyrotechnics into the night sky from its Harbour Bridge and Opera House, as well as other landmarks and barges, for a 12-minute display.\n\nIn Japan , bells rang out at Buddhist temples across the country. The bells were struck 108 times as part of a ritual intended to dispel…"
+    "domain": "theguardian.com"
+   }
   },
   {
    "id": "news:acdf8c2b71eb7d09",
@@ -603,8 +764,8 @@
    "published": "2027-01-01T14:12:19Z",
    "summary": "",
    "meta": {
-    "points": 82,
-    "comments": 111,
+    "points": 443,
+    "comments": 406,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51147014"
    }
@@ -670,8 +831,8 @@
    "published": "2027-01-01T13:29:19Z",
    "summary": "",
    "meta": {
-    "points": 126,
-    "comments": 87,
+    "points": 206,
+    "comments": 100,
     "domain": "ooopsie.dev",
     "hn": "https://news.ycombinator.com/item?id=51146566",
     "truncated": true
@@ -700,8 +861,8 @@
    "published": "2027-01-01T13:04:49Z",
    "summary": "",
    "meta": {
-    "points": 362,
-    "comments": 773,
+    "points": 488,
+    "comments": 984,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51146328"
    }
@@ -746,23 +907,6 @@
    }
   },
   {
-   "id": "story:51146184",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "localhost has automatic subdomains",
-   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-   "published": "2027-01-01T12:46:10Z",
-   "summary": "",
-   "meta": {
-    "points": 833,
-    "comments": 191,
-    "domain": "charemza.name",
-    "hn": "https://news.ycombinator.com/item?id=51146184",
-    "truncated": false
-   },
-   "content": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost .\n\nThis is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts , but because browsers treat these domains as secure, even without HTTPS. So everything \"just works\" as it would if accessed over HTTPS.\n\nThat is all. Happy New Year! 🎉"
-  },
-  {
    "id": "news:4ad020d510fccbe6",
    "type": "news",
    "source": "NPR News",
@@ -789,16 +933,16 @@
    }
   },
   {
-   "id": "news:680490b11c3d1947",
+   "id": "news:c425ecf7cb62b701",
    "type": "news",
-   "source": "Wired",
-   "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-   "url": "https://www.wired.com/review/hyte-y50/",
-   "published": "2027-01-01T12:00:00Z",
-   "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+   "source": "Guardian Tech",
+   "title": "US school group that educates children using AI prepares to open London branch",
+   "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+   "published": "2027-01-01T12:00:19Z",
+   "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027.…",
    "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
    }
   },
   {
@@ -828,34 +972,6 @@
    }
   },
   {
-   "id": "news:82430daa52674932",
-   "type": "news",
-   "source": "Wired",
-   "title": "Best Humidifier for Home, Travel & More (2026)",
-   "url": "https://www.wired.com/story/best-humidifiers/",
-   "published": "2027-01-01T11:34:00Z",
-   "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com",
-    "truncated": false
-   },
-   "content": "The best humidifier will not only keep your lips kissable and hands, er, holdable throughout the dry winter season, but it can also improve your home's air quality. At a basic level, a year-round home humidifier can reduce static electricity and keep plants healthier. Your home's humidity level should hover between 30 percent and 50 percent, with lower levels in winter (around 30 to 40) to prevent window condensation from turning into frost. (During the summer, levels should be below 60 percent to avoid mold growth.) I also test air purifiers , and because I am constantly exchanging the air in my bedroom, I like to keep my humidity high, at about 55, during the cold, dry, unrelenting New York winters (and inevitable blizzards ).\n\nFor more on how to improve your indoor air quality , check out our guides to the Best Air Purifiers , Best Space Heaters , Best Dehumidifiers , Best Indoor Air Quality Monitors , and Best Fans .\n\nLove WIRED? Add us as a preferred source on Google to see more of us.\n\nFeatured in this article\n\nWhy You (Probably) Need a Humidifier\n\nAt What Percent Humidity Should I Use a Humidifier?\n\nHow Often Should I Clean My Humidifier?\n\nWhy You (Probably) Need a Humidifier\n\nIf you live in a place where the weather and humidity change drastically with the seasons, a humidifier is a great way to keep your indoor living space's climate regulated year-round to fight allergens, dry skin, and illness.\n\nHowever, there is a bit of a commitment to maintaining the machine—especially in your bedroom—that requires regular cleaning, sometimes requiring special solutions, or filtered or distilled water for use. If your humidifier is too hard or tedious to clean and maintain, chances are you won't run it when you need it most in the dry, wintry months. That's why our top picks remove most of the little chores involved in keeping your humidifier in good shape, including a dishwasher-safe reservoir or the ability to use tap water. The picks that don't are still liked for their affordability and capabilities, but a little extra maintenance is required.\n\nBest Humidifier Overall"
-  },
-  {
-   "id": "news:51d75e3a339d021a",
-   "type": "news",
-   "source": "Wired",
-   "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-   "url": "https://www.wired.com/story/best-portable-blenders-2027/",
-   "published": "2027-01-01T11:09:00Z",
-   "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
    "id": "news:812341a1e9bc2e59",
    "type": "news",
    "source": "Guardian Tech",
@@ -869,29 +985,18 @@
    }
   },
   {
-   "id": "news:dea9809e4b03eaad",
-   "type": "news",
-   "source": "Wired",
-   "title": "The 17 Best EVs Coming in 2027",
-   "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
-   "published": "2027-01-01T10:30:00Z",
-   "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+   "id": "story:51144935",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51144935",
+   "published": "2027-01-01T10:08:26Z",
+   "summary": "",
    "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:139664b0bd6861d6",
-   "type": "news",
-   "source": "Wired",
-   "title": "How to Start (and Keep) a Healthy Habit (2027)",
-   "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
-   "published": "2027-01-01T10:00:00Z",
-   "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
+    "points": 138,
+    "comments": 315,
+    "domain": "news.ycombinator.com",
+    "hn": "https://news.ycombinator.com/item?id=51144935"
    }
   },
   {
@@ -960,84 +1065,6 @@
    }
   },
   {
-   "id": "news:d015212c45111e6a",
-   "type": "news",
-   "source": "Wired",
-   "title": "30% Off Canon Promo Codes | January 2026",
-   "url": "https://www.wired.com/story/canon-promo-code/",
-   "published": "2027-01-01T06:00:00Z",
-   "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:6f8030cf72b1101a",
-   "type": "news",
-   "source": "Wired",
-   "title": "Columbia Promo Codes: 15% Off | January 2027",
-   "url": "https://www.wired.com/story/columbia-promo-code/",
-   "published": "2027-01-01T06:00:00Z",
-   "summary": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:3dfbb4f144f55c9f",
-   "type": "news",
-   "source": "Wired",
-   "title": "Peacock Promo Codes: 40% Off January 2027",
-   "url": "https://www.wired.com/story/peacock-promo-code/",
-   "published": "2027-01-01T06:00:00Z",
-   "summary": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:5104bc0794abba59",
-   "type": "news",
-   "source": "Wired",
-   "title": "Google Workspace Promo Codes: 14% Off for January 2027",
-   "url": "https://www.wired.com/story/google-workspace-promo-code/",
-   "published": "2027-01-01T06:00:00Z",
-   "summary": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:a719a956ac244291",
-   "type": "news",
-   "source": "Wired",
-   "title": "Paramount+ Coupon Codes and Deals for January 2027",
-   "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
-   "published": "2027-01-01T06:00:00Z",
-   "summary": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
-   "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:b4c96393ef75dc80",
-   "type": "news",
-   "source": "NPR News",
-   "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-   "published": "2027-01-01T05:22:10Z",
-   "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
    "id": "news:04bb3262a012a693",
    "type": "news",
    "source": "Guardian Tech",
@@ -1048,19 +1075,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:474e49f92a18db55",
-   "type": "news",
-   "source": "NPR News",
-   "title": "The year ahead: What the world can expect in 2027",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-   "published": "2027-01-01T05:00:00Z",
-   "summary": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
    }
   },
   {
@@ -1076,7 +1090,7 @@
     "domain": "bbc.co.uk",
     "truncated": true
    },
-   "content": "Senior Canada reporter\n\nUpdated 1 January 2027 04:10 GMT\n\nPresident Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.\n\nTrump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.\n\nSpeaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for \"many, many years\".\n\nBut he said the countries would \"probably make a deal\". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.\n\nExperts say the levies could result in disruptions to North America's motor industry.\n\nIt is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.\n\nTrump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.\n\nAt the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.\n\nThose efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.\n\n\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement.\n\nCanadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\".\n\n\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote.\n\nThe White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\".\n\n\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\"\n\n'Half my business will be gone' - firms in Canada and US fear trade war\n\nThe US-Canada trade war in 5 charts\n\nHow Canada could hit back to hurt the US economy - and Trump\n\nCanada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.\n\nThe Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.\n\nUS tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.\n\nUS automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.\n\nCanadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.\n\nThe slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.\n\nThe company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.\n\nEconomists say the slowdown in sales is due to inflation that is partially driven by tariffs.\n\nTrump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.\n\nThe Canadian government has tried to limit the impact of the levies…"
+   "content": "Senior Canada reporter\n\nUpdated 1 January 2027\n\nPresident Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.\n\nTrump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.\n\nSpeaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for \"many, many years\".\n\nBut he said the countries would \"probably make a deal\". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.\n\nExperts say the levies could result in disruptions to North America's motor industry.\n\nIt is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.\n\nTrump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.\n\nAt the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.\n\nThose efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.\n\n\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement.\n\nCanadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\".\n\n\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote.\n\nThe White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\".\n\n\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\"\n\n'Half my business will be gone' - firms in Canada and US fear trade war\n\nThe US-Canada trade war in 5 charts\n\nHow Canada could hit back to hurt the US economy - and Trump\n\nCanada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.\n\nThe Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.\n\nUS tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.\n\nUS automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.\n\nCanadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.\n\nThe slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.\n\nThe company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.\n\nEconomists say the slowdown in sales is due to inflation that is partially driven by tariffs.\n\nTrump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.\n\nThe Canadian government has tried to limit the impact of the levies on key…"
   },
   {
    "id": "news:75bea70008d1f0bb",
@@ -1126,32 +1140,6 @@
    "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
    "published": "2026-12-31T23:20:27Z",
    "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:54417d56552d94e9",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-   "published": "2026-12-31T23:16:36Z",
-   "summary": "A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:8dd571177b26fe39",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "published": "2026-12-31T20:27:00Z",
-   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1515,19 +1503,6 @@
    }
   },
   {
-   "id": "news:dd041fd1ce5a3ae3",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-   "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-   "published": "2026-12-31T15:45:21Z",
-   "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
    "id": "news:32b8cd412efef1f7",
    "type": "news",
    "source": "Ars Technica",
@@ -1777,6 +1752,23 @@
    }
   },
   {
+   "id": "story:51092557",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Vim flaw allows Linux, macOS command execution when opening files",
+   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+   "published": "2026-12-28T19:09:21Z",
+   "summary": "",
+   "meta": {
+    "points": 201,
+    "comments": 52,
+    "domain": "github.com",
+    "hn": "https://news.ycombinator.com/item?id=51092557",
+    "truncated": true
+   },
+   "content": "Arbitrary Command Execution via Key Codes Set from a Modeline in Vim < 9.2.1608\n\nThis report was submitted with AI assistance\n\nchrisbra published GHSA-f7c2-f595-5frh Dec 27, 2026\n\nArbitrary Command Execution via Key Codes Set from a Modeline in Vim < 9.2.1608\n\nDate: 27.12.2026 Severity: High CVE: CVE-2026-160591 CWE: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') (CWE-78)\n\nA modeline can set terminal key codes, such as set <F9>=... or set <Char-nr>=... , even when 'modelinestrict' is on. This turns the responses that the terminal sends by itself, for example the answer to the cursor position request, into key presses, which can execute commands from the opened file without any key press by the user.\n\nWhen an option is set, validate_opt_idx() in src/option.c enforces the restrictions for modelines and the sandbox. For a key code ( t_xx or a <key> name) the option index is negative and the key code carries none of the option flags, so both the modeline check and the sandbox check are skipped:\n\nin a modeline, the check only rejects options with the P_SECURE or P_NO_ML flag, and only consults the 'modelinestrict' whitelist for a non-negative option index, so a key code is always accepted;\n\nin the sandbox, the check only rejects options with the P_SECURE flag, so a key code is accepted there as well.\n\nThis also contradicts :help :set-termcap , which states that the t_xx options cannot be set from a modeline or in the sandbox.\n\nBy mapping the bytes of a terminal response to characters, for example the <Esc>[2 of the cursor position report requested at startup, a modeline in an ordinary text file can synthesize a command such as Y@\" that yanks a line and executes it, so opening the file runs a command of the author's choosing. The same applies to focus reporting responses in a running Vim, and, through the sandbox gap, to the commands in a tags file even with 'nomodeline'.\n\nThe issue has been addressed by rejecting any attempt to set a key code from a modeline and in the sandbox.\n\nA person who opens a text file from an untrusted source, with any name such as README.md or Makefile, runs operating-system commands chosen by its author with their own privileges. Exploitation requires:\n\nVim running on a Unix-like system in a terminal that answers the cursor position request,\n\n'modeline' enabled, which is the default for a non-root user\n\nthe victim opening the file\n\nIt works in the default configuration for terminal Vim, the GUI version is not affected.\n\nThe Vim project would like to thank raster0x2a for reporting the issue.\n\nThe issue has been fixed as of Vim patch v9.2.1608 .\n\nGithub Security Advisory\n\nThis score calculates overall vulnerability severity from 0 to 10 and is based on the Common Vulnerability Scoring System (CVSS).\n\nCVSS v4 base metrics\n\nExploitability Metrics\n\nAttack Complexity Low\n\nAttack Requirements None\n\nPrivileges Required None\n\nUser interaction Passive\n\nVulnerable System Impact Metrics\n\nConfidentiality High\n\nSubsequent System Impact Metrics\n\nConfidentiality None\n\nCVSS v4 base metrics\n\nExploitability Metrics\n\nAttack Vector: This metric reflects the context by which vulnerability exploitation is possible. This metric value (and consequently the resulting severity) will be larger the more remote (logically, and physically) an attacker can be in order to exploit the vulnerable system. The assumption is that the number of potential attackers for a vulnerability that could be exploited from across a network is larger than the number of potential attackers that could exploit a vulnerability requiring physical access to a device, and therefore warrants a greater severity.\n\nAttack Complexity: This metric captures measurable actions that must be taken by the attacker to actively evade or circumvent existing built-in security-enhancing conditions in order to obtain a working exploit. These are conditions whose primary purpose is to increase security and/or increase exploit…"
+  },
+  {
    "id": "news:30359e614c7f46d3",
    "type": "news",
    "source": "Guardian World",
@@ -1939,20 +1931,6 @@
    }
   },
   {
-   "id": "video:j2OwxOGwadU",
-   "type": "video",
-   "source": "3Blue1Brown",
-   "title": "This solution defies* expectations",
-   "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
-   "published": "2026-12-16T22:51:55Z",
-   "summary": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form of support is to simply share the…",
-   "image": "https://i.ytimg.com/vi/j2OwxOGwadU/mqdefault.jpg",
-   "meta": {
-    "channel": "3Blue1Brown",
-    "views": null
-   }
-  },
-  {
    "id": "video:gDui2Yjezmo",
    "type": "video",
    "source": "Fireship",
@@ -2006,34 +1984,6 @@
    "meta": {
     "duration": 2101,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/c7eef31c-f204-4e77-9dda-b16e7208f6f5/darknet-diaries-ep184-noirnet-2.mp3"
-   }
-  },
-  {
-   "id": "video:FRxrnyYaNuc",
-   "type": "video",
-   "source": "3Blue1Brown",
-   "title": "16 ants on a circle",
-   "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
-   "published": "2026-12-11T14:39:45Z",
-   "summary": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
-   "image": "https://i.ytimg.com/vi/FRxrnyYaNuc/mqdefault.jpg",
-   "meta": {
-    "channel": "3Blue1Brown",
-    "views": null
-   }
-  },
-  {
-   "id": "video:Qsh7MimQoVs",
-   "type": "video",
-   "source": "LiveOverflow",
-   "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
-   "url": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
-   "published": "2026-12-07T17:30:13Z",
-   "summary": "AI built the libheif exploit for the OpenAI Discourse hack, but I still want to understand it. So we walked through the HEIF parser, wrote an image builder in Python, and trigger the heap buffer overflow. This video is sponsored by Hextree.io, our online…",
-   "image": "https://i.ytimg.com/vi/Qsh7MimQoVs/mqdefault.jpg",
-   "meta": {
-    "channel": "LiveOverflow",
-    "views": null
    }
   },
   {
@@ -2093,34 +2043,6 @@
    }
   },
   {
-   "id": "video:p0ZlaR-K5Xc",
-   "type": "video",
-   "source": "LiveOverflow",
-   "title": "Reversing the HEIC iPhone Photo Format // libheif",
-   "url": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc",
-   "published": "2026-11-23T15:38:22Z",
-   "summary": "Let's look at the first bytes of a HEIF file, by looking into how libheif parses it. This video is sponsored by Hextree.io, our cybersecurity learning platform. LEARN ON HEXTREE (ad) Learn hacking on Hextree: https://www.hextree.io/ Join the Hextree Discord…",
-   "image": "https://i.ytimg.com/vi/p0ZlaR-K5Xc/mqdefault.jpg",
-   "meta": {
-    "channel": "LiveOverflow",
-    "views": null
-   }
-  },
-  {
-   "id": "video:IsQ-OuoxlUk",
-   "type": "video",
-   "source": "LiveOverflow",
-   "title": "How an Image Causes a Heap Buffer Overflow // libheif",
-   "url": "https://www.youtube.com/watch?v=IsQ-OuoxlUk",
-   "published": "2026-11-06T13:51:53Z",
-   "summary": "How can uploading an image lead to a heap buffer overflow? Let's look at the libheif bug used in the OpenAI Discourse hack, with a visualization of image overlays, negative offsets, and what goes wrong when transparency is involved. This video is sponsored by…",
-   "image": "https://i.ytimg.com/vi/IsQ-OuoxlUk/mqdefault.jpg",
-   "meta": {
-    "channel": "LiveOverflow",
-    "views": null
-   }
-  },
-  {
    "id": "podcast:06341076b23c246e",
    "type": "podcast",
    "source": "Darknet Diaries",
@@ -2161,207 +2083,49 @@
     "duration": 12902,
     "audio": "https://pscrb.fm/rss/p/media.transistor.fm/8ecb4ed4/568b6b7a.mp3"
    }
-  },
-  {
-   "id": "video:tYQyh1tjSFc",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "am I becoming a real Game Dev?",
-   "url": "https://www.youtube.com/watch?v=tYQyh1tjSFc",
-   "published": "2026-08-06T12:30:09Z",
-   "summary": "Don’t let bad code get merged without reviewing (hopefully not by merge cop!). Check out Code Rabbit at https://trm.sh/coderabbit https://twitch.tv/ThePrimeagen - I Stream on Twitch https://twitter.com/terminaldotshop - Want to order coffee over SSH? ssh…",
-   "image": "https://i.ytimg.com/vi/tYQyh1tjSFc/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
-  },
-  {
-   "id": "video:G8vdu30EEfw",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "I like Game Programming",
-   "url": "https://www.youtube.com/watch?v=G8vdu30EEfw",
-   "published": "2026-07-17T17:09:03Z",
-   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
-   "image": "https://i.ytimg.com/vi/G8vdu30EEfw/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
-  },
-  {
-   "id": "video:js7_bCY6WEw",
-   "type": "video",
-   "source": "ThePrimeagen",
-   "title": "Layout is harder than you think..",
-   "url": "https://www.youtube.com/watch?v=js7_bCY6WEw",
-   "published": "2026-06-24T15:55:24Z",
-   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
-   "image": "https://i.ytimg.com/vi/js7_bCY6WEw/mqdefault.jpg",
-   "meta": {
-    "channel": "ThePrimeagen",
-    "views": null
-   }
   }
  ],
  "clusters": [
   {
-   "id": "cluster:84b8751054",
-   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-   "published": "2027-01-01T14:59:01Z",
+   "id": "cluster:14b86e0724",
+   "title": "Why did Trump attack Iran now?",
+   "published": "2027-01-02T05:47:36Z",
    "outlets": [
+    "Al Jazeera",
     "BBC",
     "NPR",
-    "The Guardian",
-    "The Verge"
+    "The Guardian"
    ],
-   "lead": "news:373e716566ca93a7",
-   "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough",
+   "lead": "news:d77d022ae7ea40af",
+   "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran, including escalating tensions in the Strait of Hormuz and the impending Democratic takeover of Congress.",
    "sources": [
+    {
+     "source": "Al Jazeera",
+     "outlet": "Al Jazeera",
+     "title": "Why did Trump attack Iran now?",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+     "published": "2027-01-02T05:47:36Z"
+    },
     {
      "source": "Guardian World",
      "outlet": "The Guardian",
-     "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-     "published": "2027-01-01T14:59:01Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "What to expect at CES 2027",
-     "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-     "published": "2027-01-01T13:00:00Z"
+     "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+     "published": "2027-01-02T02:24:40Z"
     },
     {
      "source": "NPR News",
      "outlet": "NPR",
-     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-     "published": "2027-01-01T12:23:19Z"
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "published": "2027-01-01T23:48:46Z"
     },
     {
      "source": "BBC World",
      "outlet": "BBC",
-     "title": "In pictures: World rings in new year with spectacular celebrations",
-     "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-01T11:47:07Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:26c1ca18d9",
-   "title": "New year storm hits California",
-   "published": "2027-01-01T21:46:06Z",
-   "outlets": [
-    "Al Jazeera",
-    "NPR",
-    "The Verge"
-   ],
-   "lead": "news:2ab22303b04ac743",
-   "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days. Parts of Los Angeles were flooded and new year celebrations have been cancelled across the state.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "New year storm hits California",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-     "published": "2027-01-01T21:46:06Z"
-    },
-    {
-     "source": "NPR News",
-     "outlet": "NPR",
-     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-     "published": "2027-01-01T17:24:12Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "What made California storms bad enough to postpone the Rose Parade",
-     "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-     "published": "2026-12-31T19:24:54Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:8c44c54c58",
-   "title": "UK migrant crossings fall to lowest level in six years in 2026",
-   "published": "2027-01-01T22:52:42Z",
-   "outlets": [
-    "Al Jazeera",
-    "The Verge"
-   ],
-   "lead": "news:0077bbf7ded7e3e4",
-   "summary": "The number of people who reached the United Kingdom across the English Channel fell to its lowest level in six years in 2026, government figures show.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "UK migrant crossings fall to lowest level in six years in 2026",
-     "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-     "published": "2027-01-01T22:52:42Z"
-    },
-    {
-     "source": "The Verge",
-     "outlet": "The Verge",
-     "title": "2026: a year in art on The Verge",
-     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-     "published": "2026-12-31T13:00:00Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:488430c03c",
-   "title": "Several injured after truck explodes in New York",
-   "published": "2027-01-01T21:49:52Z",
-   "outlets": [
-    "Al Jazeera",
-    "BBC"
-   ],
-   "lead": "news:fb2fd9491a50ca1e",
-   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day. Preliminary NYPD findings suggest the blast was accidental, caused by a propane tank connected to a makeshift stove inside the truck.",
-   "sources": [
-    {
-     "source": "Al Jazeera",
-     "outlet": "Al Jazeera",
-     "title": "Several injured after truck explodes in New York",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-     "published": "2027-01-01T21:49:52Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Truck explosion in New York City injures eight people",
-     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-01T20:38:39Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:101c86e2b6",
-   "title": "Best Humidifier for Home, Travel & More (2026)",
-   "published": "2027-01-01T11:34:00Z",
-   "outlets": [
-    "Ars Technica",
-    "Wired"
-   ],
-   "lead": "news:82430daa52674932",
-   "summary": "The best humidifier will not only keep your lips kissable and hands, er, holdable throughout the dry winter season, but it can also improve your home's air quality. At a basic level, a year-round home humidifier can reduce static electricity and keep plants…",
-   "sources": [
-    {
-     "source": "Wired",
-     "outlet": "Wired",
-     "title": "Best Humidifier for Home, Travel & More (2026)",
-     "url": "https://www.wired.com/story/best-humidifiers/",
-     "published": "2027-01-01T11:34:00Z"
-    },
-    {
-     "source": "Ars Technica",
-     "outlet": "Ars Technica",
-     "title": "The best cars Ars Technica drove in 2026",
-     "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-     "published": "2026-12-31T12:00:03Z"
+     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T23:42:46Z"
     }
    ]
   },
