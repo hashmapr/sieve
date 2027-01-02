@@ -1,24 +1,24 @@
 {
- "generatedAt": "2027-01-02T06:14:57Z",
- "count": 151,
+ "generatedAt": "2027-01-02T13:48:27Z",
+ "count": 159,
  "byType": {
   "news": 100,
   "story": 12,
   "podcast": 12,
   "paper": 19,
-  "video": 8
+  "video": 16
  },
  "bySource": {
-  "Wired": 10,
+  "BBC World": 10,
   "Al Jazeera": 10,
   "NPR News": 10,
+  "Guardian Tech": 10,
+  "Wired": 10,
   "Hacker News": 12,
   "Guardian World": 10,
-  "BBC World": 10,
   "The Verge": 10,
   "Ars Technica": 10,
   "TechCrunch": 10,
-  "Guardian Tech": 10,
   "Lex Fridman Podcast": 3,
   "arXiv cs.AI": 10,
   "arXiv cs.CR": 6,
@@ -27,94 +27,392 @@
   "BBC Tech": 10,
   "Veritasium": 2,
   "Fireship": 4,
+  "3Blue1Brown": 2,
   "Kurzgesagt – In a Nutshell": 2,
   "Darknet Diaries": 3,
-  "Acquired": 3
+  "LiveOverflow": 3,
+  "Acquired": 3,
+  "ThePrimeagen": 3
  },
  "errors": [
-  "youtube 3Blue1Brown: HTTP Error 503: Service Unavailable",
-  "youtube LiveOverflow: HTTP Error 503: Service Unavailable",
-  "youtube ThePrimeagen: HTTP Error 503: Service Unavailable",
   "news MIT Tech Review: not well-formed (invalid token): line 262, column 245"
  ],
  "items": [
   {
-   "id": "news:616b85d7ef93493b",
+   "id": "news:a2c324bd1b511236",
+   "type": "news",
+   "source": "BBC World",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T13:36:05Z",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk",
+    "truncated": true
+   },
+   "content": "By Doug Faulkner and Cachella Smith\n\n2 January 2027, 03:30 GMT\n\nUpdated 11 minutes ago\n\nThe US and Israel have launched a series of strikes on Iran, reigniting the war that began last February, with Tehran responding by attacking countries across the Middle East.\n\nThe strikes targeted Iranian military sites and the Supreme Leader, Mojtaba Khamenei whose condition remains unknown.\n\nUS President Donald Trump said Iran was planning to assassinate US officials and was engaged in the \"rapid development of chemical weapons\".\n\nIranian leaders vowed a \"crushing\" response. Air raid sirens have sounded across Israel, and explosions and missile threats have been reported elsewhere in the Middle East, including Jordan and Dubai.\n\nThese strikes mark the resumption of significant hostilities between the two sides after months of pressure and diplomacy failed to make headway.\n\nThe war began last February, when the US and Israel launched a joint attack on Iran that killed Supreme Leader Ayatollah Ali Khamenei .\n\nGet the latest updates and analysis on this story\n\nAnalysis: Trump reignites Iran war and readies for fight with Congress\n\nTop Iranian leaders targeted\n\nIranian state media first reported explosions - in areas including Tehran, Mashhad and Isfahan - at about 22:15 GMT on Friday.\n\nUS Central Command (Centcom), which oversees military operations in the Middle East, issued a statement , external at 00:46 GMT saying it had \"initiated major combat operations against Iran's Islamic Revolutionary Guard Corps\".\n\nTrump confirmed the US was behind the attacks in a post on Truth Social, adding that he had declassified previously secret intelligence , external about Iran's plans.\n\nThe US president said Iran had engaged in \"increasingly brazen conduct in recent months\" and made a series of allegations including assassination plots against American officials and \"plans to disperse aerosolized fentanyl\" over large population centres.\n\nTrump said the strikes were also aimed at preventing Tehran from ever having a nuclear weapon.\n\nThe IDF said that senior Iranian commanders were targeted and later added it was conducting an \"extensive strike\" on the Natanz nuclear facility which, it said, had already been damaged during the initial US-Israeli attacks last year.\n\nThe International Atomic Energy Agency (IAEA) said it had been informed that Iran's Isfahan and Fordo nuclear sites had also been attacked.\n\nDays ago, Trump had said there was \"nothing imminent\" planned against Iran.\n\nA senior US military official and intelligence official told the BBC's US partner CBS News that Mojtaba Khamenei had been a target in the attacks.\n\nIn an interview with the New York Times , external , Trump said there is a \"50-50, maybe 70-30\" chance that Khamenei and the head of the Islamic Revolutionary Guard Corps (IRGC) have been killed.\n\nA spokesperson for the Israeli government, Daniel Hagari, said the attacks had been agreed in a meeting between Trump and Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.\n\nEisenkot, who is just three weeks into office, released a statement warned that the operation may be a \"prolonged effort\" and that the \"coming days will be challenging\".\n\nIranian state media reported that Saeed Jalili, a senior adviser to Iran's supreme leader and former nuclear negotiator, and his family had been killed in an attack.\n\nThe semi-official Tasnim news agency further said that Ali Bagheri Kani, the Supreme National Security Council deputy secretary, has been killed.\n\nAttacks targeted two major bridges near the north-western city of Tabriz and the Abadan oil refinery near the Iraqi border, state media reported.\n\nIt put the total death toll from the strikes so far at 97 and said almost 400 people had been injured.\n\nOfficial casualty reports since the strikes began in February estimate thousands have been killed in Iran and other parts of the Middle East as the conflict spread, but experts believe this is still an undercount.\n\nDid the US drop a MOAB?\n\nCentcom…"
+  },
+  {
+   "id": "news:ad610d137405dab2",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+   "published": "2027-01-02T13:24:32Z",
+   "summary": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:517f5f829ba105b8",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "How Trump calculated it was time to launch strikes against Iran again",
+   "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+   "published": "2027-01-02T13:10:36Z",
+   "summary": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:758cab9402de2436",
+   "type": "news",
+   "source": "NPR News",
+   "title": "Trump to hold news conference on renewed attacks on Iran",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+   "published": "2027-01-02T13:06:16Z",
+   "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:024e198635cb6981",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+   "url": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+   "published": "2027-01-02T13:00:49Z",
+   "summary": "Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them. For 2027, clothes that look lived in rather than pristine are…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "news:6e70e41f705c6a79",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+   "published": "2027-01-02T12:39:03Z",
+   "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:7ada2363f8c9a1a1",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+   "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+   "published": "2027-01-02T12:36:43Z",
+   "summary": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:73dd635ba5fda94f",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+   "published": "2027-01-02T12:08:01Z",
+   "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:19d785d90a6924d2",
    "type": "news",
    "source": "Wired",
-   "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
-   "url": "https://www.wired.com/story/nomad-discount-code/",
-   "published": "2027-01-02T06:00:00Z",
-   "summary": "Save up to 25% on Nomad Goods accessories such as Nomad phone cases, Nomad wallets, and more.",
+   "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+   "url": "https://www.wired.com/story/best-gaming-monitors/",
+   "published": "2027-01-02T12:00:00Z",
+   "summary": "After your PC, there’s no more important part of your gaming setup than your monitor. After testing many of the latest models, here are our top picks.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
    }
   },
   {
-   "id": "news:c5bd906bf18dd292",
+   "id": "story:51159124",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+   "url": "https://data.pewdiepie.com/",
+   "published": "2027-01-02T11:58:16Z",
+   "summary": "",
+   "meta": {
+    "points": 111,
+    "comments": 85,
+    "domain": "data.pewdiepie.com",
+    "hn": "https://news.ycombinator.com/item?id=51159124",
+    "truncated": false
+   },
+   "content": "A small model but a strong agent\n\nAjax is a fine-tuned Qwen 3.5 9B. It is better at searching the web, reading pages and files, and calling tools through the Odysseus harness , and it runs entirely on your own hardware.\n\nparameters, small enough to serve from a single GPU\n\nGAIA score, from the untuned base in the stock OpenClaw harness to Ajax: +13.5 points from the Odysseus harness (26.2 → 39.7%), then +15.0 from training (39.7 → 54.7%)\n\nA smaller version with little loss: 52.2% on GAIA, against 54.7% at full size (−2.5 ±4.3, within the margin of error). BrowseComp 35.3%, WideSearch 49.3"
+  },
+  {
+   "id": "news:7c3b0b30a137af83",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+   "published": "2027-01-02T11:54:55Z",
+   "summary": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:d482123adbbe5913",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "Iran’s top security official vows retaliation",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+   "published": "2027-01-02T11:38:43Z",
+   "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:6fadd5c7ebb59548",
    "type": "news",
    "source": "Wired",
-   "title": "Hoka Coupon Codes: 30% Off in January 2027",
-   "url": "https://www.wired.com/story/hoka-coupon-code/",
-   "published": "2027-01-02T06:00:00Z",
-   "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for January 2027.",
+   "title": "Exoskeletons Are Coming for Your Knees",
+   "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
+   "published": "2027-01-02T11:30:00Z",
+   "summary": "After years of helping at the hips, consumer exoskeletons are making it easier to sit, stand, squat, and maybe even ski.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
    }
   },
   {
-   "id": "news:004fa0fd9db57cb8",
+   "id": "news:99cc7af4bc200ce4",
    "type": "news",
    "source": "Wired",
-   "title": "20% Off Brooks Promo Code | January 2027",
-   "url": "https://www.wired.com/story/brooks-promo-code/",
-   "published": "2027-01-02T06:00:00Z",
-   "summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
+   "title": "The Best Handheld Vacuums (2026): Bissell, Shark, Ryobi",
+   "url": "https://www.wired.com/story/best-handheld-vacuums/",
+   "published": "2027-01-02T11:30:00Z",
+   "summary": "Lightweight, powerful, and generally inexpensive, the handheld vacuum is the perfect household helper.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
    }
   },
   {
-   "id": "news:85061693353cc0be",
+   "id": "news:29029f8464832b54",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "World reacts to renewed US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "published": "2027-01-02T11:19:59Z",
+   "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:1adda76a2ac1d060",
    "type": "news",
    "source": "Wired",
-   "title": "LG Promo Code: 20% Off for January 2027",
-   "url": "https://www.wired.com/story/lg-promo-code/",
-   "published": "2027-01-02T06:00:00Z",
-   "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+   "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+   "url": "https://www.wired.com/gallery/the-best-juicer-2027/",
+   "published": "2027-01-02T11:03:00Z",
+   "summary": "The best glass of juice is the one you’ll actually make. We found machines with fewer parts to rinse, removable pieces you can toss in the dishwasher, and hoppers you can fill in one go.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
    }
   },
   {
-   "id": "news:fda8f97e86ec3806",
+   "id": "news:4f8527a3d59ab6c3",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "America’s military supremacy is exposing the limits of its power",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+   "published": "2027-01-02T11:02:26Z",
+   "summary": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:7d0e31be2f6a8543",
+   "type": "news",
+   "source": "Al Jazeera",
+   "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+   "published": "2027-01-02T10:43:57Z",
+   "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+   "meta": {
+    "outlet": "Al Jazeera",
+    "domain": "aljazeera.com"
+   }
+  },
+  {
+   "id": "news:9b3722a3bce3e380",
    "type": "news",
    "source": "Wired",
-   "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
-   "url": "https://www.wired.com/story/nordvpn-coupon/",
-   "published": "2027-01-02T06:00:00Z",
-   "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+   "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+   "url": "https://www.wired.com/story/best-laptops/",
+   "published": "2027-01-02T10:30:00Z",
+   "summary": "I’ve tested laptops for more than a decade, and here’s my advice for finding the right laptop for you.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
    }
   },
   {
-   "id": "news:4325c629f1e5bcb7",
+   "id": "news:e583100873eab639",
    "type": "news",
    "source": "Wired",
-   "title": "Wayfair Coupons: Up to 80% Off January 2027",
-   "url": "https://www.wired.com/story/wayfair-promo-code/",
-   "published": "2027-01-02T06:00:00Z",
-   "summary": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+   "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+   "url": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
+   "published": "2027-01-02T10:30:00Z",
+   "summary": "Recognizing that most patients were victims of wildlife trafficking, these veterinarians decided that caring for animals that “nobody gives a shit about” meant catching the perpetrators.",
    "meta": {
     "outlet": "Wired",
     "domain": "wired.com"
    }
+  },
+  {
+   "id": "news:133c02f1bc3ef072",
+   "type": "news",
+   "source": "NPR News",
+   "title": "What to do if you're having trouble getting your estrogen patch",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+   "published": "2027-01-02T10:00:00Z",
+   "summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:13e673f402aecb5c",
+   "type": "news",
+   "source": "NPR News",
+   "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+   "published": "2027-01-02T10:00:00Z",
+   "summary": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
+   "meta": {
+    "outlet": "NPR",
+    "domain": "npr.org"
+   }
+  },
+  {
+   "id": "news:88fd2a7318f92199",
+   "type": "news",
+   "source": "Wired",
+   "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+   "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+   "published": "2027-01-02T10:00:00Z",
+   "summary": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached. Gemini can help quickly add things to your list, too.",
+   "meta": {
+    "outlet": "Wired",
+    "domain": "wired.com"
+   }
+  },
+  {
+   "id": "news:847f2a777e6c87a1",
+   "type": "news",
+   "source": "Guardian World",
+   "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+   "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+   "published": "2027-01-02T09:01:35Z",
+   "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com"
+   }
+  },
+  {
+   "id": "story:51157653",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "url": "https://font.subf.dev/?v=8",
+   "published": "2027-01-02T08:15:53Z",
+   "summary": "",
+   "meta": {
+    "points": 144,
+    "comments": 43,
+    "domain": "font.subf.dev",
+    "hn": "https://news.ycombinator.com/item?id=51157653",
+    "truncated": true
+   },
+   "content": "Maple Mono ascender: 1020 cap-height: 740 x-height: 550 baseline: 0 descender: -300\n\nSmooth your agent flow\n\nA rounded monospace font for code, terminals, and AI conversations. With expressive italics, smart ligatures, and strict 2:1 CJK alignment.\n\nMade for real workflows\n\nPlayground Get This Font\n\nDialog focus jumps to <body> when closing with Escape — restore focus to the trigger.\n\n- if (ev.key === \"Escape\" && open()) setOpen(false); + if (ev.key === \"Escape\" && open()) { + ev.stopPropagation(); + closeAndRestoreFocus(); + }\n\nCaptured the active trigger before open and restored focus via queueMicrotask when connected.\n\n✓ 14 focus tests passed (0.38s) · Escape & backdrop restore trigger focus\n\n02 / Design & Compare\n\n1,923 codepoints · 2,517 glyphs\n\nCompare with other fonts\n\nOpen full Playground\n\n01 # Maple Mono — Agent Notes\n\n03 > Calm, rounded monospace for **prompts** , **plans** , and **code** -> `v8.0`\n\n06 - [x] Smart ligatures: `===` , `!==` , `=>` , `>>=` , `-|>`\n\n07 - [x] Normalizable symbols: `@agent` , `$HOME` , `&` , `%` , `Q` , `0` (port `8070` )\n\n08 - [x] In-browser font builder powered by WebAssembly\n\n10 | Variant | Width | Best For | Status |\n\n11 | ------- | ----- | ------------------------------- | ------ |\n\n12 | Default | 600u | Expressive coding & reading | Ready |\n\n13 | Narrow | 550u | Dense diffs & split terminals | Ready |\n\n14 | Slim | 500u | Wide tables & compact logs | Ready |\n\nJetBrains Mono 14 px\n\n01 # Maple Mono — Agent Notes\n\n03 > Calm, rounded monospace for **prompts** , **plans** , and **code** -> `v8.0`\n\n06 - [x] Smart ligatures: `===` , `!==` , `=>` , `>>=` , `-|>`\n\n07 - [x] Normalizable symbols: `@agent` , `$HOME` , `&` , `%` , `Q` , `0` (port `8070` )\n\n08 - [x] In-browser font builder powered by WebAssembly\n\n10 | Variant | Width | Best For | Status |\n\n11 | ------- | ----- | ------------------------------- | ------ |\n\n12 | Default | 600u | Expressive coding & reading | Ready |\n\n13 | Narrow | 550u | Dense diffs & split terminals | Ready |\n\n14 | Slim | 500u | Wide tables & compact logs | Ready |\n\n~ 85 cols · 14 lines\n\nVariable weight, three widths\n\nPlayground Get this width\n\nLive specimen — click inside code to edit\n\n// Keep pending tasks sorted and log the queue const tasks = [\"build\", \"test\", \"deploy\"]; const queue = tasks.filter(task => task !== \"deploy\"); if (queue.length >= 1 && queue.length <= 3) { console.log(\"[TODO] \" + queue.join(\" -> \")); }\n\nSmart ligatures, rich variety\n\n<> a ?? b !== c ... d |->\n\n<!-- e ++ f !! g ~> h </>\n\n<= i ### j := k <==> l |>\n\n[TODO] [INFO] [WARN]\n\nall cl ass ul tra su ff ix\n\nVec<R<T>> Vec<R<T>> 1>>4 1>>4\n\nInfinite Arrow Ligatures\n\n|--|---> => ====| <- <-----> |-> ~~~~~~~ |------> ==| |--|--|--> ~> <==|=== |===> --|---|-- <-> |===|==| ~~~> ~~~~~~~~ <===| <~~~~~> -> <---|--| |==| |--|----> ---| ===|==|==| ~~> |--|--|---| <--| ---|--|--> ===> <~~~~~~> <--- |==|===|==> <~~~> <==|==|==> ----> ~~~~~~~~~> <--------| <====\n\nExact 2:1 CJK alignment\n\nEN Good typography reads easily and keeps code calm\n\nCN 优美的字体让阅读变得更加轻松，编写代码也更加从容\n\nTC 優美的字體讓閱讀變得更加輕鬆，編寫程式也更加從容\n\nJP コードも綺麗に整い、美しい書体はもっと読みやすい\n\nKR 아름다운 글꼴은。읽기가 편해요。코드 깔끔해요\n\nSYM 1!2@3#4$5%6^7&8*9(0)_+{}[];:<>,.?/-=+*()~`:\"->=>\n\n| Task | Locale | Summary | Status | Time |\n\n| ------- | ------ | ---------------------- | ------- | ----- |\n\n| Build | zh-CN | 构建简体中文字体子集 | Success | 1.24s |\n\n| Check | zh-TW | 型別檢查與繁體字型對齊 | Passed | 0.82s |\n\n| Preview | ja-JP | 日本語サブセットを更新 | Success | 0.56s |\n\n| Verify | ko-KR | 한글 문자 정렬 확인 | Passed | 0.31s |\n\nCrisp icons for modern terminals\n\n╭──────────────────────────────────────────────────╮ │  maple-agent ·  variable ·  0.82s │ ╰──────────────────────────────────────────────────╯ ❯ Tighten statusline icon spacing ▸  Read components/IconsSection.tsx ▸  Search \"statusline\" (3 matches) ▸  Edit IconsSection.tsx (+13 -24) ▸  Run pnpm run typecheck && build  Build passed · 25 routes in 1.42s  0 errors · git diff --check clean ──────────────────────────────────────────────────── ❯ Ask anything……"
+  },
+  {
+   "id": "news:aea5ee5f86e97f37",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T06:53:12Z",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:8c59a08e2890a651",
+   "type": "news",
+   "source": "BBC World",
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T06:01:22Z",
+   "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "news:466406a506aee196",
+   "type": "news",
+   "source": "Guardian Tech",
+   "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+   "published": "2027-01-02T06:00:43Z",
+   "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill…",
+   "meta": {
+    "outlet": "The Guardian",
+    "domain": "theguardian.com",
+    "truncated": true
+   },
+   "content": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions\n\nRobert Booth UK technology editor\n\nFrom credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI\n\nT he rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill by a humanoid robot; and a US president impervious to the global clamour for guardrails. These are just some of the forecasts for how AI could jolt the world off its axis and reshape lives in 2027.\n\nFive years after the launch of ChatGPT, this is the year in which Elon Musk claims AI will “exceed almost all (maybe all) humans at everything” and the Anthropic co-founder Dario Amodei promises will herald “incredible discoveries in biology and medicine”. It is also the year that Mustafa Suleyman, the chief executive of Microsoft AI, warns will yield a “serious loss of control incident” and a human versus AI struggle that will be “the greatest challenge our species has ever faced”.\n\nTechnology predictions are famously shaky, and AI leaders are often accused of hyping risks to demonstrate their technology’s power. (Musk said in 2020 he was “highly confident” of landing humans on Mars by now.) Yet as 2027 begins, after months of AI-enabled cyber-attacks, the atmosphere is febrile. This week the US senator Bernie Sanders demanded to know why “big tech oligarchs appear to be openly preparing for the apocalypse”, citing reports of them buying or building homes with bunkers and off-grid power and water. On New Year’s Eve China announced new powers to “destroy” rogue AIs.\n\n“Everyone feels terrified,” a leading AI safety expert in San Francisco told the Guardian. “We’ve got up to a year to intervene on this thing, and then it’s gonna be out of our control.”\n\nAnd yet many others believe that despite a choppy year ahead, a remarkable flourishing in science, the economy and our personal lives awaits. Starting from this year, alongside medical breakthroughs, we could be liberated from our keyboards, with AI that operates our computers for us closer to the speed of thought, prompted only by voice commands. We may, if we trust the AI companies, delegate shopping, travel and leisure planning to AI agents. With the power of AI, small businesses’ ideas could turn them into big businesses fast.\n\nDan Lahav, the co-founder of Irregular, an AI security lab, captured the dichotomy when he said “the potential for a very prosperous future is there” while warning of many more AI-enabled cyber-attacks on critical infrastructure such as energy, telecoms and banks. “2027 is going to be a weird year,” he said.\n\nThe ‘earthquake’ problem\n\n“None of our software is earthquake-proof [and] we are well behind on cyber resilience,” said Neil Lawrence, the DeepMind professor of machine learning at the University of Cambridge. “Now it’s going to be subject to earthquakes, so it will be collapsing all over the place.”\n\nThe most predictable impact of AI in 2027 is likely to be cyber-attacks crashing websites, hacking our data and targeting critical energy, telecommunication, banking and healthcare systems. As if to hammer home the point, the US National Security Agency this week told organisations to show “an increased sense of urgency” to switch away from encryption that AI appears to have broken.\n\nThe “earthquake” problem, foreshadowed in the last months of 2026 with attacks on UK and US welfare systems, French fridges and, this week, Brazilian bitcoin , comes because AI has slashed the cost of attacks and discovered new vulnerabilities. Ahead of a “choppy year” that will “reveal just how fragile we’ve suddenly made our society on the back of these few digital systems”, Lawrence said he planned to buy a home server in case he lost remote data access from Microsoft and Google.\n\nBuck Shlegeris, the chief executive of Redwood Research, an AI safety…"
   },
   {
    "id": "news:2ed396617be2f2ec",
@@ -156,83 +454,35 @@
    }
   },
   {
-   "id": "news:28a412df0787f21d",
-   "type": "news",
-   "source": "Wired",
-   "title": "Newegg Promo Codes and Coupons for January 2027",
-   "url": "https://www.wired.com/story/newegg-promo-code/",
-   "published": "2027-01-02T06:00:00Z",
-   "summary": "Enjoy up to 10% off your entire order with today’s Newegg promo code and discount codes. Save with the latest deals for gaming PCs, laptops, and computer parts.",
+   "id": "story:51156787",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "published": "2027-01-02T05:49:21Z",
+   "summary": "",
    "meta": {
-    "outlet": "Wired",
-    "domain": "wired.com"
-   }
-  },
-  {
-   "id": "news:d77d022ae7ea40af",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Why did Trump attack Iran now?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-   "published": "2027-01-02T05:47:36Z",
-   "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com",
-    "truncated": false
+    "points": 448,
+    "comments": 165,
+    "domain": "gist.github.com",
+    "hn": "https://news.ycombinator.com/item?id=51156787",
+    "truncated": true
    },
-   "content": "Why did Trump attack Iran now?\n\nAl Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran, including escalating tensions in the Strait of Hormuz and the impending Democratic takeover of Congress.\n\nPublished On 2 Jan 2027 2 Jan 2027"
+   "content": "Instantly share code, notes, and snippets.\n\nfschutt / blood-sweat-tears.md Secret\n\nLast active January 2, 2027 13:36\n\nStar 25 ( 25 ) You must be signed in to star a gist\n\nFork 0 ( 0 ) You must be signed in to fork a gist\n\nLearn more about clone URLs\n\nClone this repository at &lt;script src=&quot;https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1.js&quot;&gt;&lt;/script&gt;\n\nSave fschutt/f5004ca49686f72116dcb2ee999c2fb1 to your computer and use it in GitHub Desktop.\n\nLearn more about clone URLs\n\nClone this repository at &lt;script src=&quot;https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1.js&quot;&gt;&lt;/script&gt;\n\nSave fschutt/f5004ca49686f72116dcb2ee999c2fb1 to your computer and use it in GitHub Desktop.\n\nExposing the \"Blood\" language as marketing trash\n\nblood-sweat-tears.md\n\nBlood language: More sweat and tears than proper benchmarking\n\nA couple of days ago, I noticed that various AI-centric companies are now getting into the habit of inventing what I would call \"neolangs\", i.e. agentic-engineered languages that supposedly are faster, better, and more agent-friendly and verifiable without code review. Supposedly, this ties in with AGI: agents building better languages that are more and more verifiable, more and more capable, and so on.\n\nNow, I'm personally not invested into language design. I don't have much social media, so I don't really know that much whats going on in VC land. But I am a bit invested into the GUI space, as I developed the azul.rs GUI framework for the past 8 years, on-and-off. I then heavily heavily started to use agents since about mid-2025 and even then, the toolkit only got into a \"usable\" state by about the start of October 2026 and the README still says \"not ready\" (I'm still testing the apps and I developed my own tools to review large LLM codebases, but that would derail this post).\n\nPoint is: if I need over one year of tokenmaxxing to just get basic GUI toolkit to work properly and reliably on various operating systems, then suddenly a repo pops up claiming that a new AI-engineered language has come out that does everything 40% faster, produces \"ludicrously small\" binaries and has 100x faster iteration speed (Azul ships as a dll to combat the last 2 points), has a GUI system and flashy marketing, let's just say that I'm a bit sceptical, if not straight up pissed off.\n\nI'm personally also a heavy vibe-coder, yes, but what pisses me off is when the marketing material of languages, tools or whatever is so obviously wrong that the human author didn't even bother to check before the launch. On the other hand, I am not opposed to objectively better technology. If tools (Rust, AI, TLA+, Blood, whatever) produce objectively better, faster, safer, cleaner code, then okay, so be it. Lets rewrite Azul in Blood, then and get a turbo-fast, turbo-minimal GUI toolkit because AI agents are so smart? If RSI is there, then okay, I just accept it and roll with the punches.\n\nWell yeah - if any of the claims of Bloods marketing claims where anywhere near remotely true .\n\nIn the anomalyco/blood README , right at the top, you'll get a flashy marketing video. Maybe it's removed now (I hope), but here's the transcript:\n\n\"Hi, my name is Kid, and I made a programming language called Blood.\n\nFirst, some numbers.\n\nBlood has a terminal engine, and it's about 60% faster than libghostty.\n\nBlood compresses about 40% faster than lib deflate, and the files come out smaller.\n\nIt decompresses about 20% faster too.\n\nBlood streaming JSON parser is almost 20% faster than SIMD JSON.\n\nBlood's grep is, on average, 50% faster than Ripgrep.\n\nAnd on the 1 billion row challenge, blood beats FastOneBRC, which is written in Rust, and blood does it with no unsafe code.\n\nI also rewrote the OpenCode TUI in Blood. Without the server, the bun version is over 100 megabytes, and the blood version is five. And it opens a conversation about 25 times faster and uses about 20 times less memory.\n\nAnd for Blood's Game Boy…"
   },
   {
-   "id": "news:7316c8fd479329ce",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Lamine Yamal available for Barcelona derby after month out with injury",
-   "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
-   "published": "2027-01-02T05:37:43Z",
-   "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+   "id": "story:51156201",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "url": "https://ghost.hack.build",
+   "published": "2027-01-02T04:13:42Z",
+   "summary": "",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:c29ce95e2883c1b7",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US and Israel attack Iran again: What we know so far",
-   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-   "published": "2027-01-02T04:35:53Z",
-   "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:80aeef5781510514",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Eyewitness captures moment US-Israel strike hits Iran",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-   "published": "2027-01-02T04:03:12Z",
-   "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:9a393869e8b35b73",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-   "published": "2027-01-02T03:52:07Z",
-   "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "points": 237,
+    "comments": 79,
+    "domain": "ghost.hack.build",
+    "hn": "https://news.ycombinator.com/item?id=51156201"
    }
   },
   {
@@ -249,29 +499,16 @@
    }
   },
   {
-   "id": "news:555ec0951cf2fa6e",
+   "id": "news:e6033463de46e291",
    "type": "news",
-   "source": "Al Jazeera",
-   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-   "published": "2027-01-02T02:47:19Z",
-   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "source": "BBC World",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T03:28:53Z",
+   "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
    "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:e40a35bcfbe9f089",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "published": "2027-01-02T02:43:38Z",
-   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
    }
   },
   {
@@ -283,10 +520,23 @@
    "published": "2027-01-02T02:42:33Z",
    "summary": "",
    "meta": {
-    "points": 309,
-    "comments": 51,
+    "points": 658,
+    "comments": 118,
     "domain": "nytimes.com",
     "hn": "https://news.ycombinator.com/item?id=51155532"
+   }
+  },
+  {
+   "id": "news:b3602edd062ae562",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-02T02:33:52Z",
+   "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
    }
   },
   {
@@ -296,66 +546,10 @@
    "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
    "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
    "published": "2027-01-02T02:24:40Z",
-   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to…",
+   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:367c1da667999fbc",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-   "published": "2027-01-02T02:06:00Z",
-   "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "story:51155182",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-   "url": "https://www.petervijeh.com/projects/iran-strike",
-   "published": "2027-01-02T01:59:26Z",
-   "summary": "",
-   "meta": {
-    "points": 215,
-    "comments": 121,
-    "domain": "petervijeh.com",
-    "hn": "https://news.ycombinator.com/item?id=51155182",
-    "truncated": true
-   },
-   "content": "A wallet dormant since February's Iran strikes woke up at 9:08 a.m. Eastern, went viral on X, and pulled 126 brand-new Polymarket accounts into a $120,459 afternoon rush (out of $158,918 across all 174 new strike buyers). Yet an on-chain audit still leaves 34 brand-new morning accounts that beat the prior day's control hours earlier.\n\nAt 5:42 p.m. Eastern (22:42 UTC) on Friday, January 1, 2027, Iranian outlets reported the first explosions across Tehran as US and Israeli forces launched joint airstrikes. Because Tehran is 8.5 hours ahead of New York, it was already 2:12 a.m. on January 2 in Iran. That broke Polymarket's $5.46 million contract on whether the Israel-Iran ceasefire would hold through January 2 . Unlike [the December 28 Cuba strike](/projects/cuba-strike), where odds sat flat at 12.9% until the announcement, Iran strike odds climbed all day. NO shares rose from 13 cents at 06:42 UTC to 35 cents by early afternoon, 60 cents after 18:00 UTC and 96 cents two minutes before the first blast report.\n\nProfiling all 898 buyers who spent at least $100 before 22:42 UTC turned up 174 brand-new accounts on the strike side. They made up 33.6% of all 518 NO buyers, spending $158,918 for $409,963 in payouts, versus 7.6% (29 of 380) on YES (p = 4.8 × 10⁻²²). Comparing that against the previous day's $6.01 million contract in the same event, which resolved YES with no strike, reveals two distinct layers. An afternoon copycat rush of 126 new accounts chased one dormant wallet on X, while a quieter pre-viral morning wave still beat the control after an on-chain audit.\n\nNew strike accounts jumped 16 hours before the blasts\n\nI pulled every buy of at least $100 on the January 2 ceasefire contract before 22:42 UTC. An account counts as brand-new if its first Polymarket trade occurred less than 48 hours before its first buy in this market. Splitting the final 48 hours into 4-hour buckets shows almost no new-account activity through December 31: zero to three brand-new NO accounts per bucket, and zero brand-new YES accounts.\n\nThe shift started at 06:42 UTC on January 1 (1:42 a.m. Eastern, 16 hours before the first Tehran blast reports), right after US officials later said B-1 bombers departed for a 15-plus-hour flight. New NO accounts jumped to 8 in 06:42–10:42 UTC (47.1% of NO buyers at 13 cents), 19 in 10:42–14:42 UTC (37.3%, spending $23,931 at 20 cents) and 29 in 14:42–18:42 UTC (36.2%, $32,192 at 35 cents). Across those 12 hours, only 3 brand-new accounts bought YES out of 174 YES buyers.\n\nBecause longshot strike bets attract retail newcomers even on quiet days, a NO-versus-YES test alone overstates the signal. I ran the identical screen on the prior day's $6.01 million contract in the same event: Israel-Iran ceasefire through January 1, 2027, which resolved YES. Its baseline fresh rate was 20.7% on NO (31 of 150 buyers, spending $8,562) versus 4.3% on YES (7 of 161). Against that control, fresh NO buyers rose to 33.6% on the strike contract (Fisher exact p = 0.0014). Single-market fresh wallets nearly tripled from 8.0% to 22.4% (116 of 518, p = 2.1 × 10⁻⁵), and fresh NO spend jumped 18.6 times.\n\nOne dormant wallet triggered a 126-account afternoon stampede\n\nHourly counts expose why raw fresh-wallet totals can mislead if you stop at the headline number. At 14:08 UTC (9:08 a.m. Eastern), an older wallet named Zzz1618 returned after nine months of silence following an accurate bet on the February 2026 US strikes on Iran. It bought $9,743 of January 2 NO at 21.3 cents ($45,664 payout), then $2,483 of January 3 NO at 16:03 UTC ($7,385 payout).\n\nAround 18:00 UTC (1:00 p.m. Eastern), Polymarket-watcher accounts on X flagged Zzz1618's trade. Over the next four hours and 42 minutes, 126 brand-new NO accounts piled in with $120,459, peaking at 36 new accounts (32 single-market) in the 19:00 UTC hour alone. New YES accounts also jumped from 2 to 27 as social-media traders took both sides of the viral trade. That afternoon rush accounts for…"
-  },
-  {
-   "id": "news:57e4a303dd48a250",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-   "published": "2027-01-02T01:30:16Z",
-   "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
-   }
-  },
-  {
-   "id": "news:3824e7ad5ff0bef5",
-   "type": "news",
-   "source": "Al Jazeera",
-   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-   "published": "2027-01-02T01:29:08Z",
-   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-   "meta": {
-    "outlet": "Al Jazeera",
-    "domain": "aljazeera.com"
    }
   },
   {
@@ -367,8 +561,8 @@
    "published": "2027-01-02T01:14:47Z",
    "summary": "",
    "meta": {
-    "points": 153,
-    "comments": 74,
+    "points": 332,
+    "comments": 165,
     "domain": "simonwillison.net",
     "hn": "https://news.ycombinator.com/item?id=51154827",
     "truncated": true
@@ -402,19 +596,6 @@
    }
   },
   {
-   "id": "news:17a65475ef9c5e2a",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T23:42:46Z",
-   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:f712e67b9f040c5b",
    "type": "news",
    "source": "BBC World",
@@ -426,6 +607,36 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
+  },
+  {
+   "id": "news:616f10f1997986f9",
+   "type": "news",
+   "source": "BBC World",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T21:48:47Z",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "meta": {
+    "outlet": "BBC",
+    "domain": "bbc.co.uk"
+   }
+  },
+  {
+   "id": "story:51152617",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "published": "2027-01-01T21:44:14Z",
+   "summary": "",
+   "meta": {
+    "points": 264,
+    "comments": 50,
+    "domain": "spacexsi.com",
+    "hn": "https://news.ycombinator.com/item?id=51152617",
+    "truncated": true
+   },
+   "content": "Terms of Service - Consumer\n\nLast Updated: October 27, 2026 ( previous version )\n\nThese Terms of Service (“ Terms ”) apply to your or others’ access, interactions and/or use of Grok, Grokipedia, and SpaceXSI’s other services for individuals, including associated applications, features, tools, software and websites (collectively, the “ Service ”). These Terms form an agreement between you and SpaceX Super Intelligence LLC (“ SpaceXSI ,” “ we ,” “ our ,” or “ us ”) when you accept these Terms or when you otherwise access, interact with, and/or use the platform. SpaceX Super Intelligence LLC is a Nevada company, with its principal place of business at 800 W Cesar Chavez St., Austin, TX 78701, USA. By accessing and using our Service, you acknowledge and agree to these Terms and any other applicable terms and policies, including our Acceptable Use Policy .\n\nWe reserve the right to modify these Terms.\n\nOur Enterprise Terms of Service govern the use of our Services for developers and businesses, including SpaceXSI APIs and PromptIDE.\n\nIf you reside in the European Economic Area, United Kingdom, or Switzerland (collectively, “ Europe ”), your use of the Service is governed in part by the Europe Specific Terms (“ EST ”).\n\nUnless prohibited by your country’s applicable law, any disputes between you and us will be resolved by a court in Tarrant County or Wichita County, Texas, based on Texas law, except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated.\n\nTo the extent permitted by applicable law, you agree to waive any right to bring a class action or other representative action.\n\nPlease read our Privacy Policy , which describes how we handle personal information. Although it does not form part of these Terms, it is an important document you should read.\n\nOther helpful resources include our Consumer FAQs , Acceptable Use Policy , and the Help Center .\n\nSpaceXSI is a company working on building artificial intelligence to accelerate human scientific discovery. We are guided by our mission to advance our collective understanding of the universe. As part of our mission, we have developed “Grok,” a conversational generative AI powered by SpaceXSI’s large language models. We also provide “Grokipedia,” an online collection of knowledge. For more information about SpaceXSI, please visit https://x.ai/ .\n\n2. Registration and Access\n\nMinimum Age. You must be at least 13 years old or the minimum age required in your country to use the Service, and you must confirm that you meet the minimum age requirement. If you are a teenager between the ages of 13 and 17 years old, you must have your parent or legal guardian's permission to use the Service, and they must agree to our Terms of Service. If you are the parent or legal guardian of a minor using the Service, you and the minor accept and agree to be bound by these Terms and are responsible for all use of the Service.\n\nWe take measures to limit undesirable training data and outputs. However, depending on the features that you choose to use, your settings, and the prompts you provide, the Service may produce outputs that you may consider inappropriate for a particular context. For instance, if users choose certain features or input suggestive or coarse language, the Service may respond with some dialogue that may involve coarse language, crude humor, sexual situations, or violence.\n\nWe apply controls and safeguards designed to support age appropriate experiences for minors as required by applicable law. Parents and guardians are encouraged to be involved and to exercise care in monitoring the use of the Service by their teenagers. Parents or guardians who choose to use certain features of the Service to aid in their interactions with their children, including regarding educational, enlightening, or entertaining discussions they have with their children, must make use of the data controls provided in the Service to select the…"
   },
   {
    "id": "news:51d23a277cd237a0",
@@ -441,23 +652,6 @@
    }
   },
   {
-   "id": "story:51152038",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Detecting speech without AI in just 18 KiB of C",
-   "url": "https://arxiv.org/abs/2612.49265",
-   "published": "2027-01-01T20:54:03Z",
-   "summary": "",
-   "meta": {
-    "points": 195,
-    "comments": 32,
-    "domain": "arxiv.org",
-    "hn": "https://news.ycombinator.com/item?id=51152038",
-    "truncated": true
-   },
-   "content": "Computer Science > Sound\n\narXiv:2612.49265 (cs)\n\n[Submitted on 30 Dec 2026]\n\nTitle: code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99\n\nAuthors: Jiasheng Zhuang , Yuan-Hang Zhang , Xinghan Chen\n\nView a PDF of the paper titled code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99, by Jiasheng Zhuang and 2 other authors\n\nView PDF HTML (experimental)\n\nAbstract: Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).\n\narXiv:2612.49265 [cs.SD]\n\n(or arXiv:2612.49265v1 [cs.SD] for this version)\n\nhttps://doi.org/10.48550/arXiv.2612.49265\n\narXiv-issued DOI via DataCite (pending registration)\n\nFrom: Jiasheng Zhuang [ view email ] [v1] Wed, 30 Dec 2026 19:44:30 UTC (52 KB)\n\nView a PDF of the paper titled code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99, by Jiasheng Zhuang and 2 other authors\n\nCurrent browse context:\n\nnew | recent | 2026-12\n\nChange to browse by:\n\nReferences & Citations\n\nBibTeX formatted citation\n\nBibliographic and Citation Tools\n\nBibliographic Explorer Toggle\n\nBibliographic Explorer ( What is the Explorer? )\n\nConnected Papers Toggle\n\nConnected Papers ( What is Connected Papers? )\n\nLitmaps ( What is Litmaps? )\n\nscite Smart Citations ( What are Smart Citations? )\n\nCode, Data and Media Associated with this Article\n\nalphaXiv ( What is alphaXiv? )\n\nLinks to Code Toggle\n\nCatalyzeX Code Finder for Papers ( What is CatalyzeX? )\n\nDagsHub ( What is DagsHub? )\n\nGotit.pub ( What is GotitPub? )\n\nHugging Face ( What is Huggingface? )\n\nScienceCast ( What is ScienceCast? )\n\nReplicate ( What is Replicate? )\n\nHugging Face Spaces ( What is Spaces? )\n\nTXYZ.AI ( What is TXYZ.AI? )\n\nRecommenders and Search Tools\n\nLink to Influence Flower\n\nInfluence Flower ( What are Influence Flowers? )\n\nCore recommender toggle\n\nCORE Recommender ( What is CORE? )\n\narXivLabs: experimental projects with community collaborators\n\narXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.\n\nBoth individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community…"
-  },
-  {
    "id": "news:916ac3fdaf0e7bcc",
    "type": "news",
    "source": "BBC World",
@@ -469,23 +663,6 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "story:51151577",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-   "published": "2027-01-01T20:14:16Z",
-   "summary": "",
-   "meta": {
-    "points": 202,
-    "comments": 67,
-    "domain": "blog.archive.org",
-    "hn": "https://news.ycombinator.com/item?id=51151577",
-    "truncated": true
-   },
-   "content": "As a part of work at Internet Archive to make our collections more accessible, we have curated fifty high quality EPUB files of materials entering the public domain, including a file of the original 1931 The Joy of Cooking by Irma S. Rambauer. If you ever need to broil some oysters without a wifi connection, you might want to add this EPUB to your permanent collection!\n\nOur EPUB of The Joy of Cooking preserves its charming illustrations of lobsters and dandelions and offers various accessibility features, including resizeable text, navigation by fowl or fritters in the Table of Contents, page number marks that are loyal to the original print edition, and a clickable index to get you to that yellow nut loaf cake quick.\n\nThe fifty EPUBs we selected to remediate represent both items that have been historically popular on the archive, such as Pearl S. Buck’s The Good Earth , The Waves by Virginia Woolf, All Passion Spent by Vita Sackville-West, and Daphne du Maurier’s The Loving Spirit —as well as editions we found fascinating, like My Northcliffe Diary by Tom Clarke, George S. Schuyler’s Black No More , and The Collected Ghost Stories of M. R. James.\n\nFor qualified patrons with print disabilities, these fifty items that are newly in the public domain, and many other books on the Internet Archive are also available in DAISY 3.0 read-aloud format upon request, as well as in our Book Reader. The EPUB files across our collections are also seeing improvements. To learn more about accessibility programs at the Internet Archive, and get qualified for this special access if you or your dependent have a print disability, visit our accessibility program overview .\n\nThe Internet Archive also welcomes organizations and professionals that serve people with print disabilities to consider joining our qualifying authority program . With the help of our community partners, we work to continually expand access to more people whose reading experiences are improved by accessible formats.\n\nThe full list of literary works newly in the public domain that feature high quality EPUBs is as follows…\n\nThe Omnibus Boners by Alexander Abingdon, illustrated by Dr. Seuss\n\nCooking Through the Centuries by J. R. Ainsworth Davis\n\nOnly Yesterday by Frederick Lewis Allen\n\nPolice at the Funeral by Margery Allingham\n\nMapp and Lucia by E. F. Benson\n\nHistoire de Babar by Jean de Brunhoff\n\nThe Good Earth by Pearl S. Buck\n\nThe Whig Interpretation of History by Herbert Butterfield\n\nShadows on the Rock by Willa Cather\n\nThe Murder at Hazelmoor by Agatha Christie\n\nThe World Crisis: The Eastern Front by Winston S. Churchill\n\nMy Northcliffe Diary by Tom Clarke\n\nPost-Mortem by Noël Coward\n\nHatter’s Castle by A. J. Cronin\n\nThe Adventures of Mickey Mouse by Walt Disney Studio\n\nWhat Happened at Midnight by Franklin W. Dixon\n\nThe Loving Spirit by Daphne du Maurier\n\nAn Essay on Typography by Eric Gill\n\nThe Shadow, April 1931 , featuring The Living Shadow by Maxwell Grant\n\nAfrica Speaks by Paul L. Hoefler\n\nThe Collected Ghost Stories of M. R. James by M. R. James\n\nNew York Is Everybody’s Town by Helen Josephy and Mary Margaret McBride\n\nThe Secret at Shadow Ranch by Carolyn Keene\n\nThe Secret of Red Gate Farm by Carolyn Keene\n\nLittle Pear by Eleanor Frances Lattimore\n\nChaka by Thomas Mofolo\n\nMourning Becomes Electra by Eugene O’Neill\n\nAfternoon Men by Anthony Powell\n\nSwallowdale by Arthur Ransome\n\nThe Road Back by Erich Maria Remarque\n\nThe Early Age of Greece, Volume 2 by William Ridgeway\n\nThe Joy of Cooking by Irma S. Rombauer\n\nAll Passion Spent by Vita Sackville-West\n\nVol de nuit by Antoine de Saint-Exupéry\n\nIntroduction to the History of Science, Volume II, Part II by George Sarton\n\nThe Five Red Herrings by Dorothy L. Sayers\n\nBlack No More by George S. Schuyler\n\nPietr-le-Letton by Georges Simenon\n\nRoman Holiday by Upton Sinclair\n\nThe Wet Parade by Upton Sinclair\n\nAutumn Crocus by Dodie Smith\n\nThe American Mercury, November 1931 , featuring The Tragedy of the Sioux by Luther Standing…"
   },
   {
    "id": "news:7f0d2f06287d7a4e",
@@ -517,7 +694,7 @@
    "id": "news:3e31e14a9a7557b8",
    "type": "news",
    "source": "BBC World",
-   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "title": "Cuba says drones targeted in US strikes were for defensive use",
    "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
    "published": "2027-01-01T18:18:02Z",
    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
@@ -553,19 +730,6 @@
    }
   },
   {
-   "id": "news:f203de9d8dd80aef",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T17:37:50Z",
-   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:7fd5a8f3e528bd5d",
    "type": "news",
    "source": "NPR News",
@@ -579,19 +743,6 @@
    }
   },
   {
-   "id": "news:721eca1f7a1b1f8e",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Inside Havana shipyard targeted by US strikes",
-   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T17:12:38Z",
-   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "story:51148915",
    "type": "story",
    "source": "Hacker News",
@@ -600,8 +751,8 @@
    "published": "2027-01-01T17:06:58Z",
    "summary": "",
    "meta": {
-    "points": 758,
-    "comments": 243,
+    "points": 834,
+    "comments": 257,
     "domain": "microsoft.github.io",
     "hn": "https://news.ycombinator.com/item?id=51148915",
     "truncated": true
@@ -674,36 +825,6 @@
    }
   },
   {
-   "id": "story:51147917",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "What if the bottleneck is software demand, not supply?",
-   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-   "published": "2027-01-01T15:43:02Z",
-   "summary": "",
-   "meta": {
-    "points": 549,
-    "comments": 492,
-    "domain": "codemanship.wordpress.com",
-    "hn": "https://news.ycombinator.com/item?id=51147917",
-    "truncated": false
-   },
-   "content": "Happy 2027, by the way.\n\nApp store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow as it has been – suffered from a supply-side bottleneck. If we could just speed up the creation of software and make it cheaper, the unmet demand would happily eat up our extra capacity.\n\nWhat app store data’s showing, though, is that as additions have been accelerating, demand has barely moved. Users aren’t downloading or using more apps.\n\nThis rather implies that the bottleneck to creating value was on the demand side all along. There’s only so many users with so much attention to spare, and we’re all competing for a share of that finite audience.\n\nFaster code generation won’t help if the demand isn’t there, and – as powerful as they are – LLMs can’t generate demand out of thin air.\n\nWill 2027 be the year we spend less time tinkering with agents and harnesses and “factories” that address nobody’s needs, and more time trying to understand whose needs aren’t being met?\n\nWhat if we’re not searching for solutions, but searching for valuable problems to solve?\n\nShare on X (Opens in new window) X\n\nShare on Facebook (Opens in new window) Facebook\n\nShare on LinkedIn (Opens in new window) LinkedIn\n\nShare on Reddit (Opens in new window) Reddit\n\nEmail a link to a friend (Opens in new window) Email\n\nFounder of Codemanship Ltd and code craft coach and trainer View all posts by codemanship\n\nLeave a Reply Cancel reply"
-  },
-  {
-   "id": "news:c6ef5d2264da20b0",
-   "type": "news",
-   "source": "BBC World",
-   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T15:21:46Z",
-   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:d78118109f334a6e",
    "type": "news",
    "source": "Guardian Tech",
@@ -764,8 +885,8 @@
    "published": "2027-01-01T14:12:19Z",
    "summary": "",
    "meta": {
-    "points": 443,
-    "comments": 406,
+    "points": 628,
+    "comments": 547,
     "domain": "news.ycombinator.com",
     "hn": "https://news.ycombinator.com/item?id=51147014"
    }
@@ -823,23 +944,6 @@
    }
   },
   {
-   "id": "story:51146566",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-   "url": "https://ooopsie.dev/",
-   "published": "2027-01-01T13:29:19Z",
-   "summary": "",
-   "meta": {
-    "points": 206,
-    "comments": 100,
-    "domain": "ooopsie.dev",
-    "hn": "https://news.ycombinator.com/item?id=51146566",
-    "truncated": true
-   },
-   "content": "This is a simulation, not a real CPU.\n\nFetching a processor…\n\nIt’s about two megabytes.\n\nThe 3D view is slow because your browser isn’t using your graphics card. Turning on hardware acceleration in its settings, or restarting it, usually fixes that.\n\nSee this cycle in the chip’s transistors\n\nModern processors work on lots of instructions at once, start whichever is ready first, and when they get to an “if” they guess which way it’ll go and carry on regardless. OoOpsie lets you step through all that, one tick of the clock at a time.\n\nOnly here for one part of it, such as caches or branch prediction? .\n\nHeard of and ? Watch a secret leak out of work the processor threw away.\n\nGrew up with a BBC Micro , a ZX Spectrum , an Atari ST or an Amiga , an Archimedes , an early PC , a PlayStation , a PlayStation 2 or a Dreamcast ? See how their processors got by without most of this.\n\nKnow all this already? Pick a real core at the top, give it a program of your own with “Write…”, and choose “Everything” for all the detail.\n\nYou’ve followed a link to one particular moment in a run. To go straight there, choose “I’ll poke around”.\n\nA list of tiny steps\n\nA program is a long list of tiny steps, called instructions : get this number, add it to that one, go back to the top. Your processor (or CPU) works through them to the tick of a clock. Each tick is called a cycle , and on a modern CPU there are billions of them every second.\n\nThis is a little program that adds up 32 numbers. The obvious way to run it is one instruction at a time, finishing each before starting the next, and for a long time that’s just what processors did. So why don’t they now?\n\nMemory’s a long way away\n\nAdding two numbers takes one cycle, but getting a number from memory can take hundreds. That’s hard to picture, so let’s pretend that a cycle lasts a whole second. Now an addition takes a second, and a trip to memory takes four minutes or more. (Matt has a Computerphile video all about this idea.)\n\nThat’s why processors keep copies of whatever they’ve used lately in a small, quick memory of their own, called a cache . It’s only a few “seconds” away, which is a big win. But the first time you want something, it usually isn’t in there. If you only do one thing at a time, that’s four minutes of twiddling your thumbs.\n\nOn a real CPU, it takes about a nanosecond to get something from the cache, and more like a hundred to get it from memory.\n\nDo something else while you wait\n\nYou don’t stand and watch the kettle boil: you get the cups out, put the tea bags in, find the sugar and milk, and so on. The processor does much the same. While the first number’s on its way, it looks further down the list for anything that it could be doing already.\n\nMoving along to the second number doesn’t need the first one, so it does that now. It counts one fewer left to do, and it even sends off for the second number. Only the adding has to wait, because there’s nothing to add yet.\n\nThis is called running out of order . A big modern processor can have hundreds of instructions on the go at once.\n\nHang on a mo, though. How did it know that there’d be a second number? At the end of each round, our program asks if there are any left. If there are, it goes back to the top, and if not, it’s finished. A place where a program can go either way is called a branch .\n\nThe answer isn’t ready straight away. Instructions go through the processor as if on a production line, so it’s often fifteen or twenty cycles before a branch gets its answer, and far longer if that depends on something in memory. Programs are full of branches, so stopping at every one would waste a lot of time.\n\nSo it doesn’t stop. It guesses which way the branch will go, and carries on as if it knew. That’s branch prediction .\n\nPrediction isn’t just tossing a coin. The processor remembers what each branch did the last few times, and expects more of the same. (Much like “same as today” is a decent guess for tomorrow’s weather.) Our loop goes…"
-  },
-  {
    "id": "news:5f56ac593b44168d",
    "type": "news",
    "source": "Guardian World",
@@ -850,21 +954,6 @@
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "story:51146328",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: What career will you switch to when AI replaces developers?",
-   "url": "https://news.ycombinator.com/item?id=51146328",
-   "published": "2027-01-01T13:04:49Z",
-   "summary": "",
-   "meta": {
-    "points": 488,
-    "comments": 984,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51146328"
    }
   },
   {
@@ -959,19 +1048,6 @@
    }
   },
   {
-   "id": "news:8dc02889dc5ca1e8",
-   "type": "news",
-   "source": "BBC World",
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T11:47:07Z",
-   "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk"
-   }
-  },
-  {
    "id": "news:812341a1e9bc2e59",
    "type": "news",
    "source": "Guardian Tech",
@@ -979,73 +1055,6 @@
    "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
    "published": "2027-01-01T11:00:17Z",
    "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "story:51144935",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Ask HN: What hidden gems did you ship in 2026?",
-   "url": "https://news.ycombinator.com/item?id=51144935",
-   "published": "2027-01-01T10:08:26Z",
-   "summary": "",
-   "meta": {
-    "points": 138,
-    "comments": 315,
-    "domain": "news.ycombinator.com",
-    "hn": "https://news.ycombinator.com/item?id=51144935"
-   }
-  },
-  {
-   "id": "news:3ba3cb75f44e1b3c",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-   "published": "2027-01-01T09:17:40Z",
-   "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:2d0089b740c5541a",
-   "type": "news",
-   "source": "NPR News",
-   "title": "New year, new chapter",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-   "published": "2027-01-01T09:17:05Z",
-   "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:54f1a93ebb1d7c76",
-   "type": "news",
-   "source": "NPR News",
-   "title": "Morning news brief",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-   "published": "2027-01-01T09:03:42Z",
-   "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
-   "meta": {
-    "outlet": "NPR",
-    "domain": "npr.org"
-   }
-  },
-  {
-   "id": "news:256681961908e2f3",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "The iPhone is turning 20: share your memories",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
-   "published": "2027-01-01T09:00:16Z",
-   "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that you’re using one…",
    "meta": {
     "outlet": "The Guardian",
     "domain": "theguardian.com"
@@ -1063,34 +1072,6 @@
     "outlet": "The Guardian",
     "domain": "theguardian.com"
    }
-  },
-  {
-   "id": "news:04bb3262a012a693",
-   "type": "news",
-   "source": "Guardian Tech",
-   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-   "published": "2027-01-01T05:00:10Z",
-   "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
-   }
-  },
-  {
-   "id": "news:24809cbc963cae25",
-   "type": "news",
-   "source": "BBC World",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T04:10:27Z",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "meta": {
-    "outlet": "BBC",
-    "domain": "bbc.co.uk",
-    "truncated": true
-   },
-   "content": "Senior Canada reporter\n\nUpdated 1 January 2027\n\nPresident Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.\n\nTrump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.\n\nSpeaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for \"many, many years\".\n\nBut he said the countries would \"probably make a deal\". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.\n\nExperts say the levies could result in disruptions to North America's motor industry.\n\nIt is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.\n\nTrump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.\n\nAt the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.\n\nThose efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.\n\n\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement.\n\nCanadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\".\n\n\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote.\n\nThe White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\".\n\n\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\"\n\n'Half my business will be gone' - firms in Canada and US fear trade war\n\nThe US-Canada trade war in 5 charts\n\nHow Canada could hit back to hurt the US economy - and Trump\n\nCanada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.\n\nThe Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.\n\nUS tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.\n\nUS automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.\n\nCanadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.\n\nThe slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.\n\nThe company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.\n\nEconomists say the slowdown in sales is due to inflation that is partially driven by tariffs.\n\nTrump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.\n\nThe Canadian government has tried to limit the impact of the levies on key…"
   },
   {
    "id": "news:75bea70008d1f0bb",
@@ -1130,19 +1111,6 @@
    "meta": {
     "duration": 10065,
     "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3"
-   }
-  },
-  {
-   "id": "news:8020f86b46e27ef9",
-   "type": "news",
-   "source": "Guardian World",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "published": "2026-12-31T23:20:27Z",
-   "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short…",
-   "meta": {
-    "outlet": "The Guardian",
-    "domain": "theguardian.com"
    }
   },
   {
@@ -1568,6 +1536,21 @@
    }
   },
   {
+   "id": "story:51130398",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "How many hours does it take to make a friend?",
+   "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+   "published": "2026-12-31T09:24:37Z",
+   "summary": "",
+   "meta": {
+    "points": 100,
+    "comments": 49,
+    "domain": "journals.sagepub.com",
+    "hn": "https://news.ycombinator.com/item?id=51130398"
+   }
+  },
+  {
    "id": "podcast:4488374eb2a34ccf",
    "type": "podcast",
    "source": "Huberman Lab",
@@ -1648,6 +1631,21 @@
    }
   },
   {
+   "id": "story:51126426",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "My 250-kilowatt home radar system",
+   "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+   "published": "2026-12-30T23:56:19Z",
+   "summary": "",
+   "meta": {
+    "points": 127,
+    "comments": 16,
+    "domain": "beala.substack.com",
+    "hn": "https://news.ycombinator.com/item?id=51126426"
+   }
+  },
+  {
    "id": "news:94bb679db670a61e",
    "type": "news",
    "source": "Ars Technica",
@@ -1672,6 +1670,23 @@
     "outlet": "Ars Technica",
     "domain": "arstechnica.com"
    }
+  },
+  {
+   "id": "story:51122560",
+   "type": "story",
+   "source": "Hacker News",
+   "title": "3D printing: How we print our own server parts",
+   "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+   "published": "2026-12-30T18:55:50Z",
+   "summary": "",
+   "meta": {
+    "points": 196,
+    "comments": 90,
+    "domain": "hetzner.com",
+    "hn": "https://news.ycombinator.com/item?id=51122560",
+    "truncated": true
+   },
+   "content": "3D printing: How we print our own server parts\n\nJune 9, 2026 6 min read\n\nWe use our 3D printing farm to print custom-fit small parts for our servers, such as air ducts and hard drive mounts. Instead of ordering them, we develop, test, and produce them directly in our hardware manufacturing department. This saves time and money and avoids long supply chains. We develop and model the parts ourselves: First, we design a 3D model on the computer and print a prototype. Once the part passes a series of tests, it goes into series production. To do this, more than 40 Prusa XL printers run an average of 20 hours a day and produce around 1,000 air ducts per week. We use the heat-resistant plastic PETG as the material.\n\nAt Hetzner, we still take “do-it-yourself” very literally. We develop our own software, design our data centers ourselves, and build most of our servers in-house. If we ever find ourselves missing small parts while building a server—whether it’s brackets or air ducts—well, then we just print them ourselves.\n\nOur latest “DIY” project is 3D printing. We’ve now produced more than 100,000 parts and have no plans to stop.\n\nFind out what’s behind this and what a former butcher shop has to do with it in this article.\n\nWhy we print server parts ourselves\n\nWhat exactly do we print? And does it make sense? The short answer: thousands of components for our servers, and yes, it’s worth it. The long answer is:\n\nWhen building and operating our data centers, we place a high priority on efficiency—especially when it comes to cooling. Our servers run around the clock and constantly generate heat that needs to be dissipated. We rely on what is likely the most environmentally friendly option: fresh air. It flows through the systems, absorbs the heat from the components, and circulates it out in a targeted manner. To ensure this process runs cleanly and efficiently, we need effective air ducts. And since we build many of our servers ourselves, we require custom-made solutions for this.\n\nThis is exactly where 3D printing comes in. It produces precision-fit parts that meet our strict requirements. And not just for airflow through the air ducts—we need other custom components to secure cables and install hard drives. We develop, design, and print the small parts ourselves instead of ordering them through a long and expensive process—it’s simply more efficient. This eliminates long transport routes and supply chains—so we also help the environment.\n\nThe 3D printing department launched in mid-2025 at our hardware manufacturing facility in Gunzenhausen. Our 3D production team works together with our main production facility in Falkenstein, where we build our dedicated servers, which we then ship to our locations in Germany and Finland. The print farm is thus located right at the source.\n\nBut how does an idea turn into a finished component?\n\nFrom prototype to series production\n\nFirst, we check whether a part is even suitable for 3D printing. So far, this has included over 20 different air ducts and many other small parts. They’re ideal because they don’t have to withstand extreme mechanical stress, have simple geometric shapes, and are only exposed to temperatures of up to 80°C.\n\nOnce we decide we want to produce a component ourselves, we move on to modeling and thus to development. To do this, the team creates a virtual model in our CAD software. CAD stands for “Computer-Aided Design” and describes a common category of software used to create and edit 3D models. The practical advantage of this is that we can see right on the screen, to scale, whether everything fits together.\n\nThen we print a prototype and test it in a real server. If something isn’t right, we correct the model and print it again. Once the component fits, we move on to product development. If the team there gives the thumbs up, series production begins.\n\nThe creative team in the 3D printing department is constantly testing and experimenting with new components. The need for…"
   },
   {
    "id": "news:e4d62fd22638fa97",
@@ -1750,23 +1765,6 @@
     "outlet": "BBC",
     "domain": "bbc.co.uk"
    }
-  },
-  {
-   "id": "story:51092557",
-   "type": "story",
-   "source": "Hacker News",
-   "title": "Vim flaw allows Linux, macOS command execution when opening files",
-   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-   "published": "2026-12-28T19:09:21Z",
-   "summary": "",
-   "meta": {
-    "points": 201,
-    "comments": 52,
-    "domain": "github.com",
-    "hn": "https://news.ycombinator.com/item?id=51092557",
-    "truncated": true
-   },
-   "content": "Arbitrary Command Execution via Key Codes Set from a Modeline in Vim < 9.2.1608\n\nThis report was submitted with AI assistance\n\nchrisbra published GHSA-f7c2-f595-5frh Dec 27, 2026\n\nArbitrary Command Execution via Key Codes Set from a Modeline in Vim < 9.2.1608\n\nDate: 27.12.2026 Severity: High CVE: CVE-2026-160591 CWE: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') (CWE-78)\n\nA modeline can set terminal key codes, such as set <F9>=... or set <Char-nr>=... , even when 'modelinestrict' is on. This turns the responses that the terminal sends by itself, for example the answer to the cursor position request, into key presses, which can execute commands from the opened file without any key press by the user.\n\nWhen an option is set, validate_opt_idx() in src/option.c enforces the restrictions for modelines and the sandbox. For a key code ( t_xx or a <key> name) the option index is negative and the key code carries none of the option flags, so both the modeline check and the sandbox check are skipped:\n\nin a modeline, the check only rejects options with the P_SECURE or P_NO_ML flag, and only consults the 'modelinestrict' whitelist for a non-negative option index, so a key code is always accepted;\n\nin the sandbox, the check only rejects options with the P_SECURE flag, so a key code is accepted there as well.\n\nThis also contradicts :help :set-termcap , which states that the t_xx options cannot be set from a modeline or in the sandbox.\n\nBy mapping the bytes of a terminal response to characters, for example the <Esc>[2 of the cursor position report requested at startup, a modeline in an ordinary text file can synthesize a command such as Y@\" that yanks a line and executes it, so opening the file runs a command of the author's choosing. The same applies to focus reporting responses in a running Vim, and, through the sandbox gap, to the commands in a tags file even with 'nomodeline'.\n\nThe issue has been addressed by rejecting any attempt to set a key code from a modeline and in the sandbox.\n\nA person who opens a text file from an untrusted source, with any name such as README.md or Makefile, runs operating-system commands chosen by its author with their own privileges. Exploitation requires:\n\nVim running on a Unix-like system in a terminal that answers the cursor position request,\n\n'modeline' enabled, which is the default for a non-root user\n\nthe victim opening the file\n\nIt works in the default configuration for terminal Vim, the GUI version is not affected.\n\nThe Vim project would like to thank raster0x2a for reporting the issue.\n\nThe issue has been fixed as of Vim patch v9.2.1608 .\n\nGithub Security Advisory\n\nThis score calculates overall vulnerability severity from 0 to 10 and is based on the Common Vulnerability Scoring System (CVSS).\n\nCVSS v4 base metrics\n\nExploitability Metrics\n\nAttack Complexity Low\n\nAttack Requirements None\n\nPrivileges Required None\n\nUser interaction Passive\n\nVulnerable System Impact Metrics\n\nConfidentiality High\n\nSubsequent System Impact Metrics\n\nConfidentiality None\n\nCVSS v4 base metrics\n\nExploitability Metrics\n\nAttack Vector: This metric reflects the context by which vulnerability exploitation is possible. This metric value (and consequently the resulting severity) will be larger the more remote (logically, and physically) an attacker can be in order to exploit the vulnerable system. The assumption is that the number of potential attackers for a vulnerability that could be exploited from across a network is larger than the number of potential attackers that could exploit a vulnerability requiring physical access to a device, and therefore warrants a greater severity.\n\nAttack Complexity: This metric captures measurable actions that must be taken by the attacker to actively evade or circumvent existing built-in security-enhancing conditions in order to obtain a working exploit. These are conditions whose primary purpose is to increase security and/or increase exploit…"
   },
   {
    "id": "news:30359e614c7f46d3",
@@ -1931,6 +1929,20 @@
    }
   },
   {
+   "id": "video:j2OwxOGwadU",
+   "type": "video",
+   "source": "3Blue1Brown",
+   "title": "This solution defies* expectations",
+   "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "published": "2026-12-16T22:51:55Z",
+   "summary": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form of support is to simply share the…",
+   "image": "https://i.ytimg.com/vi/j2OwxOGwadU/mqdefault.jpg",
+   "meta": {
+    "channel": "3Blue1Brown",
+    "views": null
+   }
+  },
+  {
    "id": "video:gDui2Yjezmo",
    "type": "video",
    "source": "Fireship",
@@ -1984,6 +1996,34 @@
    "meta": {
     "duration": 2101,
     "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/c7eef31c-f204-4e77-9dda-b16e7208f6f5/darknet-diaries-ep184-noirnet-2.mp3"
+   }
+  },
+  {
+   "id": "video:FRxrnyYaNuc",
+   "type": "video",
+   "source": "3Blue1Brown",
+   "title": "16 ants on a circle",
+   "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+   "published": "2026-12-11T14:39:45Z",
+   "summary": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
+   "image": "https://i.ytimg.com/vi/FRxrnyYaNuc/mqdefault.jpg",
+   "meta": {
+    "channel": "3Blue1Brown",
+    "views": null
+   }
+  },
+  {
+   "id": "video:Qsh7MimQoVs",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+   "url": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
+   "published": "2026-12-07T17:30:13Z",
+   "summary": "AI built the libheif exploit for the OpenAI Discourse hack, but I still want to understand it. So we walked through the HEIF parser, wrote an image builder in Python, and trigger the heap buffer overflow. This video is sponsored by Hextree.io, our online…",
+   "image": "https://i.ytimg.com/vi/Qsh7MimQoVs/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
    }
   },
   {
@@ -2043,6 +2083,34 @@
    }
   },
   {
+   "id": "video:p0ZlaR-K5Xc",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "Reversing the HEIC iPhone Photo Format // libheif",
+   "url": "https://www.youtube.com/watch?v=p0ZlaR-K5Xc",
+   "published": "2026-11-23T15:38:22Z",
+   "summary": "Let's look at the first bytes of a HEIF file, by looking into how libheif parses it. This video is sponsored by Hextree.io, our cybersecurity learning platform. LEARN ON HEXTREE (ad) Learn hacking on Hextree: https://www.hextree.io/ Join the Hextree Discord…",
+   "image": "https://i.ytimg.com/vi/p0ZlaR-K5Xc/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
+   }
+  },
+  {
+   "id": "video:IsQ-OuoxlUk",
+   "type": "video",
+   "source": "LiveOverflow",
+   "title": "How an Image Causes a Heap Buffer Overflow // libheif",
+   "url": "https://www.youtube.com/watch?v=IsQ-OuoxlUk",
+   "published": "2026-11-06T13:51:53Z",
+   "summary": "How can uploading an image lead to a heap buffer overflow? Let's look at the libheif bug used in the OpenAI Discourse hack, with a visualization of image overlays, negative offsets, and what goes wrong when transparency is involved. This video is sponsored by…",
+   "image": "https://i.ytimg.com/vi/IsQ-OuoxlUk/mqdefault.jpg",
+   "meta": {
+    "channel": "LiveOverflow",
+    "views": null
+   }
+  },
+  {
    "id": "podcast:06341076b23c246e",
    "type": "podcast",
    "source": "Darknet Diaries",
@@ -2083,76 +2151,118 @@
     "duration": 12902,
     "audio": "https://pscrb.fm/rss/p/media.transistor.fm/8ecb4ed4/568b6b7a.mp3"
    }
+  },
+  {
+   "id": "video:tYQyh1tjSFc",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "am I becoming a real Game Dev?",
+   "url": "https://www.youtube.com/watch?v=tYQyh1tjSFc",
+   "published": "2026-08-06T12:30:09Z",
+   "summary": "Don’t let bad code get merged without reviewing (hopefully not by merge cop!). Check out Code Rabbit at https://trm.sh/coderabbit https://twitch.tv/ThePrimeagen - I Stream on Twitch https://twitter.com/terminaldotshop - Want to order coffee over SSH? ssh…",
+   "image": "https://i.ytimg.com/vi/tYQyh1tjSFc/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
+  },
+  {
+   "id": "video:G8vdu30EEfw",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "I like Game Programming",
+   "url": "https://www.youtube.com/watch?v=G8vdu30EEfw",
+   "published": "2026-07-17T17:09:03Z",
+   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
+   "image": "https://i.ytimg.com/vi/G8vdu30EEfw/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
+  },
+  {
+   "id": "video:js7_bCY6WEw",
+   "type": "video",
+   "source": "ThePrimeagen",
+   "title": "Layout is harder than you think..",
+   "url": "https://www.youtube.com/watch?v=js7_bCY6WEw",
+   "published": "2026-06-24T15:55:24Z",
+   "summary": "Twitch : https://twitch.tv/ThePrimeagen Discord: https://discord.gg/ThePrimeagen Support me (by becoming a backend dev): https://boot.dev/prime Get production ready SQLite with Turso: https://turso.tech/deeznuts",
+   "image": "https://i.ytimg.com/vi/js7_bCY6WEw/mqdefault.jpg",
+   "meta": {
+    "channel": "ThePrimeagen",
+    "views": null
+   }
   }
  ],
  "clusters": [
   {
-   "id": "cluster:14b86e0724",
-   "title": "Why did Trump attack Iran now?",
-   "published": "2027-01-02T05:47:36Z",
+   "id": "cluster:26cb96a50d",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "published": "2027-01-02T13:36:05Z",
    "outlets": [
     "Al Jazeera",
     "BBC",
     "NPR",
     "The Guardian"
    ],
-   "lead": "news:d77d022ae7ea40af",
-   "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran, including escalating tensions in the Strait of Hormuz and the impending Democratic takeover of Congress.",
+   "lead": "news:a2c324bd1b511236",
+   "summary": "The US and Israel have launched a series of strikes on Iran, reigniting the war that began last February, with Tehran responding by attacking countries across the Middle East.",
    "sources": [
+    {
+     "source": "BBC World",
+     "outlet": "BBC",
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-02T13:36:05Z"
+    },
     {
      "source": "Al Jazeera",
      "outlet": "Al Jazeera",
-     "title": "Why did Trump attack Iran now?",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-     "published": "2027-01-02T05:47:36Z"
-    },
-    {
-     "source": "Guardian World",
-     "outlet": "The Guardian",
-     "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-     "published": "2027-01-02T02:24:40Z"
+     "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+     "published": "2027-01-02T13:24:32Z"
     },
     {
      "source": "NPR News",
      "outlet": "NPR",
-     "title": "The U.S. and Israel have launched new strikes against Iran",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-     "published": "2027-01-01T23:48:46Z"
-    },
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-01T23:42:46Z"
-    }
-   ]
-  },
-  {
-   "id": "cluster:f04ab735c3",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "published": "2027-01-01T04:10:27Z",
-   "outlets": [
-    "BBC",
-    "The Guardian"
-   ],
-   "lead": "news:24809cbc963cae25",
-   "summary": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.",
-   "sources": [
-    {
-     "source": "BBC World",
-     "outlet": "BBC",
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-01T04:10:27Z"
+     "title": "Trump to hold news conference on renewed attacks on Iran",
+     "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+     "published": "2027-01-02T13:06:16Z"
     },
     {
      "source": "Guardian World",
      "outlet": "The Guardian",
-     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-     "published": "2026-12-31T23:20:27Z"
+     "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "published": "2027-01-02T09:01:35Z"
+    }
+   ]
+  },
+  {
+   "id": "cluster:ca8d35c3e4",
+   "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "published": "2027-01-02T06:00:43Z",
+   "outlets": [
+    "The Guardian",
+    "The Verge"
+   ],
+   "lead": "news:466406a506aee196",
+   "summary": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "sources": [
+    {
+     "source": "Guardian Tech",
+     "outlet": "The Guardian",
+     "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+     "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+     "published": "2027-01-02T06:00:43Z"
+    },
+    {
+     "source": "The Verge",
+     "outlet": "The Verge",
+     "title": "Meet the new tech laws of 2027",
+     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "published": "2027-01-01T13:00:00Z"
     }
    ]
   }
